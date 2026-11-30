@@ -1,0 +1,2980 @@
+{
+  "version": 3,
+  "reviews": [
+    {
+      "id": "vocab-n3:2581",
+      "revisionId": "examples-2026-11-vocab-n3-2581",
+      "state": "accepted",
+      "predecessorHash": "d9a3fbbf7d52edd82158f5e97c47dce3c3c7aa6dd339857237cc9d0ef3504a67",
+      "originalHash": "d9a3fbbf7d52edd82158f5e97c47dce3c3c7aa6dd339857237cc9d0ef3504a67",
+      "predecessorRevisionHash": "b38aca7ac35bf98dab24a4e937424295cf2d66616844fb7f4cee5ffc17bd4274",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 239201379c】",
+            "romaji": "[removed example 004a12b238]",
+            "german": "[entfernter Beispielsatz 9a96c1a212]"
+          },
+          {
+            "japanese": "下関はふぐ料理で有名です。",
+            "romaji": "Shimonoseki wa fugu ryouri de yuumei desu.",
+            "german": "Shimonoseki ist für seine Kugelfischgerichte bekannt."
+          },
+          {
+            "japanese": "ふぐには毒があるので、資格のある人しか料理できません。",
+            "romaji": "Fugu ni wa doku ga aru node, shikaku no aru hito shika ryouri dekimasen.",
+            "german": "Weil Kugelfisch giftig ist, dürfen ihn nur Köche mit Lizenz zubereiten."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "冬になると、ふぐ鍋が食べたくなる。",
+            "romaji": "Fuyu ni naru to, fugunabe ga tabetaku naru.",
+            "german": "Wenn es Winter wird, bekomme ich Lust auf einen Kugelfisch-Eintopf."
+          },
+          {
+            "japanese": "下関はふぐ料理で有名です。",
+            "romaji": "Shimonoseki wa fugu ryouri de yuumei desu.",
+            "german": "Shimonoseki ist für seine Kugelfischgerichte bekannt."
+          },
+          {
+            "japanese": "ふぐには毒があるので、資格のある人しか料理できません。",
+            "romaji": "Fugu ni wa doku ga aru node, shikaku no aru hito shika ryouri dekimasen.",
+            "german": "Weil Kugelfisch giftig ist, dürfen ihn nur Köche mit Lizenz zubereiten."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the import's sentence for this word in an edited form (similarity 0.91 by longest common subsequence). It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from kana-2026-11-vocab-n3-2581; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry ふぐ／ふぐ of that import, compared with vocab-n3:2581 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the import's sentence for this word in an edited form (similarity 0.91 by longest common subsequence). The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row; stored primary 0 corrected to 1. Exact whole 河豚/フグ; lemma 河豚; 名詞/普通名詞/一般/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@233169669",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 河豚/フグ; lemma 河豚; 名詞/普通名詞/一般/*; *; *; aType 1. Restated for the headword ふぐ (Kana-first headwords, November 2026): same word and reading, spelled in kana.",
+            "match": {
+              "word": "ふぐ",
+              "reading": "ふぐ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 河豚/ふぐ \"Kugelfisch\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Kugelfisch. JMdict 1193570 sense 1, noun: puffer fish, fugu",
+        "japanese": "冬になると、ふぐ鍋が食べたくなる。 / 下関はふぐ料理で有名です。 / ふぐには毒があるので、資格のある人しか料理できません。",
+        "romanization": "fugu; Fuyu ni naru to, fugunabe ga tabetaku naru. / Shimonoseki wa fugu ryouri de yuumei desu. / Fugu ni wa doku ga aru node, shikaku no aru hito shika ryouri dekimasen. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Wenn es Winter wird, bekomme ich Lust auf einen Kugelfisch-Eintopf. / Shimonoseki ist für seine Kugelfischgerichte bekannt. / Weil Kugelfisch giftig ist, dürfen ihn nur Köche mit Lizenz zubereiten.",
+        "contexts": [
+          "Winter cravings",
+          "Regional speciality",
+          "Food safety rules"
+        ],
+        "lexical": "JMdict 1193570 sense 1, noun: puffer fish, fugu The pufferfish is almost always written ふぐ or フグ; the kanji 河豚 is rare, as the note itself says.",
+        "register": "neutral; usually written in kana",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "frequency: an unlisted single word rarer than 95% of listed N5-N3 words moves one band harder; Zipf 2.33",
+        "carriedOver": "Everything except the examples is copied unchanged from kana-2026-11-vocab-n3-2581; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "ae73658033eaa5da93ff3e0f7cb205035530a7cd2f221d2e823c9e9187f47cc2",
+        "approvalHash": "cc95cd43d73eeacce6c2a9adf1c311c79c9600b92d866bbad4a1e85367309efe"
+      }
+    },
+    {
+      "id": "vocab-n3:2582",
+      "revisionId": "examples-2026-11-vocab-n3-2582",
+      "state": "accepted",
+      "predecessorHash": "30dadde35a9f14b237059043b934a222e1a3c2af3ba1d1833899f850fe6c6ba1",
+      "originalHash": "30dadde35a9f14b237059043b934a222e1a3c2af3ba1d1833899f850fe6c6ba1",
+      "predecessorRevisionHash": "ba30e41acd51bcbb8cbda030bb410e382460aa1583bf49a04661811c0cfae7bc",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 20655780b5】",
+            "romaji": "[removed example 2bf4d8f00a]",
+            "german": "[entfernter Beispielsatz 427a5868c4]"
+          },
+          {
+            "japanese": "大変だ！隣の家が燃えている！",
+            "romaji": "Taihen da! Tonari no ie ga moete iru!",
+            "german": "Oh nein! Das Nachbarhaus brennt!"
+          },
+          {
+            "japanese": "決勝戦を前に、選手たちは燃えている。",
+            "romaji": "Kesshousen o mae ni, senshutachi wa moete iru.",
+            "german": "Vor dem Finale sind die Spieler Feuer und Flamme."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "紙は燃えやすいので、火の近くに置かないでください。",
+            "romaji": "Kami wa moeyasui node, hi no chikaku ni okanaide kudasai.",
+            "german": "Papier brennt leicht, legen Sie es also bitte nicht in die Nähe von Feuer."
+          },
+          {
+            "japanese": "大変だ！隣の家が燃えている！",
+            "romaji": "Taihen da! Tonari no ie ga moete iru!",
+            "german": "Oh nein! Das Nachbarhaus brennt!"
+          },
+          {
+            "japanese": "決勝戦を前に、選手たちは燃えている。",
+            "romaji": "Kesshousen o mae ni, senshutachi wa moete iru.",
+            "german": "Vor dem Finale sind die Spieler Feuer und Flamme."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from 185d-n3-enrichment-vocab-n3-2582; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 燃える／もえる of that import, compared with vocab-n3:2582 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 燃える/モエル; lemma 燃える; 動詞/一般/*/*; 下一段-ア行; 終止形-一般; aType 0. Rejected for this role: 燃える/モエル; lemma 燃える; 動詞/一般/*/*; 下一段-ア行; 連体形-一般; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@263152521",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 燃える/モエル; lemma 燃える; 動詞/一般/*/*; 下一段-ア行; 終止形-一般; aType 0. Rejected for this role: 燃える/モエル; lemma 燃える; 動詞/一般/*/*; 下一段-ア行; 連体形-一般; aType 0.",
+            "match": {
+              "word": "燃える",
+              "reading": "もえる",
+              "grammaticalForm": "動詞/一般/*/*; 下一段-ア行; 終止形-一般",
+              "sense": "Verb 燃える/もえる \"brennen\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "brennen. JMdict 1469570 sense 1, ichidan intransitive verb: to burn, to get fired up",
+        "japanese": "紙は燃えやすいので、火の近くに置かないでください。 / 大変だ！隣の家が燃えている！ / 決勝戦を前に、選手たちは燃えている。",
+        "romanization": "moeru; Kami wa moeyasui node, hi no chikaku ni okanaide kudasai. / Taihen da! Tonari no ie ga moete iru! / Kesshousen o mae ni, senshutachi wa moete iru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Papier brennt leicht, legen Sie es also bitte nicht in die Nähe von Feuer. / Oh nein! Das Nachbarhaus brennt! / Vor dem Finale sind die Spieler Feuer und Flamme.",
+        "contexts": [
+          "Fire safety at home",
+          "House fire",
+          "Before the final"
+        ],
+        "lexical": "JMdict 1469570 sense 1, ichidan intransitive verb: to burn, to get fired up",
+        "register": "neutral",
+        "transitivity": "intransitive (X が燃える); transitive partner 燃やす",
+        "conjugation": "ichidan (燃える → 燃えて, 燃えない)",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from 185d-n3-enrichment-vocab-n3-2582; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "730adf804a8c5740ac7671ae028a6a1ccd324747be70571b445751355efe6050",
+        "approvalHash": "b4fe2bae8aeefd253980934b56ffe6027ca3a6bb75130059d7e84b58b8755ac3"
+      }
+    },
+    {
+      "id": "vocab-n3:2583",
+      "revisionId": "examples-2026-11-vocab-n3-2583",
+      "state": "accepted",
+      "predecessorHash": "3a0b21db82fcd68ab16992f6bbcaff829f15b4343012b03b4ceaed75ae483882",
+      "originalHash": "3a0b21db82fcd68ab16992f6bbcaff829f15b4343012b03b4ceaed75ae483882",
+      "predecessorRevisionHash": "7f0e8080a8f30038d80c26e0a6b009d8eeeed0b297a6791c90d0c53a7324d018",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 0813e397a0】",
+            "romaji": "[removed example 6e0bcf98ba]",
+            "german": "[entfernter Beispielsatz fd54949238]"
+          },
+          {
+            "japanese": "乾いた木はすぐに燃え付く。",
+            "romaji": "Kawaita ki wa sugu ni moetsuku.",
+            "german": "Trockenes Holz fängt sofort Feuer."
+          },
+          {
+            "japanese": "炭はなかなか燃え付かないので、新聞紙を使うといい。",
+            "romaji": "Sumi wa nakanaka moetsukanai node, shinbunshi o tsukau to ii.",
+            "german": "Holzkohle fängt nur schwer Feuer, deshalb nimmt man am besten Zeitungspapier."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "キャンプで、細い枝にやっと火が燃え付いた。",
+            "romaji": "Kyanpu de, hosoi eda ni yatto hi ga moetsuita.",
+            "german": "Beim Camping fingen die dünnen Zweige endlich Feuer."
+          },
+          {
+            "japanese": "乾いた木はすぐに燃え付く。",
+            "romaji": "Kawaita ki wa sugu ni moetsuku.",
+            "german": "Trockenes Holz fängt sofort Feuer."
+          },
+          {
+            "japanese": "炭はなかなか燃え付かないので、新聞紙を使うといい。",
+            "romaji": "Sumi wa nakanaka moetsukanai node, shinbunshi o tsukau to ii.",
+            "german": "Holzkohle fängt nur schwer Feuer, deshalb nimmt man am besten Zeitungspapier."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the import's sentence for this word in an edited form (read by hand: the same sentence reworded, similarity 0.46). It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from levels-2026-11-vocab-n3-2583; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 燃え付く／もえつく of that import, compared with vocab-n3:2583 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the import's sentence for this word in an edited form (read by hand: the same sentence reworded, similarity 0.46). The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [3] via exact UniDic row; stored primary 0 corrected to 3. Exact whole 燃え付く/モエツク; lemma 燃え付く; 動詞/一般/*/*; 五段-カ行; 終止形-一般; aType 3. Rejected for this role: 燃え付く/モエツク; lemma 燃え付く; 動詞/一般/*/*; 五段-カ行; 連体形-一般; aType 3.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@263042894",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              3
+            ],
+            "finding": "Exact whole 燃え付く/モエツク; lemma 燃え付く; 動詞/一般/*/*; 五段-カ行; 終止形-一般; aType 3. Rejected for this role: 燃え付く/モエツク; lemma 燃え付く; 動詞/一般/*/*; 五段-カ行; 連体形-一般; aType 3.",
+            "match": {
+              "word": "燃え付く",
+              "reading": "もえつく",
+              "grammaticalForm": "動詞/一般/*/*; 五段-カ行; 終止形-一般",
+              "sense": "Verb 燃え付く/もえつく \"Feuer fangen\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Feuer fangen. JMdict 1469620 sense 1, godan intransitive verb: to catch fire, to ignite",
+        "japanese": "キャンプで、細い枝にやっと火が燃え付いた。 / 乾いた木はすぐに燃え付く。 / 炭はなかなか燃え付かないので、新聞紙を使うといい。",
+        "romanization": "moetsuku; Kyanpu de, hosoi eda ni yatto hi ga moetsuita. / Kawaita ki wa sugu ni moetsuku. / Sumi wa nakanaka moetsukanai node, shinbunshi o tsukau to ii. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Beim Camping fingen die dünnen Zweige endlich Feuer. / Trockenes Holz fängt sofort Feuer. / Holzkohle fängt nur schwer Feuer, deshalb nimmt man am besten Zeitungspapier.",
+        "contexts": [
+          "Lighting a campfire",
+          "Campfire wood",
+          "Lighting a barbecue"
+        ],
+        "lexical": "JMdict 1469620 sense 1, godan intransitive verb: to catch fire, to ignite",
+        "register": "written / rare (everyday: 火がつく, 燃え移る)",
+        "transitivity": "intransitive (X が燃え付く; spreading to Y: Y に燃え付く)",
+        "conjugation": "godan -ku (燃え付く → 燃え付いて, 燃え付かない)",
+        "level": "frequency: an unlisted single word rarer than 95% of listed N5-N3 words moves one band harder; Zipf 0",
+        "carriedOver": "Everything except the examples is copied unchanged from levels-2026-11-vocab-n3-2583; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "13b6752d6ab4965120e24dc42e423491dd3e43f74e12b8e63d66d1581714816d",
+        "approvalHash": "9826da89700ea236e179613d0202453e3892287a21a1f37b9ec4a2c86a91ad6c"
+      }
+    },
+    {
+      "id": "vocab-n3:2584",
+      "revisionId": "examples-2026-11-vocab-n3-2584",
+      "state": "accepted",
+      "predecessorHash": "44c0b3d8619d4ae0bee5dc3a373b7a87eadb167248bb856d118388201b1f9ad9",
+      "originalHash": "44c0b3d8619d4ae0bee5dc3a373b7a87eadb167248bb856d118388201b1f9ad9",
+      "predecessorRevisionHash": "2b20df398a2d4e26095fad329e646170bb129d34448f13c92037406daf96a9f4",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 ea6292c8ec】",
+            "romaji": "[removed example 19da1f1231]",
+            "german": "[entfernter Beispielsatz 6e45c2a35c]"
+          },
+          {
+            "japanese": "祖父は田舎で独りで暮らしています。",
+            "romaji": "Sofu wa inaka de hitori de kurashite imasu.",
+            "german": "Mein Großvater lebt allein auf dem Land."
+          },
+          {
+            "japanese": "彼は電車の中で独り言を言っていた。",
+            "romaji": "Kare wa densha no naka de hitorigoto o itte ita.",
+            "german": "Er hat im Zug Selbstgespräche geführt."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "独りで旅をするのが好きです。",
+            "romaji": "Hitori de tabi o suru no ga suki desu.",
+            "german": "Ich reise gern allein."
+          },
+          {
+            "japanese": "祖父は田舎で独りで暮らしています。",
+            "romaji": "Sofu wa inaka de hitori de kurashite imasu.",
+            "german": "Mein Großvater lebt allein auf dem Land."
+          },
+          {
+            "japanese": "彼は電車の中で独り言を言っていた。",
+            "romaji": "Kare wa densha no naka de hitorigoto o itte ita.",
+            "german": "Er hat im Zug Selbstgespräche geführt."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from meanings-2026-11-vocab-n3-2584; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 独り／ひとり of that import, compared with vocab-n3:2584 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [2] via exact UniDic row. Exact whole 独り/ヒトリ; lemma 独り; 名詞/普通名詞/副詞可能/*; *; *; aType 2.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@226811236",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exact whole 独り/ヒトリ; lemma 独り; 名詞/普通名詞/副詞可能/*; *; *; aType 2.",
+            "match": {
+              "word": "独り",
+              "reading": "ひとり",
+              "grammaticalForm": "名詞/普通名詞/副詞可能/*; *; *",
+              "sense": "Nomen 独り/ひとり \"allein\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "allein; ledig, unverheiratet. JMdict 1576150, senses 2, 3, 4: 2 being alone, being by oneself; 3 being single, being unmarried; 4 by oneself, alone. Extended in batch 238 from „allein“ (author and independent reviewer); the card's examples and note were read against the new meaning.",
+        "japanese": "独りで旅をするのが好きです。 / 祖父は田舎で独りで暮らしています。 / 彼は電車の中で独り言を言っていた。",
+        "romanization": "hitori; Hitori de tabi o suru no ga suki desu. / Sofu wa inaka de hitori de kurashite imasu. / Kare wa densha no naka de hitorigoto o itte ita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Ich reise gern allein. / Mein Großvater lebt allein auf dem Land. / Er hat im Zug Selbstgespräche geführt.",
+        "contexts": [
+          "Solo travel",
+          "Elderly relative",
+          "Odd behaviour on the train"
+        ],
+        "lexical": "JMdict 1576150 senses 2–4, noun / adverb: being alone; being single; by oneself",
+        "register": "neutral, slightly literary",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from meanings-2026-11-vocab-n3-2584; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "e0a3773ec430d9027d38ea88f3c4bf09a0352db9c67a7eed6ed572e17c5e76f1",
+        "approvalHash": "5afaf9831c31f60caa723e959a5522ad7a0f522fe88111389cab373bccfff183"
+      }
+    },
+    {
+      "id": "vocab-n3:2585",
+      "revisionId": "examples-2026-11-vocab-n3-2585",
+      "state": "accepted",
+      "predecessorHash": "568153824df8559bdbc635b1a5a373b26b90c3183b507a1fb919b0545fde4266",
+      "originalHash": "568153824df8559bdbc635b1a5a373b26b90c3183b507a1fb919b0545fde4266",
+      "predecessorRevisionHash": "0d001608d4a957810c47c00d84a2fde0265c177eb77e7ef653928dec3fb38302",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 8b65c89639】",
+            "romaji": "[removed example 197ee30627]",
+            "german": "[entfernter Beispielsatz 0328cc5720]"
+          },
+          {
+            "japanese": "納豆には独特なにおいがあります。",
+            "romaji": "Nattou ni wa dokutoku na nioi ga arimasu.",
+            "german": "Nattō hat einen ganz eigenen Geruch."
+          },
+          {
+            "japanese": "着物は日本独特の文化です。",
+            "romaji": "Kimono wa Nihon dokutoku no bunka desu.",
+            "german": "Der Kimono gehört zur typisch japanischen Kultur."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "この町には独特の雰囲気がある。",
+            "romaji": "Kono machi ni wa dokutoku no fun'iki ga aru.",
+            "german": "Diese Stadt hat eine ganz eigene Atmosphäre."
+          },
+          {
+            "japanese": "納豆には独特なにおいがあります。",
+            "romaji": "Nattou ni wa dokutoku na nioi ga arimasu.",
+            "german": "Nattō hat einen ganz eigenen Geruch."
+          },
+          {
+            "japanese": "着物は日本独特の文化です。",
+            "romaji": "Kimono wa Nihon dokutoku no bunka desu.",
+            "german": "Der Kimono gehört zur typisch japanischen Kultur."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from 185d-n3-enrichment-vocab-n3-2585; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 独特／どくとく of that import, compared with vocab-n3:2585 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 独特/ドクトク; lemma 独特; 形状詞/一般/*/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@192654491",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 独特/ドクトク; lemma 独特; 形状詞/一般/*/*; *; *; aType 0.",
+            "match": {
+              "word": "独特",
+              "reading": "どくとく",
+              "grammaticalForm": "形状詞/一般/*/*; *; *",
+              "sense": "Adjektiv 独特/どくとく \"einzigartig\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "eigen, eigentümlich, charakteristisch. JMdict 1456010 sense 1, na-adjective / no-adjective / noun: peculiarity, uniqueness, characteristic",
+        "japanese": "この町には独特の雰囲気がある。 / 納豆には独特なにおいがあります。 / 着物は日本独特の文化です。",
+        "romanization": "dokutoku; Kono machi ni wa dokutoku no fun'iki ga aru. / Nattou ni wa dokutoku na nioi ga arimasu. / Kimono wa Nihon dokutoku no bunka desu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Diese Stadt hat eine ganz eigene Atmosphäre. / Nattō hat einen ganz eigenen Geruch. / Der Kimono gehört zur typisch japanischen Kultur.",
+        "contexts": [
+          "A town's character",
+          "Describing food",
+          "Explaining culture"
+        ],
+        "lexical": "JMdict 1456010 sense 1, na-adjective / no-adjective / noun: peculiarity, uniqueness, characteristic",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "na-adjective (独特な, 独特だ; also 独特の)",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from 185d-n3-enrichment-vocab-n3-2585; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "ff54ddab10d6df8cae99f3d1c91e75aa507bae8d7bf70ce0982e4680e4d39860",
+        "approvalHash": "60befbf5a410fbda479cc35005abfe12dd801c723f8057cad9f03b6c9f38813b"
+      }
+    },
+    {
+      "id": "vocab-n3:2586",
+      "revisionId": "examples-2026-11-vocab-n3-2586",
+      "state": "accepted",
+      "predecessorHash": "7ea7e928eb25729166e85c3bc571e7e2972393abbea3d720ec3ba95c92140058",
+      "originalHash": "7ea7e928eb25729166e85c3bc571e7e2972393abbea3d720ec3ba95c92140058",
+      "predecessorRevisionHash": "329a544e6e8b0a97434966f797ff408ec961969c4e0c622775d4eaad91448699",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 5ea08b4ba6】",
+            "romaji": "[removed example e42ebeb0fe]",
+            "german": "[entfernter Beispielsatz 545eb73019]"
+          },
+          {
+            "japanese": "ゴジラは日本で一番有名な怪獣です。",
+            "romaji": "Gojira wa Nihon de ichiban yuumei na kaijuu desu.",
+            "german": "Godzilla ist das berühmteste Riesenmonster Japans."
+          },
+          {
+            "japanese": "息子は怪獣のおもちゃで遊ぶのが大好きだ。",
+            "romaji": "Musuko wa kaijuu no omocha de asobu no ga daisuki da.",
+            "german": "Mein Sohn spielt am liebsten mit Monsterfiguren."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "公園で子どもたちが怪獣ごっこをして遊んでいる。",
+            "romaji": "Kōen de kodomotachi ga kaijū gokko o shite asonde iru.",
+            "german": "Im Park spielen die Kinder Monster."
+          },
+          {
+            "japanese": "ゴジラは日本で一番有名な怪獣です。",
+            "romaji": "Gojira wa Nihon de ichiban yuumei na kaijuu desu.",
+            "german": "Godzilla ist das berühmteste Riesenmonster Japans."
+          },
+          {
+            "japanese": "息子は怪獣のおもちゃで遊ぶのが大好きだ。",
+            "romaji": "Musuko wa kaijuu no omocha de asobu no ga daisuki da.",
+            "german": "Mein Sohn spielt am liebsten mit Monsterfiguren."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from levels-2026-11-vocab-n3-2586; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 怪獣／かいじゅう of that import, compared with vocab-n3:2586 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row; stored primary 1 corrected to 0. Exact whole 怪獣/カイジュウ; lemma 怪獣; 名詞/普通名詞/一般/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@86022266",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 怪獣/カイジュウ; lemma 怪獣; 名詞/普通名詞/一般/*; *; *; aType 0.",
+            "match": {
+              "word": "怪獣",
+              "reading": "かいじゅう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 怪獣/かいじゅう \"Riesenmonster\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Riesenmonster. JMdict 1200280 sense 1, noun: monster",
+        "japanese": "公園で子どもたちが怪獣ごっこをして遊んでいる。 / ゴジラは日本で一番有名な怪獣です。 / 息子は怪獣のおもちゃで遊ぶのが大好きだ。",
+        "romanization": "kaijuu; Kōen de kodomotachi ga kaijū gokko o shite asonde iru. / Gojira wa Nihon de ichiban yuumei na kaijuu desu. / Musuko wa kaijuu no omocha de asobu no ga daisuki da. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Im Park spielen die Kinder Monster. / Godzilla ist das berühmteste Riesenmonster Japans. / Mein Sohn spielt am liebsten mit Monsterfiguren.",
+        "contexts": [
+          "Playing monsters in the park",
+          "Japanese pop culture",
+          "Child's favourite toy"
+        ],
+        "lexical": "JMdict 1200280 sense 1, noun: monster",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N1 (harder)",
+        "carriedOver": "Everything except the examples is copied unchanged from levels-2026-11-vocab-n3-2586; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "712b2ba9b4fc164592af9e3e84958a4dcdf0a1a9b64fed061aace48f94eac2c5",
+        "approvalHash": "fb928938a5e0302c5da60273f67049f6fec125463c0e87d019d2d78b83a29559"
+      }
+    },
+    {
+      "id": "vocab-n3:2587",
+      "revisionId": "examples-2026-11-vocab-n3-2587",
+      "state": "accepted",
+      "predecessorHash": "2bb5cee2d091934fc4fcf19004e32d1101801f3d2e673980adbdf4d568140022",
+      "originalHash": "2bb5cee2d091934fc4fcf19004e32d1101801f3d2e673980adbdf4d568140022",
+      "predecessorRevisionHash": "3037e26d5f7c9cd9b8710acd830d7237ea6689757c832a78609cb033a1384993",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 da31f08a2f】",
+            "romaji": "[removed example 3c7d23f154]",
+            "german": "[entfernter Beispielsatz 51e6521094]"
+          },
+          {
+            "japanese": "犬の具合が悪いので、獣医に連れて行きました。",
+            "romaji": "Inu no guai ga warui node, juui ni tsurete ikimashita.",
+            "german": "Der Hund war krank, deshalb habe ich ihn zum Tierarzt gebracht."
+          },
+          {
+            "japanese": "動物病院の獣医さんは、とても優しかったです。",
+            "romaji": "Doubutsu byouin no juuisan wa, totemo yasashikatta desu.",
+            "german": "Der Tierarzt in der Tierklinik war sehr freundlich."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "獣医の話では、この犬はもう十五歳くらいだそうだ。",
+            "romaji": "Jūi no hanashi de wa, kono inu wa mō jūgosai kurai da sō da.",
+            "german": "Laut Tierarzt ist dieser Hund schon etwa fünfzehn Jahre alt."
+          },
+          {
+            "japanese": "犬の具合が悪いので、獣医に連れて行きました。",
+            "romaji": "Inu no guai ga warui node, juui ni tsurete ikimashita.",
+            "german": "Der Hund war krank, deshalb habe ich ihn zum Tierarzt gebracht."
+          },
+          {
+            "japanese": "動物病院の獣医さんは、とても優しかったです。",
+            "romaji": "Doubutsu byouin no juuisan wa, totemo yasashikatta desu.",
+            "german": "Der Tierarzt in der Tierklinik war sehr freundlich."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from 175b-n3-enrichment-vocab-n3-2587; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 獣医／じゅうい of that import, compared with vocab-n3:2587 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row. Exact whole 獣医/ジュウイ; lemma 獣医; 名詞/普通名詞/一般/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@144286838",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 獣医/ジュウイ; lemma 獣医; 名詞/普通名詞/一般/*; *; *; aType 1.",
+            "match": {
+              "word": "獣医",
+              "reading": "じゅうい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 獣医/じゅうい \"Tierarzt\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Tierarzt. JMdict 1335610 sense 1, noun: veterinarian, vet",
+        "japanese": "獣医の話では、この犬はもう十五歳くらいだそうだ。 / 犬の具合が悪いので、獣医に連れて行きました。 / 動物病院の獣医さんは、とても優しかったです。",
+        "romanization": "juui; Jūi no hanashi de wa, kono inu wa mō jūgosai kurai da sō da. / Inu no guai ga warui node, juui ni tsurete ikimashita. / Doubutsu byouin no juuisan wa, totemo yasashikatta desu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Laut Tierarzt ist dieser Hund schon etwa fünfzehn Jahre alt. / Der Hund war krank, deshalb habe ich ihn zum Tierarzt gebracht. / Der Tierarzt in der Tierklinik war sehr freundlich.",
+        "contexts": [
+          "A dog's age",
+          "Sick pet",
+          "Visiting an animal clinic"
+        ],
+        "lexical": "JMdict 1335610 sense 1, noun: veterinarian, vet",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from 175b-n3-enrichment-vocab-n3-2587; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "9ad00ceed81eb3bbeb0583ee15a7c18b2d95bd5b6bbd6d3e6c11a48249b634c7",
+        "approvalHash": "0aea8d42974cf2ccb44ef021dd91fe1a77be328aaf15766eda58d5f39e1f8ae4"
+      }
+    },
+    {
+      "id": "vocab-n3:2588",
+      "revisionId": "examples-2026-11-vocab-n3-2588",
+      "state": "accepted",
+      "predecessorHash": "d8422badefb990305de0e47b8756d94ef45287b75a72281c0ea9528edd949991",
+      "originalHash": "d8422badefb990305de0e47b8756d94ef45287b75a72281c0ea9528edd949991",
+      "predecessorRevisionHash": "c7382128a6a78071e05143a66ef6a19a1cb1ee10bb5b109f571b35ff95bc263a",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 4e70ddd0a1】",
+            "romaji": "[removed example 53730c5406]",
+            "german": "[entfernter Beispielsatz 278c0eb874]"
+          },
+          {
+            "japanese": "この森には、鳥類や獣類など多くの動物が住んでいる。",
+            "romaji": "Kono mori ni wa, chourui ya juurui nado ooku no doubutsu ga sunde iru.",
+            "german": "In diesem Wald leben viele Tiere, etwa Vögel und Säugetiere."
+          },
+          {
+            "japanese": "獣類の中には、夜に活動するものも多い。",
+            "romaji": "Juurui no naka ni wa, yoru ni katsudou suru mono mo ooi.",
+            "german": "Viele Säugetiere sind nachtaktiv."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "この博物館では、日本にすむ獣類の標本を見ることができる。",
+            "romaji": "Kono hakubutsukan de wa, Nihon ni sumu jūrui no hyōhon o miru koto ga dekiru.",
+            "german": "In diesem Museum kann man Präparate von Säugetieren sehen, die in Japan leben."
+          },
+          {
+            "japanese": "この森には、鳥類や獣類など多くの動物が住んでいる。",
+            "romaji": "Kono mori ni wa, chourui ya juurui nado ooku no doubutsu ga sunde iru.",
+            "german": "In diesem Wald leben viele Tiere, etwa Vögel und Säugetiere."
+          },
+          {
+            "japanese": "獣類の中には、夜に活動するものも多い。",
+            "romaji": "Juurui no naka ni wa, yoru ni katsudou suru mono mo ooi.",
+            "german": "Viele Säugetiere sind nachtaktiv."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from levels-2026-11-vocab-n3-2588; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 獣類／じゅうるい of that import, compared with vocab-n3:2588 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row; stored primary 0 corrected to 1. Exact whole 獣類/ジュウルイ; lemma 獣類; 名詞/普通名詞/一般/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@144389512",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 獣類/ジュウルイ; lemma 獣類; 名詞/普通名詞/一般/*; *; *; aType 1.",
+            "match": {
+              "word": "獣類",
+              "reading": "じゅうるい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 獣類/じゅうるい \"Tiergattung\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Tiere, Säugetiere, Vierbeiner. JMdict 1699910 sense 1, noun (no-adjective): beasts, mammals",
+        "japanese": "この博物館では、日本にすむ獣類の標本を見ることができる。 / この森には、鳥類や獣類など多くの動物が住んでいる。 / 獣類の中には、夜に活動するものも多い。",
+        "romanization": "juurui; Kono hakubutsukan de wa, Nihon ni sumu jūrui no hyōhon o miru koto ga dekiru. / Kono mori ni wa, chourui ya juurui nado ooku no doubutsu ga sunde iru. / Juurui no naka ni wa, yoru ni katsudou suru mono mo ooi. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "In diesem Museum kann man Präparate von Säugetieren sehen, die in Japan leben. / In diesem Wald leben viele Tiere, etwa Vögel und Säugetiere. / Viele Säugetiere sind nachtaktiv.",
+        "contexts": [
+          "Natural history museum",
+          "Forest ecosystem",
+          "Animal behaviour"
+        ],
+        "lexical": "JMdict 1699910 sense 1, noun (no-adjective): beasts, mammals",
+        "register": "written / technical",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "frequency: an unlisted single word rarer than 95% of listed N5-N3 words moves one band harder; Zipf 2.1",
+        "carriedOver": "Everything except the examples is copied unchanged from levels-2026-11-vocab-n3-2588; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "93c443650ff2ab69fc99eb61f5959a1a85f6b7acb89f18f905c2e4fecfdeec86",
+        "approvalHash": "e602004894dbb9df221558eb2c63fed60ff235f292bc8fbd9e74b6bce5dfaf14"
+      }
+    },
+    {
+      "id": "vocab-n3:2589",
+      "revisionId": "examples-2026-11-vocab-n3-2589",
+      "state": "accepted",
+      "predecessorHash": "3e58405033bac406c70afecfa1250608920f59fa934ae4d145488d6205dbdb72",
+      "originalHash": "3e58405033bac406c70afecfa1250608920f59fa934ae4d145488d6205dbdb72",
+      "predecessorRevisionHash": "2f04abb82ccebfc059113314c0ec8c3b13f21b0b69d96d98f6fd300a7738a1c3",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 cdda4483f5】",
+            "romaji": "[removed example 7adcd7c008]",
+            "german": "[entfernter Beispielsatz 6447904aa5]"
+          },
+          {
+            "japanese": "『美女と野獣』は私の好きな映画です。",
+            "romaji": "\"Bijo to Yajuu\" wa watashi no suki na eiga desu.",
+            "german": "„Die Schöne und das Biest“ ist mein Lieblingsfilm."
+          },
+          {
+            "japanese": "昔、この山には野獣が多くて、夜に出歩く人はいなかった。",
+            "romaji": "Mukashi, kono yama ni wa yajuu ga ookute, yoru ni dearuku hito wa inakatta.",
+            "german": "Früher gab es auf diesem Berg viele wilde Tiere, deshalb ging nachts niemand hinaus."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "試合が始まると、彼は野獣のように相手に向かっていった。",
+            "romaji": "Shiai ga hajimaru to, kare wa yajū no yō ni aite ni mukatte itta.",
+            "german": "Als der Kampf begann, ging er wie ein wildes Tier auf seinen Gegner los."
+          },
+          {
+            "japanese": "『美女と野獣』は私の好きな映画です。",
+            "romaji": "\"Bijo to Yajuu\" wa watashi no suki na eiga desu.",
+            "german": "„Die Schöne und das Biest“ ist mein Lieblingsfilm."
+          },
+          {
+            "japanese": "昔、この山には野獣が多くて、夜に出歩く人はいなかった。",
+            "romaji": "Mukashi, kono yama ni wa yajuu ga ookute, yoru ni dearuku hito wa inakatta.",
+            "german": "Früher gab es auf diesem Berg viele wilde Tiere, deshalb ging nachts niemand hinaus."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from 185d-n3-enrichment-vocab-n3-2589; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 野獣／やじゅう of that import, compared with vocab-n3:2589 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 野獣/ヤジュウ; lemma 野獣; 名詞/普通名詞/一般/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@268217839",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 野獣/ヤジュウ; lemma 野獣; 名詞/普通名詞/一般/*; *; *; aType 0.",
+            "match": {
+              "word": "野獣",
+              "reading": "やじゅう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 野獣/やじゅう \"Wildtier\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Wildtier. JMdict 1537420 sense 1, noun: wild beast, wild animal, brute",
+        "japanese": "試合が始まると、彼は野獣のように相手に向かっていった。 / 『美女と野獣』は私の好きな映画です。 / 昔、この山には野獣が多くて、夜に出歩く人はいなかった。",
+        "romanization": "yajuu; Shiai ga hajimaru to, kare wa yajū no yō ni aite ni mukatte itta. / \"Bijo to Yajuu\" wa watashi no suki na eiga desu. / Mukashi, kono yama ni wa yajuu ga ookute, yoru ni dearuku hito wa inakatta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Als der Kampf begann, ging er wie ein wildes Tier auf seinen Gegner los. / „Die Schöne und das Biest“ ist mein Lieblingsfilm. / Früher gab es auf diesem Berg viele wilde Tiere, deshalb ging nachts niemand hinaus.",
+        "contexts": [
+          "Fierce fighter in a match",
+          "Favourite film",
+          "Old mountain legend"
+        ],
+        "lexical": "JMdict 1537420 sense 1, noun: wild beast, wild animal, brute",
+        "register": "literary / dramatic",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from 185d-n3-enrichment-vocab-n3-2589; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "174c10d9233be188ef4c0dc7326dd2b4ebc248708d589bd98d509f072ba7c1a2",
+        "approvalHash": "0c250d0c08adf715af3a8f30ebec59fc568806b7dd4fc66ccb9cf70cca1602ec"
+      }
+    },
+    {
+      "id": "vocab-n3:2590",
+      "revisionId": "examples-2026-11-vocab-n3-2590",
+      "state": "accepted",
+      "predecessorHash": "b3159113fbf5cf76769e2680d490806b1ec5fa3b33291db1cbcf20c7482e5c16",
+      "originalHash": "b3159113fbf5cf76769e2680d490806b1ec5fa3b33291db1cbcf20c7482e5c16",
+      "predecessorRevisionHash": "8152322980edbdf37e5ce2ea526ccbafe22fe45dc889fcfdd2e24bb531899222",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 d954f61cfd】",
+            "romaji": "[removed example 4eecdd6409]",
+            "german": "[entfernter Beispielsatz b34bdba572]"
+          },
+          {
+            "japanese": "お誕生日おめでとうございます！素敵な一年になりますように。",
+            "romaji": "Otanjoubi omedetou gozaimasu! Suteki na ichinen ni narimasu you ni.",
+            "german": "Herzlichen Glückwunsch zum Geburtstag! Ich wünsche Ihnen ein wunderbares Jahr."
+          },
+          {
+            "japanese": "ゆいちゃん、お誕生日おめでとう！これ、プレゼント。",
+            "romaji": "Yui-chan, otanjoubi omedetou! Kore, purezento.",
+            "german": "Yui, alles Gute zum Geburtstag! Hier, dein Geschenk."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "カードに「お誕生日おめでとう」と書いた。",
+            "romaji": "Kādo ni \"otanjōbi omedetō\" to kaita.",
+            "german": "Ich habe „Alles Gute zum Geburtstag“ auf die Karte geschrieben."
+          },
+          {
+            "japanese": "お誕生日おめでとうございます！素敵な一年になりますように。",
+            "romaji": "Otanjoubi omedetou gozaimasu! Suteki na ichinen ni narimasu you ni.",
+            "german": "Herzlichen Glückwunsch zum Geburtstag! Ich wünsche Ihnen ein wunderbares Jahr."
+          },
+          {
+            "japanese": "ゆいちゃん、お誕生日おめでとう！これ、プレゼント。",
+            "romaji": "Yui-chan, otanjoubi omedetou! Kore, purezento.",
+            "german": "Yui, alles Gute zum Geburtstag! Hier, dein Geschenk."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from 185d-n3-enrichment-vocab-n3-2590; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry お誕生日おめでとう／おたんじょうびおめでとう of that import, compared with vocab-n3:2590 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole お誕生日おめでとう/おたんじょうびおめでとう scan has zero matching rows; no constituent pattern inference. Query returned 0 rows (); none is the exact head お誕生日おめでとう/おたんじょうびおめでとう with a dictionary-form contour. No related-word pitch transferred.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E3%81%8A%E8%AA%95%E7%94%9F%E6%97%A5%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole お誕生日おめでとう/おたんじょうびおめでとう scan has zero matching rows; no constituent pattern inference."
+          },
+          {
+            "source": "OJAD complete query investigation",
+            "version": "Retrieved 2026-10-05; page SHA256 206a04297ff1b8cb8eae1b338d970b3d2b27e6fe163862ba2f54cfa8e940fa2d",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E3%81%8A%E8%AA%95%E7%94%9F%E6%97%A5%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86",
+            "attribution": "University of Tokyo Minematsu/Saito Laboratory",
+            "finding": "Query returned 0 rows (); none is the exact head お誕生日おめでとう/おたんじょうびおめでとう with a dictionary-form contour. No related-word pitch transferred."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Alles Gute zum Geburtstag. JMdict 2253520 sense 1, interjection: happy birthday!",
+        "japanese": "カードに「お誕生日おめでとう」と書いた。 / お誕生日おめでとうございます！素敵な一年になりますように。 / ゆいちゃん、お誕生日おめでとう！これ、プレゼント。",
+        "romanization": "otanjoubiomedetou; Kādo ni \"otanjōbi omedetō\" to kaita. / Otanjoubi omedetou gozaimasu! Suteki na ichinen ni narimasu you ni. / Yui-chan, otanjoubi omedetou! Kore, purezento. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Ich habe „Alles Gute zum Geburtstag“ auf die Karte geschrieben. / Herzlichen Glückwunsch zum Geburtstag! Ich wünsche Ihnen ein wunderbares Jahr. / Yui, alles Gute zum Geburtstag! Hier, dein Geschenk.",
+        "contexts": [
+          "Writing a birthday card",
+          "Formal birthday card",
+          "Handing over a present"
+        ],
+        "lexical": "JMdict 2253520 sense 1, interjection: happy birthday!",
+        "register": "casual set phrase (polite: 〜ございます)",
+        "transitivity": "Nonverb",
+        "conjugation": "set phrase; polite form お誕生日おめでとうございます",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from 185d-n3-enrichment-vocab-n3-2590; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "8dc0d5351318b72cffd7829eed7e12966066a89d9bfe2363e72ee0200449574f",
+        "approvalHash": "534c5ed73a09a91346a3b3685d353dc77a8faad0cf315647a0d7b40c3bb31f78"
+      }
+    },
+    {
+      "id": "vocab-n3:2591",
+      "revisionId": "examples-2026-11-vocab-n3-2591",
+      "state": "accepted",
+      "predecessorHash": "952d0c46e53aa957f377038651ba4d876cc32a82445d2f23787cd10546a3df05",
+      "originalHash": "952d0c46e53aa957f377038651ba4d876cc32a82445d2f23787cd10546a3df05",
+      "predecessorRevisionHash": "4a7b9a18d854a9a2cf97c1a633e38f725f4d697f3d5a99b9f06731ff0ead9956",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 05fb604dbb】",
+            "romaji": "[removed example 603cf57455]",
+            "german": "[entfernter Beispielsatz 5e127c8448]"
+          },
+          {
+            "japanese": "自販機で冷たいお茶を買った。",
+            "romaji": "Jihanki de tsumetai ocha o katta.",
+            "german": "Ich habe mir am Automaten einen kalten Tee gekauft."
+          },
+          {
+            "japanese": "この自販機は千円札が使えません。",
+            "romaji": "Kono jihanki wa sen'en satsu ga tsukaemasen.",
+            "german": "An diesem Automaten kann man keine 1000-Yen-Scheine verwenden."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "この自販機では、温かい飲み物も売っている。",
+            "romaji": "Kono jihanki de wa, atatakai nomimono mo utte iru.",
+            "german": "Dieser Automat verkauft auch warme Getränke."
+          },
+          {
+            "japanese": "自販機で冷たいお茶を買った。",
+            "romaji": "Jihanki de tsumetai ocha o katta.",
+            "german": "Ich habe mir am Automaten einen kalten Tee gekauft."
+          },
+          {
+            "japanese": "この自販機は千円札が使えません。",
+            "romaji": "Kono jihanki wa sen'en satsu ga tsukaemasen.",
+            "german": "An diesem Automaten kann man keine 1000-Yen-Scheine verwenden."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from pitch-wikt-2026-11-vocab-n3-2591; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 自販機／じはんき of that import, compared with vocab-n3:2591 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Wiktionary revision 92269409 (自販機) gives 2 for じはんき, cited from DJR,NHK,SMK5; uncited accents were ignored.",
+        "evidence": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92269409 of 自販機, fetched 2026-11-28",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E8%87%AA%E8%B2%A9%E6%A9%9F&oldid=92269409#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK), Shin Meikai Kokugo Jiten 5th ed. (SMK5)",
+            "patterns": [
+              2
+            ],
+            "finding": "Japanese section, Noun \"\": {{ja-pron}} for じはんき gives 2 cited from DJR,NHK,SMK5.",
+            "match": {
+              "word": "自販機",
+              "reading": "じはんき",
+              "grammaticalForm": "Noun",
+              "sense": "自販機 as \"Verkaufsautomat, Getränkeautomat\"; Wiktionary: "
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Verkaufsautomat, Getränkeautomat. JMdict 1318570 sense 1, noun (abbreviation of 自動販売機): vending machine",
+        "japanese": "この自販機では、温かい飲み物も売っている。 / 自販機で冷たいお茶を買った。 / この自販機は千円札が使えません。",
+        "romanization": "jihanki; Kono jihanki de wa, atatakai nomimono mo utte iru. / Jihanki de tsumetai ocha o katta. / Kono jihanki wa sen'en satsu ga tsukaemasen. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Dieser Automat verkauft auch warme Getränke. / Ich habe mir am Automaten einen kalten Tee gekauft. / An diesem Automaten kann man keine 1000-Yen-Scheine verwenden.",
+        "contexts": [
+          "Hot drinks from a machine",
+          "Buying a drink",
+          "Payment problem"
+        ],
+        "lexical": "JMdict 1318570 sense 1, noun (abbreviation of 自動販売機): vending machine",
+        "register": "colloquial abbreviation (formal: 自動販売機)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from pitch-wikt-2026-11-vocab-n3-2591; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "71bd2114f17ff4d35940156e2cea319547f486e75c601e5c19e5cab14e7d43f8",
+        "approvalHash": "bf028b8c786a934523e5b9028a7d28b84c7bcc3e6b1bd3a47848dc8fe9c12e4e"
+      }
+    },
+    {
+      "id": "vocab-n3:2592",
+      "revisionId": "examples-2026-11-vocab-n3-2592",
+      "state": "accepted",
+      "predecessorHash": "ad48a045a05603656b241a8f64afcc0d6dcfc3d69928f4b1434abfd262ff27ac",
+      "originalHash": "ad48a045a05603656b241a8f64afcc0d6dcfc3d69928f4b1434abfd262ff27ac",
+      "predecessorRevisionHash": "c5ae89059cda3bc82c1e3a1b956a60aefe1cf315fdb2ccd566dcc345912ff38a",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 1a01be624c】",
+            "romaji": "[removed example 291fd29b35]",
+            "german": "[entfernter Beispielsatz bcc0b858a0]"
+          },
+          {
+            "japanese": "この橋は100年前に造られました。",
+            "romaji": "Kono hashi wa hyakunen mae ni tsukuraremashita.",
+            "german": "Diese Brücke wurde vor 100 Jahren gebaut."
+          },
+          {
+            "japanese": "この酒蔵では、昔ながらの方法で日本酒を造っている。",
+            "romaji": "Kono sakagura de wa, mukashinagara no houhou de nihonshu o tsukutte iru.",
+            "german": "In dieser Brauerei wird Sake noch auf traditionelle Weise hergestellt."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "この町では大きな船を造っています。",
+            "romaji": "Kono machi de wa ōkina fune o tsukutte imasu.",
+            "german": "In dieser Stadt werden große Schiffe gebaut."
+          },
+          {
+            "japanese": "この橋は100年前に造られました。",
+            "romaji": "Kono hashi wa hyakunen mae ni tsukuraremashita.",
+            "german": "Diese Brücke wurde vor 100 Jahren gebaut."
+          },
+          {
+            "japanese": "この酒蔵では、昔ながらの方法で日本酒を造っている。",
+            "romaji": "Kono sakagura de wa, mukashinagara no houhou de nihonshu o tsukutte iru.",
+            "german": "In dieser Brauerei wird Sake noch auf traditionelle Weise hergestellt."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from levels-2026-11-vocab-n3-2592; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 造る／つくる of that import, compared with vocab-n3:2592 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [2] via exact UniDic row. Exact whole 造る/ツクル; lemma 作る; 動詞/一般/*/*; 五段-ラ行; 終止形-一般; aType 2. Rejected for this role: 造る/ツクル; lemma 作る; 動詞/一般/*/*; 五段-ラ行; 連体形-一般; aType 2.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@174608248",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exact whole 造る/ツクル; lemma 作る; 動詞/一般/*/*; 五段-ラ行; 終止形-一般; aType 2. Rejected for this role: 造る/ツクル; lemma 作る; 動詞/一般/*/*; 五段-ラ行; 連体形-一般; aType 2.",
+            "match": {
+              "word": "造る",
+              "reading": "つくる",
+              "grammaticalForm": "動詞/一般/*/*; 五段-ラ行; 終止形-一般",
+              "sense": "Verb 造る/つくる \"errichten\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "bauen, herstellen, brauen. JMdict 1597890 senses 1–2, godan transitive verb: to build, to construct, to manufacture; to brew (alcohol)",
+        "japanese": "この町では大きな船を造っています。 / この橋は100年前に造られました。 / この酒蔵では、昔ながらの方法で日本酒を造っている。",
+        "romanization": "tsukuru; Kono machi de wa ōkina fune o tsukutte imasu. / Kono hashi wa hyakunen mae ni tsukuraremashita. / Kono sakagura de wa, mukashinagara no houhou de nihonshu o tsukutte iru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "In dieser Stadt werden große Schiffe gebaut. / Diese Brücke wurde vor 100 Jahren gebaut. / In dieser Brauerei wird Sake noch auf traditionelle Weise hergestellt.",
+        "contexts": [
+          "Shipbuilding town",
+          "Historic bridge",
+          "Sake brewery tour"
+        ],
+        "lexical": "JMdict 1597890 senses 1–2, godan transitive verb: to build, to construct, to manufacture; to brew (alcohol)",
+        "register": "neutral",
+        "transitivity": "transitive (X を造る); passive 造られる common",
+        "conjugation": "godan -ru (造る → 造って, 造らない)",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N5 (easier)",
+        "carriedOver": "Everything except the examples is copied unchanged from levels-2026-11-vocab-n3-2592; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "d52ce9621cbdd04eb24279ed411d87f6288f0f0958f5cfb009080e6e233a3c73",
+        "approvalHash": "2d1ec27ab9fc9731614893c65b3125ba6715026fe7d8bded81056810e7c636a3"
+      }
+    },
+    {
+      "id": "vocab-n3:2593",
+      "revisionId": "examples-2026-11-vocab-n3-2593",
+      "state": "accepted",
+      "predecessorHash": "e8d8a399c6075c79b4a16bc10c5f52e8c81f10984859aea5314fda8e1e724862",
+      "originalHash": "e8d8a399c6075c79b4a16bc10c5f52e8c81f10984859aea5314fda8e1e724862",
+      "predecessorRevisionHash": "aa663e7b4f6db677806b90fa32a1241fa8512248cc2bdbf0d0a83ce7e7436428",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 089a43a3bd】",
+            "romaji": "[removed example 399f15954c]",
+            "german": "[entfernter Beispielsatz 680c137c8c]"
+          },
+          {
+            "japanese": "父は造園の会社で、庭を作る仕事をしています。",
+            "romaji": "Chichi wa zouen no kaisha de, niwa o tsukuru shigoto o shite imasu.",
+            "german": "Mein Vater arbeitet bei einer Firma für Gartenbau und legt Gärten an."
+          },
+          {
+            "japanese": "この公園は有名な造園家がデザインしたそうです。",
+            "romaji": "Kono kouen wa yuumei na zouenka ga dezain shita sou desu.",
+            "german": "Dieser Park soll von einem berühmten Landschaftsarchitekten entworfen worden sein."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "庭の手入れを、近所の造園業者に頼んだ。",
+            "romaji": "Niwa no teire o, kinjo no zōengyōsha ni tanonda.",
+            "german": "Ich habe einen Gartenbaubetrieb aus der Nachbarschaft mit der Gartenpflege beauftragt."
+          },
+          {
+            "japanese": "父は造園の会社で、庭を作る仕事をしています。",
+            "romaji": "Chichi wa zouen no kaisha de, niwa o tsukuru shigoto o shite imasu.",
+            "german": "Mein Vater arbeitet bei einer Firma für Gartenbau und legt Gärten an."
+          },
+          {
+            "japanese": "この公園は有名な造園家がデザインしたそうです。",
+            "romaji": "Kono kouen wa yuumei na zouenka ga dezain shita sou desu.",
+            "german": "Dieser Park soll von einem berühmten Landschaftsarchitekten entworfen worden sein."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from levels-2026-11-vocab-n3-2593; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 造園／ぞうえん of that import, compared with vocab-n3:2593 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 造園/ゾウエン; lemma 造園; 名詞/普通名詞/サ変可能/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@157688929",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 造園/ゾウエン; lemma 造園; 名詞/普通名詞/サ変可能/*; *; *; aType 0.",
+            "match": {
+              "word": "造園",
+              "reading": "ぞうえん",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "Nomen 造園/ぞうえん \"Landschaftsgärtnerei\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Landschaftsgärtnerei. JMdict 1818750 sense 1, noun / suru verb: landscape gardening, landscape architecture",
+        "japanese": "庭の手入れを、近所の造園業者に頼んだ。 / 父は造園の会社で、庭を作る仕事をしています。 / この公園は有名な造園家がデザインしたそうです。",
+        "romanization": "zouen; Niwa no teire o, kinjo no zōengyōsha ni tanonda. / Chichi wa zouen no kaisha de, niwa o tsukuru shigoto o shite imasu. / Kono kouen wa yuumei na zouenka ga dezain shita sou desu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Ich habe einen Gartenbaubetrieb aus der Nachbarschaft mit der Gartenpflege beauftragt. / Mein Vater arbeitet bei einer Firma für Gartenbau und legt Gärten an. / Dieser Park soll von einem berühmten Landschaftsarchitekten entworfen worden sein.",
+        "contexts": [
+          "Hiring a landscaper",
+          "Father's job",
+          "Park design"
+        ],
+        "lexical": "JMdict 1818750 sense 1, noun / suru verb: landscape gardening, landscape architecture",
+        "register": "technical / professional",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb (noun; 造園する exists but is rare)",
+        "level": "frequency: an unlisted single word rarer than 95% of listed N5-N3 words moves one band harder; Zipf 3.05",
+        "carriedOver": "Everything except the examples is copied unchanged from levels-2026-11-vocab-n3-2593; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "3487495b2a58e253450df1cedbe0c7f4afae58a8bc68ba611f1a4315acba89be",
+        "approvalHash": "222922f0a71b010388fb2676b22634f7449f39cf0a1dad15ea342f72fadb9a1d"
+      }
+    },
+    {
+      "id": "vocab-n3:2594",
+      "revisionId": "examples-2026-11-vocab-n3-2594",
+      "state": "accepted",
+      "predecessorHash": "2f404e697d14bad6e612b53170991d8b43c6c73c166652431f6046d0b34c8387",
+      "originalHash": "2f404e697d14bad6e612b53170991d8b43c6c73c166652431f6046d0b34c8387",
+      "predecessorRevisionHash": "bac903d6508c0bd1102114956ca6ed2c6f51f84a3c0e0d3bd376327eb2c91aae",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 7e42ec243d】",
+            "romaji": "[removed example 479d232c7f]",
+            "german": "[entfernter Beispielsatz 2d172ba997]"
+          },
+          {
+            "japanese": "兄は車を改造するのが趣味だ。",
+            "romaji": "Ani wa kuruma o kaizou suru no ga shumi da.",
+            "german": "Das Hobby meines älteren Bruders ist das Tunen von Autos."
+          },
+          {
+            "japanese": "首相は来月、内閣を改造する予定だ。",
+            "romaji": "Shushou wa raigetsu, naikaku o kaizou suru yotei da.",
+            "german": "Der Premierminister will nächsten Monat sein Kabinett umbilden."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "使わなくなったバスを改造して、移動図書館にした。",
+            "romaji": "Tsukawanaku natta basu o kaizō shite, idō toshokan ni shita.",
+            "german": "Ein ausgemusterter Bus wurde zu einer fahrenden Bibliothek umgebaut."
+          },
+          {
+            "japanese": "兄は車を改造するのが趣味だ。",
+            "romaji": "Ani wa kuruma o kaizou suru no ga shumi da.",
+            "german": "Das Hobby meines älteren Bruders ist das Tunen von Autos."
+          },
+          {
+            "japanese": "首相は来月、内閣を改造する予定だ。",
+            "romaji": "Shushou wa raigetsu, naikaku o kaizou suru yotei da.",
+            "german": "Der Premierminister will nächsten Monat sein Kabinett umbilden."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from pitch-2026-11-vocab-n3-2594; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 改造／かいぞう of that import, compared with vocab-n3:2594 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@86118274 (改造/カイゾウ, lemma 改造) attests 0 for 改造 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@86118274",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 改造/カイゾウ, lemma 改造, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "改造",
+              "reading": "かいぞう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "改造 as \"umbauen, Umbau, modifizieren\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "umbauen, Umbau, modifizieren. JMdict 1201000 senses 1–2, noun / suru verb (transitive): remodeling, conversion, reshuffling; modding",
+        "japanese": "使わなくなったバスを改造して、移動図書館にした。 / 兄は車を改造するのが趣味だ。 / 首相は来月、内閣を改造する予定だ。",
+        "romanization": "kaizou; Tsukawanaku natta basu o kaizō shite, idō toshokan ni shita. / Ani wa kuruma o kaizou suru no ga shumi da. / Shushou wa raigetsu, naikaku o kaizou suru yotei da. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Ein ausgemusterter Bus wurde zu einer fahrenden Bibliothek umgebaut. / Das Hobby meines älteren Bruders ist das Tunen von Autos. / Der Premierminister will nächsten Monat sein Kabinett umbilden.",
+        "contexts": [
+          "Bus turned library",
+          "Car tuning hobby",
+          "Political news"
+        ],
+        "lexical": "JMdict 1201000 senses 1–2, noun / suru verb (transitive): remodeling, conversion, reshuffling; modding",
+        "register": "neutral",
+        "transitivity": "transitive (X を Y に改造する)",
+        "conjugation": "suru verb (改造する → 改造して, 改造しない)",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder)",
+        "carriedOver": "Everything except the examples is copied unchanged from pitch-2026-11-vocab-n3-2594; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "4fc0638cb3c8cbdb7d5ac34a470137927816feaac2e6ce1fd3b4e8d618ff3553",
+        "approvalHash": "19f8fd845c6b8d982aafa39f0240f35bb58c4992b9cdb9278482a4814858005f"
+      }
+    },
+    {
+      "id": "vocab-n3:2595",
+      "revisionId": "examples-2026-11-vocab-n3-2595",
+      "state": "accepted",
+      "predecessorHash": "db0941449f7c82121a21f90dd3953560d1aa586fe36adaccba1a9637dbc8a0fd",
+      "originalHash": "db0941449f7c82121a21f90dd3953560d1aa586fe36adaccba1a9637dbc8a0fd",
+      "predecessorRevisionHash": "19f333a1859a14b6a675765c988d4085b4529122b763f9f9544c09e5851b10f9",
+      "original": {
+        "examples": [
+          {
+            "japanese": "この湖は自然の湖ではなく、人造湖です。",
+            "romaji": "Kono mizuumi wa shizen no mizuumi de wa naku, jinzouko desu.",
+            "german": "Dieser See ist kein natürlicher See, sondern ein künstlich angelegter."
+          },
+          {
+            "japanese": "【削除された例文 a41dd29a80】",
+            "romaji": "[removed example dce734cafd]",
+            "german": "[entfernter Beispielsatz f2a983ce61]"
+          },
+          {
+            "japanese": "このテーブルは人造大理石でできています。",
+            "romaji": "Kono teeburu wa jinzou dairiseki de dekite imasu.",
+            "german": "Dieser Tisch ist aus Kunstmarmor."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "この湖は自然の湖ではなく、人造湖です。",
+            "romaji": "Kono mizuumi wa shizen no mizuumi de wa naku, jinzouko desu.",
+            "german": "Dieser See ist kein natürlicher See, sondern ein künstlich angelegter."
+          },
+          {
+            "japanese": "このダイヤモンドは人造なので、天然のものよりずっと安い。",
+            "romaji": "Kono daiyamondo wa jinzō na node, tennen no mono yori zutto yasui.",
+            "german": "Dieser Diamant ist künstlich hergestellt und daher viel billiger als ein natürlicher."
+          },
+          {
+            "japanese": "このテーブルは人造大理石でできています。",
+            "romaji": "Kono teeburu wa jinzou dairiseki de dekite imasu.",
+            "german": "Dieser Tisch ist aus Kunstmarmor."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 2 is the import's sentence for this word in an edited form (read by hand: the same sentence reworded, similarity 0.35). It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from levels-2026-11-vocab-n3-2595; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 人造／じんぞう of that import, compared with vocab-n3:2595 examples[1]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 2 is the import's sentence for this word in an edited form (read by hand: the same sentence reworded, similarity 0.35). The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 人造/ジンゾウ; lemma 人造; 名詞/普通名詞/一般/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@145346342",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 人造/ジンゾウ; lemma 人造; 名詞/普通名詞/一般/*; *; *; aType 0.",
+            "match": {
+              "word": "人造",
+              "reading": "じんぞう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 人造/じんぞう \"künstlich\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "künstlich. JMdict 1368580 sense 1, noun (no-adjective): artificial, man-made, synthetic",
+        "japanese": "この湖は自然の湖ではなく、人造湖です。 / このダイヤモンドは人造なので、天然のものよりずっと安い。 / このテーブルは人造大理石でできています。",
+        "romanization": "jinzou; Kono mizuumi wa shizen no mizuumi de wa naku, jinzouko desu. / Kono daiyamondo wa jinzō na node, tennen no mono yori zutto yasui. / Kono teeburu wa jinzou dairiseki de dekite imasu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Dieser See ist kein natürlicher See, sondern ein künstlich angelegter. / Dieser Diamant ist künstlich hergestellt und daher viel billiger als ein natürlicher. / Dieser Tisch ist aus Kunstmarmor.",
+        "contexts": [
+          "Visiting a reservoir",
+          "Man-made diamond",
+          "Furniture material"
+        ],
+        "lexical": "JMdict 1368580 sense 1, noun (no-adjective): artificial, man-made, synthetic",
+        "register": "neutral, slightly dated (everyday: 人工)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb (人造の + noun, or compound prefix)",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder)",
+        "carriedOver": "Everything except the examples is copied unchanged from levels-2026-11-vocab-n3-2595; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "afdf54c1704c1d566d2c7e990bd8a1d8a561a6c4d65a7463eace5bb76aefb740",
+        "approvalHash": "9969db22ae056c296ec5c275d1a65c2f5abcc9432377499347d3b669ce73c072"
+      }
+    },
+    {
+      "id": "vocab-n3:2596",
+      "revisionId": "examples-2026-11-vocab-n3-2596",
+      "state": "accepted",
+      "predecessorHash": "21102ef2a92e88d24869edf558c9902e8d19e2a1e78480af3ae8da578e7891cc",
+      "originalHash": "21102ef2a92e88d24869edf558c9902e8d19e2a1e78480af3ae8da578e7891cc",
+      "predecessorRevisionHash": "17da71f33c0e3fd5e641c8207a0684b8df7912694ac1f333e21dc6680c064db1",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 b5cde7510f】",
+            "romaji": "[removed example ee6a12346f]",
+            "german": "[entfernter Beispielsatz e2921c18fe]"
+          },
+          {
+            "japanese": "祖父の家は昔から酒造の仕事をしています。",
+            "romaji": "Sofu no ie wa mukashi kara shuzou no shigoto o shite imasu.",
+            "german": "Die Familie meines Großvaters braut schon seit Langem Sake."
+          },
+          {
+            "japanese": "酒造には、きれいな水とおいしいお米が欠かせない。",
+            "romaji": "Shuzou ni wa, kirei na mizu to oishii okome ga kakasenai.",
+            "german": "Zum Sakebrauen braucht man unbedingt sauberes Wasser und guten Reis."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "冬は酒造のいちばん忙しい季節だ。",
+            "romaji": "Fuyu wa shuzō no ichiban isogashii kisetsu da.",
+            "german": "Der Winter ist die geschäftigste Zeit beim Sakebrauen."
+          },
+          {
+            "japanese": "祖父の家は昔から酒造の仕事をしています。",
+            "romaji": "Sofu no ie wa mukashi kara shuzou no shigoto o shite imasu.",
+            "german": "Die Familie meines Großvaters braut schon seit Langem Sake."
+          },
+          {
+            "japanese": "酒造には、きれいな水とおいしいお米が欠かせない。",
+            "romaji": "Shuzou ni wa, kirei na mizu to oishii okome ga kakasenai.",
+            "german": "Zum Sakebrauen braucht man unbedingt sauberes Wasser und guten Reis."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from 185d-n3-enrichment-vocab-n3-2596; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 酒造／しゅぞう of that import, compared with vocab-n3:2596 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 酒造/シュゾウ; lemma 酒造; 名詞/普通名詞/一般/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@140206271",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 酒造/シュゾウ; lemma 酒造; 名詞/普通名詞/一般/*; *; *; aType 0.",
+            "match": {
+              "word": "酒造",
+              "reading": "しゅぞう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 酒造/しゅぞう \"Brauerei\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Sakebrauen, (Sake-)Brauerei. JMdict 1329140 sense 1, noun: brewing (sake), distilling",
+        "japanese": "冬は酒造のいちばん忙しい季節だ。 / 祖父の家は昔から酒造の仕事をしています。 / 酒造には、きれいな水とおいしいお米が欠かせない。",
+        "romanization": "shuzou; Fuyu wa shuzō no ichiban isogashii kisetsu da. / Sofu no ie wa mukashi kara shuzou no shigoto o shite imasu. / Shuzou ni wa, kirei na mizu to oishii okome ga kakasenai. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Der Winter ist die geschäftigste Zeit beim Sakebrauen. / Die Familie meines Großvaters braut schon seit Langem Sake. / Zum Sakebrauen braucht man unbedingt sauberes Wasser und guten Reis.",
+        "contexts": [
+          "Brewing season",
+          "Family business",
+          "What brewing requires"
+        ],
+        "lexical": "JMdict 1329140 sense 1, noun: brewing (sake), distilling",
+        "register": "written / industry term",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from 185d-n3-enrichment-vocab-n3-2596; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "6bc11f65aede63bea1ef568060eda82c8ba935344605cdaef4419325dc68045e",
+        "approvalHash": "f40ee2829f1fcc38cfbfa4e239568fc39c317d596004c2943e897747f2380ba6"
+      }
+    },
+    {
+      "id": "vocab-n3:2597",
+      "revisionId": "examples-2026-11-vocab-n3-2597",
+      "state": "accepted",
+      "predecessorHash": "1c4e538beb98d30162dc064ef4bc1a9add417c8cfd40b947fdfe9b91bb90dade",
+      "originalHash": "1c4e538beb98d30162dc064ef4bc1a9add417c8cfd40b947fdfe9b91bb90dade",
+      "predecessorRevisionHash": "264d5df6bd34b93b548747ffe0274cc2b8a5ebca0868fdbafc5a3eb3ba8a3a7d",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 7f11f3a14d】",
+            "romaji": "[removed example c6ad744477]",
+            "german": "[entfernter Beispielsatz 10aedb4213]"
+          },
+          {
+            "japanese": "昔の小説には「きちがい」という言葉がよく出てくるが、今は差別語とされている。",
+            "romaji": "Mukashi no shōsetsu ni wa \"kichigai\" to iu kotoba ga yoku dete kuru ga, ima wa sabetsugo to sarete iru.",
+            "german": "In alten Romanen kommt das Wort „kichigai“ oft vor, heute gilt es jedoch als diskriminierend."
+          },
+          {
+            "japanese": "父は若い頃、釣りきちがいと呼ばれるほど釣りに夢中だった。",
+            "romaji": "Chichi wa wakai koro, tsuri kichigai to yobareru hodo tsuri ni muchū datta.",
+            "german": "Mein Vater war in jungen Jahren so versessen aufs Angeln, dass man ihn einen Angelnarren nannte."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "彼の練習量は、周りがきちがいじみていると言うほどだった。",
+            "romaji": "Kare no renshūryō wa, mawari ga kichigai jimite iru to iu hodo datta.",
+            "german": "Er trainierte so viel, dass die Leute um ihn herum es für wahnsinnig hielten."
+          },
+          {
+            "japanese": "昔の小説には「きちがい」という言葉がよく出てくるが、今は差別語とされている。",
+            "romaji": "Mukashi no shōsetsu ni wa \"kichigai\" to iu kotoba ga yoku dete kuru ga, ima wa sabetsugo to sarete iru.",
+            "german": "In alten Romanen kommt das Wort „kichigai“ oft vor, heute gilt es jedoch als diskriminierend."
+          },
+          {
+            "japanese": "父は若い頃、釣りきちがいと呼ばれるほど釣りに夢中だった。",
+            "romaji": "Chichi wa wakai koro, tsuri kichigai to yobareru hodo tsuri ni muchū datta.",
+            "german": "Mein Vater war in jungen Jahren so versessen aufs Angeln, dass man ihn einen Angelnarren nannte."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the import's sentence for this word in an edited form (similarity 0.91 by longest common subsequence). It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from kana-2026-11-vocab-n3-2597; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry きちがい／きちがい of that import, compared with vocab-n3:2597 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the import's sentence for this word in an edited form (similarity 0.91 by longest common subsequence). The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [3] via exact UniDic row. Exact whole 気違い/キチガイ; lemma 気違い; 名詞/普通名詞/一般/*; *; *; aType 3.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@104656918",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              3
+            ],
+            "finding": "Exact whole 気違い/キチガイ; lemma 気違い; 名詞/普通名詞/一般/*; *; *; aType 3. Restated for the headword きちがい (Kana-first headwords, November 2026): same word and reading, spelled in kana.",
+            "match": {
+              "word": "きちがい",
+              "reading": "きちがい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 気違い/きちがい \"Wahnsinn; Verrückter (abwertend, diskriminierend)\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Wahnsinn; Verrückter; Fanatiker, -narr (abwertend, diskriminierend). JMdict 1221900 senses 1-2, noun / suffix: madness, lunatic; mania, fanatic, nut",
+        "japanese": "彼の練習量は、周りがきちがいじみていると言うほどだった。 / 昔の小説には「きちがい」という言葉がよく出てくるが、今は差別語とされている。 / 父は若い頃、釣りきちがいと呼ばれるほど釣りに夢中だった。",
+        "romanization": "kichigai; Kare no renshūryō wa, mawari ga kichigai jimite iru to iu hodo datta. / Mukashi no shōsetsu ni wa \"kichigai\" to iu kotoba ga yoku dete kuru ga, ima wa sabetsugo to sarete iru. / Chichi wa wakai koro, tsuri kichigai to yobareru hodo tsuri ni muchū datta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Er trainierte so viel, dass die Leute um ihn herum es für wahnsinnig hielten. / In alten Romanen kommt das Wort „kichigai“ oft vor, heute gilt es jedoch als diskriminierend. / Mein Vater war in jungen Jahren so versessen aufs Angeln, dass man ihn einen Angelnarren nannte.",
+        "contexts": [
+          "Extreme training",
+          "Language in old novels",
+          "Father's fishing obsession"
+        ],
+        "lexical": "JMdict 1221900 senses 1-2, noun / suffix: madness, lunatic; mania, fanatic, nut The slur is mostly met in kana (きちがい/キチガイ); the card's reading is the hiragana form.",
+        "register": "derogatory, discriminatory (avoid)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from kana-2026-11-vocab-n3-2597; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "47fbcd955bf0b43598f7d62de6d12e2a828351a687d846ced9ce2ff0e69509b7",
+        "approvalHash": "7fe2d06b1fd2aae95121d4c9461c1fa230374ecc61d6d5b5a28cab9575e1caab"
+      }
+    },
+    {
+      "id": "vocab-n3:2598",
+      "revisionId": "examples-2026-11-vocab-n3-2598",
+      "state": "accepted",
+      "predecessorHash": "3827edd61256a5ce719db70815aa316c93bc4132a1202ef94d26ba0c9cf02dad",
+      "originalHash": "3827edd61256a5ce719db70815aa316c93bc4132a1202ef94d26ba0c9cf02dad",
+      "predecessorRevisionHash": "91b88330f75fc0ff4efe3edd6221e14996da6da0c85880e694d964d76834dca3",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 7f616ca9b8】",
+            "romaji": "[removed example f4378b97a5]",
+            "german": "[entfernter Beispielsatz 4b0fa21d56]"
+          },
+          {
+            "japanese": "「田中さん？」「いいえ、人違いですよ。」",
+            "romaji": "\"Tanaka-san?\" \"Iie, hitochigai desu yo.\"",
+            "german": "„Herr Tanaka?“ – „Nein, Sie verwechseln mich.“"
+          },
+          {
+            "japanese": "後ろ姿が友達に似ていたので、人違いをして声をかけてしまった。",
+            "romaji": "Ushirosugata ga tomodachi ni nite ita node, hitochigai o shite koe o kakete shimatta.",
+            "german": "Von hinten sah er aus wie mein Freund, deshalb habe ich aus Versehen einen Fremden angesprochen."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "駅で知らない人に手を振られたが、どうやら人違いだったようだ。",
+            "romaji": "Eki de shiranai hito ni te o furareta ga, dōyara hitochigai datta yō da.",
+            "german": "Am Bahnhof hat mir ein Fremder zugewinkt, aber anscheinend hat er mich verwechselt."
+          },
+          {
+            "japanese": "「田中さん？」「いいえ、人違いですよ。」",
+            "romaji": "\"Tanaka-san?\" \"Iie, hitochigai desu yo.\"",
+            "german": "„Herr Tanaka?“ – „Nein, Sie verwechseln mich.“"
+          },
+          {
+            "japanese": "後ろ姿が友達に似ていたので、人違いをして声をかけてしまった。",
+            "romaji": "Ushirosugata ga tomodachi ni nite ita node, hitochigai o shite koe o kakete shimatta.",
+            "german": "Von hinten sah er aus wie mein Freund, deshalb habe ich aus Versehen einen Fremden angesprochen."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from levels-2026-11-vocab-n3-2598; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 人違い／ひとちがい of that import, compared with vocab-n3:2598 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [3] via exact UniDic row; stored primary 0 corrected to 3. Exact whole 人違い/ヒトチガイ; lemma 人違い; 名詞/普通名詞/一般/*; *; *; aType 3.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@226710231",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              3
+            ],
+            "finding": "Exact whole 人違い/ヒトチガイ; lemma 人違い; 名詞/普通名詞/一般/*; *; *; aType 3.",
+            "match": {
+              "word": "人違い",
+              "reading": "ひとちがい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 人違い/ひとちがい \"Verwechslung\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Verwechslung. JMdict 1366540 sense 1, noun / suru verb: mistaking one person for another",
+        "japanese": "駅で知らない人に手を振られたが、どうやら人違いだったようだ。 / 「田中さん？」「いいえ、人違いですよ。」 / 後ろ姿が友達に似ていたので、人違いをして声をかけてしまった。",
+        "romanization": "hitochigai; Eki de shiranai hito ni te o furareta ga, dōyara hitochigai datta yō da. / \"Tanaka-san?\" \"Iie, hitochigai desu yo.\" / Ushirosugata ga tomodachi ni nite ita node, hitochigai o shite koe o kakete shimatta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Am Bahnhof hat mir ein Fremder zugewinkt, aber anscheinend hat er mich verwechselt. / „Herr Tanaka?“ – „Nein, Sie verwechseln mich.“ / Von hinten sah er aus wie mein Freund, deshalb habe ich aus Versehen einen Fremden angesprochen.",
+        "contexts": [
+          "Stranger waving at station",
+          "Being mistaken for someone",
+          "Calling out to a stranger"
+        ],
+        "lexical": "JMdict 1366540 sense 1, noun / suru verb: mistaking one person for another",
+        "register": "neutral",
+        "transitivity": "Nonverb (人違いをする)",
+        "conjugation": "Nonverb",
+        "level": "frequency: an unlisted single word rarer than 95% of listed N5-N3 words moves one band harder; Zipf 2.95",
+        "carriedOver": "Everything except the examples is copied unchanged from levels-2026-11-vocab-n3-2598; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "32109c7c2798f5b64f3b2c02b049ce743b9683059fbe2ffdf6dead3c79fcef5f",
+        "approvalHash": "c306ccd4eeef875563da248328c038277e4932982085d63cfd8c3f8ec23bb9af"
+      }
+    },
+    {
+      "id": "vocab-n3:2599",
+      "revisionId": "examples-2026-11-vocab-n3-2599",
+      "state": "accepted",
+      "predecessorHash": "7376b234fe4161fccd1da4c6819dac121ff91494e06ead1cd0d79176263e768a",
+      "originalHash": "7376b234fe4161fccd1da4c6819dac121ff91494e06ead1cd0d79176263e768a",
+      "predecessorRevisionHash": "69cf1dbf8a5835feeabbd30ab7880ac0c45edc627bd54415539bb1b2d3bbd337",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 c050db67f8】",
+            "romaji": "[removed example 4ab995ee48]",
+            "german": "[entfernter Beispielsatz 9e6b219bbe]"
+          },
+          {
+            "japanese": "「雰囲気」を「ふいんき」と読むのは、よくある読み違いだ。",
+            "romaji": "\"Fun'iki\" o \"fuinki\" to yomu no wa, yoku aru yomichigai da.",
+            "german": "雰囲気 als „fuinki“ statt „fun'iki“ zu lesen, ist ein häufiger Lesefehler."
+          },
+          {
+            "japanese": "地図の読み違いで、道に迷ってしまった。",
+            "romaji": "Chizu no yomichigai de, michi ni mayotte shimatta.",
+            "german": "Weil ich die Karte falsch gelesen habe, habe ich mich verlaufen."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "メーターの読み違いで、料金が高く計算されていた。",
+            "romaji": "Mētā no yomichigai de, ryōkin ga takaku keisan sarete ita.",
+            "german": "Weil der Zähler falsch abgelesen worden war, wurde zu viel berechnet."
+          },
+          {
+            "japanese": "「雰囲気」を「ふいんき」と読むのは、よくある読み違いだ。",
+            "romaji": "\"Fun'iki\" o \"fuinki\" to yomu no wa, yoku aru yomichigai da.",
+            "german": "雰囲気 als „fuinki“ statt „fun'iki“ zu lesen, ist ein häufiger Lesefehler."
+          },
+          {
+            "japanese": "地図の読み違いで、道に迷ってしまった。",
+            "romaji": "Chizu no yomichigai de, michi ni mayotte shimatta.",
+            "german": "Weil ich die Karte falsch gelesen habe, habe ich mich verlaufen."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from 185d-n3-enrichment-vocab-n3-2599; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 読み違い／よみちがい of that import, compared with vocab-n3:2599 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 読み違い/ヨミチガイ; lemma 読み違い; 名詞/普通名詞/一般/*; *; *; aType 0. Rejected for this role: 読み違い/ヨミチガイ; lemma 読み違う; 動詞/一般/*/*; 五段-ワア行; 連用形-一般; aType 0,4.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@275792112",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 読み違い/ヨミチガイ; lemma 読み違い; 名詞/普通名詞/一般/*; *; *; aType 0. Rejected for this role: 読み違い/ヨミチガイ; lemma 読み違う; 動詞/一般/*/*; 五段-ワア行; 連用形-一般; aType 0,4.",
+            "match": {
+              "word": "読み違い",
+              "reading": "よみちがい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 読み違い/よみちがい \"Lesefehler\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Lesefehler. JMdict 2841883 sense 1, noun: misreading",
+        "japanese": "メーターの読み違いで、料金が高く計算されていた。 / 「雰囲気」を「ふいんき」と読むのは、よくある読み違いだ。 / 地図の読み違いで、道に迷ってしまった。",
+        "romanization": "yomichigai; Mētā no yomichigai de, ryōkin ga takaku keisan sarete ita. / \"Fun'iki\" o \"fuinki\" to yomu no wa, yoku aru yomichigai da. / Chizu no yomichigai de, michi ni mayotte shimatta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Weil der Zähler falsch abgelesen worden war, wurde zu viel berechnet. / 雰囲気 als „fuinki“ statt „fun'iki“ zu lesen, ist ein häufiger Lesefehler. / Weil ich die Karte falsch gelesen habe, habe ich mich verlaufen.",
+        "contexts": [
+          "Wrong utility bill",
+          "Common kanji misreading",
+          "Getting lost"
+        ],
+        "lexical": "JMdict 2841883 sense 1, noun: misreading",
+        "register": "neutral",
+        "transitivity": "Nonverb (読み違いをする)",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from 185d-n3-enrichment-vocab-n3-2599; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "a992ca93a3c91994f211fc766e70ee4f0cc26612768acd787ce7364af67b61c2",
+        "approvalHash": "9955e9bcc4868b7b507d8e1241a8079dfc86e3d02b42c2db2778078c88dc0707"
+      }
+    },
+    {
+      "id": "vocab-n3:2600",
+      "revisionId": "examples-2026-11-vocab-n3-2600",
+      "state": "accepted",
+      "predecessorHash": "fc18606b69d74aafdcb31df8bbe1ee86853b2e1ae093e4ac61c93fa56058a965",
+      "originalHash": "fc18606b69d74aafdcb31df8bbe1ee86853b2e1ae093e4ac61c93fa56058a965",
+      "predecessorRevisionHash": "534214a05871f661a2c2cada0e671ce48a19f3c359fb2fe40666a49ca62e1e45",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 9a0cc8ff82】",
+            "romaji": "[removed example f35b0e667c]",
+            "german": "[entfernter Beispielsatz 0b9c9daea3]"
+          },
+          {
+            "japanese": "去年と比べると、今年の売り上げは大違いだ。",
+            "romaji": "Kyonen to kuraberu to, kotoshi no uriage wa ōchigai da.",
+            "german": "Verglichen mit dem Vorjahr sind die Umsätze dieses Jahr ganz anders."
+          },
+          {
+            "japanese": "彼を簡単な相手だと思ったら大違いだよ。",
+            "romaji": "Kare o kantan na aite da to omottara ōchigai da yo.",
+            "german": "Wenn du glaubst, er sei ein leichter Gegner, liegst du gewaltig falsch."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "一人で行くのと友達と行くのとでは大違いだ。",
+            "romaji": "Hitori de iku no to tomodachi to iku no to de wa ōchigai da.",
+            "german": "Ob man allein hingeht oder mit Freunden, ist ein himmelweiter Unterschied."
+          },
+          {
+            "japanese": "去年と比べると、今年の売り上げは大違いだ。",
+            "romaji": "Kyonen to kuraberu to, kotoshi no uriage wa ōchigai da.",
+            "german": "Verglichen mit dem Vorjahr sind die Umsätze dieses Jahr ganz anders."
+          },
+          {
+            "japanese": "彼を簡単な相手だと思ったら大違いだよ。",
+            "romaji": "Kare o kantan na aite da to omottara ōchigai da yo.",
+            "german": "Wenn du glaubst, er sei ein leichter Gegner, liegst du gewaltig falsch."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from pitch-2026-11-vocab-n3-2600; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 大違い／おおちがい of that import, compared with vocab-n3:2600 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@74232121 (大違い/オオチガイ, lemma 大違い) attests 3 for 大違い in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@74232121",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              3
+            ],
+            "finding": "Exact row 大違い/オオチガイ, lemma 大違い, POS 形状詞/一般/*/*, aType 3. Attests 3.",
+            "match": {
+              "word": "大違い",
+              "reading": "おおちがい",
+              "grammaticalForm": "形状詞/一般/*/*; *; *",
+              "sense": "大違い as \"großer Unterschied, großer Irrtum\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "großer Unterschied, großer Irrtum. JMdict 2040010 senses 1-2, noun: great difference; major mistake",
+        "japanese": "一人で行くのと友達と行くのとでは大違いだ。 / 去年と比べると、今年の売り上げは大違いだ。 / 彼を簡単な相手だと思ったら大違いだよ。",
+        "romanization": "ōchigai; Hitori de iku no to tomodachi to iku no to de wa ōchigai da. / Kyonen to kuraberu to, kotoshi no uriage wa ōchigai da. / Kare o kantan na aite da to omottara ōchigai da yo. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Ob man allein hingeht oder mit Freunden, ist ein himmelweiter Unterschied. / Verglichen mit dem Vorjahr sind die Umsätze dieses Jahr ganz anders. / Wenn du glaubst, er sei ein leichter Gegner, liegst du gewaltig falsch.",
+        "contexts": [
+          "Going out with friends",
+          "Comparing sales figures",
+          "Warning about an opponent"
+        ],
+        "lexical": "JMdict 2040010 senses 1-2, noun: great difference; major mistake",
+        "register": "colloquial / emphatic",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from pitch-2026-11-vocab-n3-2600; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "30891036f3a73ecc62cf70d126ea0c7e72ae1c75030cf4884bde918bb6d40e92",
+        "approvalHash": "1ca776f5ef6e8b7bd94ec1f717004ee169d488de5ff26e07993c7b601cc5a525"
+      }
+    },
+    {
+      "id": "vocab-n3:2601",
+      "revisionId": "examples-2026-11-vocab-n3-2601",
+      "state": "accepted",
+      "predecessorHash": "ae86852021c15a573593fe5713c10c6b5162b34649936e71204350a3d347347a",
+      "originalHash": "ae86852021c15a573593fe5713c10c6b5162b34649936e71204350a3d347347a",
+      "predecessorRevisionHash": "e8915f0df5beb4f1df5a7448c5e192763c8256af327fdf11269af727a13b3908",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 5b7178cfed】",
+            "romaji": "[removed example 73ca04f422]",
+            "german": "[entfernter Beispielsatz 02ce5de41a]"
+          },
+          {
+            "japanese": "祖母は腰が痛いとき、近所の針医に通っている。",
+            "romaji": "Sobo wa koshi ga itai toki, kinjo no harii ni kayotte iru.",
+            "german": "Wenn meine Großmutter Rückenschmerzen hat, geht sie zu einem Akupunkteur in der Nachbarschaft."
+          },
+          {
+            "japanese": "昔の針医には、目の見えない人が多かったそうだ。",
+            "romaji": "Mukashi no harii ni wa, me no mienai hito ga ookatta sou da.",
+            "german": "Früher sollen viele Akupunkteure blind gewesen sein."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "針医に肩をみてもらったら、ずいぶん楽になった。",
+            "romaji": "Harii ni kata o mite morattara, zuibun raku ni natta.",
+            "german": "Seit der Akupunkteur meine Schulter behandelt hat, geht es mir viel besser."
+          },
+          {
+            "japanese": "祖母は腰が痛いとき、近所の針医に通っている。",
+            "romaji": "Sobo wa koshi ga itai toki, kinjo no harii ni kayotte iru.",
+            "german": "Wenn meine Großmutter Rückenschmerzen hat, geht sie zu einem Akupunkteur in der Nachbarschaft."
+          },
+          {
+            "japanese": "昔の針医には、目の見えない人が多かったそうだ。",
+            "romaji": "Mukashi no harii ni wa, me no mienai hito ga ookatta sou da.",
+            "german": "Früher sollen viele Akupunkteure blind gewesen sein."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from 185d-n3-enrichment-vocab-n3-2601; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 針医／はりい of that import, compared with vocab-n3:2601 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [2] via exact UniDic row; stored primary 0 corrected to 2. Exact whole 針医/ハリイ; lemma 鍼医; 名詞/普通名詞/一般/*; *; *; aType 2.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@218746563",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exact whole 針医/ハリイ; lemma 鍼医; 名詞/普通名詞/一般/*; *; *; aType 2.",
+            "match": {
+              "word": "針医",
+              "reading": "はりい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 針医/はりい \"Akupunkteur\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Akupunkteur. JMdict 1626270 sense 1, noun: acupuncturist",
+        "japanese": "針医に肩をみてもらったら、ずいぶん楽になった。 / 祖母は腰が痛いとき、近所の針医に通っている。 / 昔の針医には、目の見えない人が多かったそうだ。",
+        "romanization": "harii; Harii ni kata o mite morattara, zuibun raku ni natta. / Sobo wa koshi ga itai toki, kinjo no harii ni kayotte iru. / Mukashi no harii ni wa, me no mienai hito ga ookatta sou da. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Seit der Akupunkteur meine Schulter behandelt hat, geht es mir viel besser. / Wenn meine Großmutter Rückenschmerzen hat, geht sie zu einem Akupunkteur in der Nachbarschaft. / Früher sollen viele Akupunkteure blind gewesen sein.",
+        "contexts": [
+          "Treatment for a stiff shoulder",
+          "Treating back pain",
+          "History of the profession"
+        ],
+        "lexical": "JMdict 1626270 sense 1, noun: acupuncturist",
+        "register": "dated (modern: はり師, 鍼灸師)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from 185d-n3-enrichment-vocab-n3-2601; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "99f30eb09622973c9c3cd3c8eba10047239e632e8a4e272d192041fcbf3fe55a",
+        "approvalHash": "547042b1ef7c49e10bae02e2d8cb691f45d3f0b7ec0bfb4ea3d8ae8090bb1fb5"
+      }
+    },
+    {
+      "id": "vocab-n3:2602",
+      "revisionId": "examples-2026-11-vocab-n3-2602",
+      "state": "accepted",
+      "predecessorHash": "de03e72c9cbce923cce6c9ebab4e69f5568c9403c0a207fb6a85dbf2b89e5860",
+      "originalHash": "de03e72c9cbce923cce6c9ebab4e69f5568c9403c0a207fb6a85dbf2b89e5860",
+      "predecessorRevisionHash": "4e2f08761e9aadf930649dd9d90701f34ad2764427ef4b2ca878924079325687",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 39b50a594a】",
+            "romaji": "[removed example 2067e2302b]",
+            "german": "[entfernter Beispielsatz 842ed199c9]"
+          },
+          {
+            "japanese": "電池が切れたのか、秒針が止まっている。",
+            "romaji": "Denchi ga kireta no ka, byoushin ga tomatte iru.",
+            "german": "Der Sekundenzeiger steht still – vielleicht ist die Batterie leer."
+          },
+          {
+            "japanese": "試験中、秒針の音がとても大きく聞こえた。",
+            "romaji": "Shikenchuu, byoushin no oto ga totemo ookiku kikoeta.",
+            "german": "Während der Prüfung kam mir das Ticken des Sekundenzeigers unheimlich laut vor."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "この時計は、秒針がなめらかに動くところが気に入っている。",
+            "romaji": "Kono tokei wa, byōshin ga nameraka ni ugoku tokoro ga ki ni itte iru.",
+            "german": "An dieser Uhr gefällt mir, wie gleichmäßig der Sekundenzeiger läuft."
+          },
+          {
+            "japanese": "電池が切れたのか、秒針が止まっている。",
+            "romaji": "Denchi ga kireta no ka, byoushin ga tomatte iru.",
+            "german": "Der Sekundenzeiger steht still – vielleicht ist die Batterie leer."
+          },
+          {
+            "japanese": "試験中、秒針の音がとても大きく聞こえた。",
+            "romaji": "Shikenchuu, byoushin no oto ga totemo ookiku kikoeta.",
+            "german": "Während der Prüfung kam mir das Ticken des Sekundenzeigers unheimlich laut vor."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from levels-2026-11-vocab-n3-2602; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 秒針／びょうしん of that import, compared with vocab-n3:2602 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 秒針/ビョウシン; lemma 秒針; 名詞/普通名詞/一般/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@229658285",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 秒針/ビョウシン; lemma 秒針; 名詞/普通名詞/一般/*; *; *; aType 0.",
+            "match": {
+              "word": "秒針",
+              "reading": "びょうしん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 秒針/びょうしん \"Sekundenzeiger\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Sekundenzeiger. JMdict 1490440 sense 1, noun: second hand (of clock)",
+        "japanese": "この時計は、秒針がなめらかに動くところが気に入っている。 / 電池が切れたのか、秒針が止まっている。 / 試験中、秒針の音がとても大きく聞こえた。",
+        "romanization": "byoushin; Kono tokei wa, byōshin ga nameraka ni ugoku tokoro ga ki ni itte iru. / Denchi ga kireta no ka, byoushin ga tomatte iru. / Shikenchuu, byoushin no oto ga totemo ookiku kikoeta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "An dieser Uhr gefällt mir, wie gleichmäßig der Sekundenzeiger läuft. / Der Sekundenzeiger steht still – vielleicht ist die Batterie leer. / Während der Prüfung kam mir das Ticken des Sekundenzeigers unheimlich laut vor.",
+        "contexts": [
+          "A favorite watch",
+          "Dead battery",
+          "Exam nerves"
+        ],
+        "lexical": "JMdict 1490440 sense 1, noun: second hand (of clock)",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "frequency: an unlisted single word rarer than 95% of listed N5-N3 words moves one band harder; Zipf 2.56",
+        "carriedOver": "Everything except the examples is copied unchanged from levels-2026-11-vocab-n3-2602; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "befe91da5cdd5fa7fbf2ca13cad6e6ef7adab532083713f113d7a117cf8c071e",
+        "approvalHash": "a5b06c84c9357b6cf19423b011b756dd41e4f853302286dc105e39cefd899042"
+      }
+    },
+    {
+      "id": "vocab-n3:2604",
+      "revisionId": "examples-2026-11-vocab-n3-2604",
+      "state": "accepted",
+      "predecessorHash": "3af7a209184dc0d6df7fe0d644f0b2aa6d6dc23103365a398baeaffde08a8c4f",
+      "originalHash": "3af7a209184dc0d6df7fe0d644f0b2aa6d6dc23103365a398baeaffde08a8c4f",
+      "predecessorRevisionHash": "b60afe9b3f9a65d4edf4faf3293015531f13503bd354c38216b1984d8e2b5463",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 f1cc406f84】",
+            "romaji": "[removed example ab7df0383b]",
+            "german": "[entfernter Beispielsatz e8314dc1d0]"
+          },
+          {
+            "japanese": "江戸時代のおしろいには鉛が入っていて、鉛毒に苦しむ人もいた。",
+            "romaji": "Edo jidai no oshiroi ni wa namari ga haitte ite, endoku ni kurushimu hito mo ita.",
+            "german": "Die weiße Schminke der Edo-Zeit enthielt Blei, und manche litten an Bleivergiftung."
+          },
+          {
+            "japanese": "古い水道管による鉛毒が心配されている。",
+            "romaji": "Furui suidoukan ni yoru endoku ga shinpai sarete iru.",
+            "german": "Man befürchtet Bleivergiftungen durch alte Wasserleitungen."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "昔は、鉛を使った食器による鉛毒も問題になった。",
+            "romaji": "Mukashi wa, namari o tsukatta shokki ni yoru endoku mo mondai ni natta.",
+            "german": "Früher waren auch Bleivergiftungen durch bleihaltiges Geschirr ein Problem."
+          },
+          {
+            "japanese": "江戸時代のおしろいには鉛が入っていて、鉛毒に苦しむ人もいた。",
+            "romaji": "Edo jidai no oshiroi ni wa namari ga haitte ite, endoku ni kurushimu hito mo ita.",
+            "german": "Die weiße Schminke der Edo-Zeit enthielt Blei, und manche litten an Bleivergiftung."
+          },
+          {
+            "japanese": "古い水道管による鉛毒が心配されている。",
+            "romaji": "Furui suidoukan ni yoru endoku ga shinpai sarete iru.",
+            "german": "Man befürchtet Bleivergiftungen durch alte Wasserleitungen."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from levels-2026-11-vocab-n3-2604; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 鉛毒／えんどく of that import, compared with vocab-n3:2604 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1,0] via exact UniDic row. Exact whole 鉛毒/エンドク; lemma 鉛毒; 名詞/普通名詞/一般/*; *; *; aType 1,0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@72074451",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1,
+              0
+            ],
+            "finding": "Exact whole 鉛毒/エンドク; lemma 鉛毒; 名詞/普通名詞/一般/*; *; *; aType 1,0.",
+            "match": {
+              "word": "鉛毒",
+              "reading": "えんどく",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 鉛毒/えんどく \"Bleivergiftung\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Bleivergiftung. JMdict 1178560 senses 1–2, noun: toxic substance in lead; lead poisoning",
+        "japanese": "昔は、鉛を使った食器による鉛毒も問題になった。 / 江戸時代のおしろいには鉛が入っていて、鉛毒に苦しむ人もいた。 / 古い水道管による鉛毒が心配されている。",
+        "romanization": "endoku; Mukashi wa, namari o tsukatta shokki ni yoru endoku mo mondai ni natta. / Edo jidai no oshiroi ni wa namari ga haitte ite, endoku ni kurushimu hito mo ita. / Furui suidoukan ni yoru endoku ga shinpai sarete iru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Früher waren auch Bleivergiftungen durch bleihaltiges Geschirr ein Problem. / Die weiße Schminke der Edo-Zeit enthielt Blei, und manche litten an Bleivergiftung. / Man befürchtet Bleivergiftungen durch alte Wasserleitungen.",
+        "contexts": [
+          "Lead in old tableware",
+          "Edo-period cosmetics",
+          "Water safety"
+        ],
+        "lexical": "JMdict 1178560 senses 1–2, noun: toxic substance in lead; lead poisoning",
+        "register": "written / dated (modern: 鉛中毒)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "frequency: an unlisted single word rarer than 95% of listed N5-N3 words moves one band harder; Zipf 0",
+        "carriedOver": "Everything except the examples is copied unchanged from levels-2026-11-vocab-n3-2604; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "9fa7ac8fdafe2c60c37b02f84f42fa766362d8f56d2384a265f5e8bc79b4f7d3",
+        "approvalHash": "307dfc32ceb74f698927253c40082ba4e4487d37308204cfdcd97028fb645b7a"
+      }
+    },
+    {
+      "id": "vocab-n3:2605",
+      "revisionId": "examples-2026-11-vocab-n3-2605",
+      "state": "accepted",
+      "predecessorHash": "7ceafbdc95c71ba35cd7a18eb2059dd361a75b9fe842c633651e43bbf606db10",
+      "originalHash": "7ceafbdc95c71ba35cd7a18eb2059dd361a75b9fe842c633651e43bbf606db10",
+      "predecessorRevisionHash": "dc226ff83ccc31b60f7a6a8a8e382ed803abe18da2d30da7f5ce9e0ec39b9ee4",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 b2a76a785d】",
+            "romaji": "[removed example 0b9754482f]",
+            "german": "[entfernter Beispielsatz 12d52ca9ad]"
+          },
+          {
+            "japanese": "無理をすると体に障りますよ。",
+            "romaji": "Muri o suru to karada ni sawarimasu yo.",
+            "german": "Wenn Sie sich übernehmen, schadet das Ihrer Gesundheit."
+          },
+          {
+            "japanese": "彼の偉そうな話し方が、どうも気に障る。",
+            "romaji": "Kare no erasou na hanashikata ga, doumo ki ni sawaru.",
+            "german": "Seine überhebliche Art zu reden geht mir irgendwie auf die Nerven."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "負けたのは悔しいが、相手に笑われたのがもっとしゃくに障った。",
+            "romaji": "Maketa no wa kuyashii ga, aite ni warawareta no ga motto shaku ni sawatta.",
+            "german": "Die Niederlage war bitter, aber dass der Gegner mich auslachte, wurmte mich noch mehr."
+          },
+          {
+            "japanese": "無理をすると体に障りますよ。",
+            "romaji": "Muri o suru to karada ni sawarimasu yo.",
+            "german": "Wenn Sie sich übernehmen, schadet das Ihrer Gesundheit."
+          },
+          {
+            "japanese": "彼の偉そうな話し方が、どうも気に障る。",
+            "romaji": "Kare no erasou na hanashikata ga, doumo ki ni sawaru.",
+            "german": "Seine überhebliche Art zu reden geht mir irgendwie auf die Nerven."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from levels-2026-11-vocab-n3-2605; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 障る／さわる of that import, compared with vocab-n3:2605 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row; stored primary 2 corrected to 0. Exact whole 障る/サワル; lemma 障る; 動詞/一般/*/*; 五段-ラ行; 終止形-一般; aType 0. Rejected for this role: 障る/サワル; lemma 障る; 動詞/一般/*/*; 五段-ラ行; 連体形-一般; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@132915527",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 障る/サワル; lemma 障る; 動詞/一般/*/*; 五段-ラ行; 終止形-一般; aType 0. Rejected for this role: 障る/サワル; lemma 障る; 動詞/一般/*/*; 五段-ラ行; 連体形-一般; aType 0.",
+            "match": {
+              "word": "障る",
+              "reading": "さわる",
+              "grammaticalForm": "動詞/一般/*/*; 五段-ラ行; 終止形-一般",
+              "sense": "Verb 障る/さわる \"stören\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "schaden, stören, kränken. JMdict 1352050 sense 1, godan intransitive verb: to be harmful to, to hinder, to irritate",
+        "japanese": "負けたのは悔しいが、相手に笑われたのがもっとしゃくに障った。 / 無理をすると体に障りますよ。 / 彼の偉そうな話し方が、どうも気に障る。",
+        "romanization": "sawaru; Maketa no wa kuyashii ga, aite ni warawareta no ga motto shaku ni sawatta. / Muri o suru to karada ni sawarimasu yo. / Kare no erasou na hanashikata ga, doumo ki ni sawaru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Die Niederlage war bitter, aber dass der Gegner mich auslachte, wurmte mich noch mehr. / Wenn Sie sich übernehmen, schadet das Ihrer Gesundheit. / Seine überhebliche Art zu reden geht mir irgendwie auf die Nerven.",
+        "contexts": [
+          "Laughed at after losing",
+          "Health warning",
+          "Annoyed by a colleague"
+        ],
+        "lexical": "JMdict 1352050 sense 1, godan intransitive verb: to be harmful to, to hinder, to irritate",
+        "register": "neutral (mostly in set phrases)",
+        "transitivity": "intransitive (X が Y に障る; 気に障る, 体に障る)",
+        "conjugation": "godan -ru (障る → 障って, 障らない)",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N1 (harder)",
+        "carriedOver": "Everything except the examples is copied unchanged from levels-2026-11-vocab-n3-2605; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "30bd239aefdde7cfcfdb2002c80b90592e66fd1df9d5ba26d1de3228eccfe038",
+        "approvalHash": "365ffb33f5d471ebda127ccda7938c74f623f9d505c0ae7f54ff87ccd886192a"
+      }
+    },
+    {
+      "id": "vocab-n3:2606",
+      "revisionId": "examples-2026-11-vocab-n3-2606",
+      "state": "accepted",
+      "predecessorHash": "8eadaf8acdd73a3ccff90f859211c6e3e795d30a4757b94ab2d3bf8899397573",
+      "originalHash": "8eadaf8acdd73a3ccff90f859211c6e3e795d30a4757b94ab2d3bf8899397573",
+      "predecessorRevisionHash": "c9f97f6f08281205b46601ebbe579e452883165e3e1d31cf7d40a2f050ededb6",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 571e2ac140】",
+            "romaji": "[removed example 9ad0141550]",
+            "german": "[entfernter Beispielsatz e0726fe4c7]"
+          },
+          {
+            "japanese": "憲法は国民の自由を保障している。",
+            "romaji": "Kenpou wa kokumin no jiyuu o hoshou shite iru.",
+            "german": "Die Verfassung garantiert die Freiheit der Bürger."
+          },
+          {
+            "japanese": "この会社は社員の生活をしっかり保障してくれる。",
+            "romaji": "Kono kaisha wa shain no seikatsu o shikkari hoshou shite kureru.",
+            "german": "Diese Firma sichert den Lebensunterhalt ihrer Mitarbeiter gut ab."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "高齢化で社会保障の費用が増えている。",
+            "romaji": "Kōreika de shakai hoshō no hiyō ga fuete iru.",
+            "german": "Durch die Alterung der Gesellschaft steigen die Kosten der sozialen Sicherung."
+          },
+          {
+            "japanese": "憲法は国民の自由を保障している。",
+            "romaji": "Kenpou wa kokumin no jiyuu o hoshou shite iru.",
+            "german": "Die Verfassung garantiert die Freiheit der Bürger."
+          },
+          {
+            "japanese": "この会社は社員の生活をしっかり保障してくれる。",
+            "romaji": "Kono kaisha wa shain no seikatsu o shikkari hoshou shite kureru.",
+            "german": "Diese Firma sichert den Lebensunterhalt ihrer Mitarbeiter gut ab."
+          }
+        ]
+      },
+      "rationale": "Example sentences from the WaniKani import replaced, November 2026 (batch 241) (replaced-example): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 1 is the sentence the import gave this word, unchanged. It is replaced by a sentence written for this card. Changed: the examples. Every other field is unchanged from 185d-n3-enrichment-vocab-n3-2606; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 保障／ほしょう of that import, compared with vocab-n3:2606 examples[0]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 1 is the sentence the import gave this word, unchanged. The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact OJAD dictionary-form cell. Dictionary-form cell of the exact head 保障/ほしょう read; accent_top positions [0] (0 = no accent_top). Exact whole rows exist but none of the headword own lemma fits the selected role with a numeric accent (rows of a homographic other lemma are a different word): 保障/ホショウ; lemma 保障; 名詞/普通名詞/サ変可能/*; *; *; aType 0. No transfer.",
+        "evidence": [
+          {
+            "source": "OJAD (Online Japanese Accent Dictionary)",
+            "version": "Retrieved 2026-10-05; page SHA256 1753bab189a6b4fb4da06a8fb8182653ddbc8f462083cc4a38bdd29e3d40069c",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E4%BF%9D%E9%9A%9C#word_10769",
+            "attribution": "University of Tokyo Minematsu/Saito Laboratory",
+            "patterns": [
+              0
+            ],
+            "finding": "Dictionary-form cell of the exact head 保障/ほしょう read; accent_top positions [0] (0 = no accent_top). Exact whole rows exist but none of the headword own lemma fits the selected role with a numeric accent (rows of a homographic other lemma are a different word): 保障/ホショウ; lemma 保障; 名詞/普通名詞/サ変可能/*; *; *; aType 0. No transfer.",
+            "match": {
+              "word": "保障",
+              "reading": "ほしょう",
+              "grammaticalForm": "Dictionary form (辞書形) of the exact head",
+              "sense": "Verb 保障/ほしょう \"Sicherung\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Sicherung, Gewährleistung, gewährleisten. JMdict 1603500 sense 1, noun / suru verb (transitive): guarantee, security, assurance",
+        "japanese": "高齢化で社会保障の費用が増えている。 / 憲法は国民の自由を保障している。 / この会社は社員の生活をしっかり保障してくれる。",
+        "romanization": "hoshou; Kōreika de shakai hoshō no hiyō ga fuete iru. / Kenpou wa kokumin no jiyuu o hoshou shite iru. / Kono kaisha wa shain no seikatsu o shikkari hoshou shite kureru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Durch die Alterung der Gesellschaft steigen die Kosten der sozialen Sicherung. / Die Verfassung garantiert die Freiheit der Bürger. / Diese Firma sichert den Lebensunterhalt ihrer Mitarbeiter gut ab.",
+        "contexts": [
+          "Aging society and welfare costs",
+          "Constitutional rights",
+          "Employer benefits"
+        ],
+        "lexical": "JMdict 1603500 sense 1, noun / suru verb (transitive): guarantee, security, assurance",
+        "register": "formal / written",
+        "transitivity": "transitive as 保障する (X を保障する)",
+        "conjugation": "noun; suru verb (保障する)",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from 185d-n3-enrichment-vocab-n3-2606; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading, usage note and kept examples: it uses the headword in the card's sense in a situation of its own, and its romanization lines up with the Japanese. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "8331035b8ae6ae5957312e6243da015e2261fa512c45d7296aec51c1271000d2",
+        "approvalHash": "823fde92337bc39c4274250e3df064a184f74ff26e9ac01c8efb31f8376a8ed0"
+      }
+    }
+  ],
+  "merges": []
+}

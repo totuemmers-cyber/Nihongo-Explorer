@@ -1,0 +1,2981 @@
+{
+  "version": 3,
+  "reviews": [
+    {
+      "id": "vocab-n3:3220",
+      "revisionId": "cleanup-2026-11-vocab-n3-3220",
+      "state": "accepted",
+      "predecessorHash": "5eb14ca2a1a4d55dd18278a932d9c6c3bf801432d7ee4b97b5ed975e61a1465f",
+      "originalHash": "5eb14ca2a1a4d55dd18278a932d9c6c3bf801432d7ee4b97b5ed975e61a1465f",
+      "predecessorRevisionHash": "798d7b6e1f064e8a7029aa7c0417e668316fb12b614c631f95101d41166d1a98",
+      "original": {
+        "notes": "山中湖 ist der größte der fünf Fuji-Seen (富士五湖) in der Präfektur Yamanashi, direkt am Fuß des Fuji. Er ist ein beliebtes Ausflugsziel mit Blick auf den Berg, zum Zelten und für Trainingslager von Schul- und Uni-Clubs. In Seenamen wird 湖 als こ gelesen (山中湖, 琵琶湖), während das Wort allein みずうみ heißt."
+      },
+      "replacement": {
+        "notes": "山中湖 ist der größte der fünf Fuji-Seen (富士五湖) in der Präfektur Yamanashi, direkt am Fuß des Fuji. Er ist ein beliebtes Ausflugsziel mit Blick auf den Berg, zum Zelten und für Trainingslager von Schul- und Uni-Clubs. In Seenamen wird 湖 als こ gelesen (山中湖, 琵琶湖), während das Wort allein みずうみ heißt. Diese Karte wurde mit 湖 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): A proper lake name; the 湖 (こ) suffix card covers it. The card is retired into vocab-n3:correction:ko-lake-suffix (湖/こ) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n3:3220 山中湖/やまなかこ (N2, level basis frequency)",
+          "finding": "A proper lake name; the 湖 (こ) suffix card covers it."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [4] via exact UniDic row; stored primary 0 corrected to 4. Exact whole 山中湖/ヤマナカコ; lemma ヤマナカコ; 名詞/固有名詞/地名/一般; *; *; aType 4.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@269516368",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              4
+            ],
+            "finding": "Exact whole 山中湖/ヤマナカコ; lemma ヤマナカコ; 名詞/固有名詞/地名/一般; *; *; aType 4.",
+            "match": {
+              "word": "山中湖",
+              "reading": "やまなかこ",
+              "grammaticalForm": "名詞/固有名詞/地名/一般; *; *",
+              "sense": "Nomen 山中湖/やまなかこ \"Yamanaka-See\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Yamanaka-See. 山中湖 not in JMdict (proper noun); nearest JMdict 2087990 (湖 こ, suffix: lake in place names). Place name: Lake Yamanaka (Yamanashi, Fuji Five Lakes)",
+        "japanese": "【削除された例文 42e8ce1260】 / 山中湖は富士五湖の中で一番大きい湖です。 / 夏休みに、山中湖の近くで友達とキャンプをしました。",
+        "romanization": "yamanakako; [removed example de54e963b6] / Yamanakako wa Fuji goko no naka de ichiban ookii mizuumi desu. / Natsuyasumi ni, Yamanakako no chikaku de tomodachi to kyanpu o shimashita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 49dabe8dda] / Der Yamanaka-See ist der größte der fünf Fuji-Seen. / In den Sommerferien habe ich mit Freunden in der Nähe des Yamanaka-Sees gezeltet.",
+        "contexts": [
+          "Praising holiday photos",
+          "Travel guide fact",
+          "Summer camping trip"
+        ],
+        "lexical": "山中湖 not in JMdict (proper noun); nearest JMdict 2087990 (湖 こ, suffix: lake in place names). Place name: Lake Yamanaka (Yamanashi, Fuji Five Lakes) Retired into vocab-n3:correction:ko-lake-suffix: A proper lake name; the 湖 (こ) suffix card covers it.",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "frequency: an unlisted single word rarer than 95% of listed N5-N3 words moves one band harder; Zipf 2.79",
+        "carriedOver": "All fields except level are copied unchanged from 187e-n3-enrichment-vocab-n3-3220; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "9a47a786fa811926e4329b980e8278c6a3e6157cf5cd3a70e6c450537f415b06",
+        "approvalHash": "16e8b91b53ae84218aa4d36f2cb95dcb204f73dc3a4a8065092076136e7eb08b"
+      }
+    },
+    {
+      "id": "vocab-n2:885",
+      "revisionId": "cleanup-2026-11-vocab-n2-885",
+      "state": "accepted",
+      "predecessorHash": "d3965ae3057d25f783f0d16a60f97aad73f8393192077f71c45b572da2b1e271",
+      "originalHash": "d3965ae3057d25f783f0d16a60f97aad73f8393192077f71c45b572da2b1e271",
+      "predecessorRevisionHash": "ee66c4d0142954442d10901696a61947692956978e41ba9e835a5e5f65582d5f",
+      "original": {
+        "notes": "娯楽費 setzt sich aus 娯楽 „Unterhaltung, Vergnügen“ und 費 „Kosten“ zusammen und bezeichnet Ausgaben für Freizeit wie Kino, Spiele, Hobbys und Ausflüge – eine typische Kategorie im Haushaltsbuch (家計簿). Verwandt sind 交際費 „Ausgaben für Geselligkeit“ und 趣味にかけるお金. Typisch: 娯楽費を削る / 抑える."
+      },
+      "replacement": {
+        "notes": "娯楽費 setzt sich aus 娯楽 „Unterhaltung, Vergnügen“ und 費 „Kosten“ zusammen und bezeichnet Ausgaben für Freizeit wie Kino, Spiele, Hobbys und Ausflüge – eine typische Kategorie im Haushaltsbuch (家計簿). Verwandt sind 交際費 „Ausgaben für Geselligkeit“ und 趣味にかけるお金. Typisch: 娯楽費を削る / 抑える. Diese Karte wurde mit 娯楽 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): 娯楽 plus the cost suffix 費; the 娯楽 card teaches the part a learner does not know. The card is retired into vocab-n1:2303 (娯楽/ごらく) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n2:885 娯楽費/ごらくひ (N2, level basis compound)",
+          "finding": "娯楽 plus the cost suffix 費; the 娯楽 card teaches the part a learner does not know."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 娯楽費/ごらくひ scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%A8%AF%E6%A5%BD%E8%B2%BB",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 娯楽費/ごらくひ scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Freizeitausgaben; Vergnügungskosten. JMdict 1269290 (娯楽: amusement, entertainment) + 費: entertainment expenses (no separate entry)",
+        "japanese": "娯楽費を削減することにした。 / 家計簿をつけたら、娯楽費が思ったより多かった。 / 学生のころは娯楽費にほとんどお金を使えなかった。",
+        "romanization": "gorakuhi; Gorakuhi o sakugen suru koto ni shita. / Kakeibo o tsuketara, gorakuhi ga omotta yori ōkatta. / Gakusei no koro wa gorakuhi ni hotondo okane o tsukaenakatta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Ich habe beschlossen, die Freizeitausgaben zu reduzieren. / Als ich ein Haushaltsbuch führte, waren die Ausgaben für Freizeit höher als gedacht. / Als Student konnte ich kaum Geld für Freizeit ausgeben.",
+        "contexts": [
+          "Cutting back",
+          "Keeping a household budget",
+          "Student days"
+        ],
+        "lexical": "JMdict 1269290 (娯楽: amusement, entertainment) + 費: entertainment expenses (no separate entry) Retired into vocab-n1:2303: 娯楽 plus the cost suffix 費; the 娯楽 card teaches the part a learner does not know.",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "a89aed132e072f3d8dbca419d333cc8e653f3718c12aaa6c220a513bdc516584",
+        "approvalHash": "e95f01891fe7c251f9206336e32a0d0dfb6f79ef9a8a119624a717c39b7e6018"
+      }
+    },
+    {
+      "id": "vocab-n2:985",
+      "revisionId": "cleanup-2026-11-vocab-n2-985",
+      "state": "accepted",
+      "predecessorHash": "a2c9c446a169058f9a85035b8bd3eb192a66df6b38e38870793e40a07547f4bf",
+      "originalHash": "a2c9c446a169058f9a85035b8bd3eb192a66df6b38e38870793e40a07547f4bf",
+      "predecessorRevisionHash": "dad30dffc854c787ea7a2bee180104f0005af501b7e6f5b6f101ab1e37b54d97",
+      "original": {
+        "notes": "周辺部 ist der Randbereich oder die Peripherie eines Gebiets, gebildet aus 周辺 „Umgebung“ und 部 „Teil“; Gegenwort ist 中心部. Es klingt sachlich und erscheint in Stadtplanung, Statistik oder Technik (z. B. Bildrand bei Fotos). Im Alltag sagt man meist 周辺, 周り oder für Städte 郊外 „Vororte“."
+      },
+      "replacement": {
+        "notes": "周辺部 ist der Randbereich oder die Peripherie eines Gebiets, gebildet aus 周辺 „Umgebung“ und 部 „Teil“; Gegenwort ist 中心部. Es klingt sachlich und erscheint in Stadtplanung, Statistik oder Technik (z. B. Bildrand bei Fotos). Im Alltag sagt man meist 周辺, 周り oder für Städte 郊外 „Vororte“. Diese Karte wurde mit 周辺 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): 周辺 plus the suffix 部; the 周辺 card covers the word. The card is retired into vocab-n2:2335 (周辺/しゅうへん) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n2:985 周辺部/しゅうへんぶ (N2, level basis compound)",
+          "finding": "周辺 plus the suffix 部; the 周辺 card covers the word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 周辺部/しゅうへんぶ scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%91%A8%E8%BE%BA%E9%83%A8",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 周辺部/しゅうへんぶ scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Randgebiet, Peripherie. JMdict 1331300 (周辺, base word; 周辺部 itself has no entry), noun: outskirts, periphery, surrounding area",
+        "japanese": "周辺部には農地が広がっている。 / 都市の周辺部では、新しい住宅が次々に建てられている。 / 写真の周辺部が少し暗くなってしまった。",
+        "romanization": "shūhenbu; Shūhenbu ni wa nōchi ga hirogatte iru. / Toshi no shūhenbu de wa, atarashii jūtaku ga tsugitsugi ni taterarete iru. / Shashin no shūhenbu ga sukoshi kuraku natte shimatta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "In den Randgebieten erstrecken sich Ackerflächen. / Am Stadtrand werden ständig neue Wohnhäuser gebaut. / Die Ränder des Fotos sind etwas dunkel geworden.",
+        "contexts": [
+          "Rural outskirts",
+          "Suburban growth",
+          "Photography"
+        ],
+        "lexical": "JMdict 1331300 (周辺, base word; 周辺部 itself has no entry), noun: outskirts, periphery, surrounding area Retired into vocab-n2:2335: 周辺 plus the suffix 部; the 周辺 card covers the word.",
+        "register": "neutral to technical",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "0b253d0be77ba612ef2e5012e5f9ec8179010f627852752104e91aee66bba331",
+        "approvalHash": "85d1ded79929ec8c7e3855ba770d2283a48ad70b1be6f83b63199fa2c5694db3"
+      }
+    },
+    {
+      "id": "vocab-n2:1012",
+      "revisionId": "cleanup-2026-11-vocab-n2-1012",
+      "state": "accepted",
+      "predecessorHash": "b4b82fc09b38d47d76756f30bd97ed429a7c56330aa62cb96b05837032b1031f",
+      "originalHash": "b4b82fc09b38d47d76756f30bd97ed429a7c56330aa62cb96b05837032b1031f",
+      "predecessorRevisionHash": "2bbf274b6a1817e27a6aca49ca9a2f901b449d89c752bd654effac46ac9dd6c6",
+      "original": {
+        "notes": "前提とする heißt „voraussetzen, von … ausgehen“: 〜を前提とする, adverbial 〜を前提として bzw. kurz 〜を前提に. Bekannt ist 結婚を前提に付き合う („mit ernster Heiratsabsicht zusammen sein“); 〜ことが前提だ bedeutet „Voraussetzung ist, dass …“. Der Ausdruck ist neutral bis formell und häufig in Verträgen, Diskussionen und Geschäftssprache. 条件 ist eine ausdrücklich gestellte „Bedingung“, während 前提 die Grundlage bezeichnet, auf der etwas stillschweigend aufbaut."
+      },
+      "replacement": {
+        "notes": "前提とする heißt „voraussetzen, von … ausgehen“: 〜を前提とする, adverbial 〜を前提として bzw. kurz 〜を前提に. Bekannt ist 結婚を前提に付き合う („mit ernster Heiratsabsicht zusammen sein“); 〜ことが前提だ bedeutet „Voraussetzung ist, dass …“. Der Ausdruck ist neutral bis formell und häufig in Verträgen, Diskussionen und Geschäftssprache. 条件 ist eine ausdrücklich gestellte „Bedingung“, während 前提 die Grundlage bezeichnet, auf der etwas stillschweigend aufbaut. Diese Karte wurde mit 前提 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Noun plus とする; the 前提 card teaches the word. The card is retired into vocab-n3:111 (前提/ぜんてい) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n2:1012 前提とする/ぜんていとする (N2, level basis estimate)",
+          "finding": "Noun plus とする; the 前提 card teaches the word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 前提とする/ぜんていとする scan has zero matching rows; no constituent pattern inference. Query returned 1 rows (前提); none is the exact head 前提とする/ぜんていとする with a dictionary-form contour. No related-word pitch transferred.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%89%8D%E6%8F%90%E3%81%A8%E3%81%99%E3%82%8B",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 前提とする/ぜんていとする scan has zero matching rows; no constituent pattern inference."
+          },
+          {
+            "source": "OJAD complete query investigation",
+            "version": "Retrieved 2026-10-08; page SHA256 3bef9451c0e6ef9b12012a530a0508424e7d1f1ad5d9bb5df65c8d1d1ef71177",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E5%89%8D%E6%8F%90%E3%81%A8%E3%81%99%E3%82%8B",
+            "attribution": "University of Tokyo Minematsu/Saito Laboratory",
+            "finding": "Query returned 1 rows (前提); none is the exact head 前提とする/ぜんていとする with a dictionary-form contour. No related-word pitch transferred."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "voraussetzen, als Grundlage nehmen. JMdict 1393680 senses 1/3 (前提 + とする): condition, assumption, prerequisite, premise",
+        "japanese": "この議論は全員の合意を前提としている。 / この料金は、二年間契約することを前提としています。 / 彼とは結婚を前提として付き合っている。",
+        "romanization": "zentei to suru; Kono giron wa zen'in no gōi o zentei to shite iru. / Kono ryōkin wa, ninenkan keiyaku suru koto o zentei to shite imasu. / Kare to wa kekkon o zentei to shite tsukiatte iru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Diese Diskussion setzt die Zustimmung aller voraus. / Dieser Preis setzt einen Zweijahresvertrag voraus. / Ich bin mit ihm in der festen Absicht zusammen, ihn zu heiraten.",
+        "contexts": [
+          "Premise of a discussion",
+          "Contract condition",
+          "Serious relationship"
+        ],
+        "lexical": "JMdict 1393680 senses 1/3 (前提 + とする): condition, assumption, prerequisite, premise Retired into vocab-n3:111: Noun plus とする; the 前提 card teaches the word.",
+        "register": "neutral to formal",
+        "transitivity": "transitive (X を前提とする)",
+        "conjugation": "set phrase; する inflects (前提とする → 前提として, 前提としている)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "8b2e0d6719ce1264909d3d20bff410e34a1555a9790de92e255b2ce554d46a7a",
+        "approvalHash": "18a1fc09901620e57045f62e8c1e450c6af3eedb6d577579dd37c3cadf1a002a"
+      }
+    },
+    {
+      "id": "vocab-n2:1027",
+      "revisionId": "cleanup-2026-11-vocab-n2-1027",
+      "state": "accepted",
+      "predecessorHash": "3260a37f5d10eb173e8039f21ddbc1e540a2620cf592c1223982ae6816b44aa2",
+      "originalHash": "3260a37f5d10eb173e8039f21ddbc1e540a2620cf592c1223982ae6816b44aa2",
+      "predecessorRevisionHash": "1fcbb9473bb25ab15fff58531ef4ae24edde5d18b7469e9d2235ab4ec3e98078",
+      "original": {
+        "notes": "有効にする heißt „gültig machen, aktivieren, wirksam machen“ und ist vor allem in IT-Anleitungen das Standardwort für „aktivieren, einschalten“: 機能を有効にする, 設定を有効にする. Gegenteil: 無効にする („deaktivieren“). Grammatisch ist es das Na-Adjektiv 有効 + にする („zu … machen“); als Zustand sagt man 有効になっている. Für sich bedeutet 有効 „gültig“ (このチケットは三日間有効だ) bzw. „wirksam“ (有効な方法)."
+      },
+      "replacement": {
+        "notes": "有効にする heißt „gültig machen, aktivieren, wirksam machen“ und ist vor allem in IT-Anleitungen das Standardwort für „aktivieren, einschalten“: 機能を有効にする, 設定を有効にする. Gegenteil: 無効にする („deaktivieren“). Grammatisch ist es das Na-Adjektiv 有効 + にする („zu … machen“); als Zustand sagt man 有効になっている. Für sich bedeutet 有効 „gültig“ (このチケットは三日間有効だ) bzw. „wirksam“ (有効な方法). Diese Karte wurde mit 有効 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Adjective plus にする; the 有効 card teaches the word. The card is retired into vocab-n3:197 (有効/ゆうこう) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n2:1027 有効にする/ゆうこうにする (N2, level basis estimate)",
+          "finding": "Adjective plus にする; the 有効 card teaches the word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 有効にする/ゆうこうにする scan has zero matching rows; no constituent pattern inference. Query returned 1 rows (有効[な]); none is the exact head 有効にする/ゆうこうにする with a dictionary-form contour. No related-word pitch transferred.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E6%9C%89%E5%8A%B9%E3%81%AB%E3%81%99%E3%82%8B",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 有効にする/ゆうこうにする scan has zero matching rows; no constituent pattern inference."
+          },
+          {
+            "source": "OJAD complete query investigation",
+            "version": "Retrieved 2026-10-08; page SHA256 5d7c98667eaf9d2351a208378fbce8d7173c41248944d45fd074da125e964ea7",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E6%9C%89%E5%8A%B9%E3%81%AB%E3%81%99%E3%82%8B",
+            "attribution": "University of Tokyo Minematsu/Saito Laboratory",
+            "finding": "Query returned 1 rows (有効[な]); none is the exact head 有効にする/ゆうこうにする with a dictionary-form contour. No related-word pitch transferred."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "aktivieren, gültig machen. JMdict 1541290 sense 1 (有効 + にする): valid, effective → to make valid, to enable",
+        "japanese": "新しい設定を有効にするには再起動が必要だ。 / 安全のため、二段階認証を有効にしてください。 / 期限が切れたポイントを、もう一度有効にすることはできません。",
+        "romanization": "yūkō ni suru; Atarashii settei o yūkō ni suru ni wa saikidō ga hitsuyō da. / Anzen no tame, nidankai ninshō o yūkō ni shite kudasai. / Kigen ga kireta pointo o, mō ichido yūkō ni suru koto wa dekimasen. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Um die neuen Einstellungen zu aktivieren, ist ein Neustart erforderlich. / Aktivieren Sie aus Sicherheitsgründen bitte die Zwei-Faktor-Authentifizierung. / Abgelaufene Punkte können nicht wieder aktiviert werden.",
+        "contexts": [
+          "Applying new settings",
+          "Enabling two-factor login",
+          "Expired loyalty points"
+        ],
+        "lexical": "JMdict 1541290 sense 1 (有効 + にする): valid, effective → to make valid, to enable Retired into vocab-n3:197: Adjective plus にする; the 有効 card teaches the word.",
+        "register": "neutral; common in IT",
+        "transitivity": "transitive (X を有効にする); state: 有効になる / 有効になっている",
+        "conjugation": "na-adjective + にする; する inflects (有効にして, 有効にしない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "f4e41e717897d7839d8f7f47fddba64b6bada1dad6d7df79d877eb2ced11d41c",
+        "approvalHash": "d49afd4d8821beadaf77d023929a44de8da7c29ea127894777c82c50e6b80572"
+      }
+    },
+    {
+      "id": "vocab-n2:1233",
+      "revisionId": "cleanup-2026-11-vocab-n2-1233",
+      "state": "accepted",
+      "predecessorHash": "c4370a80cf97ef760db859c2fbe7efc1abfdff7fe89401768ee95e2d6faa298d",
+      "originalHash": "c4370a80cf97ef760db859c2fbe7efc1abfdff7fe89401768ee95e2d6faa298d",
+      "predecessorRevisionHash": "4771613dc5dc9ab8819a3039bf972d37f815270e0a8cbe63159019249801590f",
+      "original": {
+        "notes": "漠然 ist ein たる-Adjektiv: attributiv 漠然とした „vage, verschwommen“ (漠然とした不安, 漠然としたイメージ), adverbial 漠然と (漠然と考える „nur vage überlegen“). Es beschreibt etwas Unbestimmtes, ohne klare Umrisse. 曖昧 bedeutet dagegen „mehrdeutig, unklar“ – etwa eine ausweichende Antwort. Vor allem im geschriebenen Japanisch."
+      },
+      "replacement": {
+        "notes": "漠然 ist ein たる-Adjektiv: attributiv 漠然とした „vage, verschwommen“ (漠然とした不安, 漠然としたイメージ), adverbial 漠然と (漠然と考える „nur vage überlegen“). Es beschreibt etwas Unbestimmtes, ohne klare Umrisse. 曖昧 bedeutet dagegen „mehrdeutig, unklar“ – etwa eine ausweichende Antwort. Vor allem im geschriebenen Japanisch. Diese Karte wurde mit 漠然 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): 漠然 plus とした; the 漠然 card teaches the word. The card is retired into vocab-n3:682 (漠然/ばくぜん) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n2:1233 漠然とした/ばくぜんとした (N2, level basis estimate)",
+          "finding": "漠然 plus とした; the 漠然 card teaches the word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 漠然とした/ばくぜんとした scan has zero matching rows; no constituent pattern inference. Query returned 1 rows (漠然); none is the exact head 漠然とした/ばくぜんとした with a dictionary-form contour. No related-word pitch transferred.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E6%BC%A0%E7%84%B6%E3%81%A8%E3%81%97%E3%81%9F",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 漠然とした/ばくぜんとした scan has zero matching rows; no constituent pattern inference."
+          },
+          {
+            "source": "OJAD complete query investigation",
+            "version": "Retrieved 2026-10-08; page SHA256 c3367d8a92dc3a7b92b92593324a8508372414e4a20a9b1de85509ffd2361c27",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E6%BC%A0%E7%84%B6%E3%81%A8%E3%81%97%E3%81%9F",
+            "attribution": "University of Tokyo Minematsu/Saito Laboratory",
+            "finding": "Query returned 1 rows (漠然); none is the exact head 漠然とした/ばくぜんとした with a dictionary-form contour. No related-word pitch transferred."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "vage; undeutlich. JMdict 1475790, taru-adjective / adverb (と): vague, obscure, indistinct",
+        "japanese": "漠然とした不安を感じている。 / 将来のことを漠然と考えている。 / そんな漠然とした質問には答えにくい。",
+        "romanization": "bakuzen to shita; Bakuzen to shita fuan o kanjite iru. / Shōrai no koto o bakuzen to kangaete iru. / Sonna bakuzen to shita shitsumon ni wa kotaenikui. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Ich empfinde eine vage Unruhe. / Ich mache mir nur vage Gedanken über die Zukunft. / Auf so eine vage Frage kann man schwer antworten.",
+        "contexts": [
+          "Vague anxiety",
+          "Thinking about the future",
+          "Interview question"
+        ],
+        "lexical": "JMdict 1475790, taru-adjective / adverb (と): vague, obscure, indistinct Retired into vocab-n3:682: 漠然 plus とした; the 漠然 card teaches the word.",
+        "register": "neutral to written",
+        "transitivity": "Nonverb",
+        "conjugation": "taru adjective (漠然とした, 漠然としている, 漠然と)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "3f3a6df423f4ba0615a2f61da3ff9e2f321487141d7bd3f01b705bde6206fc1f",
+        "approvalHash": "a0f68211e27bc48f0a0e28bb9fd4dcc2d8ef6f2ac189718ffffe2db78901b76e"
+      }
+    },
+    {
+      "id": "vocab-n2:1238",
+      "revisionId": "cleanup-2026-11-vocab-n2-1238",
+      "state": "accepted",
+      "predecessorHash": "9640ed279d1b4d26d6e9d7e9ccdd144a96b985c46ead9dd429d02df17a549659",
+      "originalHash": "9640ed279d1b4d26d6e9d7e9ccdd144a96b985c46ead9dd429d02df17a549659",
+      "predecessorRevisionHash": "2d278552baa17dedfee5fd465e095308e939e40bdaeec707441b70ee03a7d6d2",
+      "original": {
+        "notes": "顕在的な ist ein Fachwort („manifest, offen zutage tretend“) und das Gegenstück zu 潜在的 „latent“. Es erscheint vor allem in Marketing und Fachtexten, z. B. 顕在的なニーズ „geäußerte, bewusste Bedürfnisse“ im Gegensatz zu 潜在的なニーズ. Viel häufiger ist das Verb 顕在化する „zutage treten, sichtbar werden“ (問題が顕在化する); 顕在的になる klingt unnatürlich."
+      },
+      "replacement": {
+        "notes": "顕在的な ist ein Fachwort („manifest, offen zutage tretend“) und das Gegenstück zu 潜在的 „latent“. Es erscheint vor allem in Marketing und Fachtexten, z. B. 顕在的なニーズ „geäußerte, bewusste Bedürfnisse“ im Gegensatz zu 潜在的なニーズ. Viel häufiger ist das Verb 顕在化する „zutage treten, sichtbar werden“ (問題が顕在化する); 顕在的になる klingt unnatürlich. Diese Karte wurde mit 顕在 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): 顕在 plus 的な; the 顕在 card covers the word. The card is retired into vocab-n1:3448 (顕在/けんざい) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n2:1238 顕在的な/けんざいてきな (N2, level basis estimate)",
+          "finding": "顕在 plus 的な; the 顕在 card covers the word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 顕在的な/けんざいてきな scan has zero matching rows; no constituent pattern inference. Query returned 0 rows (); none is the exact head 顕在的な/けんざいてきな with a dictionary-form contour. No related-word pitch transferred.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E9%A1%95%E5%9C%A8%E7%9A%84%E3%81%AA",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 顕在的な/けんざいてきな scan has zero matching rows; no constituent pattern inference."
+          },
+          {
+            "source": "OJAD complete query investigation",
+            "version": "Retrieved 2026-10-08; page SHA256 be5c292fbc73672b321a56c7b458b6a8b92a3a7be8acf7827cb9e21b9d72a68c",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E9%A1%95%E5%9C%A8%E7%9A%84%E3%81%AA",
+            "attribution": "University of Tokyo Minematsu/Saito Laboratory",
+            "finding": "Query returned 0 rows (); none is the exact head 顕在的な/けんざいてきな with a dictionary-form contour. No related-word pitch transferred."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "manifest; offenkundig. JMdict 1260620 (顕在) + suffix 的; na-adjective: manifest, apparent (as opposed to latent)",
+        "japanese": "問題が顕在化してきた。 / 顧客の顕在的なニーズだけでなく、潜在的なニーズにも目を向けるべきだ。 / 顕在的なリスクより、まだ見えていないリスクのほうが怖い。",
+        "romanization": "kenzaiteki na; Mondai ga kenzaika shite kita. / Kokyaku no kenzaiteki na nīzu dake de naku, senzaiteki na nīzu ni mo me o mukeru beki da. / Kenzaiteki na risuku yori, mada miete inai risuku no hō ga kowai. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Das Problem ist offen zutage getreten. / Man sollte nicht nur auf die offenkundigen Bedürfnisse der Kunden achten, sondern auch auf die latenten. / Mehr als die offen erkennbaren Risiken fürchte ich die, die noch niemand sieht.",
+        "contexts": [
+          "Problem surfacing",
+          "Marketing strategy",
+          "Risk management"
+        ],
+        "lexical": "JMdict 1260620 (顕在) + suffix 的; na-adjective: manifest, apparent (as opposed to latent) Retired into vocab-n1:3448: 顕在 plus 的な; the 顕在 card covers the word.",
+        "register": "written / technical",
+        "transitivity": "Nonverb",
+        "conjugation": "na-adjective (顕在的な, 顕在的に, 顕在的だ)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "0b9dd582856caa9e428dde8e16eea785ffe1b075ba95bfd59ed1bde31931c7eb",
+        "approvalHash": "293bf05bafdce73d99154beff6028ab117fc1d195865f41112d93274ae06f315"
+      }
+    },
+    {
+      "id": "vocab-n2:1280",
+      "revisionId": "cleanup-2026-11-vocab-n2-1280",
+      "state": "accepted",
+      "predecessorHash": "4f790f8f670f398698fbaf3d588715ae7c88ff45a524a8c16c5ca22dfb55ce56",
+      "originalHash": "4f790f8f670f398698fbaf3d588715ae7c88ff45a524a8c16c5ca22dfb55ce56",
+      "predecessorRevisionHash": "142f2b226b6de21cf1326561c96d51da73f3f8a8eda5c9dd52030a484a0c1977",
+      "original": {
+        "notes": "建前上 heißt „offiziell, nach außen hin“ und bezieht sich auf 建前, die öffentlich vertretene Haltung, im Gegensatz zu 本音 „die wahre Absicht“. Typisch ist die Gegenüberstellung 建前上は〜だが、本音は〜 oder 実際は〜. Es wird oft leicht kritisch verwendet, wenn Regeln oder Aussagen nur formal gelten. Nah verwandt sind 表向きは und 名目上 (bezieht sich eher auf Titel oder Zweck)."
+      },
+      "replacement": {
+        "notes": "建前上 heißt „offiziell, nach außen hin“ und bezieht sich auf 建前, die öffentlich vertretene Haltung, im Gegensatz zu 本音 „die wahre Absicht“. Typisch ist die Gegenüberstellung 建前上は〜だが、本音は〜 oder 実際は〜. Es wird oft leicht kritisch verwendet, wenn Regeln oder Aussagen nur formal gelten. Nah verwandt sind 表向きは und 名目上 (bezieht sich eher auf Titel oder Zweck). Diese Karte wurde mit 建前 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): 建前 plus the suffix 上; the 建前 card covers the word. The card is retired into vocab-n4:449 (建前/たてまえ) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n2:1280 建前上/たてまえじょう (N2, level basis compound)",
+          "finding": "建前 plus the suffix 上; the 建前 card covers the word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 建前上/たてまえじょう scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%BB%BA%E5%89%8D%E4%B8%8A",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 建前上/たてまえじょう scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "offiziell; der Form halber. JMdict 1597110 (建前) sense 1 + suffix 上: officially, on the surface, as a matter of official stance",
+        "japanese": "建前上は賛成だが本心は反対だ。 / 建前上、この会社では残業は禁止されている。 / 建前上は誰でも参加できるが、実際は会員しか来ない。",
+        "romanization": "tatemaejō; Tatemaejō wa sansei da ga honshin wa hantai da. / Tatemaejō, kono kaisha de wa zangyō wa kinshi sarete iru. / Tatemaejō wa dare demo sanka dekiru ga, jissai wa kaiin shika konai. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Offiziell stimmt er zu, aber innerlich ist er dagegen. / Offiziell sind Überstunden in dieser Firma verboten. / Offiziell kann jeder teilnehmen, aber tatsächlich kommen nur Mitglieder.",
+        "contexts": [
+          "Public vs. private opinion",
+          "Company overtime rule",
+          "Event open to all"
+        ],
+        "lexical": "JMdict 1597110 (建前) sense 1 + suffix 上: officially, on the surface, as a matter of official stance Retired into vocab-n4:449: 建前 plus the suffix 上; the 建前 card covers the word.",
+        "register": "neutral to formal",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb (adverbial, often 建前上は)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "5b6b928851360b51cd7ce9247b909e77b6ac963ebceb5709169776f49c4edc7a",
+        "approvalHash": "75ead106c6a3047924d65aa4228193fba49467f6050617f68c2daf261dc79986"
+      }
+    },
+    {
+      "id": "vocab-n2:1328",
+      "revisionId": "cleanup-2026-11-vocab-n2-1328",
+      "state": "accepted",
+      "predecessorHash": "0695c894511a1f3025be5678396293308702f51607c83acc22b03ca003a60860",
+      "originalHash": "0695c894511a1f3025be5678396293308702f51607c83acc22b03ca003a60860",
+      "predecessorRevisionHash": "b92286e067ac0728d797bfa889d3486f09d00edcb67149054ebd1dce70ca9060",
+      "original": {
+        "notes": "途中で hat zwei Hauptbedeutungen: räumlich „unterwegs, auf dem Weg“ (駅へ行く途中で) und zeitlich „mittendrin, vor dem Ende“ (話の途中で). Sehr häufig ist 途中でやめる／あきらめる „mittendrin aufhören, aufgeben“. Mit で steht es bei Ereignissen und Handlungen; für einen festen Ort am Weg sagt man 途中に (途中にコンビニがある). Gegenüber 最中に betont 途中で eher, dass etwas noch nicht abgeschlossen ist."
+      },
+      "replacement": {
+        "notes": "途中で hat zwei Hauptbedeutungen: räumlich „unterwegs, auf dem Weg“ (駅へ行く途中で) und zeitlich „mittendrin, vor dem Ende“ (話の途中で). Sehr häufig ist 途中でやめる／あきらめる „mittendrin aufhören, aufgeben“. Mit で steht es bei Ereignissen und Handlungen; für einen festen Ort am Weg sagt man 途中に (途中にコンビニがある). Gegenüber 最中に betont 途中で eher, dass etwas noch nicht abgeschlossen ist. Diese Karte wurde mit 途中 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): 途中 plus the particle で; the 途中 card at N4 covers it. The card is retired into vocab-n3:2671 (途中/とちゅう) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n2:1328 途中で/とちゅうで (N4, level basis textbook)",
+          "finding": "途中 plus the particle で; the 途中 card at N4 covers it."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 途中で/とちゅうで scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E9%80%94%E4%B8%AD%E3%81%A7",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 途中で/とちゅうで scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "unterwegs, auf halbem Weg, mittendrin. JMdict 1582200, noun 途中 + で: on the way, en route; in the middle of",
+        "japanese": "映画の途中で眠ってしまった。 / 会社へ行く途中で、交通事故を見かけた。 / 一度始めたことは、途中で投げ出さないようにしている。",
+        "romanization": "tochuu de; Eiga no tochuu de nemutte shimatta. / Kaisha e iku tochuu de, koutsuu jiko o mikaketa. / Ichido hajimeta koto wa, tochuu de nagedasanai you ni shite iru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Ich bin mitten im Film eingeschlafen. / Auf dem Weg zur Arbeit habe ich einen Verkehrsunfall gesehen. / Was ich einmal angefangen habe, versuche ich nicht mittendrin hinzuschmeißen.",
+        "contexts": [
+          "Falling asleep at the movies",
+          "On the way to work",
+          "Personal principle"
+        ],
+        "lexical": "JMdict 1582200, noun 途中 + で: on the way, en route; in the middle of Retired into vocab-n3:2671: 途中 plus the particle で; the 途中 card at N4 covers it.",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb (途中 + で)",
+        "level": "textbook: taught in a beginner textbook (Minna no Nihongo I / Genki lessons 0-12 = N5; Minna no Nihongo II / Genki 13-23 = N4); Minna no Nihongo II lesson 39",
+        "carriedOver": "All fields except level are copied unchanged from 197f-n2-enrichment-vocab-n2-1328; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "0d0acf37c6e766519213393f7afd89341b67e0225bfbd87c6c87aaf49a4d163c",
+        "approvalHash": "e7e9b552f533913fe2e36b209bf5de9acfd5a5d39e75d1076f50d4791fb0fb99"
+      }
+    },
+    {
+      "id": "vocab-n2:1826",
+      "revisionId": "cleanup-2026-11-vocab-n2-1826",
+      "state": "accepted",
+      "predecessorHash": "d5bfb8a690f82a9d6ea191d3b214a8982b3ee4c52e886b024cf3d7a3900c809f",
+      "originalHash": "d5bfb8a690f82a9d6ea191d3b214a8982b3ee4c52e886b024cf3d7a3900c809f",
+      "predecessorRevisionHash": "c687f8da25eff42109fd2d7f77f6a7e5e9c0df43f6c6467a2c3f0871f3663f7b",
+      "original": {
+        "notes": "軍艦島 ist der Spitzname der Insel 端島 vor Nagasaki: Mit ihren Ufermauern und Betonbauten erinnert ihre Silhouette an ein „Kriegsschiff“ (軍艦). Bis 1974 wurde dort Steinkohle abgebaut; heute ist sie eine unbewohnte Ruineninsel und Teil des UNESCO-Welterbes. Der Name wird immer ぐんかんじま gelesen, nicht ぐんかんとう. Typisch: 軍艦島に上陸する, 軍艦島ツアーに参加する."
+      },
+      "replacement": {
+        "notes": "軍艦島 ist der Spitzname der Insel 端島 vor Nagasaki: Mit ihren Ufermauern und Betonbauten erinnert ihre Silhouette an ein „Kriegsschiff“ (軍艦). Bis 1974 wurde dort Steinkohle abgebaut; heute ist sie eine unbewohnte Ruineninsel und Teil des UNESCO-Welterbes. Der Name wird immer ぐんかんじま gelesen, nicht ぐんかんとう. Typisch: 軍艦島に上陸する, 軍艦島ツアーに参加する. Diese Karte wurde mit 島 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): A proper island name; the 島 card covers the reusable element. The card is retired into vocab-n5:544 (島/しま) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n2:1826 軍艦島/ぐんかんじま (N1, level basis compound)",
+          "finding": "A proper island name; the 島 card covers the reusable element."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 軍艦島/ぐんかんじま scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E8%BB%8D%E8%89%A6%E5%B3%B6",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 軍艦島/ぐんかんじま scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Gunkanjima (Insel Hashima bei Nagasaki). proper noun (place name), not in JMdict; closest entry JMdict 1247830 軍艦 'warship'. Gunkanjima = nickname of Hashima Island, Nagasaki",
+        "japanese": "【削除された例文 6a77ce3cfc】 / 軍艦島は長崎県にある無人島で、世界遺産に登録されている。 / ツアーに参加して、軍艦島に残る古いアパートを見学した。",
+        "romanization": "gunkanjima; [removed example df802dbdb7] / Gunkanjima wa Nagasaki-ken ni aru mujintou de, sekai isan ni touroku sarete iru. / Tsuaa ni sanka shite, Gunkanjima ni nokoru furui apaato o kengaku shita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 786d366a2a] / Gunkanjima ist eine unbewohnte Insel in der Präfektur Nagasaki und gehört zum Welterbe. / Bei einer Führung habe ich die alten Wohnblocks besichtigt, die auf Gunkanjima noch stehen.",
+        "contexts": [
+          "Boring conversation partner",
+          "Travel guide fact",
+          "Guided tour of ruins"
+        ],
+        "lexical": "proper noun (place name), not in JMdict; closest entry JMdict 1247830 軍艦 'warship'. Gunkanjima = nickname of Hashima Island, Nagasaki Retired into vocab-n5:544: A proper island name; the 島 card covers the reusable element.",
+        "register": "neutral (proper noun)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "compound: a compound is never easier than its hardest multi-character part; components 軍艦 N1 + 島 N4",
+        "carriedOver": "All fields except level are copied unchanged from 199c-n2-enrichment-vocab-n2-1826; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "ba8f81a31edc7e54d75ce627c7215dcd3ef9ee3599f7093fc3c15ddbca379168",
+        "approvalHash": "0d9d73214f973f0365a81500f61e4bacdbf7ebe018be9c49582389e2ada2f4e9"
+      }
+    },
+    {
+      "id": "vocab-n2:2284",
+      "revisionId": "cleanup-2026-11-vocab-n2-2284",
+      "state": "accepted",
+      "predecessorHash": "8caf058e2564738cb9972773340bc55219e6ad3dde8d81653844a7e17a1d9616",
+      "originalHash": "8caf058e2564738cb9972773340bc55219e6ad3dde8d81653844a7e17a1d9616",
+      "predecessorRevisionHash": "b14ad39b338b459a8c450fa8df668de764b61045b172658ec9924c5eb5cb4ba3",
+      "original": {
+        "notes": "淀川 ist der Fluss Yodo in Kansai: Er entspringt dem Biwa-See, heißt im Oberlauf 瀬田川 und 宇治川 und mündet in Osaka in die Bucht von Osaka. 〜川 wird hier mit stimmhaftem がわ gelesen. Das 淀 im Namen bedeutet „stilles, stehendes Wasser“, wie im Verb 淀む. Bekannt ist der Fluss in Osaka für seine Uferwiesen und das große Sommerfeuerwerk."
+      },
+      "replacement": {
+        "notes": "淀川 ist der Fluss Yodo in Kansai: Er entspringt dem Biwa-See, heißt im Oberlauf 瀬田川 und 宇治川 und mündet in Osaka in die Bucht von Osaka. 〜川 wird hier mit stimmhaftem がわ gelesen. Das 淀 im Namen bedeutet „stilles, stehendes Wasser“, wie im Verb 淀む. Bekannt ist der Fluss in Osaka für seine Uferwiesen und das große Sommerfeuerwerk. Diese Karte wurde mit 川 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): A proper river name; the 川 card covers the reusable word. The card is retired into vocab-n5:185 (川/かわ) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n2:2284 淀川/よどがわ (N2, level basis estimate)",
+          "finding": "A proper river name; the 川 card covers the reusable word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 淀川/ヨドガワ; lemma ヨドガワ; 名詞/固有名詞/人名/姓; *; *; aType 0 | 淀川/ヨドガワ; lemma ヨドガワ; 名詞/固有名詞/地名/一般; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@274464085",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 淀川/ヨドガワ; lemma ヨドガワ; 名詞/固有名詞/人名/姓; *; *; aType 0 | 淀川/ヨドガワ; lemma ヨドガワ; 名詞/固有名詞/地名/一般; *; *; aType 0.",
+            "match": {
+              "word": "淀川",
+              "reading": "よどがわ",
+              "grammaticalForm": "名詞/固有名詞/人名/姓; *; *",
+              "sense": "Nomen 淀川/よどがわ \"Yodogawa\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Yodo (Fluss in Kansai). Proper noun (river name), not in JMdict; seq points to 淀 (よど) noun: pool in a river",
+        "japanese": "【削除された例文 331ff68e58】 / 淀川は琵琶湖から流れ出て、大阪湾に注いでいる。 / 毎年夏には、淀川の河川敷で大きな花火大会が開かれる。",
+        "romanization": "yodogawa; [removed example 522238b27e] / Yodogawa wa Biwako kara nagaredete, Oosakawan ni sosoide iru. / Maitoshi natsu ni wa, Yodogawa no kasenjiki de ookina hanabi taikai ga hirakareru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz eaa1fa5126] / Der Yodo fließt aus dem Biwa-See ab und mündet in die Bucht von Osaka. / Jeden Sommer findet am Ufer des Yodo ein großes Feuerwerk statt.",
+        "contexts": [
+          "Daring swim",
+          "Geography lesson",
+          "Summer fireworks in Osaka"
+        ],
+        "lexical": "Proper noun (river name), not in JMdict; seq points to 淀 (よど) noun: pool in a river Retired into vocab-n5:185: A proper river name; the 川 card covers the reusable word.",
+        "register": "neutral; proper noun",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "8882def65eeee1c4b2749defd6a20db6ce621b0d0b21ab6cf5cdcbc1b6bdf9d3",
+        "approvalHash": "90601a249d3978732f45f57413d3896f99e3bfd5fed2c7a8875d3896e68e87c3"
+      }
+    },
+    {
+      "id": "vocab-n1:121",
+      "revisionId": "cleanup-2026-11-vocab-n1-121",
+      "state": "accepted",
+      "predecessorHash": "490bce8dd01287c1e5c16d3d685eb96281d192d37c14e0d86fa98b586db7fa4d",
+      "originalHash": "490bce8dd01287c1e5c16d3d685eb96281d192d37c14e0d86fa98b586db7fa4d",
+      "predecessorRevisionHash": "e12e67406a79ffeab87260f8cfe8f8990c11a5440f70e5b2219902dbe13f61b2",
+      "original": {
+        "notes": "弾劾裁判 ist ein Verfahren zur Amtsenthebung. In Japan richtet es sich nur gegen Richter: Ein aus Abgeordneten beider Kammern gebildetes 弾劾裁判所 entscheidet über deren 罷免 „Absetzung“. In Berichten über das Ausland meint es z. B. das Impeachment-Verfahren gegen einen Präsidenten. 弾劾 allein heißt „Anklage, Amtsenthebung“ bzw. „scharfe Anprangerung“ (〜を弾劾する). Juristisch-formell."
+      },
+      "replacement": {
+        "notes": "弾劾裁判 ist ein Verfahren zur Amtsenthebung. In Japan richtet es sich nur gegen Richter: Ein aus Abgeordneten beider Kammern gebildetes 弾劾裁判所 entscheidet über deren 罷免 „Absetzung“. In Berichten über das Ausland meint es z. B. das Impeachment-Verfahren gegen einen Präsidenten. 弾劾 allein heißt „Anklage, Amtsenthebung“ bzw. „scharfe Anprangerung“ (〜を弾劾する). Juristisch-formell. Diese Karte wurde mit 弾劾 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Compositional 弾劾 plus 裁判; the 弾劾 card covers the key word. The card is retired into vocab-n3:1943 (弾劾/だんがい) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:121 弾劾裁判/だんがいさいばん (N1, level basis estimate)",
+          "finding": "Compositional 弾劾 plus 裁判; the 弾劾 card covers the key word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 弾劾裁判/だんがいさいばん scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%BC%BE%E5%8A%BE%E8%A3%81%E5%88%A4",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 弾劾裁判/だんがいさいばん scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Amtsenthebungsverfahren (Gericht). No own JMdict entry; compound of 弾劾 (JMdict 1419430 sense 1, impeachment) + 裁判 (trial); cf. 弾劾裁判所 JMdict 1801640",
+        "japanese": "裁判官に対する弾劾裁判が開廷された。 / 日本では国会議員が裁判官となって弾劾裁判を行う。 / アメリカでは上院で大統領の弾劾裁判が開かれた。",
+        "romanization": "dangai saiban; Saibankan ni taisuru dangai saiban ga kaitei sareta. / Nihon de wa kokkai giin ga saibankan to natte dangai saiban o okonau. / Amerika de wa jōin de daitōryō no dangai saiban ga hirakareta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Das Amtsenthebungsverfahren gegen den Richter wurde eröffnet. / In Japan führen Parlamentsabgeordnete als Richter das Amtsenthebungsverfahren durch. / In den USA fand im Senat ein Amtsenthebungsverfahren gegen den Präsidenten statt.",
+        "contexts": [
+          "Trial of a judge",
+          "How the system works in Japan",
+          "US impeachment"
+        ],
+        "lexical": "No own JMdict entry; compound of 弾劾 (JMdict 1419430 sense 1, impeachment) + 裁判 (trial); cf. 弾劾裁判所 JMdict 1801640 Retired into vocab-n3:1943: Compositional 弾劾 plus 裁判; the 弾劾 card covers the key word.",
+        "register": "written / formal (law)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "79927726d99ed035abf80582b6f2900ed50c111d703b7b439ffd606ea1f4783e",
+        "approvalHash": "137a1c8296aeaf751f2d2afda7e58565bd20b01924237900a2d6f0bf323659f6"
+      }
+    },
+    {
+      "id": "vocab-n1:187",
+      "revisionId": "cleanup-2026-11-vocab-n1-187",
+      "state": "accepted",
+      "predecessorHash": "bceaf8c26a09a96204c4f30d3797c6a34a2c197fb56392668adc252701fa3da3",
+      "originalHash": "bceaf8c26a09a96204c4f30d3797c6a34a2c197fb56392668adc252701fa3da3",
+      "predecessorRevisionHash": "901192bd0bb2650cca93a3b2baa7f7f37c6f8ec9a47b41182ff78f9ab5a16fa5",
+      "original": {
+        "notes": "個人情報保護 ist der Oberbegriff für den Schutz personenbezogener Daten und entspricht dem deutschen „Datenschutz“. Meist steht es in Zusammensetzungen: 個人情報保護法 „Datenschutzgesetz“, 個人情報保護方針 „Datenschutzerklärung“, 個人情報保護委員会 (die Aufsichtsbehörde). Im Alltag sagt man oft nur 個人情報の保護 oder 個人情報の取り扱い; auf Websites heißt die Datenschutzerklärung auch プライバシーポリシー."
+      },
+      "replacement": {
+        "notes": "個人情報保護 ist der Oberbegriff für den Schutz personenbezogener Daten und entspricht dem deutschen „Datenschutz“. Meist steht es in Zusammensetzungen: 個人情報保護法 „Datenschutzgesetz“, 個人情報保護方針 „Datenschutzerklärung“, 個人情報保護委員会 (die Aufsichtsbehörde). Im Alltag sagt man oft nur 個人情報の保護 oder 個人情報の取り扱い; auf Websites heißt die Datenschutzerklärung auch プライバシーポリシー. Diese Karte wurde mit 個人情報 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Compositional 個人情報 plus 保護; the 個人情報 card covers it. The card is retired into vocab-n3:1772 (個人情報/こじんじょうほう) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:187 個人情報保護/こじんじょうほうほご (N1, level basis estimate)",
+          "finding": "Compositional 個人情報 plus 保護; the 個人情報 card covers it."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 個人情報保護/こじんじょうほうほご scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E4%BF%9D%E8%AD%B7",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 個人情報保護/こじんじょうほうほご scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Datenschutz; Schutz personenbezogener Daten. no exact JMdict entry; closest 1264870 個人情報 (personal information) + 保護 (protection); cf. 2237500 個人情報保護法: protection of personal data",
+        "japanese": "個人情報保護法が改正された。 / 個人情報保護の観点から、住所はお教えできません。 / 当社は個人情報保護方針に基づいてデータを管理しています。",
+        "romanization": "kojin jōhō hogo; Kojin jōhō hogohō ga kaisei sareta. / Kojin jōhō hogo no kanten kara, jūsho wa ooshie dekimasen. / Tōsha wa kojin jōhō hogo hōshin ni motozuite dēta o kanri shite imasu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Das Datenschutzgesetz wurde geändert. / Aus Datenschutzgründen können wir Ihnen die Adresse nicht mitteilen. / Unser Unternehmen verwaltet Daten gemäß seiner Datenschutzerklärung.",
+        "contexts": [
+          "Law amendment news",
+          "Refusing to share an address",
+          "Company privacy policy"
+        ],
+        "lexical": "no exact JMdict entry; closest 1264870 個人情報 (personal information) + 保護 (protection); cf. 2237500 個人情報保護法: protection of personal data Retired into vocab-n3:1772: Compositional 個人情報 plus 保護; the 個人情報 card covers it.",
+        "register": "written / formal",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "70a5c833516b1a01391f125082265328c71d493a9196355ec83e462ad1554f68",
+        "approvalHash": "b1f6b4e16399ed3ad34c1f410c399dc83096f99935ec75844f209a2c755e4cb2"
+      }
+    },
+    {
+      "id": "vocab-n1:200",
+      "revisionId": "cleanup-2026-11-vocab-n1-200",
+      "state": "accepted",
+      "predecessorHash": "7a54c683e37ae3c3d673ec35d0c579080c3040c72b5e0beb604c0fa29c725904",
+      "originalHash": "7a54c683e37ae3c3d673ec35d0c579080c3040c72b5e0beb604c0fa29c725904",
+      "predecessorRevisionHash": "e6c1cb8d8c7caf502c43e43bae49be6c8a656ace828e86c77bd983ab71620051",
+      "original": {
+        "notes": "政党助成金 sind die staatlichen Zuschüsse an politische Parteien nach dem 政党助成法 von 1995, finanziert aus Steuergeldern (rechnerisch 250 Yen pro Einwohner). Der offizielle Gesetzesbegriff lautet 政党交付金; 政党助成金 ist die in Medien und Debatten gängige Bezeichnung. Typisch: 政党助成金を受け取る, 政党助成金の使い道. Die Kommunistische Partei lehnt die Annahme grundsätzlich ab."
+      },
+      "replacement": {
+        "notes": "政党助成金 sind die staatlichen Zuschüsse an politische Parteien nach dem 政党助成法 von 1995, finanziert aus Steuergeldern (rechnerisch 250 Yen pro Einwohner). Der offizielle Gesetzesbegriff lautet 政党交付金; 政党助成金 ist die in Medien und Debatten gängige Bezeichnung. Typisch: 政党助成金を受け取る, 政党助成金の使い道. Die Kommunistische Partei lehnt die Annahme grundsätzlich ab. Diese Karte wurde mit 助成 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Purely additive 政党 plus 助成金; the 助成 card (Förderung; Zuschuss) teaches the key word. The card is retired into vocab-n2:1150 (助成/じょせい) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:200 政党助成金/せいとうじょせいきん (N1, level basis estimate)",
+          "finding": "Purely additive 政党 plus 助成金; the 助成 card (Förderung; Zuschuss) teaches the key word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 政党助成金/せいとうじょせいきん scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E6%94%BF%E5%85%9A%E5%8A%A9%E6%88%90%E9%87%91",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 政党助成金/せいとうじょせいきん scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "staatliche Parteienfinanzierung. no JMdict entry for 政党助成金; closest 2751140 政党交付金 (official synonym): public funding for political parties, party subsidy",
+        "japanese": "政党助成金の使途に対する監視が求められている。 / 共産党は政党助成金の受け取りを拒否している。 / 政党助成金は国民一人当たり二百五十円で計算されている。",
+        "romanization": "seitō joseikin; Seitō joseikin no shito ni taisuru kanshi ga motomerarete iru. / Kyōsantō wa seitō joseikin no uketori o kyohi shite iru. / Seitō joseikin wa kokumin hitori atari nihyaku gojū en de keisan sarete iru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Die Überwachung der Verwendung der staatlichen Parteienfinanzierung wird gefordert. / Die Kommunistische Partei lehnt die Annahme staatlicher Parteizuschüsse ab. / Die staatliche Parteienfinanzierung wird mit 250 Yen pro Einwohner berechnet.",
+        "contexts": [
+          "Calls for oversight",
+          "Party refusing subsidies",
+          "Funding calculation"
+        ],
+        "lexical": "no JMdict entry for 政党助成金; closest 2751140 政党交付金 (official synonym): public funding for political parties, party subsidy Retired into vocab-n2:1150: Purely additive 政党 plus 助成金; the 助成 card (Förderung; Zuschuss) teaches the key word.",
+        "register": "written / political",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "9f251c44ee533ca881787dc921a7edb07c796ddaf19fedc5c2df616013026ee4",
+        "approvalHash": "8b3f7719a71c2beccd9eb69cd1303914ef46d2d03fb542c058dea46cd4d3074e"
+      }
+    },
+    {
+      "id": "vocab-n1:270",
+      "revisionId": "cleanup-2026-11-vocab-n1-270",
+      "state": "accepted",
+      "predecessorHash": "7337bec90dd85ebeb0c218e24325aa43fc3dbd17e37914452abc2e9fb680a0e5",
+      "originalHash": "7337bec90dd85ebeb0c218e24325aa43fc3dbd17e37914452abc2e9fb680a0e5",
+      "predecessorRevisionHash": "982f6c96a4cf34184095a476793c877f73e962fb04796e2432a90d4f1828e953",
+      "original": {
+        "notes": "住民訴訟 ist eine Klage, mit der Einwohner rechtswidrige Ausgaben oder Vermögensgeschäfte ihrer Gemeinde gerichtlich angreifen. Voraussetzung ist ein vorheriger 住民監査請求; erst wenn dieser erfolglos bleibt, kann man 住民訴訟を起こす/提起する. Der Kläger handelt dabei im Interesse der Allgemeinheit, nicht wegen eigener Schäden. Häufig in Lokalnachrichten über Bürgermeister und Subventionen."
+      },
+      "replacement": {
+        "notes": "住民訴訟 ist eine Klage, mit der Einwohner rechtswidrige Ausgaben oder Vermögensgeschäfte ihrer Gemeinde gerichtlich angreifen. Voraussetzung ist ein vorheriger 住民監査請求; erst wenn dieser erfolglos bleibt, kann man 住民訴訟を起こす/提起する. Der Kläger handelt dabei im Interesse der Allgemeinheit, nicht wegen eigener Schäden. Häufig in Lokalnachrichten über Bürgermeister und Subventionen. Diese Karte wurde mit 訴訟 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Compositional 住民 plus 訴訟; the 訴訟 card covers the head word. The card is retired into vocab-n3:1831 (訴訟/そしょう) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:270 住民訴訟/じゅうみんそしょう (N1, level basis compound)",
+          "finding": "Compositional 住民 plus 訴訟; the 訴訟 card covers the head word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 住民訴訟/じゅうみんそしょう scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E4%BD%8F%E6%B0%91%E8%A8%B4%E8%A8%9F",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 住民訴訟/じゅうみんそしょう scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Bürgerklage; Einwohnerklage. No JMdict entry for 住民訴訟; closest is 訴訟 (1397740), noun: lawsuit. Taught sense: taxpayer/resident lawsuit against a local government",
+        "japanese": "住民訴訟により自治体の支出が違法と認定された。 / 住民訴訟を起こす前に、まず住民監査請求をする必要がある。 / 住民訴訟で、前市長に損害を賠償させる判決が出た。",
+        "romanization": "jūmin soshō; Jūmin soshō ni yori jichitai no shishutsu ga ihō to nintei sareta. / Jūmin soshō o okosu mae ni, mazu jūmin kansa seikyū o suru hitsuyō ga aru. / Jūmin soshō de, zen shichō ni songai o baishō saseru hanketsu ga deta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Durch eine Bürgerklage wurden die Ausgaben der Kommune als rechtswidrig anerkannt. / Bevor man eine Bürgerklage erhebt, muss man zuerst eine Rechnungsprüfung beantragen. / In der Bürgerklage wurde der frühere Bürgermeister zum Schadensersatz verurteilt.",
+        "contexts": [
+          "Spending ruled illegal",
+          "Procedural prerequisite",
+          "Ex-mayor held liable"
+        ],
+        "lexical": "No JMdict entry for 住民訴訟; closest is 訴訟 (1397740), noun: lawsuit. Taught sense: taxpayer/resident lawsuit against a local government Retired into vocab-n3:1831: Compositional 住民 plus 訴訟; the 訴訟 card covers the head word.",
+        "register": "written / formal (legal, administrative)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "9db218efc89e90b8bcbc62b18990d560ae52571034d684ca569e2e2866f1be22",
+        "approvalHash": "9e68f0788568c3b3fef7304f7b7d699c03e60631e727fc5cc8296738da18d1f6"
+      }
+    },
+    {
+      "id": "vocab-n1:283",
+      "revisionId": "cleanup-2026-11-vocab-n1-283",
+      "state": "accepted",
+      "predecessorHash": "3dc320e0d4b24c3c7388108a01153584747f4affa42f77fee41e24a9e786eb24",
+      "originalHash": "3dc320e0d4b24c3c7388108a01153584747f4affa42f77fee41e24a9e786eb24",
+      "predecessorRevisionHash": "9fa394400ef0bc611e7a22d0db49c25b96448c6f1db484717998347f56e2821f",
+      "original": {
+        "notes": "国家安全保障 setzt sich aus 国家 „Staat“ und 安全保障 „Sicherheit(sgewährleistung)“ zusammen. Im laufenden Text sagt man meist kurz 安全保障 oder abgekürzt 安保 (日米安保 „japanisch-amerikanisches Sicherheitsbündnis“); die Langform steht vor allem in Eigennamen wie 国家安全保障会議 und 国家安全保障戦略 sowie in 国家安全保障上の脅威. Nicht mit 治安 verwechseln: das ist die innere öffentliche Sicherheit (Kriminalität), 安全保障 dagegen der Schutz vor äußeren Bedrohungen."
+      },
+      "replacement": {
+        "notes": "国家安全保障 setzt sich aus 国家 „Staat“ und 安全保障 „Sicherheit(sgewährleistung)“ zusammen. Im laufenden Text sagt man meist kurz 安全保障 oder abgekürzt 安保 (日米安保 „japanisch-amerikanisches Sicherheitsbündnis“); die Langform steht vor allem in Eigennamen wie 国家安全保障会議 und 国家安全保障戦略 sowie in 国家安全保障上の脅威. Nicht mit 治安 verwechseln: das ist die innere öffentliche Sicherheit (Kriminalität), 安全保障 dagegen der Schutz vor äußeren Bedrohungen. Diese Karte wurde mit 安全保障 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): 国家 plus 安全保障; the 安全保障 card covers the term. The card is retired into vocab-n3:834 (安全保障/あんぜんほしょう) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:283 国家安全保障/こっかあんぜんほしょう (N1, level basis estimate)",
+          "finding": "国家 plus 安全保障; the 安全保障 card covers the term."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 国家安全保障/こっかあんぜんほしょう scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E4%BF%9D%E9%9A%9C",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 国家安全保障/こっかあんぜんほしょう scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "nationale Sicherheit. JMdict 1154030 (安全保障) sense 1 with prefix 国家, noun: national security",
+        "japanese": "国家安全保障会議が設置された。 / 政府は新たな国家安全保障戦略を閣議決定した。 / サイバー攻撃は国家安全保障上の重大な脅威だ。",
+        "romanization": "kokka anzen hoshō; Kokka anzen hoshō kaigi ga setchi sareta. / Seifu wa arata na kokka anzen hoshō senryaku o kakugi kettei shita. / Saibā kōgeki wa kokka anzen hoshōjō no jūdai na kyōi da. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Der Nationale Sicherheitsrat wurde eingerichtet. / Die Regierung verabschiedete per Kabinettsbeschluss eine neue nationale Sicherheitsstrategie. / Cyberangriffe sind eine ernste Bedrohung für die nationale Sicherheit.",
+        "contexts": [
+          "Founding of the security council",
+          "Cabinet adopts a strategy",
+          "Cyber threats"
+        ],
+        "lexical": "JMdict 1154030 (安全保障) sense 1 with prefix 国家, noun: national security Retired into vocab-n3:834: 国家 plus 安全保障; the 安全保障 card covers the term.",
+        "register": "written / formal (politics, news)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "14672d7c3a7c4ddaf6939dded23e6020386136efc85106c35fd4d001d8ed4b7a",
+        "approvalHash": "2b98796550d9703c84e6b832799925286acbae072447f69e6958ae63fd006f79"
+      }
+    },
+    {
+      "id": "vocab-n1:335",
+      "revisionId": "cleanup-2026-11-vocab-n1-335",
+      "state": "accepted",
+      "predecessorHash": "4fc59429ca84b5c38a7f4af22636e804803979b1ba85b7cfb03a586010c5f7f8",
+      "originalHash": "4fc59429ca84b5c38a7f4af22636e804803979b1ba85b7cfb03a586010c5f7f8",
+      "predecessorRevisionHash": "64d884f020ef2d4e37d96097952ec2491b53f8cccbfc6ddb5db6bb6d242efbad",
+      "original": {
+        "notes": "環境影響評価 ist der amtliche Begriff für die Umweltverträglichkeitsprüfung, geregelt im 環境影響評価法 (1997). In Medien und Alltag sagt man meist 環境アセスメント oder kurz アセス. Typische Verbindungen: 環境影響評価を実施する／行う, 環境影響評価の対象となる, 環境影響評価書 „UVP-Bericht“. Register: Verwaltungs- und Fachsprache."
+      },
+      "replacement": {
+        "notes": "環境影響評価 ist der amtliche Begriff für die Umweltverträglichkeitsprüfung, geregelt im 環境影響評価法 (1997). In Medien und Alltag sagt man meist 環境アセスメント oder kurz アセス. Typische Verbindungen: 環境影響評価を実施する／行う, 環境影響評価の対象となる, 環境影響評価書 „UVP-Bericht“. Register: Verwaltungs- und Fachsprache. Diese Karte wurde mit 環境アセスメント zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Duplicate of the 環境アセスメント card, which teaches the same concept. The card is retired into vocab-n1:2251 (環境アセスメント/かんきょうあせすめんと) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:335 環境影響評価/かんきょうえいきょうひょうか (N1, level basis estimate)",
+          "finding": "Duplicate of the 環境アセスメント card, which teaches the same concept."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 環境影響評価/かんきょうえいきょうひょうか scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E7%92%B0%E5%A2%83%E5%BD%B1%E9%9F%BF%E8%A9%95%E4%BE%A1",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 環境影響評価/かんきょうえいきょうひょうか scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Umweltverträglichkeitsprüfung. No exact JMdict entry for 環境影響評価; nearest synonym JMdict 1979690 (環境アセスメント), noun: environmental impact assessment",
+        "japanese": "大規模開発には環境影響評価が義務付けられている。 / 風力発電所の建設に先立ち、環境影響評価が実施された。 / 住民説明会で環境影響評価書の内容が説明された。",
+        "romanization": "kankyō eikyō hyōka; Daikibo kaihatsu ni wa kankyō eikyō hyōka ga gimuzukerarete iru. / Fūryoku hatsudensho no kensetsu ni sakidachi, kankyō eikyō hyōka ga jisshi sareta. / Jūmin setsumeikai de kankyō eikyō hyōkasho no naiyō ga setsumei sareta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Für Großprojekte ist eine Umweltverträglichkeitsprüfung vorgeschrieben. / Vor dem Bau des Windparks wurde eine Umweltverträglichkeitsprüfung durchgeführt. / Auf der Bürgerversammlung wurde der Inhalt des Umweltverträglichkeitsberichts erläutert.",
+        "contexts": [
+          "Legal requirement for large projects",
+          "Wind farm construction",
+          "Public information meeting"
+        ],
+        "lexical": "No exact JMdict entry for 環境影響評価; nearest synonym JMdict 1979690 (環境アセスメント), noun: environmental impact assessment Retired into vocab-n1:2251: Duplicate of the 環境アセスメント card, which teaches the same concept.",
+        "register": "written / administrative",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "d7b8e40f6a8167fa8a9ceb3c79eb9aec362d6a28dcc62d32626d5c556faa1556",
+        "approvalHash": "5daa35d52f51370b10e6206eece60f7abfdf0beeb8154e7d69948da9ca4011b6"
+      }
+    },
+    {
+      "id": "vocab-n1:338",
+      "revisionId": "cleanup-2026-11-vocab-n1-338",
+      "state": "accepted",
+      "predecessorHash": "e04d9ccd61c76cc8f58aeb36a7c428e9d42e61d9058aeae751afc738ccd8b9cf",
+      "originalHash": "e04d9ccd61c76cc8f58aeb36a7c428e9d42e61d9058aeae751afc738ccd8b9cf",
+      "predecessorRevisionHash": "95212ee79fda2d608a723c678b311d8ad5276584d1fc0cc9afe355223bdded63",
+      "original": {
+        "notes": "損失補償 ist der Ausgleich, den die öffentliche Hand für rechtmäßige Eingriffe zahlt, die Einzelnen ein Sonderopfer abverlangen, etwa bei Enteignung (土地収用) für Straßenbau (Art. 29 der Verfassung: 正当な補償). Typisch: 損失補償を行う／受ける／求める. Abzugrenzen von 損害賠償 bzw. 国家賠償, dem Schadensersatz für rechtswidriges Handeln. In der Corona-Zeit wurde 損失補償 für behördlich angeordnete Betriebsschließungen viel diskutiert."
+      },
+      "replacement": {
+        "notes": "損失補償 ist der Ausgleich, den die öffentliche Hand für rechtmäßige Eingriffe zahlt, die Einzelnen ein Sonderopfer abverlangen, etwa bei Enteignung (土地収用) für Straßenbau (Art. 29 der Verfassung: 正当な補償). Typisch: 損失補償を行う／受ける／求める. Abzugrenzen von 損害賠償 bzw. 国家賠償, dem Schadensersatz für rechtswidriges Handeln. In der Corona-Zeit wurde 損失補償 für behördlich angeordnete Betriebsschließungen viel diskutiert. Diese Karte wurde mit 補償 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Compositional 損失 plus 補償; the 補償 card covers the head word. The card is retired into vocab-n2:944 (補償/ほしょう) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:338 損失補償/そんしつほしょう (N1, level basis compound)",
+          "finding": "Compositional 損失 plus 補償; the 補償 card covers the head word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 損失補償/そんしつほしょう scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E6%90%8D%E5%A4%B1%E8%A3%9C%E5%84%9F",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 損失補償/そんしつほしょう scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Entschädigung für Vermögensverlust. No exact JMdict entry for 損失補償; nearest JMdict 1514650 (補償), noun / suru verb: compensation, indemnity (here: compensation for losses from lawful state action)",
+        "japanese": "土地の収用に対して正当な損失補償がなされた。 / 道路拡張で立ち退く住民に損失補償が支払われた。 / 休業を要請するなら、損失補償もセットで考えるべきだ。",
+        "romanization": "sonshitsu hoshō; Tochi no shūyō ni taishite seitō na sonshitsu hoshō ga nasareta. / Dōro kakuchō de tachinoku jūmin ni sonshitsu hoshō ga shiharawareta. / Kyūgyō o yōsei suru nara, sonshitsu hoshō mo setto de kangaeru beki da. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Für die Enteignung des Grundstücks wurde eine angemessene Entschädigung geleistet. / Den Anwohnern, die wegen der Straßenverbreiterung wegziehen mussten, wurde eine Entschädigung gezahlt. / Wer Betriebe zum Schließen auffordert, muss auch einen Ausgleich für ihre Verluste mitdenken.",
+        "contexts": [
+          "Expropriation of land",
+          "Residents relocated for road widening",
+          "Debate over business closures"
+        ],
+        "lexical": "No exact JMdict entry for 損失補償; nearest JMdict 1514650 (補償), noun / suru verb: compensation, indemnity (here: compensation for losses from lawful state action) Retired into vocab-n2:944: Compositional 損失 plus 補償; the 補償 card covers the head word.",
+        "register": "written / legal",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "4d3ce79db610a895f6ff2664cbcfde4b43220ff17ef90d5195f4feff58c645d1",
+        "approvalHash": "c227a32ca3f4a7185d96e538164f6f1e094dae849b9da2a80cda81779e55b0bf"
+      }
+    },
+    {
+      "id": "vocab-n1:432",
+      "revisionId": "cleanup-2026-11-vocab-n1-432",
+      "state": "accepted",
+      "predecessorHash": "819abfb4b11aed36bf35588bf116a0159ae8efbaadd15707f5d94cae75aa3bc2",
+      "originalHash": "819abfb4b11aed36bf35588bf116a0159ae8efbaadd15707f5d94cae75aa3bc2",
+      "predecessorRevisionHash": "2ccc94b8b2a06b00997ea9ec9fb99174f610fe5086983f30ca6ba42776b563f8",
+      "original": {
+        "notes": "新興産業 sind neu entstehende, rasch wachsende Branchen – „aufstrebende Industrie“. 新興 bedeutet „neu aufkommend, aufstrebend“ wie in 新興国 „Schwellenland“, 新興企業 „junges Unternehmen, Start-up“ oder 新興住宅地 „Neubaugebiet“. Typisch: 新興産業の育成, 新興産業が台頭する. Nah verwandt ist 成長産業; Gegenbegriff 斜陽産業. Formelle Wirtschaftssprache."
+      },
+      "replacement": {
+        "notes": "新興産業 sind neu entstehende, rasch wachsende Branchen – „aufstrebende Industrie“. 新興 bedeutet „neu aufkommend, aufstrebend“ wie in 新興国 „Schwellenland“, 新興企業 „junges Unternehmen, Start-up“ oder 新興住宅地 „Neubaugebiet“. Typisch: 新興産業の育成, 新興産業が台頭する. Nah verwandt ist 成長産業; Gegenbegriff 斜陽産業. Formelle Wirtschaftssprache. Diese Karte wurde mit 新興 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Compositional 新興 plus 産業; the 新興 card covers the key word. The card is retired into vocab-n1:correction:shinkou-emerging (新興/しんこう) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:432 新興産業/しんこうさんぎょう (N1, level basis compound)",
+          "finding": "Compositional 新興 plus 産業; the 新興 card covers the key word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 新興産業/しんこうさんぎょう scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E6%96%B0%E8%88%88%E7%94%A3%E6%A5%AD",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 新興産業/しんこうさんぎょう scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "aufstrebende Industrie; Wachstumsbranche. No JMdict entry for 新興産業 (full JMdict_e scan); compound of JMdict 1361750 新興 (no-adjective: rising, emergent) + 産業: emerging industry",
+        "japanese": "IT関連の新興産業が雇用創出に貢献している。 / 政府は新興産業の育成に力を入れている。 / 宇宙ビジネスは、今最も注目されている新興産業の一つだ。",
+        "romanization": "shinkō sangyō; IT kanren no shinkō sangyō ga koyō sōshutsu ni kōken shite iru. / Seifu wa shinkō sangyō no ikusei ni chikara o irete iru. / Uchū bijinesu wa, ima mottomo chūmoku sarete iru shinkō sangyō no hitotsu da. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Aufstrebende IT-Branchen tragen zur Schaffung von Arbeitsplätzen bei. / Die Regierung setzt verstärkt auf die Förderung junger Industrien. / Die Raumfahrtwirtschaft ist derzeit eine der meistbeachteten aufstrebenden Branchen.",
+        "contexts": [
+          "Job creation",
+          "Government support",
+          "Space business"
+        ],
+        "lexical": "No JMdict entry for 新興産業 (full JMdict_e scan); compound of JMdict 1361750 新興 (no-adjective: rising, emergent) + 産業: emerging industry Retired into vocab-n1:correction:shinkou-emerging: Compositional 新興 plus 産業; the 新興 card covers the key word.",
+        "register": "formal; economics",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "9b6d4ccd748d727d1e2c1a17d6d8bb59f2652eb54c140fa5a3dba58d245060f9",
+        "approvalHash": "1526e93c5d8f20add91368b6e5717dcfdb9d90514659e6b0abeecfb98f6e8326"
+      }
+    },
+    {
+      "id": "vocab-n1:525",
+      "revisionId": "cleanup-2026-11-vocab-n1-525",
+      "state": "accepted",
+      "predecessorHash": "c6ecf7f14008ee5a9c4ea1d7715e91684c30bb2c02e4f8bdea86f1698254d794",
+      "originalHash": "c6ecf7f14008ee5a9c4ea1d7715e91684c30bb2c02e4f8bdea86f1698254d794",
+      "predecessorRevisionHash": "574becdb9ae16b26326c1959a3af092290a58ebb25048cdf76f4df5172212188",
+      "original": {
+        "notes": "売買代金 ist der Geldbetrag eines Kaufs bzw. Verkaufs. An der Börse bezeichnet es den Handelsumsatz in Yen, im Unterschied zu 出来高, der Zahl der gehandelten Aktien; beide gelten als Gradmesser für die Marktaktivität. In Verträgen, etwa bei Immobilien, ist 売買代金 schlicht der Kaufpreis. Typisch: 売買代金が膨らむ, 売買代金が〜兆円を超える."
+      },
+      "replacement": {
+        "notes": "売買代金 ist der Geldbetrag eines Kaufs bzw. Verkaufs. An der Börse bezeichnet es den Handelsumsatz in Yen, im Unterschied zu 出来高, der Zahl der gehandelten Aktien; beide gelten als Gradmesser für die Marktaktivität. In Verträgen, etwa bei Immobilien, ist 売買代金 schlicht der Kaufpreis. Typisch: 売買代金が膨らむ, 売買代金が〜兆円を超える. Diese Karte wurde mit 売買 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Compositional 売買 plus 代金; the 売買 card covers the key word. The card is retired into vocab-n2:correction:baibai-trade (売買/ばいばい) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:525 売買代金/ばいばいだいきん (N1, level basis compound)",
+          "finding": "Compositional 売買 plus 代金; the 売買 card covers the key word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 売買代金/ばいばいだいきん scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%A3%B2%E8%B2%B7%E4%BB%A3%E9%87%91",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 売買代金/ばいばいだいきん scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Handelsumsatz (in Geld); Kaufpreis. compound of 売買 (JMdict 1474050: trade, buying and selling) + 代金 (JMdict 1411790: price, payment), noun: trading value, purchase price",
+        "japanese": "売買代金が一兆円を超える活況だった。 / 出来高と売買代金は、市場の活気を測る目安になる。 / 土地の売買代金のうち、一割を手付金として契約時に支払った。",
+        "romanization": "baibai daikin; Baibai daikin ga itchōen wo koeru kakkyō datta. / Dekidaka to baibai daikin wa, shijō no kakki o hakaru meyasu ni naru. / Tochi no baibai daikin no uchi, ichiwari o tetsukekin to shite keiyakuji ni shiharatta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Es herrschte eine lebhafte Marktlage mit einem Handelsumsatz von über einer Billion Yen. / Handelsvolumen und Handelsumsatz sind Gradmesser für die Lebhaftigkeit des Marktes. / Vom Kaufpreis für das Grundstück haben wir bei Vertragsabschluss zehn Prozent als Anzahlung geleistet.",
+        "contexts": [
+          "Busy trading day",
+          "Measuring market activity",
+          "Buying a plot of land"
+        ],
+        "lexical": "compound of 売買 (JMdict 1474050: trade, buying and selling) + 代金 (JMdict 1411790: price, payment), noun: trading value, purchase price Retired into vocab-n2:correction:baibai-trade: Compositional 売買 plus 代金; the 売買 card covers the key word.",
+        "register": "technical (finance, contracts)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "5043e19a8155caad70dd8cb5c9bbe0c26be57414784f7990f4de790da5661075",
+        "approvalHash": "ce505451f90797095f3f0c01d2c02adf49a6bd4e914ec1ca73339dd9e635b443"
+      }
+    },
+    {
+      "id": "vocab-n1:563",
+      "revisionId": "cleanup-2026-11-vocab-n1-563",
+      "state": "accepted",
+      "predecessorHash": "d348860c2183519301fd173f5bd6d89d8755acd0fc0719ab15194976cafa4f17",
+      "originalHash": "d348860c2183519301fd173f5bd6d89d8755acd0fc0719ab15194976cafa4f17",
+      "predecessorRevisionHash": "adad254b6064d7d4d5beb78fae3faa97df86864e5ee51499bb89e0189fa889eb",
+      "original": {
+        "notes": "償還期限 ist der Termin, bis zu dem eine Anleihe oder ein Darlehen zurückgezahlt werden muss – bei Anleihen also die „Fälligkeit“. 償還 heißt „Tilgung, Rückzahlung“ und wird vor allem bei Anleihen und öffentlichen Krediten verwendet. Typisch sind 償還期限を迎える, 償還期限が到来する und 償還期限を延長する. Ähnlich ist 満期 „Fälligkeit, Ablauf“, das auch bei Sparverträgen und Versicherungen gilt; bei gewöhnlichen Krediten sagt man eher 返済期限."
+      },
+      "replacement": {
+        "notes": "償還期限 ist der Termin, bis zu dem eine Anleihe oder ein Darlehen zurückgezahlt werden muss – bei Anleihen also die „Fälligkeit“. 償還 heißt „Tilgung, Rückzahlung“ und wird vor allem bei Anleihen und öffentlichen Krediten verwendet. Typisch sind 償還期限を迎える, 償還期限が到来する und 償還期限を延長する. Ähnlich ist 満期 „Fälligkeit, Ablauf“, das auch bei Sparverträgen und Versicherungen gilt; bei gewöhnlichen Krediten sagt man eher 返済期限. Diese Karte wurde mit 償還 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Compositional 償還 plus 期限; the 償還 card covers the key word. The card is retired into vocab-n1:274 (償還/しょうかん) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:563 償還期限/しょうかんきげん (N1, level basis estimate)",
+          "finding": "Compositional 償還 plus 期限; the 償還 card covers the key word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 償還期限/しょうかんきげん scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%84%9F%E9%82%84%E6%9C%9F%E9%99%90",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 償還期限/しょうかんきげん scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Tilgungsfrist; Rückzahlungstermin. not in JMdict as a compound; components 償還 (1346030: repayment, redemption) + 期限 (1220560: term, deadline); noun: maturity, redemption deadline",
+        "japanese": "償還期限が到来した国債の借り換えを行う。 / この社債の償還期限は十年後だ。 / 返済が難しくなり、銀行と償還期限の延長を交渉した。",
+        "romanization": "shōkan kigen; Shōkan kigen ga tōrai shita kokusai no karikae o okonau. / Kono shasai no shōkan kigen wa jūnengo da. / Hensai ga muzukashiku nari, ginkō to shōkan kigen no enchō o kōshō shita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Fällig gewordene Staatsanleihen werden umgeschuldet. / Diese Unternehmensanleihe wird in zehn Jahren fällig. / Weil die Rückzahlung schwierig wurde, verhandelten wir mit der Bank über eine Verlängerung der Tilgungsfrist.",
+        "contexts": [
+          "Refinancing maturing bonds",
+          "Bond term at purchase",
+          "Negotiating an extension"
+        ],
+        "lexical": "not in JMdict as a compound; components 償還 (1346030: repayment, redemption) + 期限 (1220560: term, deadline); noun: maturity, redemption deadline Retired into vocab-n1:274: Compositional 償還 plus 期限; the 償還 card covers the key word.",
+        "register": "technical / finance",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "9c8a66c83f4a3025dcced5081e53755efc577b0364c4993c65169d8d8f34c150",
+        "approvalHash": "a5555d41393dc357115041294f25b7bb7f6efbd21ec8881aa4e3fc3884d04f40"
+      }
+    },
+    {
+      "id": "vocab-n1:566",
+      "revisionId": "cleanup-2026-11-vocab-n1-566",
+      "state": "accepted",
+      "predecessorHash": "d887ff9c10df0c7dcf040d79125dd7fcfad7b31732d65db8e5724b0429fa7465",
+      "originalHash": "d887ff9c10df0c7dcf040d79125dd7fcfad7b31732d65db8e5724b0429fa7465",
+      "predecessorRevisionHash": "2c66eab62eebe01d14ddac4406023279970bd91d39fb2f8ee50b147f405bf59b",
+      "original": {
+        "notes": "金融仲介 ist die Vermittlerrolle von Banken und anderen Instituten zwischen Sparern, die Geld anlegen, und Unternehmen oder Haushalten, die Geld brauchen. Meist steht es in 金融仲介機能 oder 金融仲介機関. Banken leisten 間接金融 „indirekte Finanzierung“, während beim 直接金融 Unternehmen sich über Aktien und Anleihen direkt am Markt finanzieren. 仲介 allein heißt „Vermittlung“, etwa 不動産の仲介 beim Makler."
+      },
+      "replacement": {
+        "notes": "金融仲介 ist die Vermittlerrolle von Banken und anderen Instituten zwischen Sparern, die Geld anlegen, und Unternehmen oder Haushalten, die Geld brauchen. Meist steht es in 金融仲介機能 oder 金融仲介機関. Banken leisten 間接金融 „indirekte Finanzierung“, während beim 直接金融 Unternehmen sich über Aktien und Anleihen direkt am Markt finanzieren. 仲介 allein heißt „Vermittlung“, etwa 不動産の仲介 beim Makler. Diese Karte wurde mit 仲介 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Compositional 金融 plus 仲介; the 仲介 card covers the head word. The card is retired into vocab-n2:867 (仲介/ちゅうかい) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:566 金融仲介/きんゆうちゅうかい (N1, level basis estimate)",
+          "finding": "Compositional 金融 plus 仲介; the 仲介 card covers the head word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 金融仲介/きんゆうちゅうかい scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E9%87%91%E8%9E%8D%E4%BB%B2%E4%BB%8B",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 金融仲介/きんゆうちゅうかい scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Finanzintermediation; Finanzvermittlung. not in JMdict as a compound; components 金融 (1243290: finance, financing) + 仲介 (1425750: intermediation, mediation); noun: financial intermediation",
+        "japanese": "金融仲介機能の低下が問題視されている。 / 銀行は、預金者から集めたお金を企業に貸す金融仲介の役割を担っている。 / 地方銀行には、地域経済を支える金融仲介機能の強化が求められている。",
+        "romanization": "kin'yū chūkai; Kin'yū chūkai kinō no teika ga mondaishi sarete iru. / Ginkō wa, yokinsha kara atsumeta okane o kigyō ni kasu kin'yū chūkai no yakuwari o ninatte iru. / Chihō ginkō ni wa, chiiki keizai o sasaeru kin'yū chūkai kinō no kyōka ga motomerarete iru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Die Verschlechterung der Finanzvermittlungsfunktion wird als Problem betrachtet. / Banken übernehmen die Rolle des Finanzvermittlers, indem sie das Geld der Sparer an Unternehmen verleihen. / Von Regionalbanken wird erwartet, ihre Vermittlerfunktion zur Stützung der regionalen Wirtschaft zu stärken.",
+        "contexts": [
+          "Weakening intermediation",
+          "Role of banks",
+          "Expectations for regional banks"
+        ],
+        "lexical": "not in JMdict as a compound; components 金融 (1243290: finance, financing) + 仲介 (1425750: intermediation, mediation); noun: financial intermediation Retired into vocab-n2:867: Compositional 金融 plus 仲介; the 仲介 card covers the head word.",
+        "register": "technical / economics",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "0997d2fe6011f56bd01fe15f1e166f7c61041549a23c1d6dc80b1d1cc7b66a72",
+        "approvalHash": "ac25ced23f0d66149cee0f174be8639f35db2f5a5836f32cb4a6abab02a28705"
+      }
+    },
+    {
+      "id": "vocab-n1:606",
+      "revisionId": "cleanup-2026-11-vocab-n1-606",
+      "state": "accepted",
+      "predecessorHash": "13490399eadf883972c904cf9938db86ea72518b0f10955465679638ae56ecdb",
+      "originalHash": "13490399eadf883972c904cf9938db86ea72518b0f10955465679638ae56ecdb",
+      "predecessorRevisionHash": "dc58ce42c8d3c6e854c8dd08bfc2398e924c7c1e6a0b2424792d6afdeb35f616",
+      "original": {
+        "notes": "二国間協定 ist ein Abkommen zwischen genau zwei Staaten; das Gegenstück ist 多国間協定. In Zeitungen steht oft 2国間協定. 協定 wird eher für konkrete Vereinbarungen auf einem Fachgebiet verwendet (Fischerei, Luftverkehr, Investitionen), 条約 für förmliche Staatsverträge. Typisch: 二国間協定を結ぶ／締結する, ～に基づいて, により."
+      },
+      "replacement": {
+        "notes": "二国間協定 ist ein Abkommen zwischen genau zwei Staaten; das Gegenstück ist 多国間協定. In Zeitungen steht oft 2国間協定. 協定 wird eher für konkrete Vereinbarungen auf einem Fachgebiet verwendet (Fischerei, Luftverkehr, Investitionen), 条約 für förmliche Staatsverträge. Typisch: 二国間協定を結ぶ／締結する, ～に基づいて, により. Diese Karte wurde mit 二国間 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Compositional 二国間 plus 協定; the 二国間 card covers the key word. The card is retired into vocab-n1:294 (二国間/にこくかん) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:606 二国間協定/にこくかんきょうてい (N1, level basis estimate)",
+          "finding": "Compositional 二国間 plus 協定; the 二国間 card covers the key word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 二国間協定/にこくかんきょうてい scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E4%BA%8C%E5%9B%BD%E9%96%93%E5%8D%94%E5%AE%9A",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 二国間協定/にこくかんきょうてい scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "bilaterales Abkommen. Compound not in JMdict: JMdict 1461770 (二国間 'bilateral') + 協定 (1235730 'agreement'): bilateral agreement",
+        "japanese": "二国間協定に基づいて投資保護が保障される。 / 両国は漁業に関する二国間協定を結んだ。 / 二国間協定により、ワーキングホリデーの制度が始まった。",
+        "romanization": "nikokukan kyōtei; Nikokukan kyōtei ni motozuite tōshi hogo ga hoshō sareru. / Ryōkoku wa gyogyō ni kansuru nikokukan kyōtei o musunda. / Nikokukan kyōtei ni yori, wākingu horidē no seido ga hajimatta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Auf Grundlage des bilateralen Abkommens wird der Investitionsschutz gewährleistet. / Die beiden Länder haben ein bilaterales Fischereiabkommen geschlossen. / Durch ein bilaterales Abkommen wurde das Working-Holiday-Programm eingeführt.",
+        "contexts": [
+          "Investment protection",
+          "Fisheries agreement",
+          "Working-holiday visa scheme"
+        ],
+        "lexical": "Compound not in JMdict: JMdict 1461770 (二国間 'bilateral') + 協定 (1235730 'agreement'): bilateral agreement Retired into vocab-n1:294: Compositional 二国間 plus 協定; the 二国間 card covers the key word.",
+        "register": "written / formal (diplomacy, news)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "1df95296effbc3fd0dfe80918769fa1055f2776fd188af9ca8991fcba3b5b583",
+        "approvalHash": "f841757fa4c394566ee4fe914bb100625146f345d7dd7c31193819617165bbab"
+      }
+    },
+    {
+      "id": "vocab-n1:610",
+      "revisionId": "cleanup-2026-11-vocab-n1-610",
+      "state": "accepted",
+      "predecessorHash": "3eab3e210af52d5c97f673db84d7b062ac9ab085c1e4a5458c92ad592d2a86c6",
+      "originalHash": "3eab3e210af52d5c97f673db84d7b062ac9ab085c1e4a5458c92ad592d2a86c6",
+      "predecessorRevisionHash": "4da5e9ecd7ae1a7abefc1ca7c4d6413488d319849c5640194437e15d9f917fb8",
+      "original": {
+        "notes": "原産地規則 sind die Ursprungsregeln eines Handelsabkommens: Sie legen fest, wann eine Ware als Erzeugnis eines Vertragslandes gilt und damit Zollvorteile erhält, etwa über einen Mindestanteil heimischer Wertschöpfung. Das typische Verb ist 原産地規則を満たす „erfüllen“; daneben 原産地規則が厳しい／異なる. Fachsprache aus Zollwesen und Außenhandel."
+      },
+      "replacement": {
+        "notes": "原産地規則 sind die Ursprungsregeln eines Handelsabkommens: Sie legen fest, wann eine Ware als Erzeugnis eines Vertragslandes gilt und damit Zollvorteile erhält, etwa über einen Mindestanteil heimischer Wertschöpfung. Das typische Verb ist 原産地規則を満たす „erfüllen“; daneben 原産地規則が厳しい／異なる. Fachsprache aus Zollwesen und Außenhandel. Diese Karte wurde mit 原産地 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Compositional 原産地 plus 規則; the 原産地 card covers the key word. The card is retired into vocab-n1:599 (原産地/げんさんち) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:610 原産地規則/げんさんちきそく (N1, level basis estimate)",
+          "finding": "Compositional 原産地 plus 規則; the 原産地 card covers the key word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 原産地規則/げんさんちきそく scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%8E%9F%E7%94%A3%E5%9C%B0%E8%A6%8F%E5%89%87",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 原産地規則/げんさんちきそく scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Ursprungsregeln. Compound not in JMdict: JMdict 1261480 (原産地 'place of origin') + 規則 (1223021 'rule'): rules of origin",
+        "japanese": "原産地規則の厳格な適用が貿易に影響している。 / 部品の多くを第三国から輸入しているため、原産地規則を満たせない。 / 協定ごとに原産地規則が異なるので、担当者は混乱している。",
+        "romanization": "gensanchi kisoku; Gensanchi kisoku no genkaku na tekiyō ga bōeki ni eikyō shite iru. / Buhin no ōku o daisangoku kara yunyū shite iru tame, gensanchi kisoku o mitasenai. / Kyōtei goto ni gensanchi kisoku ga kotonaru node, tantōsha wa konran shite iru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Die strikte Anwendung der Ursprungsregeln beeinflusst den Handel. / Weil wir viele Teile aus Drittländern importieren, können wir die Ursprungsregeln nicht erfüllen. / Da die Ursprungsregeln von Abkommen zu Abkommen verschieden sind, sind die Sachbearbeiter verwirrt.",
+        "contexts": [
+          "Impact on trade",
+          "Failing the origin test",
+          "Confusing paperwork"
+        ],
+        "lexical": "Compound not in JMdict: JMdict 1261480 (原産地 'place of origin') + 規則 (1223021 'rule'): rules of origin Retired into vocab-n1:599: Compositional 原産地 plus 規則; the 原産地 card covers the key word.",
+        "register": "written / formal (customs, trade law)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "37d045211d082b37c28e4c69d182a8419329d2f7030978b989ec0b3d699363b1",
+        "approvalHash": "97a49e03cef8168cee0c3922b86f104f15665e788c8cc31e685f1d4ec0ff25ab"
+      }
+    },
+    {
+      "id": "vocab-n1:611",
+      "revisionId": "cleanup-2026-11-vocab-n1-611",
+      "state": "accepted",
+      "predecessorHash": "e5905d59ae1e01ac05de14f5b056141867d670fd94e094fff8c6b300c7c0a151",
+      "originalHash": "e5905d59ae1e01ac05de14f5b056141867d670fd94e094fff8c6b300c7c0a151",
+      "predecessorRevisionHash": "11c3db6c70d2b8215bb1c239f8d9e5f6247e7ef3f939b0ffb953f042c59e89e4",
+      "original": {
+        "notes": "貿易統計 sind die amtlichen Statistiken über Ein- und Ausfuhren; in Japan veröffentlicht das Finanzministerium (財務省) sie monatlich. Typische Rahmen sind 貿易統計によると „laut Handelsstatistik“, 貿易統計を発表する／公表する und 貿易統計に基づいて. In Nachrichten folgen meist Begriffe wie 貿易黒字 „Handelsüberschuss“ und 貿易赤字 „Handelsdefizit“."
+      },
+      "replacement": {
+        "notes": "貿易統計 sind die amtlichen Statistiken über Ein- und Ausfuhren; in Japan veröffentlicht das Finanzministerium (財務省) sie monatlich. Typische Rahmen sind 貿易統計によると „laut Handelsstatistik“, 貿易統計を発表する／公表する und 貿易統計に基づいて. In Nachrichten folgen meist Begriffe wie 貿易黒字 „Handelsüberschuss“ und 貿易赤字 „Handelsdefizit“. Diese Karte wurde mit 貿易 zusammengelegt."
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (non-word): Compositional 貿易 plus 統計; the 貿易 card covers the key word. The card is retired into vocab-n4:262 (貿易/ぼうえき) and its ID redirects there.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:611 貿易統計/ぼうえきとうけい (N1, level basis compound)",
+          "finding": "Compositional 貿易 plus 統計; the 貿易 card covers the key word."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 貿易統計/ぼうえきとうけい scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E8%B2%BF%E6%98%93%E7%B5%B1%E8%A8%88",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 貿易統計/ぼうえきとうけい scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "retirement",
+          "duplicate-consolidation"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Handelsstatistik. Compound not in JMdict: JMdict 1520120 (貿易 'foreign trade') + 統計 (1449710 'statistics'): trade statistics",
+        "japanese": "貿易統計に基づいて通商政策を立案する。 / 財務省が発表した貿易統計によると、先月は貿易赤字だった。 / 卒業論文のために、過去二十年の貿易統計を調べた。",
+        "romanization": "bōeki tōkei; Bōeki tōkei ni motozuite tsūshō seisaku o ritsuan suru. / Zaimushō ga happyō shita bōeki tōkei ni yoru to, sengetsu wa bōeki akaji datta. / Sotsugyō ronbun no tame ni, kako nijū-nen no bōeki tōkei o shirabeta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Auf Grundlage der Handelsstatistik wird die Handelspolitik konzipiert. / Laut der vom Finanzministerium veröffentlichten Handelsstatistik gab es im letzten Monat ein Handelsdefizit. / Für meine Abschlussarbeit habe ich die Handelsstatistiken der letzten zwanzig Jahre ausgewertet.",
+        "contexts": [
+          "Policy planning",
+          "Monthly news report",
+          "Student thesis research"
+        ],
+        "lexical": "Compound not in JMdict: JMdict 1520120 (貿易 'foreign trade') + 統計 (1449710 'statistics'): trade statistics Retired into vocab-n4:262: Compositional 貿易 plus 統計; the 貿易 card covers the key word.",
+        "register": "written / formal (economics, news)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked that the card is no word of its own (a phrase, number, name or form built from other words) and that the survivor teaches what a learner needs instead. Checked independently in a second editorial pass.",
+        "contentHash": "1165d4d5c9e17bed9a0fb31c1608c896ff582206df53c8d878176d167bc46304",
+        "approvalHash": "1840a756643230681206b14bd11459a8c36c494c9b1732c6dcacbeecb0758d37"
+      }
+    }
+  ],
+  "merges": [
+    {
+      "from": "vocab-n3:3220",
+      "to": "vocab-n3:correction:ko-lake-suffix",
+      "equivalentSense": "A proper lake name; the 湖 (こ) suffix card covers it.",
+      "preservedContent": "Survivor 湖/こ keeps its accepted note and examples and teaches the word a learner needs for 山中湖, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "A proper lake name; the 湖 (こ) suffix card covers it.",
+        "relationship": "Survivor: 湖/こ (vocab-n3:correction:ko-lake-suffix)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "9a47a786fa811926e4329b980e8278c6a3e6157cf5cd3a70e6c450537f415b06",
+      "toHash": "b5e3cd0bf150464279e5e6e72e300031f49b0f5642c94b628a73f9458b90a7f9",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n3:3220 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "a376a0df561a8350fb232c1c27cdb5f696085e26086ec321aeac78e657db305e",
+        "approvalHash": "a376a0df561a8350fb232c1c27cdb5f696085e26086ec321aeac78e657db305e"
+      }
+    },
+    {
+      "from": "vocab-n2:885",
+      "to": "vocab-n1:2303",
+      "equivalentSense": "娯楽 plus the cost suffix 費; the 娯楽 card teaches the part a learner does not know.",
+      "preservedContent": "Survivor 娯楽/ごらく keeps its accepted note and examples and teaches the word a learner needs for 娯楽費, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "娯楽 plus the cost suffix 費; the 娯楽 card teaches the part a learner does not know.",
+        "relationship": "Survivor: 娯楽/ごらく (vocab-n1:2303)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "a89aed132e072f3d8dbca419d333cc8e653f3718c12aaa6c220a513bdc516584",
+      "toHash": "8aadd4bbcb90ac6e4329e525723fde234c3ab08a157dd289f6679b6811b7f16d",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n2:885 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "0c8069ec4761ccd3a85f7470ffc546efb9d9bed6f92bbdac81a72c3c39d88d8c",
+        "approvalHash": "0c8069ec4761ccd3a85f7470ffc546efb9d9bed6f92bbdac81a72c3c39d88d8c"
+      }
+    },
+    {
+      "from": "vocab-n2:985",
+      "to": "vocab-n2:2335",
+      "equivalentSense": "周辺 plus the suffix 部; the 周辺 card covers the word.",
+      "preservedContent": "Survivor 周辺/しゅうへん keeps its accepted note and examples and teaches the word a learner needs for 周辺部, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "周辺 plus the suffix 部; the 周辺 card covers the word.",
+        "relationship": "Survivor: 周辺/しゅうへん (vocab-n2:2335)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "0b253d0be77ba612ef2e5012e5f9ec8179010f627852752104e91aee66bba331",
+      "toHash": "78d50ab39ae667e6072f2374d8ff3cc87870e50df68f87fb0eeb8cca8345b7d4",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n2:985 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "dbbb3dda8ee8db9707458b8f470122887f9e180ddeaf31d25e70fe909933ea02",
+        "approvalHash": "dbbb3dda8ee8db9707458b8f470122887f9e180ddeaf31d25e70fe909933ea02"
+      }
+    },
+    {
+      "from": "vocab-n2:1012",
+      "to": "vocab-n3:111",
+      "equivalentSense": "Noun plus とする; the 前提 card teaches the word.",
+      "preservedContent": "Survivor 前提/ぜんてい keeps its accepted note and examples and teaches the word a learner needs for 前提とする, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Noun plus とする; the 前提 card teaches the word.",
+        "relationship": "Survivor: 前提/ぜんてい (vocab-n3:111)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "8b2e0d6719ce1264909d3d20bff410e34a1555a9790de92e255b2ce554d46a7a",
+      "toHash": "4b8568906b447ac05a95e07e34c44facf7ed490947f8f413c66a6825cf587380",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n2:1012 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "1145e41043253877b8f3777a2ec8f1f5cecba8daf79df4b9536f108932d56433",
+        "approvalHash": "1145e41043253877b8f3777a2ec8f1f5cecba8daf79df4b9536f108932d56433"
+      }
+    },
+    {
+      "from": "vocab-n2:1027",
+      "to": "vocab-n3:197",
+      "equivalentSense": "Adjective plus にする; the 有効 card teaches the word.",
+      "preservedContent": "Survivor 有効/ゆうこう keeps its accepted note and examples and teaches the word a learner needs for 有効にする, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Adjective plus にする; the 有効 card teaches the word.",
+        "relationship": "Survivor: 有効/ゆうこう (vocab-n3:197)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "f4e41e717897d7839d8f7f47fddba64b6bada1dad6d7df79d877eb2ced11d41c",
+      "toHash": "ede3ecd39c0fba0269a78385f419e4dd0f21bdd83787cbf43e3d047b32839a39",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n2:1027 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "e1805c9d1e3f82a5100231e4b0744518a4367209d94e408ae84fefbcec482b20",
+        "approvalHash": "e1805c9d1e3f82a5100231e4b0744518a4367209d94e408ae84fefbcec482b20"
+      }
+    },
+    {
+      "from": "vocab-n2:1233",
+      "to": "vocab-n3:682",
+      "equivalentSense": "漠然 plus とした; the 漠然 card teaches the word.",
+      "preservedContent": "Survivor 漠然/ばくぜん keeps its accepted note and examples and teaches the word a learner needs for 漠然とした, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "漠然 plus とした; the 漠然 card teaches the word.",
+        "relationship": "Survivor: 漠然/ばくぜん (vocab-n3:682)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "3f3a6df423f4ba0615a2f61da3ff9e2f321487141d7bd3f01b705bde6206fc1f",
+      "toHash": "1c6c6f80d1d374c77a83a83c41c3cb972541182fe8c6d0ffa6b17ed4bf4e16db",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n2:1233 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "4e0475b738cdea71b6c5a68a93c6e65345a6a2feb77b6492025572558a4674bf",
+        "approvalHash": "4e0475b738cdea71b6c5a68a93c6e65345a6a2feb77b6492025572558a4674bf"
+      }
+    },
+    {
+      "from": "vocab-n2:1238",
+      "to": "vocab-n1:3448",
+      "equivalentSense": "顕在 plus 的な; the 顕在 card covers the word.",
+      "preservedContent": "Survivor 顕在/けんざい keeps its accepted note and examples and teaches the word a learner needs for 顕在的な, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "顕在 plus 的な; the 顕在 card covers the word.",
+        "relationship": "Survivor: 顕在/けんざい (vocab-n1:3448)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "0b9dd582856caa9e428dde8e16eea785ffe1b075ba95bfd59ed1bde31931c7eb",
+      "toHash": "def36b56a6ebe797328b267a77c37e117d4cae3d9bd30b536ad58b51672b71fc",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n2:1238 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "4a4ab5cb6088cf1b9f991df51776b60e5d7f01bb3df5113f427ab965cc4c5681",
+        "approvalHash": "4a4ab5cb6088cf1b9f991df51776b60e5d7f01bb3df5113f427ab965cc4c5681"
+      }
+    },
+    {
+      "from": "vocab-n2:1280",
+      "to": "vocab-n4:449",
+      "equivalentSense": "建前 plus the suffix 上; the 建前 card covers the word.",
+      "preservedContent": "Survivor 建前/たてまえ keeps its accepted note and examples and teaches the word a learner needs for 建前上, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "建前 plus the suffix 上; the 建前 card covers the word.",
+        "relationship": "Survivor: 建前/たてまえ (vocab-n4:449)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "5b6b928851360b51cd7ce9247b909e77b6ac963ebceb5709169776f49c4edc7a",
+      "toHash": "e8730a239cf95ac1aa067058c54fe13eb2abe4ef7568d8443674c169b4292a07",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n2:1280 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "4e1ce0c3e3318c015ecfa42427b5245479831e29cb62b0a8acda8b96d8a47195",
+        "approvalHash": "4e1ce0c3e3318c015ecfa42427b5245479831e29cb62b0a8acda8b96d8a47195"
+      }
+    },
+    {
+      "from": "vocab-n2:1328",
+      "to": "vocab-n3:2671",
+      "equivalentSense": "途中 plus the particle で; the 途中 card at N4 covers it.",
+      "preservedContent": "Survivor 途中/とちゅう keeps its accepted note and examples and teaches the word a learner needs for 途中で, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "途中 plus the particle で; the 途中 card at N4 covers it.",
+        "relationship": "Survivor: 途中/とちゅう (vocab-n3:2671)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "0d0acf37c6e766519213393f7afd89341b67e0225bfbd87c6c87aaf49a4d163c",
+      "toHash": "77e47ab184a2b7f07dbe33352eb1f2f5bdb2fb4057d3913392b55fd780269e70",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n2:1328 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "0f49b6906cd7f6cfe6b435c1854aacb0b77bb5f09a10f3c2c280c3af220e6a0c",
+        "approvalHash": "0f49b6906cd7f6cfe6b435c1854aacb0b77bb5f09a10f3c2c280c3af220e6a0c"
+      }
+    },
+    {
+      "from": "vocab-n2:1826",
+      "to": "vocab-n5:544",
+      "equivalentSense": "A proper island name; the 島 card covers the reusable element.",
+      "preservedContent": "Survivor 島/しま keeps its accepted note and examples and teaches the word a learner needs for 軍艦島, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "A proper island name; the 島 card covers the reusable element.",
+        "relationship": "Survivor: 島/しま (vocab-n5:544)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "ba8f81a31edc7e54d75ce627c7215dcd3ef9ee3599f7093fc3c15ddbca379168",
+      "toHash": "34a756c72dd8d49ad049161e7272aafbdb422fccb091a4c9c315ef9777821860",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n2:1826 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "14fd1b229e409d4b1d76f64d711a77e8206aa0e3d643218722857d51cba8f123",
+        "approvalHash": "14fd1b229e409d4b1d76f64d711a77e8206aa0e3d643218722857d51cba8f123"
+      }
+    },
+    {
+      "from": "vocab-n2:2284",
+      "to": "vocab-n5:185",
+      "equivalentSense": "A proper river name; the 川 card covers the reusable word.",
+      "preservedContent": "Survivor 川/かわ keeps its accepted note and examples and teaches the word a learner needs for 淀川, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "A proper river name; the 川 card covers the reusable word.",
+        "relationship": "Survivor: 川/かわ (vocab-n5:185)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "8882def65eeee1c4b2749defd6a20db6ce621b0d0b21ab6cf5cdcbc1b6bdf9d3",
+      "toHash": "b6cad205bd947a4e479d134b38344895f29c116f42065e31027c7a5db15ca99c",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n2:2284 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "1be48f2f30215cde2fc2c4e00f6a625b82f03ce56820db7072ab9edb2846f5d7",
+        "approvalHash": "1be48f2f30215cde2fc2c4e00f6a625b82f03ce56820db7072ab9edb2846f5d7"
+      }
+    },
+    {
+      "from": "vocab-n1:121",
+      "to": "vocab-n3:1943",
+      "equivalentSense": "Compositional 弾劾 plus 裁判; the 弾劾 card covers the key word.",
+      "preservedContent": "Survivor 弾劾/だんがい keeps its accepted note and examples and teaches the word a learner needs for 弾劾裁判, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Compositional 弾劾 plus 裁判; the 弾劾 card covers the key word.",
+        "relationship": "Survivor: 弾劾/だんがい (vocab-n3:1943)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "79927726d99ed035abf80582b6f2900ed50c111d703b7b439ffd606ea1f4783e",
+      "toHash": "0d4b19fc01b666a513e5a71b1c6d17bcdc0f45a7e4d9e81041592434945c5793",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:121 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "e416ab23a65f97e69b01ea335d50bc36ecad8263e1133935faccaac020de4bdc",
+        "approvalHash": "e416ab23a65f97e69b01ea335d50bc36ecad8263e1133935faccaac020de4bdc"
+      }
+    },
+    {
+      "from": "vocab-n1:187",
+      "to": "vocab-n3:1772",
+      "equivalentSense": "Compositional 個人情報 plus 保護; the 個人情報 card covers it.",
+      "preservedContent": "Survivor 個人情報/こじんじょうほう keeps its accepted note and examples and teaches the word a learner needs for 個人情報保護, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Compositional 個人情報 plus 保護; the 個人情報 card covers it.",
+        "relationship": "Survivor: 個人情報/こじんじょうほう (vocab-n3:1772)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "70a5c833516b1a01391f125082265328c71d493a9196355ec83e462ad1554f68",
+      "toHash": "54a47578809edd4e1b500cc58e364b301ddf965e4d8feef79d78503076ffb55b",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:187 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "7606934f37243362721a06788a022d69d173ed38bb3a33247a9274e7c6c78648",
+        "approvalHash": "7606934f37243362721a06788a022d69d173ed38bb3a33247a9274e7c6c78648"
+      }
+    },
+    {
+      "from": "vocab-n1:200",
+      "to": "vocab-n2:1150",
+      "equivalentSense": "Purely additive 政党 plus 助成金; the 助成 card (Förderung; Zuschuss) teaches the key word.",
+      "preservedContent": "Survivor 助成/じょせい keeps its accepted note and examples and teaches the word a learner needs for 政党助成金, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Purely additive 政党 plus 助成金; the 助成 card (Förderung; Zuschuss) teaches the key word.",
+        "relationship": "Survivor: 助成/じょせい (vocab-n2:1150)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "9f251c44ee533ca881787dc921a7edb07c796ddaf19fedc5c2df616013026ee4",
+      "toHash": "1ca93ae1a51ec4f2d56e52e859e61aa5871e15c2273f5b2ed3bf21aca84304d1",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:200 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "b70b05c80b15e5d60aae5f204c1d203bb8ce1e9f1afb5ffd3bad0be76206b8d4",
+        "approvalHash": "b70b05c80b15e5d60aae5f204c1d203bb8ce1e9f1afb5ffd3bad0be76206b8d4"
+      }
+    },
+    {
+      "from": "vocab-n1:270",
+      "to": "vocab-n3:1831",
+      "equivalentSense": "Compositional 住民 plus 訴訟; the 訴訟 card covers the head word.",
+      "preservedContent": "Survivor 訴訟/そしょう keeps its accepted note and examples and teaches the word a learner needs for 住民訴訟, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Compositional 住民 plus 訴訟; the 訴訟 card covers the head word.",
+        "relationship": "Survivor: 訴訟/そしょう (vocab-n3:1831)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "9db218efc89e90b8bcbc62b18990d560ae52571034d684ca569e2e2866f1be22",
+      "toHash": "1a37bc964e5a197e896e0b8f42efd2bb46350446fc5ead2b5a21cf88fc6ccc46",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:270 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "9cde75469b2c41fac4eeaffa52345e9ba9fc7fa003830c4eaf923daaeacca62b",
+        "approvalHash": "9cde75469b2c41fac4eeaffa52345e9ba9fc7fa003830c4eaf923daaeacca62b"
+      }
+    },
+    {
+      "from": "vocab-n1:283",
+      "to": "vocab-n3:834",
+      "equivalentSense": "国家 plus 安全保障; the 安全保障 card covers the term.",
+      "preservedContent": "Survivor 安全保障/あんぜんほしょう keeps its accepted note and examples and teaches the word a learner needs for 国家安全保障, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "国家 plus 安全保障; the 安全保障 card covers the term.",
+        "relationship": "Survivor: 安全保障/あんぜんほしょう (vocab-n3:834)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "14672d7c3a7c4ddaf6939dded23e6020386136efc85106c35fd4d001d8ed4b7a",
+      "toHash": "c36a620461df7877c3bcb51a0d4e30eddedb805771651d92186fc07d2e9bfee2",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:283 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "c7c7f456f033eaee2a21e42f0aa3988f1c96b9fa94502f60045d992d558c4f68",
+        "approvalHash": "c7c7f456f033eaee2a21e42f0aa3988f1c96b9fa94502f60045d992d558c4f68"
+      }
+    },
+    {
+      "from": "vocab-n1:335",
+      "to": "vocab-n1:2251",
+      "equivalentSense": "Duplicate of the 環境アセスメント card, which teaches the same concept.",
+      "preservedContent": "Survivor 環境アセスメント/かんきょうあせすめんと keeps its accepted note and examples and teaches the word a learner needs for 環境影響評価, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Duplicate of the 環境アセスメント card, which teaches the same concept.",
+        "relationship": "Survivor: 環境アセスメント/かんきょうあせすめんと (vocab-n1:2251)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "d7b8e40f6a8167fa8a9ceb3c79eb9aec362d6a28dcc62d32626d5c556faa1556",
+      "toHash": "75a20dbc624e2f5eb834f5da913266cf45da4de64484dbad0598dfcc6408cb92",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:335 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "32d506816b0cec682cf03fa31d9d72bc5c7da528a4f785bcba20f96d075e2463",
+        "approvalHash": "32d506816b0cec682cf03fa31d9d72bc5c7da528a4f785bcba20f96d075e2463"
+      }
+    },
+    {
+      "from": "vocab-n1:338",
+      "to": "vocab-n2:944",
+      "equivalentSense": "Compositional 損失 plus 補償; the 補償 card covers the head word.",
+      "preservedContent": "Survivor 補償/ほしょう keeps its accepted note and examples and teaches the word a learner needs for 損失補償, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Compositional 損失 plus 補償; the 補償 card covers the head word.",
+        "relationship": "Survivor: 補償/ほしょう (vocab-n2:944)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "4d3ce79db610a895f6ff2664cbcfde4b43220ff17ef90d5195f4feff58c645d1",
+      "toHash": "0b5b5b5f90dcc4cf98b20fdd24c1520a0c2f10a77b29e86f886f47bef64f3439",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:338 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "c7f3132695d3f0eb56a52c0152606557422f5d9edc5a3e3f22120e67062fb484",
+        "approvalHash": "c7f3132695d3f0eb56a52c0152606557422f5d9edc5a3e3f22120e67062fb484"
+      }
+    },
+    {
+      "from": "vocab-n1:432",
+      "to": "vocab-n1:correction:shinkou-emerging",
+      "equivalentSense": "Compositional 新興 plus 産業; the 新興 card covers the key word.",
+      "preservedContent": "Survivor 新興/しんこう keeps its accepted note and examples and teaches the word a learner needs for 新興産業, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Compositional 新興 plus 産業; the 新興 card covers the key word.",
+        "relationship": "Survivor: 新興/しんこう (vocab-n1:correction:shinkou-emerging)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "9b6d4ccd748d727d1e2c1a17d6d8bb59f2652eb54c140fa5a3dba58d245060f9",
+      "toHash": "bf86915ea870c8c6db8d4f1606facd14dbc50ecdc2ffb4b4c2808ba1345a6e79",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:432 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "d02bb67ced779d595219efd7cda8f08365638c3e33ee02b13e33f8bef5d2434f",
+        "approvalHash": "d02bb67ced779d595219efd7cda8f08365638c3e33ee02b13e33f8bef5d2434f"
+      }
+    },
+    {
+      "from": "vocab-n1:525",
+      "to": "vocab-n2:correction:baibai-trade",
+      "equivalentSense": "Compositional 売買 plus 代金; the 売買 card covers the key word.",
+      "preservedContent": "Survivor 売買/ばいばい keeps its accepted note and examples and teaches the word a learner needs for 売買代金, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Compositional 売買 plus 代金; the 売買 card covers the key word.",
+        "relationship": "Survivor: 売買/ばいばい (vocab-n2:correction:baibai-trade)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "5043e19a8155caad70dd8cb5c9bbe0c26be57414784f7990f4de790da5661075",
+      "toHash": "6401454a4009b387751c257816adecdde277fdf52054a96042c21349af1f6943",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:525 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "4a5a413b7f25646a28cc8fe15dcdc78595c2c6577886e21bac6936e12352baba",
+        "approvalHash": "4a5a413b7f25646a28cc8fe15dcdc78595c2c6577886e21bac6936e12352baba"
+      }
+    },
+    {
+      "from": "vocab-n1:563",
+      "to": "vocab-n1:274",
+      "equivalentSense": "Compositional 償還 plus 期限; the 償還 card covers the key word.",
+      "preservedContent": "Survivor 償還/しょうかん keeps its accepted note and examples and teaches the word a learner needs for 償還期限, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Compositional 償還 plus 期限; the 償還 card covers the key word.",
+        "relationship": "Survivor: 償還/しょうかん (vocab-n1:274)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "9c8a66c83f4a3025dcced5081e53755efc577b0364c4993c65169d8d8f34c150",
+      "toHash": "232341cf2f83e3b22e369d2c14a425a09afec865c79d93737e4f0f97a442f871",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:563 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "4dfdab1881ac1e95f65aefe801ef6eb609ab9ddc80ad9acb833da5aa0840eb76",
+        "approvalHash": "4dfdab1881ac1e95f65aefe801ef6eb609ab9ddc80ad9acb833da5aa0840eb76"
+      }
+    },
+    {
+      "from": "vocab-n1:566",
+      "to": "vocab-n2:867",
+      "equivalentSense": "Compositional 金融 plus 仲介; the 仲介 card covers the head word.",
+      "preservedContent": "Survivor 仲介/ちゅうかい keeps its accepted note and examples and teaches the word a learner needs for 金融仲介, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Compositional 金融 plus 仲介; the 仲介 card covers the head word.",
+        "relationship": "Survivor: 仲介/ちゅうかい (vocab-n2:867)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "0997d2fe6011f56bd01fe15f1e166f7c61041549a23c1d6dc80b1d1cc7b66a72",
+      "toHash": "5eb943834bfdee5fe5e8b0ecd074f631de575b791250798766aa67d5974d8bda",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:566 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "afcc13d3cc1a956c1a329b64bb009a69649958e27b6e57fffc9e20a5f123d042",
+        "approvalHash": "afcc13d3cc1a956c1a329b64bb009a69649958e27b6e57fffc9e20a5f123d042"
+      }
+    },
+    {
+      "from": "vocab-n1:606",
+      "to": "vocab-n1:294",
+      "equivalentSense": "Compositional 二国間 plus 協定; the 二国間 card covers the key word.",
+      "preservedContent": "Survivor 二国間/にこくかん keeps its accepted note and examples and teaches the word a learner needs for 二国間協定, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Compositional 二国間 plus 協定; the 二国間 card covers the key word.",
+        "relationship": "Survivor: 二国間/にこくかん (vocab-n1:294)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "1df95296effbc3fd0dfe80918769fa1055f2776fd188af9ca8991fcba3b5b583",
+      "toHash": "5c11d3d5d76b820e8ecb96ebaafb6ff4520e94b5b24e2b7d4b8590181a0412b4",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:606 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "ab11376934b8b3fcdbbd7edb5874cc182820c00a93da911b30ff2cca930fa4c4",
+        "approvalHash": "ab11376934b8b3fcdbbd7edb5874cc182820c00a93da911b30ff2cca930fa4c4"
+      }
+    },
+    {
+      "from": "vocab-n1:610",
+      "to": "vocab-n1:599",
+      "equivalentSense": "Compositional 原産地 plus 規則; the 原産地 card covers the key word.",
+      "preservedContent": "Survivor 原産地/げんさんち keeps its accepted note and examples and teaches the word a learner needs for 原産地規則, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Compositional 原産地 plus 規則; the 原産地 card covers the key word.",
+        "relationship": "Survivor: 原産地/げんさんち (vocab-n1:599)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "37d045211d082b37c28e4c69d182a8419329d2f7030978b989ec0b3d699363b1",
+      "toHash": "040d8fc0f0f498fe34b0333b1be91d1a240f7047ded970445a6db9baa7d2f7bc",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:610 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "a79edffdfd48b499d6e73647869509a0cc06ee586cae12e23dd52e9844e5b39a",
+        "approvalHash": "a79edffdfd48b499d6e73647869509a0cc06ee586cae12e23dd52e9844e5b39a"
+      }
+    },
+    {
+      "from": "vocab-n1:611",
+      "to": "vocab-n4:262",
+      "equivalentSense": "Compositional 貿易 plus 統計; the 貿易 card covers the key word.",
+      "preservedContent": "Survivor 貿易/ぼうえき keeps its accepted note and examples and teaches the word a learner needs for 貿易統計, which is no word of its own; the retired ID redirects bookmarks and deep links to it.",
+      "retirement": {
+        "reason": "Compositional 貿易 plus 統計; the 貿易 card covers the key word.",
+        "relationship": "Survivor: 貿易/ぼうえき (vocab-n4:262)."
+      },
+      "state": "accepted",
+      "predecessorMergeHash": null,
+      "evidence": [
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "merge",
+          "retirement"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false
+      },
+      "fromHash": "1165d4d5c9e17bed9a0fb31c1608c896ff582206df53c8d878176d167bc46304",
+      "toHash": "cc8f3c4c610ef08a2eaf267c617eae5bfdf25d58857a3828354c03655397f8f4",
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the merge merge:vocab-n1:611 against the exact survivor content: the survivor teaches the same word and lists the retired spelling.",
+        "contentHash": "d6c8e86a54522d8b46dc266302caebf6534b6a5208a3f74bb3b5634078256a33",
+        "approvalHash": "d6c8e86a54522d8b46dc266302caebf6534b6a5208a3f74bb3b5634078256a33"
+      }
+    }
+  ]
+}

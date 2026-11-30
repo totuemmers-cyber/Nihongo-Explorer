@@ -1,0 +1,9169 @@
+// Teaching data; editorial sources in scripts/.
+window.GRAMMAR_DATA.push.apply(window.GRAMMAR_DATA, [
+  {
+    "id": "n1-kara-shite",
+    "pattern": "～からして",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "schon allein von ... her",
+    "explanation": "からして drückt aus, dass schon das erste oder offensichtlichste Beispiel ausreicht, um ein Urteil zu fällen. Oft negativ konnotiert. Es betont, dass bereits das erste Anzeichen etwas über das Ganze aussagt.",
+    "formation": "Nomen + からして",
+    "examples": [
+      {
+        "japanese": "彼は態度からして失礼だ。",
+        "cloze": {
+          "start": 4,
+          "answer": "からして",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は態度からして失礼だ。",
+            "german": "Schon allein seine Haltung ist unhöflich.",
+            "start": 4,
+            "answer": "からして",
+            "acceptedAnswers": [
+              "からして"
+            ],
+            "distractors": [
+              {
+                "text": "からする",
+                "reason": "Die Wörterbuchform verbindet hier nicht mit 失礼だ."
+              },
+              {
+                "text": "からします",
+                "reason": "Die finite Form beendet den Satz."
+              },
+              {
+                "text": "からした",
+                "reason": "Die attributive Vergangenheit passt hier nicht vor 失礼だ."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa taido kara shite shitsurei da.",
+        "german": "Schon allein seine Haltung ist unhöflich."
+      },
+      {
+        "japanese": "この店は外観からして高そうだ。",
+        "cloze": {
+          "start": 6,
+          "answer": "からして"
+        },
+        "romaji": "Kono mise wa gaikan kara shite takasō da.",
+        "german": "Schon vom Äußeren her wirkt dieser Laden teuer."
+      }
+    ],
+    "notes": "Nicht verwechseln mit からすると (Standpunkt). からして betont das erste Anzeichen.",
+    "related": [
+      "n1-kara-suru-to"
+    ]
+  },
+  {
+    "id": "n1-kara-suru-to",
+    "pattern": "～からすると/～からすれば",
+    "level": "N2",
+    "category": "Partikel",
+    "meaning": "vom Standpunkt ... aus gesehen",
+    "explanation": "からすると/からすれば drückt aus, dass man etwas aus einer bestimmten Perspektive oder aufgrund bestimmter Informationen beurteilt. Es wird verwendet, um eine Schlussfolgerung oder Meinung basierend auf einem Standpunkt zu formulieren.",
+    "formation": "Nomen + からすると/からすれば",
+    "examples": [
+      {
+        "japanese": "彼の様子からすると、何か問題があるようだ。",
+        "cloze": {
+          "start": 4,
+          "answer": "からすると",
+          "quiz": {
+            "level": "N2",
+            "japanese": "彼の様子からすると、何か問題があるようだ。",
+            "german": "Von seinem Verhalten her zu urteilen, scheint es ein Problem zu geben.",
+            "start": 4,
+            "answer": "からすると",
+            "acceptedAnswers": [
+              "からすると",
+              "からすれば",
+              "から見ると"
+            ],
+            "distractors": [
+              {
+                "text": "からするを",
+                "reason": "を bildet hier keine Schlussfolgerungsverbindung."
+              },
+              {
+                "text": "からするます",
+                "reason": "ます benötigt den Stamm し."
+              },
+              {
+                "text": "からすればな",
+                "reason": "な kann nicht an die Bedingung angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare no yōsu kara suru to, nanika mondai ga aru yō da.",
+        "german": "Von seinem Verhalten her zu urteilen, scheint es ein Problem zu geben."
+      },
+      {
+        "japanese": "経験からすれば、この方法が一番効果的だ。",
+        "cloze": {
+          "start": 2,
+          "answer": "からすれば"
+        },
+        "romaji": "Keiken kara sureba, kono hōhō ga ichiban kōkateki da.",
+        "german": "Von meiner Erfahrung her gesehen ist diese Methode am effektivsten."
+      },
+      {
+        "japanese": "私からすると、この計画は無理がある。",
+        "romaji": "Watashi kara suru to, kono keikaku wa muri ga aru.",
+        "german": "Aus meiner Sicht ist dieser Plan unrealistisch."
+      },
+      {
+        "japanese": "外見からすると、彼は30歳くらいだろう。",
+        "romaji": "Gaiken kara suru to, kare wa sanjussai kurai darō.",
+        "german": "Vom Aussehen her betrachtet dürfte er etwa 30 Jahre alt sein."
+      }
+    ],
+    "notes": "Ähnlich wie から見ると, aber formeller und oft für Schlussfolgerungen verwendet.",
+    "related": [
+      "n1-kara-shite",
+      "n2-kara-miru-to",
+      "n2-ni-shitara",
+      "n2-kara-iu-to",
+      "n2-tokoro-wo-miru-to"
+    ],
+    "legacyIds": [
+      "n2-kara-suru-to"
+    ]
+  },
+  {
+    "id": "n1-tari-tomo-nai",
+    "pattern": "～たりとも～ない",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "nicht einmal ein einziges",
+    "explanation": "たりとも～ない ist eine sehr nachdrückliche Verneinung, die betont, dass nicht einmal die geringste Menge oder Anzahl akzeptabel ist. Es wird oft mit Wörtern wie 一人、一つ、一日 verwendet und hat einen formellen, literarischen Ton.",
+    "formation": "Zählwort + たりとも + Verneinung",
+    "examples": [
+      {
+        "japanese": "一日たりとも休むことはできない。",
+        "romaji": "Ichinichi tari tomo yasumu koto wa dekinai.",
+        "german": "Ich kann nicht einen einzigen Tag ausruhen.",
+        "cloze": {
+          "start": 2,
+          "answer": "たりとも",
+          "quiz": {
+            "level": "N1",
+            "japanese": "一日たりとも休むことはできない。",
+            "german": "Ich kann nicht einen einzigen Tag ausruhen.",
+            "start": 2,
+            "answer": "たりとも",
+            "acceptedAnswers": [
+              "たりとも"
+            ],
+            "distractors": [
+              {
+                "text": "たりを",
+                "reason": "を bildet hier keine minimale Mengenbetonung."
+              },
+              {
+                "text": "たりな",
+                "reason": "な verbindet hier nicht mit 休むことはできない."
+              },
+              {
+                "text": "たりです",
+                "reason": "Die Kopula bildet hier keinen Anschluss."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "一人たりとも見逃すわけにはいかない。",
+        "romaji": "Hitori tari tomo minogasu wake ni wa ikanai.",
+        "german": "Ich darf nicht eine einzige Person entkommen lassen."
+      }
+    ],
+    "notes": "Sehr formell und nachdrücklich. Wird hauptsächlich in geschriebener oder formeller Sprache verwendet.",
+    "related": [
+      "n1-desura",
+      "n4-sae",
+      "n1-nari-tomo"
+    ]
+  },
+  {
+    "id": "n1-de-are",
+    "pattern": "～であれ",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "selbst wenn, ob",
+    "explanation": "であれ drückt aus, dass etwas unabhängig von den Umständen oder Bedingungen gilt. Es kann allein verwendet werden oder in der Form であれ～であれ. Diese Struktur hat einen formellen, schriftlichen Charakter.",
+    "formation": "Nomen + であれ / Fragepronomen + であれ",
+    "examples": [
+      {
+        "japanese": "誰であれ、ルールを守らなければならない。",
+        "cloze": {
+          "start": 1,
+          "answer": "であれ",
+          "quiz": {
+            "level": "N1",
+            "japanese": "誰であれ、ルールを守らなければならない。",
+            "german": "Wer auch immer es ist, muss die Regeln befolgen.",
+            "start": 1,
+            "answer": "であれ",
+            "acceptedAnswers": [
+              "であれ",
+              "でも"
+            ],
+            "distractors": [
+              {
+                "text": "であるを",
+                "reason": "を kann hier nicht an である anschließen."
+              },
+              {
+                "text": "であれな",
+                "reason": "な kann hier nicht an die konzessive Form anschließen."
+              },
+              {
+                "text": "でありまする",
+                "reason": "る kann nicht an ます angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Dare de are, rūru o mamora nakereba naranai.",
+        "german": "Wer auch immer es ist, muss die Regeln befolgen."
+      },
+      {
+        "japanese": "どんな理由であれ、暴力は許されない。",
+        "cloze": {
+          "start": 5,
+          "answer": "であれ"
+        },
+        "romaji": "Donna riyū de are, bōryoku wa yurusarenai.",
+        "german": "Welcher Grund auch immer, Gewalt ist nicht zu verzeihen."
+      }
+    ],
+    "notes": "Oft mit Fragepronomen wie 誰、何、どんな verwendet. Sehr formell.",
+    "related": [
+      "n1-de-are-de-are",
+      "n3-to-shitemo"
+    ]
+  },
+  {
+    "id": "n1-de-are-de-are",
+    "pattern": "～であれ～であれ",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "ob ... oder ..., egal ob",
+    "explanation": "であれ～であれ drückt aus, dass etwas unabhängig davon gilt, welche von mehreren Alternativen zutrifft. Es betont, dass das Ergebnis oder die Konsequenz in allen Fällen gleich ist. Diese Form ist sehr formell und wird hauptsächlich in geschriebener Sprache verwendet.",
+    "formation": "Nomen + であれ + Nomen + であれ",
+    "examples": [
+      {
+        "japanese": "昼であれ夜であれ、いつでも連絡してください。",
+        "romaji": "Hiru de are yoru de are, itsu demo renraku shite kudasai.",
+        "german": "Ob Tag oder Nacht, kontaktieren Sie mich jederzeit.",
+        "cloze": {
+          "start": 1,
+          "answer": "であれ",
+          "quiz": {
+            "level": "N1",
+            "japanese": "昼であれ夜であれ、いつでも連絡してください。",
+            "german": "Ob Tag oder Nacht, kontaktieren Sie mich jederzeit.",
+            "start": 1,
+            "answer": "であれ",
+            "acceptedAnswers": [
+              "であれ"
+            ],
+            "distractors": [
+              {
+                "text": "であるを",
+                "reason": "を kann hier nicht an である anschließen."
+              },
+              {
+                "text": "であれな",
+                "reason": "な kann hier nicht an die konzessive Form anschließen."
+              },
+              {
+                "text": "でありまする",
+                "reason": "る kann nicht an ます angehängt werden."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "男性であれ女性であれ、平等に扱うべきだ。",
+        "romaji": "Dansei de are josei de are, byōdō ni atsukau beki da.",
+        "german": "Ob Mann oder Frau, sie sollten gleich behandelt werden."
+      }
+    ],
+    "notes": "Formeller als ～でも～でも. Wird in offiziellen Kontexten bevorzugt.",
+    "related": [
+      "n1-de-are",
+      "n3-toshite-mo"
+    ]
+  },
+  {
+    "id": "n1-desura",
+    "pattern": "～ですら",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "sogar, selbst",
+    "explanation": "ですら ist eine nachdrückliche Partikel, die ausdrückt, dass selbst etwas Unerwartetes oder Extremes der Fall ist. Es ist stärker als でさえ und wird verwendet, um Überraschung oder Betonung auszudrücken. Oft wird damit ein extremes Beispiel angeführt.",
+    "formation": "Nomen + ですら",
+    "examples": [
+      {
+        "japanese": "子供ですらできることが、彼にはできない。",
+        "cloze": {
+          "start": 2,
+          "answer": "ですら",
+          "quiz": {
+            "level": "N1",
+            "japanese": "子供ですらできることが、彼にはできない。",
+            "german": "Was selbst ein Kind kann, kann er nicht.",
+            "start": 2,
+            "answer": "ですら",
+            "acceptedAnswers": [
+              "ですら",
+              "でも",
+              "さえ"
+            ],
+            "distractors": [
+              {
+                "text": "ですらな",
+                "reason": "な schließt hier nicht できること an."
+              },
+              {
+                "text": "ですらを",
+                "reason": "を kann hier nicht an die Hervorhebung anschließen."
+              },
+              {
+                "text": "ですらます",
+                "reason": "ます kann nicht an すら angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kodomo desura dekiru koto ga, kare ni wa dekinai.",
+        "german": "Was selbst ein Kind kann, kann er nicht."
+      },
+      {
+        "japanese": "親ですら彼の行動を理解できなかった。",
+        "cloze": {
+          "start": 1,
+          "answer": "ですら"
+        },
+        "romaji": "Oya desura kare no kōdō o rikai dekinakatta.",
+        "german": "Selbst seine Eltern konnten sein Verhalten nicht verstehen."
+      }
+    ],
+    "notes": "Formeller und nachdrücklicher als でさえ. Nicht in der gesprochenen Umgangssprache üblich.",
+    "related": [
+      "n4-sae",
+      "n1-tari-tomo-nai"
+    ]
+  },
+  {
+    "id": "n1-to-mo-naru-to",
+    "pattern": "～ともなると/～ともなれば",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "wenn es so weit kommt dass",
+    "explanation": "ともなると/ともなれば drückt aus, dass bei einem bestimmten hohen Level, Status oder Stadium besondere Umstände oder Erwartungen gelten. Es betont, dass die Situation oder der Status nicht gewöhnlich ist und daher besondere Konsequenzen hat.",
+    "formation": "Nomen + ともなると/ともなれば",
+    "examples": [
+      {
+        "japanese": "社長ともなると、責任も重くなる。",
+        "cloze": {
+          "start": 2,
+          "answer": "ともなると",
+          "quiz": {
+            "level": "N1",
+            "japanese": "社長ともなると、責任も重くなる。",
+            "german": "Wenn man Geschäftsführer ist, wird auch die Verantwortung schwerer.",
+            "start": 2,
+            "answer": "ともなると",
+            "acceptedAnswers": [
+              "ともなると",
+              "ともなれば"
+            ],
+            "distractors": [
+              {
+                "text": "ともなるを",
+                "reason": "を bildet hier keine Bedingung."
+              },
+              {
+                "text": "ともなるます",
+                "reason": "ます benötigt den Stamm なり."
+              },
+              {
+                "text": "ともなればな",
+                "reason": "な kann nicht an die Bedingung angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Shachō to mo naru to, sekinin mo omoku naru.",
+        "german": "Wenn man Geschäftsführer ist, wird auch die Verantwortung schwerer."
+      },
+      {
+        "japanese": "プロともなれば、毎日の練習が欠かせない。",
+        "cloze": {
+          "start": 2,
+          "answer": "ともなれば"
+        },
+        "romaji": "Puro to mo nareba, mainichi no renshū ga kakasenai.",
+        "german": "Wenn man Profi ist, ist tägliches Training unverzichtbar."
+      }
+    ],
+    "notes": "Betont einen besonderen Status oder Level. Oft mit になると austauschbar, aber ともなると ist nachdrücklicher.",
+    "related": [
+      "n1-to-areba"
+    ]
+  },
+  {
+    "id": "n1-nara-de-wa",
+    "pattern": "～ならでは",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "nur möglich bei, einzigartig für",
+    "explanation": "ならでは drückt aus, dass etwas nur für eine bestimmte Person, einen Ort oder eine Sache charakteristisch oder möglich ist. Es betont die Einzigartigkeit oder Besonderheit. Diese Konstruktion wird oft verwendet, um positive, einzigartige Eigenschaften hervorzuheben.",
+    "formation": "Nomen + ならでは (+ の + Nomen)",
+    "examples": [
+      {
+        "japanese": "これは京都ならではの料理だ。",
+        "cloze": {
+          "start": 5,
+          "answer": "ならでは",
+          "quiz": {
+            "level": "N1",
+            "japanese": "これは京都ならではの料理だ。",
+            "german": "Das ist ein Gericht, das nur in Kyoto möglich ist.",
+            "start": 5,
+            "answer": "ならでは",
+            "acceptedAnswers": [
+              "ならでは"
+            ],
+            "distractors": [
+              {
+                "text": "ならではな",
+                "reason": "Die folgende の-Verbindung verträgt kein zusätzliches な."
+              },
+              {
+                "text": "ならではを",
+                "reason": "を passt hier nicht vor の料理."
+              },
+              {
+                "text": "ならではます",
+                "reason": "ます kann nicht an ならでは angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kore wa Kyōto nara de wa no ryōri da.",
+        "german": "Das ist ein Gericht, das nur in Kyoto möglich ist."
+      },
+      {
+        "japanese": "彼ならではのアイデアだ。",
+        "cloze": {
+          "start": 1,
+          "answer": "ならでは"
+        },
+        "romaji": "Kare nara de wa no aidea da.",
+        "german": "Das ist eine Idee, die nur er haben kann."
+      }
+    ],
+    "notes": "Positiv konnotiert. Betont Einzigartigkeit und besondere Qualitäten.",
+    "related": [
+      "n2-ni-kagitte",
+      "n1-wo-oite-hoka-ni-nai"
+    ]
+  },
+  {
+    "id": "n1-ni-atte",
+    "pattern": "～にあって",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "in der Situation von",
+    "explanation": "にあって drückt aus, dass etwas in einer besonderen oder außergewöhnlichen Situation geschieht. Es wird verwendet, um den Kontext oder die Umstände hervorzuheben, unter denen etwas stattfindet. Diese Konstruktion ist sehr formell und wird hauptsächlich in geschriebener Sprache verwendet.",
+    "formation": "Nomen + にあって",
+    "examples": [
+      {
+        "japanese": "困難な状況にあっても、希望を失わない。",
+        "cloze": {
+          "start": 5,
+          "answer": "にあって",
+          "quiz": {
+            "level": "N1",
+            "japanese": "困難な状況にあっても、希望を失わない。",
+            "german": "Selbst in schwierigen Situationen verliert man die Hoffnung nicht.",
+            "start": 5,
+            "answer": "にあって",
+            "acceptedAnswers": [
+              "にあって",
+              "であって"
+            ],
+            "distractors": [
+              {
+                "text": "にあった",
+                "reason": "Vor も steht für diese Konzession die て-Form."
+              },
+              {
+                "text": "にある",
+                "reason": "Vor も steht hier die て-Form."
+              },
+              {
+                "text": "にあります",
+                "reason": "Die finite Form passt hier nicht vor も."
+              }
+            ]
+          }
+        },
+        "romaji": "Konnan na jōkyō ni atte mo, kibō o ushinawanai.",
+        "german": "Selbst in schwierigen Situationen verliert man die Hoffnung nicht."
+      },
+      {
+        "japanese": "このような危機にあって、団結が必要だ。",
+        "cloze": {
+          "start": 7,
+          "answer": "にあって"
+        },
+        "romaji": "Kono yō na kiki ni atte, danketsu ga hitsuyō da.",
+        "german": "In einer solchen Krise ist Zusammenhalt notwendig."
+      }
+    ],
+    "notes": "Sehr formell. Wird für außergewöhnliche oder besondere Situationen verwendet.",
+    "related": [
+      "n3-ni-oite",
+      "n1-to-atte"
+    ]
+  },
+  {
+    "id": "n1-ni-shite",
+    "pattern": "～にして",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "erst bei/mit, und gleichzeitig",
+    "explanation": "にして hat mehrere Bedeutungen: 1) Es drückt aus, dass etwas erst bei einem bestimmten Punkt oder Level erreicht wird. 2) Es kann auch bedeuten, dass jemand oder etwas gleichzeitig zwei Eigenschaften oder Rollen hat. Diese Konstruktion ist sehr formell und literarisch.",
+    "formation": "Nomen + にして",
+    "examples": [
+      {
+        "japanese": "彼は作家にして画家でもある。",
+        "cloze": {
+          "start": 4,
+          "answer": "にして",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は作家にして画家でもある。",
+            "german": "Er ist Schriftsteller und gleichzeitig auch Maler.",
+            "start": 4,
+            "answer": "にして",
+            "acceptedAnswers": [
+              "にして",
+              "であり"
+            ],
+            "distractors": [
+              {
+                "text": "にする",
+                "reason": "Die Wörterbuchform verbindet hier nicht mit 画家でもある."
+              },
+              {
+                "text": "にします",
+                "reason": "Die finite Form bildet hier keinen Aufzählungsanschluss."
+              },
+              {
+                "text": "にした",
+                "reason": "Die attributive Vergangenheit bildet hier keinen Aufzählungsanschluss."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa sakka ni shite gaka demo aru.",
+        "german": "Er ist Schriftsteller und gleichzeitig auch Maler."
+      },
+      {
+        "japanese": "50歳にして初めて成功を収めた。",
+        "cloze": {
+          "start": 3,
+          "answer": "にして"
+        },
+        "romaji": "Gojussai ni shite hajimete seikō o osameta.",
+        "german": "Erst mit 50 Jahren erzielte er seinen ersten Erfolg."
+      }
+    ],
+    "notes": "Sehr formell und literarisch. Hat verschiedene Nuancen je nach Kontext.",
+    "related": [
+      "n1-de-are",
+      "n1-to-mo-naru-to"
+    ]
+  },
+  {
+    "id": "n1-ni-sokushite",
+    "pattern": "～にそくして/～に即して",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "gemäß, in Übereinstimmung mit",
+    "explanation": "にそくして/に即して drückt aus, dass etwas in Übereinstimmung mit bestimmten Regeln, Prinzipien oder der Realität durchgeführt wird. Es betont, dass man sich strikt an etwas orientiert oder hält. Diese Ausdrucksweise ist formell und wird oft in geschäftlichen oder akademischen Kontexten verwendet.",
+    "formation": "Nomen + にそくして/に即して",
+    "examples": [
+      {
+        "japanese": "現実に即して計画を立てる必要がある。",
+        "cloze": {
+          "start": 2,
+          "answer": "に即して",
+          "quiz": {
+            "level": "N1",
+            "japanese": "現実に即して計画を立てる必要がある。",
+            "german": "Es ist notwendig, einen Plan gemäß der Realität aufzustellen.",
+            "start": 2,
+            "answer": "に即して",
+            "acceptedAnswers": [
+              "に即して",
+              "に基づいて"
+            ],
+            "distractors": [
+              {
+                "text": "を即して",
+                "reason": "Der Bezugsmaßstab benötigt に."
+              },
+              {
+                "text": "に即した",
+                "reason": "Die attributive Form passt hier nicht vor 計画を立てる."
+              },
+              {
+                "text": "に即します",
+                "reason": "Die finite Form bildet hier keinen Anschluss."
+              }
+            ]
+          }
+        },
+        "romaji": "Genjitsu ni sokushite keikaku o tateru hitsuyō ga aru.",
+        "german": "Es ist notwendig, einen Plan gemäß der Realität aufzustellen."
+      },
+      {
+        "japanese": "規則に即して処理してください。",
+        "cloze": {
+          "start": 2,
+          "answer": "に即して"
+        },
+        "romaji": "Kisoku ni sokushite shori shite kudasai.",
+        "german": "Bitte bearbeiten Sie es gemäß den Vorschriften."
+      }
+    ],
+    "notes": "Formell. Betont strikte Übereinstimmung mit Regeln oder Realität.",
+    "related": [
+      "n3-ni-shitagatte",
+      "n2-wo-motte"
+    ]
+  },
+  {
+    "id": "n1-ni-taeru",
+    "pattern": "～にたえる/～にたえない",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "wert sein / unerträglich",
+    "explanation": "にたえる hat zwei gegensätzliche Bedeutungen: 1) In positiver Form bedeutet es, dass etwas wert ist (鑑賞に堪える = wert anzusehen). 2) In negativer Form (にたえない) bedeutet es, dass etwas unerträglich ist oder man etwas nicht ertragen kann. Der Kontext bestimmt die Bedeutung.",
+    "formation": "Nomen / Verb (Wörterbuchform) + にたえる/にたえない",
+    "examples": [
+      {
+        "japanese": "この作品は鑑賞に堪える名作だ。",
+        "romaji": "Kono sakuhin wa kanshō ni taeru meisaku da.",
+        "german": "Dieses Werk ist ein Meisterwerk, das es wert ist, betrachtet zu werden.",
+        "cloze": {
+          "start": 7,
+          "answer": "に堪える",
+          "quiz": {
+            "level": "N1",
+            "japanese": "この作品は鑑賞に堪える名作だ。",
+            "german": "Dieses Werk ist ein Meisterwerk, das es wert ist, betrachtet zu werden.",
+            "start": 7,
+            "answer": "に堪える",
+            "acceptedAnswers": [
+              "に堪える",
+              "に値する"
+            ],
+            "distractors": [
+              {
+                "text": "に堪え",
+                "reason": "Die Stammform kann hier 名作 nicht attributiv bestimmen."
+              },
+              {
+                "text": "に堪えるます",
+                "reason": "ます wird nicht an die Wörterbuchform angehängt."
+              },
+              {
+                "text": "に堪えない",
+                "reason": "Dies verneint die Würdigkeit des Betrachtens."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "彼の演説は聞くに堪えないものだった。",
+        "romaji": "Kare no enzetsu wa kiku ni taenai mono datta.",
+        "german": "Seine Rede war unerträglich anzuhören."
+      }
+    ],
+    "notes": "Sehr formell. Die Bedeutung hängt stark vom Kontext ab (positiv vs. negativ). Nach Gefühlswörtern bedeutet ～に堪えない dagegen „überaus …“: 感謝の念に堪えない (ich bin zutiefst dankbar).",
+    "related": [
+      "n2-ni-ataru",
+      "n1-ni-taru"
+    ]
+  },
+  {
+    "id": "n1-ni-hikikae",
+    "pattern": "～にひきかえ",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "im Gegensatz zu",
+    "explanation": "にひきかえ wird verwendet, um einen starken Kontrast zwischen zwei Dingen hervorzuheben. Es drückt aus, dass im Gegensatz zu einer Sache eine andere sehr unterschiedlich ist. Oft wird damit eine negative Bewertung oder Enttäuschung über den Kontrast ausgedrückt.",
+    "formation": "Nomen/Satz + にひきかえ",
+    "examples": [
+      {
+        "japanese": "兄は真面目なのにひきかえ、弟は怠け者だ。",
+        "cloze": {
+          "start": 7,
+          "answer": "にひきかえ",
+          "quiz": {
+            "level": "N1",
+            "japanese": "兄は真面目なのにひきかえ、弟は怠け者だ。",
+            "german": "Im Gegensatz zum ernsthaften älteren Bruder ist der jüngere Bruder faul.",
+            "start": 7,
+            "answer": "にひきかえ",
+            "acceptedAnswers": [
+              "にひきかえ",
+              "に対して"
+            ],
+            "distractors": [
+              {
+                "text": "をひきかえ",
+                "reason": "Der Vergleichsbezug benötigt hier に."
+              },
+              {
+                "text": "にひきかえるます",
+                "reason": "ます wird nicht an die Wörterbuchform angehängt."
+              },
+              {
+                "text": "にひきかえな",
+                "reason": "な verbindet hier nicht den Gegensatz."
+              }
+            ]
+          }
+        },
+        "romaji": "Ani wa majime na no ni hikikae, otōto wa namakemono da.",
+        "german": "Im Gegensatz zum ernsthaften älteren Bruder ist der jüngere Bruder faul."
+      },
+      {
+        "japanese": "去年の好成績にひきかえ、今年は不振だ。",
+        "cloze": {
+          "start": 6,
+          "answer": "にひきかえ"
+        },
+        "romaji": "Kyonen no kōseiseki ni hikikae, kotoshi wa fushin da.",
+        "german": "Im Gegensatz zu den guten Ergebnissen letztes Jahr sind die diesjährigen schlecht."
+      }
+    ],
+    "notes": "Oft mit negativer Konnotation. Betont einen unerwünschten Kontrast.",
+    "related": [
+      "n4-ni-taishite",
+      "noni"
+    ]
+  },
+  {
+    "id": "n1-ni-mo-mashite",
+    "pattern": "～にもまして",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "mehr noch als",
+    "explanation": "にもまして drückt aus, dass etwas noch mehr oder stärker ist als ein anderer Zustand oder eine Vergleichsgröße. Es wird verwendet, um eine Steigerung oder einen Überbietung zu betonen. Diese Ausdrucksweise ist formell und wird oft in geschriebener Sprache verwendet.",
+    "formation": "Nomen + にもまして",
+    "examples": [
+      {
+        "japanese": "今年は去年にもまして暑い夏だった。",
+        "cloze": {
+          "start": 5,
+          "answer": "にもまして",
+          "quiz": {
+            "level": "N1",
+            "japanese": "今年は去年にもまして暑い夏だった。",
+            "german": "Dieser Sommer war noch heißer als letztes Jahr.",
+            "start": 5,
+            "answer": "にもまして",
+            "acceptedAnswers": [
+              "にもまして"
+            ],
+            "distractors": [
+              {
+                "text": "にもましました",
+                "reason": "Die finite Vergangenheit bildet hier keinen Vergleichsanschluss."
+              },
+              {
+                "text": "にもますて",
+                "reason": "Die て-Form von 増す lautet 増して."
+              },
+              {
+                "text": "にもましてな",
+                "reason": "な kann hier nicht angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kotoshi wa kyonen ni mo mashite atsui natsu datta.",
+        "german": "Dieser Sommer war noch heißer als letztes Jahr."
+      },
+      {
+        "japanese": "彼女は誰にもまして努力家だ。",
+        "cloze": {
+          "start": 4,
+          "answer": "にもまして"
+        },
+        "romaji": "Kanojo wa dare ni mo mashite doryokuka da.",
+        "german": "Sie ist mehr als jeder andere eine fleißige Person."
+      }
+    ],
+    "notes": "Formell. Betont eine Steigerung oder Überbietung im Vergleich.",
+    "related": [
+      "yori",
+      "n1-mo-saru-koto-nagara"
+    ]
+  },
+  {
+    "id": "n1-nomi-narazu",
+    "pattern": "～のみならず",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "nicht nur",
+    "explanation": "のみならず ist eine formelle Ausdrucksweise, die bedeutet 'nicht nur'. Es wird verwendet, um auszudrücken, dass etwas über den genannten Punkt hinausgeht und zusätzliche Aspekte umfasst. Diese Konstruktion wird hauptsächlich in formeller, geschriebener Sprache verwendet.",
+    "formation": "Nomen/Verb-辞書形/い-Adjektiv + のみならず",
+    "examples": [
+      {
+        "japanese": "彼は日本語のみならず、中国語も話せる。",
+        "cloze": {
+          "start": 5,
+          "answer": "のみならず",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は日本語のみならず、中国語も話せる。",
+            "german": "Er kann nicht nur Japanisch, sondern auch Chinesisch sprechen.",
+            "start": 5,
+            "answer": "のみならず",
+            "acceptedAnswers": [
+              "のみならず",
+              "だけでなく"
+            ],
+            "distractors": [
+              {
+                "text": "のみならずな",
+                "reason": "な kann hier nicht an die Verbindung angehängt werden."
+              },
+              {
+                "text": "のみならずを",
+                "reason": "を bildet hier keinen additiven Anschluss."
+              },
+              {
+                "text": "のみならずます",
+                "reason": "ます kann nicht an ず angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa nihongo nomi narazu, chūgokugo mo hanaseru.",
+        "german": "Er kann nicht nur Japanisch, sondern auch Chinesisch sprechen."
+      },
+      {
+        "japanese": "この製品は品質が良いのみならず、価格も手頃だ。",
+        "cloze": {
+          "start": 10,
+          "answer": "のみならず"
+        },
+        "romaji": "Kono seihin wa hinshitsu ga yoi nomi narazu, kakaku mo tegoro da.",
+        "german": "Dieses Produkt hat nicht nur gute Qualität, sondern auch einen erschwinglichen Preis."
+      }
+    ],
+    "notes": "Sehr formell. Wird hauptsächlich in geschriebener Sprache verwendet.",
+    "related": [
+      "n4-dake-de-naku",
+      "n2-ni-todomarazu"
+    ]
+  },
+  {
+    "id": "n1-wa-oroka",
+    "pattern": "～はおろか",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "geschweige denn",
+    "explanation": "はおろか drückt aus, dass nicht einmal das Einfachere oder Grundlegendere möglich ist, geschweige denn das Schwierigere oder Fortgeschrittenere. Es wird verwendet, um zu betonen, dass selbst ein niedrigeres Level nicht erreicht wird. Die Konstruktion folgt dem Muster: schwierigeres/höheres はおろか einfacheres/niedrigeres auch nicht.",
+    "formation": "Nomen + はおろか",
+    "examples": [
+      {
+        "japanese": "彼は漢字はおろか、ひらがなも読めない。",
+        "cloze": {
+          "start": 4,
+          "answer": "はおろか",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は漢字はおろか、ひらがなも読めない。",
+            "german": "Er kann nicht einmal Hiragana lesen, geschweige denn Kanji.",
+            "start": 4,
+            "answer": "はおろか",
+            "acceptedAnswers": [
+              "はおろか"
+            ],
+            "distractors": [
+              {
+                "text": "はおろかを",
+                "reason": "を bildet hier keinen steigernden Anschluss."
+              },
+              {
+                "text": "はおろかます",
+                "reason": "ます kann nicht direkt an おろか angehängt werden."
+              },
+              {
+                "text": "はおろかな",
+                "reason": "Die attributive Form schließt hier nicht ひらがなも読めない an."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa kanji wa oroka, hiragana mo yomenai.",
+        "german": "Er kann nicht einmal Hiragana lesen, geschweige denn Kanji."
+      },
+      {
+        "japanese": "忙しくて、旅行はおろか映画を見る時間もない。",
+        "cloze": {
+          "start": 7,
+          "answer": "はおろか"
+        },
+        "romaji": "Isogashikute, ryokō wa oroka eiga o miru jikan mo nai.",
+        "german": "Ich bin so beschäftigt, dass ich nicht einmal Zeit habe, einen Film zu sehen, geschweige denn zu reisen."
+      }
+    ],
+    "notes": "Betont, dass selbst das Einfachere nicht möglich ist. Das Schwierigere wird zuerst genannt.",
+    "related": [
+      "n3-dokoro-ka",
+      "n1-mo-saru-koto-nagara"
+    ]
+  },
+  {
+    "id": "n1-mo-saru-koto-nagara",
+    "pattern": "～もさることながら",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "nicht nur sondern auch",
+    "explanation": "もさることながら drückt aus, dass zwar der erste genannte Punkt wichtig oder bemerkenswert ist, aber der folgende Punkt noch wichtiger oder bemerkenswerter ist. Es wird verwendet, um zwei Aspekte hervorzuheben, wobei der zweite betont wird. Diese Konstruktion ist sehr formell.",
+    "formation": "Nomen + もさることながら",
+    "examples": [
+      {
+        "japanese": "彼の学歴もさることながら、実務経験が豊富だ。",
+        "cloze": {
+          "start": 4,
+          "answer": "もさることながら",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼の学歴もさることながら、実務経験が豊富だ。",
+            "german": "Nicht nur sein Bildungsabschluss ist bemerkenswert, sondern er hat auch reiche praktische Erfahrung.",
+            "start": 4,
+            "answer": "もさることながら",
+            "acceptedAnswers": [
+              "もさることながら"
+            ],
+            "distractors": [
+              {
+                "text": "もさることをながら",
+                "reason": "を kann hier nicht vor ながら stehen."
+              },
+              {
+                "text": "もさることながらな",
+                "reason": "な kann nicht an diese Verbindung angehängt werden."
+              },
+              {
+                "text": "もさることながらます",
+                "reason": "ます kann nicht an ながら angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare no gakureki mo saru koto nagara, jitsumu keiken ga hōfu da.",
+        "german": "Nicht nur sein Bildungsabschluss ist bemerkenswert, sondern er hat auch reiche praktische Erfahrung."
+      },
+      {
+        "japanese": "味もさることながら、この店は雰囲気が素晴らしい。",
+        "cloze": {
+          "start": 1,
+          "answer": "もさることながら"
+        },
+        "romaji": "Aji mo saru koto nagara, kono mise wa fun'iki ga subarashii.",
+        "german": "Nicht nur der Geschmack, sondern auch die Atmosphäre dieses Restaurants ist wunderbar."
+      }
+    ],
+    "notes": "Sehr formell. Betont den zweiten Punkt stärker als den ersten.",
+    "related": [
+      "n1-nomi-narazu",
+      "n1-ni-mo-mashite"
+    ]
+  },
+  {
+    "id": "n1-yue-ni",
+    "pattern": "～ゆえに",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "wegen, aufgrund von",
+    "explanation": "ゆえに ist eine sehr formelle und literarische Art, einen Grund oder eine Ursache auszudrücken. Es entspricht dem deutschen 'wegen' oder 'aufgrund von' und wird hauptsächlich in geschriebener, formeller Sprache verwendet. Es verleiht dem Satz einen ernsten, gehobenen Ton.",
+    "formation": "Nomen + ゆえに / な-Adjektiv-である + ゆえに / い-Adjektiv + ゆえに",
+    "examples": [
+      {
+        "japanese": "若さゆえの過ちだった。",
+        "romaji": "Wakasa yue no ayamachi datta.",
+        "german": "Es war ein Fehler aufgrund der Jugend."
+      },
+      {
+        "japanese": "経験不足ゆえに、失敗してしまった。",
+        "cloze": {
+          "start": 4,
+          "answer": "ゆえに",
+          "quiz": {
+            "level": "N1",
+            "japanese": "経験不足ゆえに、失敗してしまった。",
+            "german": "Wegen mangelnder Erfahrung bin ich gescheitert.",
+            "start": 4,
+            "answer": "ゆえに",
+            "acceptedAnswers": [
+              "ゆえに",
+              "のために"
+            ],
+            "distractors": [
+              {
+                "text": "ゆえを",
+                "reason": "を bildet hier keinen Grundanschluss."
+              },
+              {
+                "text": "ゆえな",
+                "reason": "な schließt hier nicht den Folgesatz an."
+              },
+              {
+                "text": "ゆえます",
+                "reason": "ます kann nicht an ゆえ angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Keiken busoku yue ni, shippai shite shimatta.",
+        "german": "Wegen mangelnder Erfahrung bin ich gescheitert."
+      }
+    ],
+    "notes": "Sehr formell und literarisch. Wird hauptsächlich in geschriebener Sprache verwendet.",
+    "related": [
+      "node",
+      "n2-ni-hoka-naranai",
+      "n2-ni-tsuki"
+    ]
+  },
+  {
+    "id": "n1-wo-oite-hoka-ni-nai",
+    "pattern": "～をおいてほかにない",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "es gibt nichts außer",
+    "explanation": "をおいてほかにない drückt nachdrücklich aus, dass es keine andere Wahl oder Alternative gibt als die genannte Person oder Sache. Es betont, dass nur diese eine Option in Frage kommt. Diese Ausdrucksweise ist sehr formell und wird oft verwendet, um die absolute Eignung oder Notwendigkeit von etwas zu betonen.",
+    "formation": "Nomen + をおいてほかにない",
+    "examples": [
+      {
+        "japanese": "この仕事は彼をおいてほかにない。",
+        "cloze": {
+          "start": 6,
+          "answer": "をおいてほかにない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "この仕事は彼をおいてほかにない。",
+            "german": "Für diese Arbeit gibt es niemanden außer ihm.",
+            "start": 6,
+            "answer": "をおいてほかにない",
+            "acceptedAnswers": [
+              "をおいてほかにない"
+            ],
+            "distractors": [
+              {
+                "text": "をおいてほかにある",
+                "reason": "Dies behauptet weitere Möglichkeiten statt Ausschließlichkeit."
+              },
+              {
+                "text": "をおいてほかにないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "をおいてほかをない",
+                "reason": "ない verlangt hier keine Objektpartikel."
+              }
+            ]
+          }
+        },
+        "romaji": "Kono shigoto wa kare o oite hoka ni nai.",
+        "german": "Für diese Arbeit gibt es niemanden außer ihm."
+      },
+      {
+        "japanese": "今この問題を解決できるのは、あなたをおいてほかにない。",
+        "cloze": {
+          "start": 17,
+          "answer": "をおいてほかにない"
+        },
+        "romaji": "Ima kono mondai o kaiketsu dekiru no wa, anata o oite hoka ni nai.",
+        "german": "Niemand außer dir kann dieses Problem jetzt lösen."
+      }
+    ],
+    "notes": "Sehr nachdrücklich. Betont die Einzigartigkeit oder absolute Eignung.",
+    "related": [
+      "n1-nara-de-wa",
+      "shika-nai"
+    ]
+  },
+  {
+    "id": "n1-wo-kawakiri-ni",
+    "pattern": "～を皮切りに / ～を皮切りとして",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "angefangen mit",
+    "explanation": "を皮切りに drückt aus, dass etwas der Ausgangspunkt oder Beginn einer Serie von Ereignissen oder Aktivitäten ist. Es wird verwendet, um zu zeigen, dass nach dem ersten Ereignis weitere folgen. Diese Konstruktion wird oft im Kontext von Tourneen, Veranstaltungsreihen oder Entwicklungen verwendet.",
+    "formation": "Nomen + を皮切りに",
+    "examples": [
+      {
+        "japanese": "東京を皮切りに、全国ツアーを行う。",
+        "cloze": {
+          "start": 2,
+          "answer": "を皮切りに",
+          "quiz": {
+            "level": "N1",
+            "japanese": "東京を皮切りに、全国ツアーを行う。",
+            "german": "Angefangen mit Tokyo führen wir eine landesweite Tournee durch.",
+            "start": 2,
+            "answer": "を皮切りに",
+            "acceptedAnswers": [
+              "を皮切りに"
+            ],
+            "distractors": [
+              {
+                "text": "を皮切りを",
+                "reason": "Die Wendung schließt mit に an."
+              },
+              {
+                "text": "に皮切りに",
+                "reason": "Der Ausgangspunkt benötigt を."
+              },
+              {
+                "text": "を皮切ります",
+                "reason": "ます kann nicht direkt an 皮切り angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Tōkyō o kawakiri ni, zenkoku tsuā o okonau.",
+        "german": "Angefangen mit Tokyo führen wir eine landesweite Tournee durch."
+      },
+      {
+        "japanese": "この事件を皮切りに、様々な問題が明るみに出た。",
+        "cloze": {
+          "start": 4,
+          "answer": "を皮切りに"
+        },
+        "romaji": "Kono jiken o kawakiri ni, samazama na mondai ga akarumi ni deta.",
+        "german": "Angefangen mit diesem Vorfall kamen verschiedene Probleme ans Licht."
+      },
+      {
+        "japanese": "この事件を皮切りに、様々な問題が明らかになった。",
+        "romaji": "Kono jiken o kawakiri ni, samazama na mondai ga akiraka ni natta.",
+        "german": "Ausgehend von diesem Vorfall wurden verschiedene Probleme offensichtlich."
+      }
+    ],
+    "notes": "Wird oft für Tourneen, Veranstaltungsreihen oder Entwicklungen verwendet.",
+    "related": [
+      "n3-o-hajime",
+      "n1-wo-hete"
+    ],
+    "legacyIds": [
+      "n1-wokawakiritoshite"
+    ]
+  },
+  {
+    "id": "n1-wo-hete",
+    "pattern": "～を経て",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "über, durch (Prozess/Zeit)",
+    "explanation": "を経て drückt aus, dass etwas durch einen bestimmten Prozess, Zeitraum oder eine Reihe von Stationen durchlaufen wurde. Es betont den Verlauf oder die Entwicklung über Zeit oder Raum. Diese Konstruktion wird oft verwendet, um historische Entwicklungen, Karrierewege oder Reisen zu beschreiben.",
+    "formation": "Nomen + を経て",
+    "examples": [
+      {
+        "japanese": "長い議論を経て、ようやく合意に達した。",
+        "cloze": {
+          "start": 4,
+          "answer": "を経て",
+          "quiz": {
+            "level": "N1",
+            "japanese": "長い議論を経て、ようやく合意に達した。",
+            "german": "Nach langen Diskussionen haben wir endlich eine Einigung erreicht.",
+            "start": 4,
+            "answer": "を経て",
+            "acceptedAnswers": [
+              "を経て"
+            ],
+            "distractors": [
+              {
+                "text": "を経た",
+                "reason": "Die attributive Form verbindet hier nicht den Folgesatz."
+              },
+              {
+                "text": "を経ます",
+                "reason": "Die finite Form bildet hier keinen Anschluss."
+              },
+              {
+                "text": "に経て",
+                "reason": "Die durchlaufene Phase benötigt を."
+              }
+            ]
+          }
+        },
+        "romaji": "Nagai giron o hete, yōyaku gōi ni tasshita.",
+        "german": "Nach langen Diskussionen haben wir endlich eine Einigung erreicht."
+      },
+      {
+        "japanese": "彼は様々な職を経て、今の地位についた。",
+        "cloze": {
+          "start": 6,
+          "answer": "を経て"
+        },
+        "romaji": "Kare wa samazama na shoku o hete, ima no chii ni tsuita.",
+        "german": "Nachdem er verschiedene Positionen durchlaufen hat, erreichte er seine jetzige Position."
+      }
+    ],
+    "notes": "Betont den Prozess oder die Entwicklung über Zeit. Formell.",
+    "related": [
+      "n3-o-tsujite",
+      "n1-wo-kawakiri-ni"
+    ]
+  },
+  {
+    "id": "n1-wo-mono-tomo-sezu-ni",
+    "pattern": "～をものともせずに",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "ungeachtet, trotz",
+    "explanation": "をものともせずに drückt aus, dass jemand trotz Schwierigkeiten, Hindernissen oder widrigen Umständen entschlossen handelt, ohne sich davon beeinflussen zu lassen. Es betont den starken Willen und die Entschlossenheit, sich nicht von Problemen abhalten zu lassen. Diese Konstruktion hat oft eine bewundernde Konnotation.",
+    "formation": "Nomen + をものともせずに",
+    "examples": [
+      {
+        "japanese": "彼は困難をものともせずに挑戦し続けた。",
+        "cloze": {
+          "start": 4,
+          "answer": "をものともせずに",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は困難をものともせずに挑戦し続けた。",
+            "german": "Er hat ungeachtet der Schwierigkeiten weiterhin Herausforderungen angenommen.",
+            "start": 4,
+            "answer": "をものともせずに",
+            "acceptedAnswers": [
+              "をものともせずに"
+            ],
+            "distractors": [
+              {
+                "text": "をものともせずを",
+                "reason": "を bildet hier keinen adverbialen Anschluss."
+              },
+              {
+                "text": "をものともしないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              },
+              {
+                "text": "をものともせずな",
+                "reason": "な kann hier nicht angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa konnan o mono tomo sezu ni chōsen shi tsuzuketa.",
+        "german": "Er hat ungeachtet der Schwierigkeiten weiterhin Herausforderungen angenommen."
+      },
+      {
+        "japanese": "嵐をものともせずに出発した。",
+        "cloze": {
+          "start": 1,
+          "answer": "をものともせずに"
+        },
+        "romaji": "Arashi o mono tomo sezu ni shuppatsu shita.",
+        "german": "Trotz des Sturms sind sie aufgebrochen."
+      }
+    ],
+    "notes": "Betont Entschlossenheit und starken Willen. Oft mit bewundernder Konnotation.",
+    "related": [
+      "n3-ni-mo-kakawarazu",
+      "n1-wo-yoso-ni"
+    ]
+  },
+  {
+    "id": "n1-wo-yoso-ni",
+    "pattern": "～をよそに",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "ungeachtet, ignorierend",
+    "explanation": "をよそに drückt aus, dass jemand etwas tut, ohne Rücksicht auf die Gefühle, Erwartungen oder die Situation anderer zu nehmen. Es betont, dass die Handlung im Gegensatz zu dem steht, was erwartet oder gewünscht wird. Diese Konstruktion hat oft eine kritische oder negative Konnotation.",
+    "formation": "Nomen + をよそに",
+    "examples": [
+      {
+        "japanese": "親の心配をよそに、彼は危険な仕事を続けている。",
+        "cloze": {
+          "start": 4,
+          "answer": "をよそに",
+          "quiz": {
+            "level": "N1",
+            "japanese": "親の心配をよそに、彼は危険な仕事を続けている。",
+            "german": "Ungeachtet der Sorgen seiner Eltern führt er weiterhin eine gefährliche Arbeit aus.",
+            "start": 4,
+            "answer": "をよそに",
+            "acceptedAnswers": [
+              "をよそに"
+            ],
+            "distractors": [
+              {
+                "text": "をよそを",
+                "reason": "Die Wendung schließt mit に an."
+              },
+              {
+                "text": "をよそな",
+                "reason": "な bildet hier keinen adverbialen Anschluss."
+              },
+              {
+                "text": "をよそます",
+                "reason": "ます kann nicht an よそ angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Oya no shinpai o yoso ni, kare wa kiken na shigoto o tsuzukete iru.",
+        "german": "Ungeachtet der Sorgen seiner Eltern führt er weiterhin eine gefährliche Arbeit aus."
+      },
+      {
+        "japanese": "周囲の反対をよそに、彼女は計画を実行した。",
+        "cloze": {
+          "start": 5,
+          "answer": "をよそに"
+        },
+        "romaji": "Shūi no hantai o yoso ni, kanojo wa keikaku o jikkō shita.",
+        "german": "Ignorierend den Widerstand der Umgebung führte sie ihren Plan aus."
+      }
+    ],
+    "notes": "Oft mit kritischer oder negativer Konnotation. Betont mangelnde Rücksichtnahme.",
+    "related": [
+      "n3-ni-mo-kakawarazu",
+      "n1-wo-mono-tomo-sezu-ni",
+      "n2-mo-kamawazu"
+    ]
+  },
+  {
+    "id": "n1-wo-yoginaku-sareru",
+    "pattern": "～を余儀なくされる",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "gezwungen werden zu",
+    "explanation": "を余儀なくされる drückt aus, dass man aufgrund äußerer Umstände oder Notwendigkeit zu etwas gezwungen wird, was man eigentlich nicht tun möchte. Es betont, dass keine Wahl besteht und man unwillig handeln muss. Diese Konstruktion wird oft in formellen oder offiziellen Kontexten verwendet.",
+    "formation": "Nomen + を余儀なくされる",
+    "examples": [
+      {
+        "japanese": "台風のため、イベントの中止を余儀なくされた。",
+        "romaji": "Taifū no tame, ibento no chūshi o yoginaku sareta.",
+        "german": "Wegen des Taifuns waren wir gezwungen, die Veranstaltung abzusagen.",
+        "cloze": {
+          "start": 13,
+          "answer": "を余儀なくされた",
+          "quiz": {
+            "level": "N1",
+            "japanese": "台風のため、イベントの中止を余儀なくされた。",
+            "german": "Wegen des Taifuns waren wir gezwungen, die Veranstaltung abzusagen.",
+            "start": 13,
+            "answer": "を余儀なくされた",
+            "acceptedAnswers": [
+              "を余儀なくされた"
+            ],
+            "distractors": [
+              {
+                "text": "を余儀なくされるました",
+                "reason": "Die höfliche Vergangenheit benötigt den Verbstamm."
+              },
+              {
+                "text": "を余儀なくされませんない",
+                "reason": "Die negativen Endungen können nicht so kombiniert werden."
+              },
+              {
+                "text": "を余儀なくされたます",
+                "reason": "ます kann nicht an die einfache Vergangenheit angehängt werden."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "経営難により、工場の閉鎖を余儀なくされた。",
+        "romaji": "Keiei nan ni yori, kōjō no heisa o yoginaku sareta.",
+        "german": "Aufgrund finanzieller Schwierigkeiten wurden wir zur Schließung der Fabrik gezwungen."
+      }
+    ],
+    "notes": "Formell. Betont unwillige Notwendigkeit aufgrund äußerer Umstände.",
+    "related": [
+      "n3-zaruwoenai",
+      "n4-wake-ni-ikanai"
+    ]
+  },
+  {
+    "id": "n1-wo-kagiri-ni",
+    "pattern": "～を限りに",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "mit … als Endpunkt, letztmals",
+    "explanation": "を限りに drückt aus, dass etwas zu einem bestimmten Zeitpunkt endet und danach nicht mehr fortgesetzt wird. Es markiert einen klaren Endpunkt oder Abschluss. Diese Konstruktion wird oft in offiziellen Ankündigungen verwendet, um das Ende von etwas zu verkünden.",
+    "formation": "Zeitpunkt/Nomen + を限りに",
+    "examples": [
+      {
+        "japanese": "今日を限りに、タバコをやめる。",
+        "cloze": {
+          "start": 2,
+          "answer": "を限りに",
+          "quiz": {
+            "level": "N1",
+            "japanese": "今日を限りに、タバコをやめる。",
+            "german": "Ab heute höre ich mit dem Rauchen auf.",
+            "start": 2,
+            "answer": "を限りに",
+            "acceptedAnswers": [
+              "を限りに"
+            ],
+            "distractors": [
+              {
+                "text": "を限りを",
+                "reason": "Die zeitliche Grenzangabe schließt mit に an."
+              },
+              {
+                "text": "に限りに",
+                "reason": "Die feste Wendung benötigt am Anfang を."
+              },
+              {
+                "text": "を限りな",
+                "reason": "な bildet hier keinen zeitlichen Anschluss."
+              }
+            ]
+          }
+        },
+        "romaji": "Kyō o kagiri ni, tabako o yameru.",
+        "german": "Ab heute höre ich mit dem Rauchen auf."
+      },
+      {
+        "japanese": "今月を限りに、この店は閉店します。",
+        "cloze": {
+          "start": 2,
+          "answer": "を限りに"
+        },
+        "romaji": "Kongetsu o kagiri ni, kono mise wa heiten shimasu.",
+        "german": "Mit Ende dieses Monats schließt dieses Geschäft."
+      }
+    ],
+    "notes": "Wird für offizielle Ankündigungen von Beendigungen verwendet. Markiert klaren Endpunkt.",
+    "related": [
+      "n2-wo-motte",
+      "n3-o-kikkake-ni"
+    ]
+  },
+  {
+    "id": "n1-wo-fumaete",
+    "pattern": "～を踏まえて",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "auf der Grundlage von",
+    "explanation": "を踏まえて drückt aus, dass man etwas unter Berücksichtigung oder auf Basis von bestimmten Informationen, Erfahrungen oder Umständen tut. Es betont, dass man die genannten Faktoren in seine Überlegungen oder Handlungen einbezieht. Diese Konstruktion wird oft in formellen oder geschäftlichen Kontexten verwendet.",
+    "formation": "Nomen + を踏まえて",
+    "examples": [
+      {
+        "japanese": "過去の経験を踏まえて、新しい計画を立てた。",
+        "cloze": {
+          "start": 5,
+          "answer": "を踏まえて",
+          "quiz": {
+            "level": "N1",
+            "japanese": "過去の経験を踏まえて、新しい計画を立てた。",
+            "german": "Auf der Grundlage vergangener Erfahrungen haben wir einen neuen Plan erstellt.",
+            "start": 5,
+            "answer": "を踏まえて",
+            "acceptedAnswers": [
+              "を踏まえて"
+            ],
+            "distractors": [
+              {
+                "text": "を踏まえた",
+                "reason": "Die attributive Form verbindet hier nicht den Folgesatz."
+              },
+              {
+                "text": "を踏まえます",
+                "reason": "Die finite Form bildet hier keinen Anschluss."
+              },
+              {
+                "text": "に踏まえて",
+                "reason": "Die berücksichtigte Grundlage benötigt を."
+              }
+            ]
+          }
+        },
+        "romaji": "Kako no keiken o fumaete, atarashii keikaku o tateta.",
+        "german": "Auf der Grundlage vergangener Erfahrungen haben wir einen neuen Plan erstellt."
+      },
+      {
+        "japanese": "調査結果を踏まえて、対策を検討する。",
+        "cloze": {
+          "start": 4,
+          "answer": "を踏まえて"
+        },
+        "romaji": "Chōsa kekka o fumaete, taisaku o kentō suru.",
+        "german": "Basierend auf den Untersuchungsergebnissen werden wir Gegenmaßnahmen prüfen."
+      }
+    ],
+    "notes": "Formell. Wird in geschäftlichen und offiziellen Kontexten verwendet.",
+    "related": [
+      "n3-ni-motozuite",
+      "n1-ni-sokushite"
+    ]
+  },
+  {
+    "id": "n1-to-atte",
+    "pattern": "～とあって",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "da weil (besonderer Umstand)",
+    "explanation": "とあって drückt aus, dass aufgrund eines besonderen oder außergewöhnlichen Umstands eine bestimmte Situation oder Reaktion eintritt. Es betont, dass der genannte Grund besonders oder ungewöhnlich ist und deshalb eine entsprechende Folge hat. Diese Konstruktion wird oft verwendet, um besondere Ereignisse oder Umstände zu beschreiben.",
+    "formation": "Nomen + とあって / Satz + とあって",
+    "examples": [
+      {
+        "japanese": "有名歌手のコンサートとあって、会場は満員だった。",
+        "cloze": {
+          "start": 10,
+          "answer": "とあって",
+          "quiz": {
+            "level": "N1",
+            "japanese": "有名歌手のコンサートとあって、会場は満員だった。",
+            "german": "Da es ein Konzert eines berühmten Sängers war, war der Veranstaltungsort voll.",
+            "start": 10,
+            "answer": "とあって",
+            "acceptedAnswers": [
+              "とあって",
+              "なので"
+            ],
+            "distractors": [
+              {
+                "text": "とあった",
+                "reason": "Die attributive Vergangenheit bildet hier keinen Grundanschluss."
+              },
+              {
+                "text": "とあります",
+                "reason": "Die finite Form bildet hier keinen Grundanschluss."
+              },
+              {
+                "text": "をあって",
+                "reason": "Die Begründungswendung benötigt と."
+              }
+            ]
+          }
+        },
+        "romaji": "Yūmei kashu no konsāto to atte, kaijō wa man'in datta.",
+        "german": "Da es ein Konzert eines berühmten Sängers war, war der Veranstaltungsort voll."
+      },
+      {
+        "japanese": "初売りとあって、朝から大勢の客が集まった。",
+        "cloze": {
+          "start": 3,
+          "answer": "とあって"
+        },
+        "romaji": "Hatsuuri to atte, asa kara ōzei no kyaku ga atsumatta.",
+        "german": "Da es der erste Verkaufstag war, versammelten sich seit dem Morgen viele Kunden."
+      }
+    ],
+    "notes": "Betont besondere oder außergewöhnliche Umstände als Grund.",
+    "related": [
+      "node",
+      "n1-ni-atte"
+    ]
+  },
+  {
+    "id": "n1-to-areba",
+    "pattern": "～とあれば",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "wenn es der Fall ist dass",
+    "explanation": "とあれば drückt aus, dass wenn eine bestimmte Bedingung oder Situation eintritt, man bereit ist, alles Notwendige zu tun. Es betont die Entschlossenheit oder Bereitschaft, unter den genannten Umständen zu handeln. Diese Konstruktion wird oft verwendet, um starke Motivation oder Engagement auszudrücken.",
+    "formation": "Nomen/の + とあれば",
+    "examples": [
+      {
+        "japanese": "子供のためとあれば、何でもする。",
+        "cloze": {
+          "start": 5,
+          "answer": "とあれば",
+          "quiz": {
+            "level": "N1",
+            "japanese": "子供のためとあれば、何でもする。",
+            "german": "Wenn es für mein Kind ist, tue ich alles.",
+            "start": 5,
+            "answer": "とあれば",
+            "acceptedAnswers": [
+              "とあれば",
+              "なら"
+            ],
+            "distractors": [
+              {
+                "text": "とあるれば",
+                "reason": "Die Bedingung von ある lautet あれば."
+              },
+              {
+                "text": "をあれば",
+                "reason": "Die angenommene Aussage benötigt と."
+              },
+              {
+                "text": "とありますば",
+                "reason": "Die Bedingung wird nicht mit ますば gebildet."
+              }
+            ]
+          }
+        },
+        "romaji": "Kodomo no tame to areba, nan demo suru.",
+        "german": "Wenn es für mein Kind ist, tue ich alles."
+      },
+      {
+        "japanese": "会社の存続がかかっているとあれば、協力せざるを得ない。",
+        "cloze": {
+          "start": 12,
+          "answer": "とあれば"
+        },
+        "romaji": "Kaisha no sonzoku ga kakatte iru to areba, kyōryoku sezaru o enai.",
+        "german": "Wenn das Überleben der Firma auf dem Spiel steht, muss man kooperieren."
+      }
+    ],
+    "notes": "Betont Entschlossenheit oder Bereitschaft unter bestimmten Umständen.",
+    "related": [
+      "n1-to-atte",
+      "n4-nara"
+    ]
+  },
+  {
+    "id": "n1-to-ii-to-ii",
+    "pattern": "～といい～といい",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "sowohl als auch",
+    "explanation": "といい～といい wird verwendet, um mehrere Aspekte oder Beispiele aufzuzählen, die alle eine gemeinsame Bewertung oder Eigenschaft teilen. Es betont, dass sowohl das eine als auch das andere zutrifft. Diese Konstruktion wird oft verwendet, um eine umfassende Beurteilung zu geben.",
+    "formation": "Nomen + といい + Nomen + といい",
+    "examples": [
+      {
+        "japanese": "彼は性格といい、能力といい、完璧だ。",
+        "romaji": "Kare wa seikaku to ii, nōryoku to ii, kanpeki da.",
+        "german": "Sowohl seine Persönlichkeit als auch seine Fähigkeiten sind perfekt.",
+        "cloze": {
+          "start": 4,
+          "answer": "といい",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は性格といい、能力といい、完璧だ。",
+            "german": "Sowohl seine Persönlichkeit als auch seine Fähigkeiten sind perfekt.",
+            "start": 4,
+            "answer": "といい",
+            "acceptedAnswers": [
+              "といい"
+            ],
+            "distractors": [
+              {
+                "text": "をいい",
+                "reason": "Die aufzählende Wendung verwendet と."
+              },
+              {
+                "text": "といいまする",
+                "reason": "る kann nicht an ます angehängt werden."
+              },
+              {
+                "text": "といいな",
+                "reason": "な bildet hier keinen parallelen Bewertungsanschluss."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "この町は景色といい、食べ物といい、素晴らしい。",
+        "romaji": "Kono machi wa keshiki to ii, tabemono to ii, subarashii.",
+        "german": "Sowohl die Landschaft als auch das Essen dieser Stadt sind wunderbar."
+      }
+    ],
+    "notes": "Wird verwendet, um mehrere positive (oder negative) Aspekte zu betonen.",
+    "related": [
+      "mo",
+      "n1-de-are-de-are",
+      "n2-mo-nara-mo"
+    ]
+  },
+  {
+    "id": "n1-to-iedomo",
+    "pattern": "～といえども",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "obwohl, auch wenn",
+    "explanation": "といえども ist eine sehr formelle Ausdrucksweise für 'obwohl' oder 'auch wenn'. Es wird verwendet, um auszudrücken, dass selbst unter den genannten Umständen oder trotz einer bestimmten Eigenschaft etwas anderes der Fall ist. Diese Konstruktion hat einen literarischen, gehobenen Ton.",
+    "formation": "Nomen + といえども / Verb/Adjektiv + といえども",
+    "examples": [
+      {
+        "japanese": "いくら天才といえども、努力なしでは成功できない。",
+        "cloze": {
+          "start": 5,
+          "answer": "といえども",
+          "quiz": {
+            "level": "N1",
+            "japanese": "いくら天才といえども、努力なしでは成功できない。",
+            "german": "Auch wenn man ein Genie ist, kann man ohne Anstrengung keinen Erfolg haben.",
+            "start": 5,
+            "answer": "といえども",
+            "acceptedAnswers": [
+              "といえども",
+              "でも"
+            ],
+            "distractors": [
+              {
+                "text": "をいえども",
+                "reason": "Die zitierende Verbindung benötigt と."
+              },
+              {
+                "text": "といえどもな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "といえどもます",
+                "reason": "ます kann nicht an ども angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Ikura tensai to iedomo, doryoku nashi de wa seikō dekinai.",
+        "german": "Auch wenn man ein Genie ist, kann man ohne Anstrengung keinen Erfolg haben."
+      },
+      {
+        "japanese": "子供といえども、人権は尊重されるべきだ。",
+        "cloze": {
+          "start": 2,
+          "answer": "といえども"
+        },
+        "romaji": "Kodomo to iedomo, jinken wa sonchō sareru beki da.",
+        "german": "Auch wenn es Kinder sind, sollten ihre Menschenrechte respektiert werden."
+      }
+    ],
+    "notes": "Sehr formell und literarisch. Wird hauptsächlich in geschriebener Sprache verwendet.",
+    "related": [
+      "n3-to-shitemo",
+      "n1-de-are"
+    ]
+  },
+  {
+    "id": "n1-to-kitara",
+    "pattern": "～ときたら",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "was angeht (negativ)",
+    "explanation": "ときたら wird verwendet, um Kritik oder Unzufriedenheit über jemanden oder etwas auszudrücken. Es hebt ein Thema hervor, über das man sich beschweren möchte. Diese Konstruktion hat immer eine negative oder kritische Konnotation und wird in der gesprochenen Sprache verwendet.",
+    "formation": "Nomen + ときたら",
+    "examples": [
+      {
+        "japanese": "うちの息子ときたら、勉強もしないでゲームばかりだ。",
+        "cloze": {
+          "start": 5,
+          "answer": "ときたら",
+          "quiz": {
+            "level": "N1",
+            "japanese": "うちの息子ときたら、勉強もしないでゲームばかりだ。",
+            "german": "Was meinen Sohn angeht, er lernt nicht und spielt nur Spiele.",
+            "start": 5,
+            "answer": "ときたら",
+            "acceptedAnswers": [
+              "ときたら"
+            ],
+            "distractors": [
+              {
+                "text": "をきたら",
+                "reason": "Der herausgehobene Bezug benötigt と."
+              },
+              {
+                "text": "とくるたら",
+                "reason": "Die Bedingung von 来る lautet 来たら."
+              },
+              {
+                "text": "ときますたら",
+                "reason": "Die Bedingung wird nicht mit ますたら gebildet."
+              }
+            ]
+          }
+        },
+        "romaji": "Uchi no musuko to kitara, benkyō mo shinai de gēmu bakari da.",
+        "german": "Was meinen Sohn angeht, er lernt nicht und spielt nur Spiele."
+      },
+      {
+        "japanese": "最近の若者ときたら、礼儀を知らない。",
+        "cloze": {
+          "start": 5,
+          "answer": "ときたら"
+        },
+        "romaji": "Saikin no wakamono to kitara, reigi o shiranai.",
+        "german": "Was die heutige Jugend angeht, sie kennen keine Manieren."
+      }
+    ],
+    "notes": "Immer negativ oder kritisch konnotiert. Umgangssprachlich.",
+    "related": [
+      "n1-taruya",
+      "n4-nado",
+      "n2-ttara"
+    ]
+  },
+  {
+    "id": "n1-to-mo-arou",
+    "pattern": "～ともあろう",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "jemand vom Kaliber von",
+    "explanation": "ともあろう wird verwendet, um Überraschung oder Enttäuschung darüber auszudrücken, dass jemand mit einem bestimmten Status oder einer Position etwas Unerwartetes oder Unangemessenes getan hat. Es betont, dass man von dieser Person aufgrund ihrer Position mehr erwartet hätte. Diese Konstruktion hat oft eine kritische Konnotation.",
+    "formation": "Nomen + ともあろう (+ 者が/人が/方が)",
+    "examples": [
+      {
+        "japanese": "先生ともあろう人が、そんな間違いをするとは。",
+        "cloze": {
+          "start": 2,
+          "answer": "ともあろう",
+          "quiz": {
+            "level": "N1",
+            "japanese": "先生ともあろう人が、そんな間違いをするとは。",
+            "german": "Dass jemand vom Kaliber eines Lehrers einen solchen Fehler macht!",
+            "start": 2,
+            "answer": "ともあろう",
+            "acceptedAnswers": [
+              "ともあろう"
+            ],
+            "distractors": [
+              {
+                "text": "ともあろうな",
+                "reason": "Vor 人 steht hier kein zusätzliches な."
+              },
+              {
+                "text": "ともありまする",
+                "reason": "る kann nicht an ます angehängt werden."
+              },
+              {
+                "text": "ともあるう",
+                "reason": "Die Vermutungsform von ある lautet あろう."
+              }
+            ]
+          }
+        },
+        "romaji": "Sensei to mo arō hito ga, sonna machigai o suru to wa.",
+        "german": "Dass jemand vom Kaliber eines Lehrers einen solchen Fehler macht!"
+      },
+      {
+        "japanese": "社長ともあろう者が、約束を破るなんて信じられない。",
+        "cloze": {
+          "start": 2,
+          "answer": "ともあろう"
+        },
+        "romaji": "Shachō to mo arō mono ga, yakusoku o yaburu nante shinjirarenai.",
+        "german": "Es ist unglaublich, dass jemand vom Rang eines Geschäftsführers ein Versprechen bricht."
+      }
+    ],
+    "notes": "Drückt Überraschung oder Kritik aus. Betont unangemessenes Verhalten für den Status.",
+    "related": [
+      "noni",
+      "n1-to-kitara"
+    ]
+  },
+  {
+    "id": "n1-tote",
+    "pattern": "～とて",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "selbst wenn, auch",
+    "explanation": "とて ist eine literarische, altertümliche Form, die 'selbst wenn' oder 'auch' bedeutet. Es wird verwendet, um auszudrücken, dass selbst in einem extremen Fall etwas nicht möglich ist oder gilt. Diese Konstruktion findet sich hauptsächlich in literarischen Texten oder sehr formeller Sprache.",
+    "formation": "Nomen + とて",
+    "examples": [
+      {
+        "japanese": "いくら金持ちとて、幸せとは限らない。",
+        "cloze": {
+          "start": 6,
+          "answer": "とて",
+          "quiz": {
+            "level": "N1",
+            "japanese": "いくら金持ちとて、幸せとは限らない。",
+            "german": "Selbst wenn man reich ist, bedeutet das nicht unbedingt Glück.",
+            "start": 6,
+            "answer": "とて",
+            "acceptedAnswers": [
+              "とて",
+              "でも",
+              "といえども"
+            ],
+            "distractors": [
+              {
+                "text": "とてを",
+                "reason": "を bildet hier keinen konzessiven Anschluss."
+              },
+              {
+                "text": "とてな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "とてます",
+                "reason": "ます kann nicht direkt an とて angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Ikura kanemochi tote, shiawase to wa kagiranai.",
+        "german": "Selbst wenn man reich ist, bedeutet das nicht unbedingt Glück."
+      },
+      {
+        "japanese": "親とて、子供の全てを知ることはできない。",
+        "cloze": {
+          "start": 1,
+          "answer": "とて"
+        },
+        "romaji": "Oya tote, kodomo no subete o shiru koto wa dekinai.",
+        "german": "Auch Eltern können nicht alles über ihre Kinder wissen."
+      }
+    ],
+    "notes": "Sehr literarisch und altertümlich. Wird in moderner Umgangssprache kaum verwendet.",
+    "related": [
+      "n1-to-iedomo",
+      "n1-de-are"
+    ]
+  },
+  {
+    "id": "n1-ni-ataranai",
+    "pattern": "～にあたらない",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "nicht wert, kein Grund für",
+    "explanation": "にあたらない drückt aus, dass etwas nicht wert ist, getan zu werden, oder dass es keinen Grund gibt, sich auf eine bestimmte Weise zu verhalten. Es wird oft verwendet, um auszudrücken, dass eine Sorge, Angst oder Anstrengung unnötig ist. Diese Konstruktion ist formell.",
+    "formation": "Verb-辞書形 + にあたらない / Nomen + にあたらない",
+    "examples": [
+      {
+        "japanese": "そんなことで驚くにあたらない。",
+        "cloze": {
+          "start": 8,
+          "answer": "にあたらない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "そんなことで驚くにあたらない。",
+            "german": "Es ist nicht wert, sich darüber zu wundern.",
+            "start": 8,
+            "answer": "にあたらない",
+            "acceptedAnswers": [
+              "にあたらない"
+            ],
+            "distractors": [
+              {
+                "text": "にあたらないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "にあたるません",
+                "reason": "ません wird nicht an die Wörterbuchform angehängt."
+              },
+              {
+                "text": "にあたらないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              }
+            ]
+          }
+        },
+        "romaji": "Sonna koto de odoroku ni ataranai.",
+        "german": "Es ist nicht wert, sich darüber zu wundern."
+      },
+      {
+        "japanese": "心配するにあたらない。すぐに解決する。",
+        "cloze": {
+          "start": 4,
+          "answer": "にあたらない"
+        },
+        "romaji": "Shinpai suru ni ataranai. Sugu ni kaiketsu suru.",
+        "german": "Es gibt keinen Grund zur Sorge. Es wird bald gelöst."
+      }
+    ],
+    "notes": "Formell. Wird verwendet, um Unnötigkeit einer Handlung oder Emotion auszudrücken.",
+    "related": [
+      "n1-ni-taeru",
+      "nakutemo-ii"
+    ]
+  },
+  {
+    "id": "n1-ni-kagitta-koto-de-wa-nai",
+    "pattern": "～にかぎったことではない",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "nicht auf beschränkt",
+    "explanation": "にかぎったことではない drückt aus, dass etwas nicht nur auf einen bestimmten Fall, eine Person oder Situation beschränkt ist, sondern allgemeiner gilt. Es wird verwendet, um zu zeigen, dass ein Problem oder eine Eigenschaft weiter verbreitet ist als zunächst angenommen.",
+    "formation": "Nomen + にかぎったことではない",
+    "examples": [
+      {
+        "japanese": "この問題は日本にかぎったことではない。",
+        "cloze": {
+          "start": 7,
+          "answer": "にかぎったことではない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "この問題は日本にかぎったことではない。",
+            "german": "Dieses Problem ist nicht auf Japan beschränkt.",
+            "start": 7,
+            "answer": "にかぎったことではない",
+            "acceptedAnswers": [
+              "にかぎったことではない",
+              "に限らない"
+            ],
+            "distractors": [
+              {
+                "text": "にかぎったことだ",
+                "reason": "Dies bestätigt die Beschränkung auf Japan."
+              },
+              {
+                "text": "にかぎったことではないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "にかぎったことをない",
+                "reason": "Die nominale Verneinung benötigt ではない."
+              }
+            ]
+          }
+        },
+        "romaji": "Kono mondai wa Nihon ni kagitta koto de wa nai.",
+        "german": "Dieses Problem ist nicht auf Japan beschränkt."
+      },
+      {
+        "japanese": "若者にかぎったことではないが、最近マナーが悪くなっている。",
+        "cloze": {
+          "start": 2,
+          "answer": "にかぎったことではない"
+        },
+        "romaji": "Wakamono ni kagitta koto de wa nai ga, saikin manā ga waruku natte iru.",
+        "german": "Nicht nur auf junge Leute beschränkt, aber die Manieren werden in letzter Zeit schlechter."
+      }
+    ],
+    "notes": "Wird verwendet, um zu zeigen, dass etwas allgemeiner gilt als angenommen.",
+    "related": [
+      "n4-dake-de-naku",
+      "n2-ni-todomarazu"
+    ]
+  },
+  {
+    "id": "n1-ni-taru",
+    "pattern": "～に足る",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "wert sein, würdig",
+    "explanation": "に足る drückt aus, dass etwas wert ist oder würdig ist, getan oder empfangen zu werden. Es betont den Wert oder die Qualität von etwas. In negativer Form (に足りない) bedeutet es, dass etwas nicht wert ist oder nicht würdig ist. Diese Konstruktion ist sehr formell.",
+    "formation": "Verb-辞書形/Nomen + に足る",
+    "examples": [
+      {
+        "japanese": "この映画は見るに足る作品だ。",
+        "cloze": {
+          "start": 7,
+          "answer": "に足る",
+          "quiz": {
+            "level": "N1",
+            "japanese": "この映画は見るに足る作品だ。",
+            "german": "Dieser Film ist ein Werk, das es wert ist, gesehen zu werden.",
+            "start": 7,
+            "answer": "に足る",
+            "acceptedAnswers": [
+              "に足る",
+              "に値する"
+            ],
+            "distractors": [
+              {
+                "text": "に足り",
+                "reason": "Die Stammform kann hier 作品 nicht attributiv bestimmen."
+              },
+              {
+                "text": "に足るます",
+                "reason": "ます wird nicht an die Wörterbuchform angehängt."
+              },
+              {
+                "text": "に足らない",
+                "reason": "Dies verneint die Würdigkeit des Betrachtens."
+              }
+            ]
+          }
+        },
+        "romaji": "Kono eiga wa miru ni taru sakuhin da.",
+        "german": "Dieser Film ist ein Werk, das es wert ist, gesehen zu werden."
+      },
+      {
+        "japanese": "彼は信頼に足る人物だ。",
+        "cloze": {
+          "start": 4,
+          "answer": "に足る"
+        },
+        "romaji": "Kare wa shinrai ni taru jinbutsu da.",
+        "german": "Er ist eine Person, die des Vertrauens würdig ist."
+      },
+      {
+        "japanese": "これは信頼に足る情報だ。",
+        "romaji": "Kore wa shinrai ni taru jōhō da.",
+        "german": "Das ist eine vertrauenswürdige Information."
+      },
+      {
+        "japanese": "彼の業績は称賛に足るものだ。",
+        "romaji": "Kare no gyōseki wa shōsan ni taru mono da.",
+        "german": "Seine Leistungen sind lobenswert."
+      }
+    ],
+    "notes": "Sehr formell. Betont Wert oder Würdigkeit.",
+    "related": [
+      "n1-ni-taeru",
+      "n1-nihajinai"
+    ],
+    "legacyIds": [
+      "n1-nitaru"
+    ]
+  },
+  {
+    "id": "n1-ikan-ni-yorazu",
+    "pattern": "～いかんによらず",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "ungeachtet, unabhängig von",
+    "explanation": "いかんによらず drückt aus, dass etwas unabhängig von bestimmten Umständen, Bedingungen oder der Art und Weise gilt. Es betont, dass die genannten Faktoren keinen Einfluss auf das Ergebnis oder die Entscheidung haben. Diese Konstruktion ist sehr formell und wird oft in offiziellen Kontexten verwendet.",
+    "formation": "Nomen + のいかんによらず",
+    "examples": [
+      {
+        "japanese": "理由のいかんによらず、暴力は許されない。",
+        "cloze": {
+          "start": 3,
+          "answer": "いかんによらず",
+          "quiz": {
+            "level": "N1",
+            "japanese": "理由のいかんによらず、暴力は許されない。",
+            "german": "Ungeachtet des Grundes ist Gewalt nicht zu verzeihen.",
+            "start": 3,
+            "answer": "いかんによらず",
+            "acceptedAnswers": [
+              "いかんによらず",
+              "いかんにかかわらず"
+            ],
+            "distractors": [
+              {
+                "text": "いかんによる",
+                "reason": "Dies macht die Aussage vom Grund abhängig statt davon unabhängig."
+              },
+              {
+                "text": "いかんをよらず",
+                "reason": "Der Bezug benötigt に."
+              },
+              {
+                "text": "いかんによらずな",
+                "reason": "な kann hier nicht angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Riyū no ikan ni yorazu, bōryoku wa yurusarenai.",
+        "german": "Ungeachtet des Grundes ist Gewalt nicht zu verzeihen."
+      },
+      {
+        "japanese": "年齢のいかんによらず、誰でも参加できる。",
+        "cloze": {
+          "start": 3,
+          "answer": "いかんによらず"
+        },
+        "romaji": "Nenrei no ikan ni yorazu, dare demo sanka dekiru.",
+        "german": "Unabhängig vom Alter kann jeder teilnehmen."
+      }
+    ],
+    "notes": "Sehr formell. Wird in offiziellen Dokumenten und Ankündigungen verwendet.",
+    "related": [
+      "n3-ni-kakawarazu",
+      "n1-ikan-de-wa",
+      "n1-ikansen"
+    ]
+  },
+  {
+    "id": "n1-ikan-de-wa",
+    "pattern": "～いかんでは/～いかんによっては",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "je nachdem",
+    "explanation": "いかんでは/いかんによっては drückt aus, dass das Ergebnis oder die Konsequenz davon abhängt, wie etwas ist oder gemacht wird. Es betont, dass verschiedene Umstände zu verschiedenen Ergebnissen führen können. Diese Konstruktion ist sehr formell.",
+    "formation": "Nomen + のいかんでは/のいかんによっては",
+    "examples": [
+      {
+        "japanese": "やり方いかんでは、成功する可能性もある。",
+        "cloze": {
+          "start": 3,
+          "answer": "いかんでは",
+          "quiz": {
+            "level": "N1",
+            "japanese": "やり方いかんでは、成功する可能性もある。",
+            "german": "Je nach Vorgehensweise gibt es auch die Möglichkeit des Erfolgs.",
+            "start": 3,
+            "answer": "いかんでは",
+            "acceptedAnswers": [
+              "いかんでは",
+              "次第では"
+            ],
+            "distractors": [
+              {
+                "text": "いかんを",
+                "reason": "を bildet hier keine abhängige Bedingung."
+              },
+              {
+                "text": "いかんな",
+                "reason": "な kann hier den Folgesatz nicht anschließen."
+              },
+              {
+                "text": "いかんます",
+                "reason": "ます kann nicht direkt an いかん angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Yarikata ikan de wa, seikō suru kanōsei mo aru.",
+        "german": "Je nach Vorgehensweise gibt es auch die Möglichkeit des Erfolgs."
+      },
+      {
+        "japanese": "条件のいかんによっては、契約を見直す必要がある。",
+        "cloze": {
+          "start": 3,
+          "answer": "いかんによっては"
+        },
+        "romaji": "Jōken no ikan ni yotte wa, keiyaku o minaosu hitsuyō ga aru.",
+        "german": "Je nach den Bedingungen muss der Vertrag überprüft werden."
+      }
+    ],
+    "notes": "Sehr formell. Betont Abhängigkeit des Ergebnisses von Umständen.",
+    "related": [
+      "n4-ni-yotte",
+      "n1-ikan-ni-yorazu",
+      "n1-ikansen"
+    ]
+  },
+  {
+    "id": "n1-no-itari",
+    "pattern": "～の至り",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "Gipfel von (Ehre etc.)",
+    "explanation": "の至り drückt den Gipfel oder das Extrem eines Gefühls oder Zustands aus. Es wird hauptsächlich mit positiven Emotionen wie Ehre, Freude oder Dankbarkeit verwendet, kann aber auch mit negativen Emotionen erscheinen. Diese Konstruktion ist sehr formell und höflich.",
+    "formation": "Nomen + の至り",
+    "examples": [
+      {
+        "japanese": "このような賞をいただき、光栄の至りです。",
+        "cloze": {
+          "start": 14,
+          "answer": "の至り",
+          "quiz": {
+            "level": "N1",
+            "japanese": "このような賞をいただき、光栄の至りです。",
+            "german": "Einen solchen Preis zu erhalten ist mir eine große Ehre.",
+            "start": 14,
+            "answer": "の至り",
+            "acceptedAnswers": [
+              "の至り"
+            ],
+            "distractors": [
+              {
+                "text": "の至ります",
+                "reason": "Die finite Verbform passt hier nicht vor です."
+              },
+              {
+                "text": "を至り",
+                "reason": "Die Steigerungswendung verbindet das Nomen mit の."
+              },
+              {
+                "text": "の至りな",
+                "reason": "Vor です steht hier kein な."
+              }
+            ]
+          }
+        },
+        "romaji": "Kono yō na shō o itadaki, kōei no itari desu.",
+        "german": "Einen solchen Preis zu erhalten ist mir eine große Ehre."
+      },
+      {
+        "japanese": "皆様にご心配をおかけして、恐縮の至りです。",
+        "cloze": {
+          "start": 15,
+          "answer": "の至り"
+        },
+        "romaji": "Minasama ni go-shinpai o okake shite, kyōshuku no itari desu.",
+        "german": "Es tut mir sehr leid, Ihnen allen Sorgen bereitet zu haben."
+      }
+    ],
+    "notes": "Sehr formell und höflich. Wird hauptsächlich in formellen Ansprachen verwendet.",
+    "related": [
+      "n1-no-kiwami",
+      "n3-koto-da"
+    ]
+  },
+  {
+    "id": "n1-no-kiwami",
+    "pattern": "～の極み",
+    "level": "N1",
+    "category": "Partikel",
+    "meaning": "Höhepunkt von, Extrem von",
+    "explanation": "の極み drückt den absoluten Höhepunkt oder das Extrem eines Gefühls oder Zustands aus. Es wird sowohl mit positiven als auch negativen Emotionen verwendet und betont die Intensität. Diese Konstruktion ist sehr formell und literarisch.",
+    "formation": "Nomen + の極み",
+    "examples": [
+      {
+        "japanese": "彼の行動は無礼の極みだ。",
+        "cloze": {
+          "start": 7,
+          "answer": "の極み",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼の行動は無礼の極みだ。",
+            "german": "Sein Verhalten ist der Gipfel der Unhöflichkeit.",
+            "start": 7,
+            "answer": "の極み",
+            "acceptedAnswers": [
+              "の極み"
+            ],
+            "distractors": [
+              {
+                "text": "を極み",
+                "reason": "Die Steigerungswendung verbindet das Nomen mit の."
+              },
+              {
+                "text": "の極みます",
+                "reason": "ます kann nicht direkt an 極み angehängt werden."
+              },
+              {
+                "text": "の極みな",
+                "reason": "Vor だ steht hier kein な."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare no kōdō wa burei no kiwami da.",
+        "german": "Sein Verhalten ist der Gipfel der Unhöflichkeit."
+      },
+      {
+        "japanese": "このような栄誉を受けるとは、喜びの極みです。",
+        "cloze": {
+          "start": 16,
+          "answer": "の極み"
+        },
+        "romaji": "Kono yō na eiyo o ukeru to wa, yorokobi no kiwami desu.",
+        "german": "Eine solche Ehre zu erhalten ist der Gipfel der Freude."
+      }
+    ],
+    "notes": "Sehr formell und literarisch. Betont extreme Intensität eines Gefühls.",
+    "related": [
+      "n1-no-itari",
+      "n1-kiwamarinai"
+    ]
+  },
+  {
+    "id": "n1-zu-ni-wa-okanai",
+    "pattern": "～ずにはおかない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "unweigerlich, kann nicht anders als",
+    "explanation": "Drückt aus, dass eine Handlung oder ein Ereignis unweigerlich eintritt oder dass man nicht anders kann, als etwas zu tun. Diese Struktur betont die Unvermeidlichkeit oder Zwangsläufigkeit einer Handlung. Wird häufig verwendet, um starke Emotionen oder Reaktionen auszudrücken.",
+    "formation": "Verb-ない-Stamm + ずにはおかない (する→せずにはおかない)",
+    "examples": [
+      {
+        "japanese": "この映画は見る人を感動させずにはおかない。",
+        "cloze": {
+          "start": 13,
+          "answer": "ずにはおかない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "この映画は見る人を感動させずにはおかない。",
+            "german": "Dieser Film kann die Zuschauer nicht anders als bewegen.",
+            "start": 13,
+            "answer": "ずにはおかない",
+            "acceptedAnswers": [
+              "ずにはおかない"
+            ],
+            "distractors": [
+              {
+                "text": "ずにはおかないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "ずにはおくません",
+                "reason": "ません wird nicht an die Wörterbuchform angehängt."
+              },
+              {
+                "text": "ずにはおかないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              }
+            ]
+          }
+        },
+        "romaji": "Kono eiga wa miru hito o kandō sasezuni wa okanai.",
+        "german": "Dieser Film kann die Zuschauer nicht anders als bewegen."
+      },
+      {
+        "japanese": "彼の演説は聴衆を驚かせずにはおかなかった。",
+        "romaji": "Kare no enzetsu wa chōshū o odorokasezu ni wa okanakatta.",
+        "german": "Seine Rede konnte das Publikum nicht anders als überraschen."
+      }
+    ],
+    "notes": "Formell und literarisch. Die Form mit する ist せずにはおかない.",
+    "related": [
+      "n1-nai-de-wa-okanai",
+      "n1-zu-ni-wa-sumanai"
+    ]
+  },
+  {
+    "id": "n1-nai-de-wa-okanai",
+    "pattern": "～ないではおかない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "kann nicht umhin zu (Variante)",
+    "explanation": "Alternative Form zu ずにはおかない, die dieselbe Bedeutung der Unvermeidlichkeit ausdrückt. Diese Form ist etwas weniger formell, aber immer noch gehobene Sprache. Wird verwendet, um zu betonen, dass etwas zwangsläufig geschieht.",
+    "formation": "Verb-ない-Form + ではおかない",
+    "examples": [
+      {
+        "japanese": "この事実は世間を騒がせないではおかない。",
+        "cloze": {
+          "start": 11,
+          "answer": "ないではおかない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "この事実は世間を騒がせないではおかない。",
+            "german": "Diese Tatsache wird die Öffentlichkeit unweigerlich in Aufruhr versetzen.",
+            "start": 11,
+            "answer": "ないではおかない",
+            "acceptedAnswers": [
+              "ないではおかない"
+            ],
+            "distractors": [
+              {
+                "text": "ないではおかないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "ないではおくません",
+                "reason": "ません wird nicht an die Wörterbuchform angehängt."
+              },
+              {
+                "text": "ないではおかないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              }
+            ]
+          }
+        },
+        "romaji": "Kono jijitsu wa seken o sawagasenai de wa okanai.",
+        "german": "Diese Tatsache wird die Öffentlichkeit unweigerlich in Aufruhr versetzen."
+      },
+      {
+        "japanese": "彼女の美しさは人々を魅了しないではおかない。",
+        "cloze": {
+          "start": 13,
+          "answer": "ないではおかない"
+        },
+        "romaji": "Kanojo no utsukushisa wa hitobito o miryō shinai de wa okanai.",
+        "german": "Ihre Schönheit kann die Menschen nicht anders als faszinieren."
+      }
+    ],
+    "notes": "Synonym zu ずにはおかない. Beide Formen sind austauschbar.",
+    "related": [
+      "n1-zu-ni-wa-okanai",
+      "n1-nai-de-wa-sumanai"
+    ]
+  },
+  {
+    "id": "n1-zu-ni-wa-sumanai",
+    "pattern": "～ずにはすまない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "muss unbedingt, kann nicht vermeiden",
+    "explanation": "Drückt aus, dass man etwas unbedingt tun muss, um eine Situation zu bereinigen oder seiner Verantwortung gerecht zu werden. Diese Struktur betont moralische Verpflichtung oder soziale Notwendigkeit. Oft verwendet, wenn man sich schuldig fühlt oder Wiedergutmachung leisten muss.",
+    "formation": "Verb-ない-Stamm + ずにはすまない (する→せずにはすまない)",
+    "examples": [
+      {
+        "japanese": "約束を破ってしまったので、謝らずにはすまない。",
+        "cloze": {
+          "start": 15,
+          "answer": "ずにはすまない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "約束を破ってしまったので、謝らずにはすまない。",
+            "german": "Da ich das Versprechen gebrochen habe, muss ich mich unbedingt entschuldigen.",
+            "start": 15,
+            "answer": "ずにはすまない",
+            "acceptedAnswers": [
+              "ずにはすまない"
+            ],
+            "distractors": [
+              {
+                "text": "ずにはすむ",
+                "reason": "Dies behauptet, man könne ohne Entschuldigung auskommen."
+              },
+              {
+                "text": "ずにはすまないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "ずをはすまない",
+                "reason": "Die feste Verbindung benötigt に."
+              }
+            ]
+          }
+        },
+        "romaji": "Yakusoku o yabutte shimatta node, ayamarazu ni wa sumanai.",
+        "german": "Da ich das Versprechen gebrochen habe, muss ich mich unbedingt entschuldigen."
+      },
+      {
+        "japanese": "彼に迷惑をかけたから、お詫びをせずにはすまない。",
+        "cloze": {
+          "start": 16,
+          "answer": "ずにはすまない"
+        },
+        "romaji": "Kare ni meiwaku o kaketa kara, owabi o sezu ni wa sumanai.",
+        "german": "Da ich ihm Unannehmlichkeiten bereitet habe, muss ich mich unbedingt entschuldigen."
+      }
+    ],
+    "notes": "Betont moralische oder soziale Verpflichtung stärker als ずにはおかない.",
+    "related": [
+      "n1-zu-ni-wa-okanai",
+      "n1-nai-de-wa-sumanai"
+    ]
+  },
+  {
+    "id": "n1-nai-de-wa-sumanai",
+    "pattern": "～ないではすまない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "muss unbedingt (Variante)",
+    "explanation": "Alternative Form zu ずにはすまない mit identischer Bedeutung. Drückt aus, dass etwas getan werden muss, um eine Situation zu klären oder Verantwortung zu übernehmen. Diese Form ist etwas gebräuchlicher in der modernen Sprache als die ず-Form.",
+    "formation": "Verb-ない-Form + ではすまない",
+    "examples": [
+      {
+        "japanese": "この問題は説明しないではすまない。",
+        "cloze": {
+          "start": 8,
+          "answer": "ないではすまない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "この問題は説明しないではすまない。",
+            "german": "Dieses Problem muss unbedingt erklärt werden.",
+            "start": 8,
+            "answer": "ないではすまない",
+            "acceptedAnswers": [
+              "ないではすまない"
+            ],
+            "distractors": [
+              {
+                "text": "ないではすむ",
+                "reason": "Dies behauptet, man könne ohne Erklärung auskommen."
+              },
+              {
+                "text": "ないではすまないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "ないをはすまない",
+                "reason": "Die feste Verbindung benötigt で."
+              }
+            ]
+          }
+        },
+        "romaji": "Kono mondai wa setsumei shinai de wa sumanai.",
+        "german": "Dieses Problem muss unbedingt erklärt werden."
+      },
+      {
+        "japanese": "責任者として、辞職しないではすまないだろう。",
+        "cloze": {
+          "start": 10,
+          "answer": "ないではすまない"
+        },
+        "romaji": "Sekininsha toshite, jishoku shinai de wa sumanai darō.",
+        "german": "Als Verantwortlicher wird man wohl nicht umhinkommen zurückzutreten."
+      }
+    ],
+    "notes": "Synonym zu ずにはすまない. Beide Formen sind austauschbar.",
+    "related": [
+      "n1-zu-ni-wa-sumanai",
+      "n1-nai-de-wa-okanai"
+    ]
+  },
+  {
+    "id": "n1-te-yamanai",
+    "pattern": "～てやまない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "aufrichtig wünschen, nicht aufhören zu",
+    "explanation": "Drückt einen tiefen, unaufhörlichen Wunsch oder ein starkes Gefühl aus, das nicht nachlässt. Diese sehr formelle Struktur wird hauptsächlich in geschriebener Sprache verwendet. Oft mit Verben wie 願う (wünschen), 祈る (beten), 望む (hoffen) kombiniert.",
+    "formation": "Verb-て-Form + やまない",
+    "examples": [
+      {
+        "japanese": "皆様のご健康とご多幸を願ってやみません。",
+        "romaji": "Minasama no go-kenkō to go-takō o negatte yamimasen.",
+        "german": "Ich wünsche Ihnen von Herzen Gesundheit und Glück."
+      },
+      {
+        "japanese": "世界平和を祈ってやまない。",
+        "cloze": {
+          "start": 7,
+          "answer": "てやまない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "世界平和を祈ってやまない。",
+            "german": "Ich bete unaufhörlich für den Weltfrieden.",
+            "start": 7,
+            "answer": "てやまない",
+            "acceptedAnswers": [
+              "てやまない"
+            ],
+            "distractors": [
+              {
+                "text": "たやまない",
+                "reason": "Die Wendung benötigt nach 祈っ die て-Form."
+              },
+              {
+                "text": "てやまないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "てやむません",
+                "reason": "ません wird nicht an die Wörterbuchform angehängt."
+              }
+            ]
+          }
+        },
+        "romaji": "Sekai heiwa o inotte yamanai.",
+        "german": "Ich bete unaufhörlich für den Weltfrieden."
+      },
+      {
+        "japanese": "世界の平和を願って止まない。",
+        "romaji": "Sekai no heiwa o negatte yamanai.",
+        "german": "Ich wünsche mir unaufhörlich den Weltfrieden."
+      },
+      {
+        "japanese": "彼の成功を祈って止みません。",
+        "romaji": "Kare no seikō o inotte yamimasen.",
+        "german": "Ich bete inbrünstig für seinen Erfolg."
+      }
+    ],
+    "notes": "Sehr formell, oft in Reden, Grußworten oder schriftlichen Ansprachen verwendet.",
+    "related": [
+      "n4-tsuzukeru"
+    ],
+    "legacyIds": [
+      "n1-te-yamanu"
+    ]
+  },
+  {
+    "id": "n1-katagata",
+    "pattern": "～かたがた",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "bei der Gelegenheit, nebenbei",
+    "explanation": "Drückt aus, dass man zwei Dinge gleichzeitig tut oder einen Zweck mit einem anderen verbindet. Diese formelle Struktur wird verwendet, um zu zeigen, dass man eine Gelegenheit nutzt, um zwei Ziele zu erreichen. Häufig in höflicher oder geschäftlicher Korrespondenz.",
+    "formation": "Nomen + かたがた / Verb-ます-Stamm + かたがた",
+    "examples": [
+      {
+        "japanese": "お礼かたがた、ご挨拶に伺いました。",
+        "cloze": {
+          "start": 2,
+          "answer": "かたがた",
+          "quiz": {
+            "level": "N1",
+            "japanese": "お礼かたがた、ご挨拶に伺いました。",
+            "german": "Ich kam vorbei, um mich zu bedanken und gleichzeitig zu grüßen.",
+            "start": 2,
+            "answer": "かたがた",
+            "acceptedAnswers": [
+              "かたがた",
+              "がてら"
+            ],
+            "distractors": [
+              {
+                "text": "かたがたを",
+                "reason": "を bildet hier keinen Verbindungsanschluss."
+              },
+              {
+                "text": "かたがたな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "かたがたます",
+                "reason": "ます kann nicht direkt an かたがた angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Orei katagata, go-aisatsu ni ukagaimashita.",
+        "german": "Ich kam vorbei, um mich zu bedanken und gleichzeitig zu grüßen."
+      },
+      {
+        "japanese": "散歩かたがた、買い物に出かけた。",
+        "cloze": {
+          "start": 2,
+          "answer": "かたがた"
+        },
+        "romaji": "Sanpo katagata, kaimono ni dekaketa.",
+        "german": "Ich ging spazieren und erledigte dabei gleichzeitig Einkäufe."
+      }
+    ],
+    "notes": "Formell und höflich. Wird oft in Geschäftsbriefen oder formellen Situationen verwendet.",
+    "related": [
+      "n1-gatera",
+      "n2-wo-kanete"
+    ]
+  },
+  {
+    "id": "n1-gatera",
+    "pattern": "～がてら",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "bei Gelegenheit von, während",
+    "explanation": "Ähnlich wie かたがた, drückt aus, dass man eine Hauptaktivität ausführt und dabei nebenbei etwas anderes tut. Diese Struktur betont, dass die zweite Handlung eine Begleitung oder Ergänzung zur ersten ist. Die Hauptaktion steht vor がてら.",
+    "formation": "Nomen + がてら / Verb-ます-Stamm + がてら",
+    "examples": [
+      {
+        "japanese": "散歩がてら、郵便局に寄ってきた。",
+        "cloze": {
+          "start": 2,
+          "answer": "がてら",
+          "quiz": {
+            "level": "N1",
+            "japanese": "散歩がてら、郵便局に寄ってきた。",
+            "german": "Ich bin bei einem Spaziergang beim Postamt vorbeigegangen.",
+            "start": 2,
+            "answer": "がてら",
+            "acceptedAnswers": [
+              "がてら",
+              "かたがた"
+            ],
+            "distractors": [
+              {
+                "text": "がてらを",
+                "reason": "を bildet hier keinen Begleitumstandsanschluss."
+              },
+              {
+                "text": "がてらな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "がてらます",
+                "reason": "ます kann nicht direkt an がてら angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Sanpo gatera, yūbinkyoku ni yotte kita.",
+        "german": "Ich bin bei einem Spaziergang beim Postamt vorbeigegangen."
+      },
+      {
+        "japanese": "買い物がてら、友達に会ってきた。",
+        "cloze": {
+          "start": 3,
+          "answer": "がてら"
+        },
+        "romaji": "Kaimono gatera, tomodachi ni atte kita.",
+        "german": "Ich habe mich mit einem Freund getroffen, während ich einkaufen war."
+      }
+    ],
+    "notes": "Etwas weniger formell als かたがた. Hauptaktion steht vor がてら.",
+    "related": [
+      "n1-katagata",
+      "n3-tsuide-ni",
+      "n2-wo-kanete"
+    ]
+  },
+  {
+    "id": "n1-katawara",
+    "pattern": "～かたわら",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "neben, nebenbei",
+    "explanation": "Drückt aus, dass man zwei Aktivitäten parallel ausführt, wobei eine die Hauptbeschäftigung und die andere eine Nebentätigkeit ist. Diese Struktur wird verwendet, um parallele oder gleichzeitige Tätigkeiten zu beschreiben. Oft im Kontext von Beruf und Nebentätigkeit verwendet.",
+    "formation": "Nomen + のかたわら / Verb-辞書形 + かたわら",
+    "examples": [
+      {
+        "japanese": "彼は会社員のかたわら、小説を書いている。",
+        "cloze": {
+          "start": 6,
+          "answer": "かたわら",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は会社員のかたわら、小説を書いている。",
+            "german": "Nebenbei, dass er Büroangestellter ist, schreibt er auch Romane.",
+            "start": 6,
+            "answer": "かたわら",
+            "acceptedAnswers": [
+              "かたわら"
+            ],
+            "distractors": [
+              {
+                "text": "かたわらを",
+                "reason": "を bildet hier keinen Nebentätigkeitsanschluss."
+              },
+              {
+                "text": "かたわらな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "かたわらます",
+                "reason": "ます kann nicht direkt an かたわら angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa kaishain no katawara, shōsetsu o kaite iru.",
+        "german": "Nebenbei, dass er Büroangestellter ist, schreibt er auch Romane."
+      },
+      {
+        "japanese": "働くかたわら、大学で勉強している。",
+        "cloze": {
+          "start": 2,
+          "answer": "かたわら"
+        },
+        "romaji": "Hataraku katawara, daigaku de benkyō shite iru.",
+        "german": "Neben der Arbeit studiere ich an der Universität."
+      }
+    ],
+    "notes": "Betont die Gleichzeitigkeit zweier kontinuierlicher Aktivitäten, nicht nur einmaliger Handlungen.",
+    "related": [
+      "n1-katagata",
+      "n1-gatera"
+    ]
+  },
+  {
+    "id": "n1-shimatsu-da",
+    "pattern": "～始末だ",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "es endet damit dass (negativ)",
+    "explanation": "Drückt aus, dass eine Situation zu einem bedauerlichen oder negativen Ergebnis führt. Diese Struktur betont, dass die Dinge so schlimm geworden sind, dass ein unerwünschtes Resultat eingetreten ist. Wird nur für negative Situationen verwendet.",
+    "formation": "Verb-辞書形/た-Form + 始末だ",
+    "examples": [
+      {
+        "japanese": "借金が増えて、家を売る始末だ。",
+        "cloze": {
+          "start": 11,
+          "answer": "始末だ",
+          "quiz": {
+            "level": "N1",
+            "japanese": "借金が増えて、家を売る始末だ。",
+            "german": "Die Schulden nahmen so zu, dass es damit endete, dass ich das Haus verkaufen musste.",
+            "start": 11,
+            "answer": "始末だ",
+            "acceptedAnswers": [
+              "始末だ"
+            ],
+            "distractors": [
+              {
+                "text": "始末を",
+                "reason": "Die Objektpartikel schließt die Aussage nicht ab."
+              },
+              {
+                "text": "始末な",
+                "reason": "Die attributive Form schließt den Satz nicht ab."
+              },
+              {
+                "text": "始末ます",
+                "reason": "ます kann nicht direkt an 始末 angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Shakkin ga fuete, ie o uru shimatsu da.",
+        "german": "Die Schulden nahmen so zu, dass es damit endete, dass ich das Haus verkaufen musste."
+      },
+      {
+        "japanese": "彼は遅刻ばかりして、ついにクビになる始末だった。",
+        "cloze": {
+          "start": 18,
+          "answer": "始末だ"
+        },
+        "romaji": "Kare wa chikoku bakari shite, tsui ni kubi ni naru shimatsu datta.",
+        "german": "Er kam ständig zu spät und es endete schließlich damit, dass er gefeuert wurde."
+      },
+      {
+        "japanese": "お金を使いすぎて、借金をする始末だ。",
+        "romaji": "Okane o tsukaisugite, shakkin o suru shimatsu da.",
+        "german": "Ich gab zu viel Geld aus und musste mich sogar verschulden."
+      },
+      {
+        "japanese": "彼は遅刻ばかりで、ついにクビになる始末だった。",
+        "romaji": "Kare wa chikoku bakari de, tsui ni kubi ni naru shimatsu datta.",
+        "german": "Er kam ständig zu spät und wurde schließlich sogar gefeuert."
+      }
+    ],
+    "notes": "Ausschließlich für negative Situationen. Drückt Bedauern oder Kritik aus.",
+    "related": [
+      "n2-sue-ni",
+      "n4-you-ni-naru"
+    ],
+    "legacyIds": [
+      "n1-shimatsuda"
+    ]
+  },
+  {
+    "id": "n1-sobireru",
+    "pattern": "～そびれる",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "die Gelegenheit verpassen zu",
+    "explanation": "Drückt aus, dass man die Gelegenheit verpasst hat, etwas zu tun, obwohl man es vorhatte. Diese Struktur betont, dass man etwas nicht getan hat, weil der richtige Moment vorbei ist. Oft verbunden mit einem Gefühl des Bedauerns.",
+    "formation": "Verb-ます-Stamm + そびれる",
+    "examples": [
+      {
+        "japanese": "聞きたいことがあったのに、聞きそびれてしまった。",
+        "romaji": "Kikitai koto ga atta noni, kikisobirete shimatta.",
+        "german": "Ich hatte etwas, das ich fragen wollte, aber ich habe die Gelegenheit verpasst.",
+        "cloze": {
+          "start": 15,
+          "answer": "そびれて",
+          "quiz": {
+            "level": "N1",
+            "japanese": "聞きたいことがあったのに、聞きそびれてしまった。",
+            "german": "Ich hatte etwas, das ich fragen wollte, aber ich habe die Gelegenheit verpasst.",
+            "start": 15,
+            "answer": "そびれて",
+            "acceptedAnswers": [
+              "そびれて"
+            ],
+            "distractors": [
+              {
+                "text": "そびれた",
+                "reason": "しまった benötigt die て-Verbindung."
+              },
+              {
+                "text": "そびれる",
+                "reason": "しまった benötigt die て-Verbindung."
+              },
+              {
+                "text": "そびれます",
+                "reason": "Die finite Höflichkeitsform passt nicht vor しまった."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "朝ご飯を食べそびれて、お腹が空いた。",
+        "romaji": "Asa gohan o tabesobirete, onaka ga suita.",
+        "german": "Ich habe es verpasst zu frühstücken und bin jetzt hungrig."
+      }
+    ],
+    "notes": "Impliziert oft Bedauern über die verpasste Gelegenheit.",
+    "related": [
+      "te-shimau"
+    ]
+  },
+  {
+    "id": "n1-te-shikaru-beki",
+    "pattern": "～て然るべき / ～てしかるべき",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "sollte, es wäre angemessen",
+    "explanation": "Drückt aus, dass etwas natürlich, angemessen oder zu erwarten wäre. Diese formelle Struktur wird verwendet, um zu sagen, dass etwas so sein sollte, wie es die Vernunft oder Moral gebietet. Oft in kritischem oder bewertendem Kontext verwendet.",
+    "formation": "Verb-て-Form + 然るべき + Nomen",
+    "examples": [
+      {
+        "japanese": "この問題について、政府は説明して然るべきだ。",
+        "cloze": {
+          "start": 15,
+          "answer": "て然るべき",
+          "quiz": {
+            "level": "N1",
+            "japanese": "この問題について、政府は説明して然るべきだ。",
+            "german": "Die Regierung sollte dieses Problem angemessen erklären.",
+            "start": 15,
+            "answer": "て然るべき",
+            "acceptedAnswers": [
+              "て然るべき"
+            ],
+            "distractors": [
+              {
+                "text": "た然るべき",
+                "reason": "Die Wendung benötigt die て-Verbindung."
+              },
+              {
+                "text": "て然るべく",
+                "reason": "Die adverbiale Form passt hier nicht vor だ."
+              },
+              {
+                "text": "て然るべきな",
+                "reason": "Vor だ steht hier kein zusätzliches な."
+              }
+            ]
+          }
+        },
+        "romaji": "Kono mondai ni tsuite, seifu wa setsumei shite shikaru beki da.",
+        "german": "Die Regierung sollte dieses Problem angemessen erklären."
+      },
+      {
+        "japanese": "彼は責任者として謝罪して然るべき立場にある。",
+        "cloze": {
+          "start": 11,
+          "answer": "て然るべき"
+        },
+        "romaji": "Kare wa sekininsha toshite shazai shite shikaru beki tachiba ni aru.",
+        "german": "Als Verantwortlicher befindet er sich in einer Position, in der er sich entschuldigen sollte."
+      },
+      {
+        "japanese": "このような問題は早急に対処してしかるべきだ。",
+        "romaji": "Kono yō na mondai wa sakkyū ni taisho shite shikaru beki da.",
+        "german": "Solche Probleme sollten natürlich umgehend angegangen werden."
+      },
+      {
+        "japanese": "彼には感謝してしかるべきだ。",
+        "romaji": "Kare ni wa kansha shite shikaru beki da.",
+        "german": "Es wäre angemessen, ihm zu danken."
+      }
+    ],
+    "notes": "Sehr formell und literarisch. 然る (しかる) bedeutet 'so sein, angemessen sein'.",
+    "related": [
+      "n4-beki-da",
+      "n4-hazu-da"
+    ],
+    "legacyIds": [
+      "n1-teshikarubeki"
+    ]
+  },
+  {
+    "id": "n1-te-nao",
+    "pattern": "～てなお",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "selbst danach noch, trotzdem noch",
+    "explanation": "Drückt aus, dass selbst nachdem etwas getan wurde oder geschehen ist, ein Zustand oder eine Situation weiterhin besteht. Diese Struktur betont die Persistenz oder Hartnäckigkeit eines Zustands trotz vorheriger Handlungen. Wird verwendet, um Überraschung oder Bewunderung auszudrücken.",
+    "formation": "Verb-て-Form + なお",
+    "examples": [
+      {
+        "japanese": "何度も失敗してなお、彼は諦めなかった。",
+        "cloze": {
+          "start": 6,
+          "answer": "てなお",
+          "quiz": {
+            "level": "N1",
+            "japanese": "何度も失敗してなお、彼は諦めなかった。",
+            "german": "Selbst nachdem er viele Male gescheitert war, gab er noch nicht auf.",
+            "start": 6,
+            "answer": "てなお",
+            "acceptedAnswers": [
+              "てなお",
+              "ても"
+            ],
+            "distractors": [
+              {
+                "text": "たなお",
+                "reason": "Die verbindende Wendung benötigt die て-Form."
+              },
+              {
+                "text": "てなおな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "てなおます",
+                "reason": "ます kann nicht direkt an なお angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Nando mo shippai shite nao, kare wa akiramenakatta.",
+        "german": "Selbst nachdem er viele Male gescheitert war, gab er noch nicht auf."
+      },
+      {
+        "japanese": "説明を聞いてなお、理解できない。",
+        "cloze": {
+          "start": 5,
+          "answer": "てなお"
+        },
+        "romaji": "Setsumei o kiite nao, rikai dekinai.",
+        "german": "Selbst nachdem ich die Erklärung gehört habe, kann ich es immer noch nicht verstehen."
+      }
+    ],
+    "notes": "Betont die Fortsetzung eines Zustands trotz entgegenwirkender Faktoren.",
+    "related": [
+      "temo"
+    ]
+  },
+  {
+    "id": "n1-de-wa-aru-mai-shi",
+    "pattern": "～ではあるまいし",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "es ist ja nicht so dass",
+    "explanation": "Drückt aus, dass eine Situation oder ein Verhalten unangemessen ist, weil sie nicht der genannten extremen Situation entspricht. Diese Struktur wird verwendet, um zu kritisieren oder zu argumentieren, dass etwas übertrieben oder unangebracht ist. Oft mit einem Gefühl der Unzufriedenheit oder Kritik.",
+    "formation": "Nomen + ではあるまいし / Verb-辞書形 + のではあるまいし",
+    "examples": [
+      {
+        "japanese": "子供ではあるまいし、そんなことで泣くな。",
+        "cloze": {
+          "start": 2,
+          "answer": "ではあるまいし",
+          "quiz": {
+            "level": "N1",
+            "japanese": "子供ではあるまいし、そんなことで泣くな。",
+            "german": "Du bist doch kein Kind mehr, weine nicht wegen so etwas.",
+            "start": 2,
+            "answer": "ではあるまいし",
+            "acceptedAnswers": [
+              "ではあるまいし",
+              "ではないし"
+            ],
+            "distractors": [
+              {
+                "text": "ではあるませんし",
+                "reason": "ません wird nicht an die Wörterbuchform angehängt."
+              },
+              {
+                "text": "ではあるまいしな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "ではあるまいますし",
+                "reason": "ます kann nicht an まい angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kodomo de wa aru mai shi, sonna koto de naku na.",
+        "german": "Du bist doch kein Kind mehr, weine nicht wegen so etwas."
+      },
+      {
+        "japanese": "戦争ではあるまいし、そこまでする必要はない。",
+        "cloze": {
+          "start": 2,
+          "answer": "ではあるまいし"
+        },
+        "romaji": "Sensō de wa aru mai shi, soko made suru hitsuyō wa nai.",
+        "german": "Es ist ja kein Krieg, es ist nicht nötig, so weit zu gehen."
+      }
+    ],
+    "notes": "Drückt Kritik oder Unzufriedenheit aus. Impliziert, dass das Verhalten übertrieben ist.",
+    "related": [
+      "n3-wake-dewa-nai",
+      "n3-mono-da"
+    ]
+  },
+  {
+    "id": "n1-to-aimatte",
+    "pattern": "～と相まって",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "zusammen mit, gepaart mit",
+    "explanation": "Drückt aus, dass zwei oder mehr Faktoren zusammenwirken und ein bestimmtes Ergebnis erzeugen. Diese Struktur betont, dass verschiedene Elemente sich gegenseitig verstärken. Wird in formellen oder analytischen Kontexten verwendet, um Ursachen oder Faktoren zu beschreiben.",
+    "formation": "Nomen + と相まって",
+    "examples": [
+      {
+        "japanese": "好天と相まって、売り上げが伸びた。",
+        "cloze": {
+          "start": 2,
+          "answer": "と相まって",
+          "quiz": {
+            "level": "N1",
+            "japanese": "好天と相まって、売り上げが伸びた。",
+            "german": "Gepaart mit dem guten Wetter stiegen die Verkäufe.",
+            "start": 2,
+            "answer": "と相まって",
+            "acceptedAnswers": [
+              "と相まって"
+            ],
+            "distractors": [
+              {
+                "text": "を相まって",
+                "reason": "Der zusammenwirkende Faktor benötigt と."
+              },
+              {
+                "text": "と相まった",
+                "reason": "Die attributive Vergangenheit bildet hier keinen Anschluss."
+              },
+              {
+                "text": "と相まります",
+                "reason": "Die finite Form bildet hier keinen Anschluss."
+              }
+            ]
+          }
+        },
+        "romaji": "Kōten to aimatte, uriage ga nobita.",
+        "german": "Gepaart mit dem guten Wetter stiegen die Verkäufe."
+      },
+      {
+        "japanese": "彼の努力と才能が相まって、成功を収めた。",
+        "romaji": "Kare no doryoku to sainō ga aimatte, seikō o osameta.",
+        "german": "Seine Anstrengungen zusammen mit seinem Talent führten zum Erfolg."
+      }
+    ],
+    "notes": "Formell. Betont das Zusammenwirken mehrerer positiver oder negativer Faktoren.",
+    "related": [
+      "n2-ni-kuwaete",
+      "n1-to-atte"
+    ]
+  },
+  {
+    "id": "n1-tomosureba-tomosuru-to",
+    "pattern": "～ともすれば/～ともすると",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "dazu neigen, leicht dazu kommen",
+    "explanation": "Drückt aus, dass man leicht in eine bestimmte (meist negative) Situation gerät oder zu einem bestimmten Verhalten neigt. Diese Struktur wird verwendet, um eine Tendenz oder Anfälligkeit zu beschreiben. Oft gefolgt von negativen Konsequenzen oder Zuständen.",
+    "formation": "ともすれば / ともすると (keine Konjugation nötig)",
+    "examples": [
+      {
+        "japanese": "忙しいと、ともすれば健康を害しがちだ。",
+        "cloze": {
+          "start": 5,
+          "answer": "ともすれば",
+          "quiz": {
+            "level": "N1",
+            "japanese": "忙しいと、ともすれば健康を害しがちだ。",
+            "german": "Wenn man beschäftigt ist, neigt man leicht dazu, seine Gesundheit zu schädigen.",
+            "start": 5,
+            "answer": "ともすれば",
+            "acceptedAnswers": [
+              "ともすれば",
+              "ともすると"
+            ],
+            "distractors": [
+              {
+                "text": "ともすればを",
+                "reason": "を bildet hier keine adverbiale Neigungsangabe."
+              },
+              {
+                "text": "ともすればな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "ともするます",
+                "reason": "ます benötigt den Stamm し."
+              }
+            ]
+          }
+        },
+        "romaji": "Isogashii to, tomosureba kenkō o gaishi gachi da.",
+        "german": "Wenn man beschäftigt ist, neigt man leicht dazu, seine Gesundheit zu schädigen."
+      },
+      {
+        "japanese": "一人でいると、ともすると悲観的になる。",
+        "cloze": {
+          "start": 7,
+          "answer": "ともすると"
+        },
+        "romaji": "Hitori de iru to, tomosuru to hikanteki ni naru.",
+        "german": "Wenn man allein ist, wird man leicht pessimistisch."
+      }
+    ],
+    "notes": "ともすれば und ともすると sind austauschbar. Meist mit negativen Tendenzen verwendet.",
+    "related": [
+      "n4-gachi",
+      "n4-yasui"
+    ]
+  },
+  {
+    "id": "n1-naku-mo-nai",
+    "pattern": "～なくもない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "nicht ganz unmöglich, ein wenig",
+    "explanation": "Drückt eine schwache Affirmation aus, indem eine doppelte Verneinung verwendet wird. Diese Struktur bedeutet, dass etwas möglich ist, aber mit Vorbehalten oder in geringem Maße. Wird verwendet, um vorsichtige oder zurückhaltende Zustimmung auszudrücken.",
+    "formation": "い-Adjektiv-く + もない / Verb-ない-Form + くもない / Nomen + でなくもない",
+    "examples": [
+      {
+        "japanese": "彼の言うことも分からなくもない。",
+        "cloze": {
+          "start": 10,
+          "answer": "なくもない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼の言うことも分からなくもない。",
+            "german": "Was er sagt, ist nicht ganz unverständlich.",
+            "start": 10,
+            "answer": "なくもない",
+            "acceptedAnswers": [
+              "なくもない"
+            ],
+            "distractors": [
+              {
+                "text": "なくもないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "なくもないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              },
+              {
+                "text": "なくもないな",
+                "reason": "Die attributive な-Form bildet hier keinen Satzabschluss."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare no iu koto mo wakaranaku mo nai.",
+        "german": "Was er sagt, ist nicht ganz unverständlich."
+      },
+      {
+        "japanese": "その提案を受け入れられなくもない。",
+        "cloze": {
+          "start": 11,
+          "answer": "なくもない"
+        },
+        "romaji": "Sono teian o ukeirerare naku mo nai.",
+        "german": "Es ist nicht unmöglich, den Vorschlag anzunehmen."
+      }
+    ],
+    "notes": "Drückt zurückhaltende oder vorsichtige Zustimmung aus. Schwächer als eine direkte Affirmation.",
+    "related": [
+      "n3-nai-koto-wa-nai"
+    ]
+  },
+  {
+    "id": "n1-ni-itaru",
+    "pattern": "～に至る",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "bis zu dem Punkt gelangen",
+    "explanation": "Drückt aus, dass eine Situation einen bestimmten Punkt oder Zustand erreicht hat, oft nach einem langen Prozess. Diese formelle Struktur wird verwendet, um das Erreichen eines Endpunkts oder einer Schlussfolgerung zu beschreiben. Kann sowohl für positive als auch negative Entwicklungen verwendet werden.",
+    "formation": "Nomen + に至る / Verb-辞書形 + に至る",
+    "examples": [
+      {
+        "japanese": "長年の研究の末、成功に至った。",
+        "romaji": "Naganen no kenkyū no sue, seikō ni itatta.",
+        "german": "Nach jahrelanger Forschung gelangte man schließlich zum Erfolg.",
+        "cloze": {
+          "start": 10,
+          "answer": "に至った",
+          "quiz": {
+            "level": "N1",
+            "japanese": "長年の研究の末、成功に至った。",
+            "german": "Nach jahrelanger Forschung gelangte man schließlich zum Erfolg.",
+            "start": 10,
+            "answer": "に至った",
+            "acceptedAnswers": [
+              "に至った"
+            ],
+            "distractors": [
+              {
+                "text": "に至らなかった",
+                "reason": "Dies verneint das Erreichen des Erfolgs."
+              },
+              {
+                "text": "に至るました",
+                "reason": "Die höfliche Vergangenheit benötigt den Stamm 至り."
+              },
+              {
+                "text": "に至りた",
+                "reason": "Die einfache Vergangenheit lautet 至った."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "事態は最悪の状況に至っている。",
+        "romaji": "Jitai wa saiaku no jōkyō ni itatte iru.",
+        "german": "Die Situation hat den schlimmsten Punkt erreicht."
+      }
+    ],
+    "notes": "Formell. Betont den Prozess bis zum Erreichen eines bestimmten Zustands.",
+    "related": [
+      "n1-ni-itatte-wa",
+      "n4-ni-yotte"
+    ]
+  },
+  {
+    "id": "n1-ni-itatte-wa",
+    "pattern": "～に至っては",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "was ... betrifft (Extremfall)",
+    "explanation": "Wird verwendet, um einen extremen Fall oder ein besonders bemerkenswertes Beispiel hervorzuheben. Diese Struktur betont, dass das genannte Beispiel besonders auffällig oder extrem ist im Vergleich zu anderen. Oft gefolgt von einer überraschenden oder extremen Aussage.",
+    "formation": "Nomen + に至っては",
+    "examples": [
+      {
+        "japanese": "最近の若者は本を読まない。彼に至っては、漫画すら読まない。",
+        "cloze": {
+          "start": 14,
+          "answer": "に至っては",
+          "quiz": {
+            "level": "N1",
+            "japanese": "最近の若者は本を読まない。彼に至っては、漫画すら読まない。",
+            "german": "Junge Leute lesen heutzutage keine Bücher. Was ihn betrifft, liest er nicht einmal Manga.",
+            "start": 14,
+            "answer": "に至っては",
+            "acceptedAnswers": [
+              "に至っては"
+            ],
+            "distractors": [
+              {
+                "text": "に至るは",
+                "reason": "は schließt hier nicht an die Wörterbuchform an."
+              },
+              {
+                "text": "に至りますは",
+                "reason": "は schließt hier nicht an die Höflichkeitsform an."
+              },
+              {
+                "text": "を至っては",
+                "reason": "Der herausgehobene Fall benötigt に."
+              }
+            ]
+          }
+        },
+        "romaji": "Saikin no wakamono wa hon o yomanai. Kare ni itatte wa, manga sura yomanai.",
+        "german": "Junge Leute lesen heutzutage keine Bücher. Was ihn betrifft, liest er nicht einmal Manga."
+      },
+      {
+        "japanese": "今年の夏は暑い。先週に至っては、40度を超えた。",
+        "cloze": {
+          "start": 10,
+          "answer": "に至っては"
+        },
+        "romaji": "Kotoshi no natsu wa atsui. Senshū ni itatte wa, 40-do o koeta.",
+        "german": "Dieser Sommer ist heiß. Letzte Woche ist es sogar über 40 Grad gestiegen."
+      }
+    ],
+    "notes": "Hebt einen extremen oder bemerkenswerten Fall hervor. Oft mit negativen Beispielen.",
+    "related": [
+      "n1-ni-itaru",
+      "n3-ni-oite"
+    ]
+  },
+  {
+    "id": "n1-ni-koshita-koto-wa-nai",
+    "pattern": "～に越したことはない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "nichts ist besser als",
+    "explanation": "Drückt aus, dass etwas die beste Option oder der idealste Zustand ist. Diese Struktur wird verwendet, um eine Empfehlung oder Präferenz auszudrücken. Bedeutet wörtlich 'es gibt nichts, das darüber hinausgeht'.",
+    "formation": "Verb-辞書形/ない-Form + に越したことはない / い-Adjektiv + に越したことはない",
+    "examples": [
+      {
+        "japanese": "健康が一番だ。病気にならないに越したことはない。",
+        "cloze": {
+          "start": 14,
+          "answer": "に越したことはない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "健康が一番だ。病気にならないに越したことはない。",
+            "german": "Gesundheit ist das Wichtigste. Nichts ist besser, als nicht krank zu werden.",
+            "start": 14,
+            "answer": "に越したことはない",
+            "acceptedAnswers": [
+              "に越したことはない"
+            ],
+            "distractors": [
+              {
+                "text": "に越したことはないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "に越したことをない",
+                "reason": "ない benötigt hier keine Objektpartikel."
+              },
+              {
+                "text": "に越すたことはない",
+                "reason": "Die einfache Vergangenheit von 越す lautet 越した."
+              }
+            ]
+          }
+        },
+        "romaji": "Kenkō ga ichiban da. Byōki ni naranai ni koshita koto wa nai.",
+        "german": "Gesundheit ist das Wichtigste. Nichts ist besser, als nicht krank zu werden."
+      },
+      {
+        "japanese": "安全のためには、早く帰るに越したことはない。",
+        "cloze": {
+          "start": 12,
+          "answer": "に越したことはない"
+        },
+        "romaji": "Anzen no tame ni wa, hayaku kaeru ni koshita koto wa nai.",
+        "german": "Aus Sicherheitsgründen ist es am besten, früh nach Hause zu gehen."
+      }
+    ],
+    "notes": "Drückt aus, dass etwas die beste oder idealste Option ist.",
+    "related": [
+      "hou-ga-ii",
+      "n3-kagiri"
+    ]
+  },
+  {
+    "id": "n1-ni-sakidatte",
+    "pattern": "～に先立って/～に先立ち",
+    "level": "N2",
+    "category": "Verben",
+    "meaning": "vor, im Vorfeld von",
+    "explanation": "Drückt aus, dass etwas vor einem wichtigen Ereignis geschieht. Diese formelle Struktur wird verwendet, um zeitliche Priorität oder Vorbereitung auszudrücken. Häufig in offiziellen Ankündigungen oder formellen Kontexten verwendet.",
+    "formation": "Nomen + に先立って/に先立ち / Verb-辞書形 + に先立って/に先立ち",
+    "examples": [
+      {
+        "japanese": "開会式に先立って、リハーサルが行われた。",
+        "cloze": {
+          "start": 3,
+          "answer": "に先立って",
+          "quiz": {
+            "level": "N2",
+            "japanese": "開会式に先立って、リハーサルが行われた。",
+            "german": "Im Vorfeld der Eröffnungszeremonie wurde eine Probe abgehalten.",
+            "start": 3,
+            "answer": "に先立って",
+            "acceptedAnswers": [
+              "に先立って"
+            ],
+            "distractors": [
+              {
+                "text": "を先立って",
+                "reason": "Der zeitliche Bezug benötigt に."
+              },
+              {
+                "text": "に先立った",
+                "reason": "Die attributive Vergangenheit bildet hier keinen Anschluss."
+              },
+              {
+                "text": "に先立ちます",
+                "reason": "Die finite Form bildet hier keinen Anschluss."
+              }
+            ]
+          }
+        },
+        "romaji": "Kaikaisiki ni sakidatte, rihāsaru ga okonawareta.",
+        "german": "Im Vorfeld der Eröffnungszeremonie wurde eine Probe abgehalten."
+      },
+      {
+        "japanese": "新製品の発売に先立ち、記者会見を開きます。",
+        "cloze": {
+          "start": 6,
+          "answer": "に先立ち"
+        },
+        "romaji": "Shinseihin no hatsubai ni sakidachi, kisha kaiken o hirakimasu.",
+        "german": "Vor der Markteinführung des neuen Produkts werden wir eine Pressekonferenz abhalten."
+      },
+      {
+        "japanese": "発売に先立ち、サンプルを配布した。",
+        "romaji": "Hatsubai ni sakidachi, sanpuru o haifu shita.",
+        "german": "Vor dem Verkaufsstart wurden Muster verteilt."
+      }
+    ],
+    "notes": "Formell. に先立って und に先立ち sind austauschbar, wobei に先立ち etwas formeller ist.",
+    "related": [
+      "mae-ni"
+    ],
+    "legacyIds": [
+      "n2-ni-sakidatte"
+    ]
+  },
+  {
+    "id": "n1-ba-koso",
+    "pattern": "～ばこそ",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "gerade weil",
+    "explanation": "Betont stark den Grund für etwas, oft mit emotionaler Färbung. Diese Struktur wird verwendet, um zu unterstreichen, dass etwas speziell oder ausschließlich wegen eines bestimmten Grundes geschieht. Drückt oft Dankbarkeit, Stolz oder tiefe Überzeugung aus.",
+    "formation": "Verb-ば-Form + こそ / い-Adjektiv-ければ + こそ / な-Adjektiv/Nomen + であればこそ",
+    "examples": [
+      {
+        "japanese": "あなたを信頼すればこそ、この仕事を任せるのです。",
+        "cloze": {
+          "start": 8,
+          "answer": "ばこそ",
+          "quiz": {
+            "level": "N1",
+            "japanese": "あなたを信頼すればこそ、この仕事を任せるのです。",
+            "german": "Gerade weil ich dir vertraue, übertrage ich dir diese Arbeit.",
+            "start": 8,
+            "answer": "ばこそ",
+            "acceptedAnswers": [
+              "ばこそ"
+            ],
+            "distractors": [
+              {
+                "text": "ばこそを",
+                "reason": "を bildet hier keinen Grundanschluss."
+              },
+              {
+                "text": "ばこそな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "ばこそます",
+                "reason": "ます kann nicht direkt an こそ angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Anata o shinrai sureba koso, kono shigoto o makaseru no desu.",
+        "german": "Gerade weil ich dir vertraue, übertrage ich dir diese Arbeit."
+      },
+      {
+        "japanese": "苦労があればこそ、成功の喜びも大きい。",
+        "cloze": {
+          "start": 5,
+          "answer": "ばこそ"
+        },
+        "romaji": "Kurō ga areba koso, seikō no yorokobi mo ōkii.",
+        "german": "Gerade weil es Mühe gab, ist die Freude über den Erfolg umso größer."
+      }
+    ],
+    "notes": "Sehr emphatisch. Betont den kausalen Zusammenhang stark.",
+    "related": [
+      "n3-kara-koso",
+      "n3-te-koso"
+    ]
+  },
+  {
+    "id": "n1-ba-sore-made-da",
+    "pattern": "～ばそれまでだ/～たらそれまでだ",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "wenn dann ist es vorbei",
+    "explanation": "Drückt aus, dass wenn etwas passiert, alles vorbei ist oder alle Bemühungen umsonst waren. Diese Struktur wird verwendet, um eine Situation zu beschreiben, die unwiderruflich oder endgültig ist. Oft mit einem Gefühl der Resignation oder Warnung.",
+    "formation": "Verb-ば-Form + それまでだ / Verb-たら-Form + それまでだ",
+    "examples": [
+      {
+        "japanese": "試験に落ちればそれまでだ。",
+        "cloze": {
+          "start": 6,
+          "answer": "ばそれまでだ",
+          "quiz": {
+            "level": "N1",
+            "japanese": "試験に落ちればそれまでだ。",
+            "german": "Wenn ich durch die Prüfung falle, ist alles vorbei.",
+            "start": 6,
+            "answer": "ばそれまでだ",
+            "acceptedAnswers": [
+              "ばそれまでだ"
+            ],
+            "distractors": [
+              {
+                "text": "ばそれまでを",
+                "reason": "Die Objektpartikel schließt den Satz nicht ab."
+              },
+              {
+                "text": "ばそれまでな",
+                "reason": "Die attributive Form schließt den Satz nicht ab."
+              },
+              {
+                "text": "ばそれまでもます",
+                "reason": "ます kann nicht an も angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Shiken ni ochireba sore made da.",
+        "german": "Wenn ich durch die Prüfung falle, ist alles vorbei."
+      },
+      {
+        "japanese": "諦めたらそれまでだ。最後まで頑張ろう。",
+        "cloze": {
+          "start": 2,
+          "answer": "たらそれまでだ"
+        },
+        "romaji": "Akirametara sore made da. Saigo made ganbarō.",
+        "german": "Wenn wir aufgeben, ist es vorbei. Lass uns bis zum Ende durchhalten."
+      }
+    ],
+    "notes": "Drückt Endgültigkeit oder Resignation aus. Warnt vor unwiderruflichen Konsequenzen.",
+    "related": [
+      "tara",
+      "n4-ba"
+    ]
+  },
+  {
+    "id": "n1-bekarazu",
+    "pattern": "～べからず",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "darf nicht, soll nicht (Verbot)",
+    "explanation": "Sehr formelles und starkes Verbot, das hauptsächlich in geschriebenen Regeln und Vorschriften verwendet wird. Diese archaische Struktur ist in moderner gesprochener Sprache nicht üblich. Wird oft auf Schildern oder in offiziellen Dokumenten gesehen.",
+    "formation": "Verb-辞書形 + べからず",
+    "examples": [
+      {
+        "japanese": "立入るべからず。",
+        "cloze": {
+          "start": 3,
+          "answer": "べからず",
+          "quiz": {
+            "level": "N1",
+            "japanese": "立入るべからず。",
+            "german": "Betreten verboten.",
+            "start": 3,
+            "answer": "べからず",
+            "acceptedAnswers": [
+              "べからず"
+            ],
+            "distractors": [
+              {
+                "text": "べし",
+                "reason": "Dies fordert das Betreten statt es zu verbieten."
+              },
+              {
+                "text": "べからずます",
+                "reason": "ます kann nicht an ず angehängt werden."
+              },
+              {
+                "text": "べからずない",
+                "reason": "ない kann nicht an diese klassische Verneinungsform angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Tachiiru bekarazu.",
+        "german": "Betreten verboten."
+      },
+      {
+        "japanese": "他人に迷惑をかけるべからず。",
+        "cloze": {
+          "start": 9,
+          "answer": "べからず"
+        },
+        "romaji": "Tanin ni meiwaku o kakeru bekarazu.",
+        "german": "Man darf anderen keine Unannehmlichkeiten bereiten."
+      }
+    ],
+    "notes": "Sehr formell und archaisch. Hauptsächlich auf Schildern oder in schriftlichen Regeln.",
+    "related": [
+      "n4-beki-da",
+      "n4-tewa-ikenai"
+    ]
+  },
+  {
+    "id": "n1-beku",
+    "pattern": "～べく",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "um zu, mit dem Ziel",
+    "explanation": "Drückt einen Zweck oder eine Absicht aus, oft in formellen oder literarischen Kontexten. Diese Struktur ist eine formellere Alternative zu ために. Wird verwendet, um zu beschreiben, dass etwas mit einem bestimmten Ziel getan wird.",
+    "formation": "Verb-辞書形 + べく (する→すべく)",
+    "examples": [
+      {
+        "japanese": "成功すべく、努力を続けている。",
+        "cloze": {
+          "start": 3,
+          "answer": "べく",
+          "quiz": {
+            "level": "N1",
+            "japanese": "成功すべく、努力を続けている。",
+            "german": "Um erfolgreich zu sein, setze ich meine Bemühungen fort.",
+            "start": 3,
+            "answer": "べく",
+            "acceptedAnswers": [
+              "べく"
+            ],
+            "distractors": [
+              {
+                "text": "べき",
+                "reason": "Die attributive Form bildet hier keinen Zweckanschluss."
+              },
+              {
+                "text": "べからず",
+                "reason": "Dies formuliert ein Verbot statt einer Absicht."
+              },
+              {
+                "text": "べくます",
+                "reason": "ます kann nicht an べく angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Seikō subeku, doryoku o tsudzukete iru.",
+        "german": "Um erfolgreich zu sein, setze ich meine Bemühungen fort."
+      },
+      {
+        "japanese": "真実を明らかにすべく、調査を開始した。",
+        "cloze": {
+          "start": 8,
+          "answer": "べく"
+        },
+        "romaji": "Shinjitsu o akiraka ni subeku, chōsa o kaishi shita.",
+        "german": "Um die Wahrheit aufzudecken, begann man mit der Untersuchung."
+      }
+    ],
+    "notes": "Formell und literarisch. する wird zu すべく.",
+    "related": [
+      "n4-tame-ni",
+      "n4-beki-da"
+    ]
+  },
+  {
+    "id": "n1-beku-mo-nai",
+    "pattern": "～べくもない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "kann unmöglich",
+    "explanation": "Drückt aus, dass etwas völlig unmöglich ist oder nicht erreicht werden kann. Diese sehr formelle Struktur betont die absolute Unmöglichkeit. Wird oft verwendet, um auszudrücken, dass etwas weit außerhalb der Reichweite liegt.",
+    "formation": "Verb-辞書形 + べくもない (する→すべくもない)",
+    "examples": [
+      {
+        "japanese": "彼の才能は私などが及ぶべくもない。",
+        "cloze": {
+          "start": 11,
+          "answer": "べくもない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼の才能は私などが及ぶべくもない。",
+            "german": "Sein Talent ist etwas, das ich unmöglich erreichen kann.",
+            "start": 11,
+            "answer": "べくもない",
+            "acceptedAnswers": [
+              "べくもない"
+            ],
+            "distractors": [
+              {
+                "text": "べくもないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "べくもないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              },
+              {
+                "text": "べくをない",
+                "reason": "Die Wendung benötigt も statt を."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare no sainō wa watashi nado ga oyobu beku mo nai.",
+        "german": "Sein Talent ist etwas, das ich unmöglich erreichen kann."
+      },
+      {
+        "japanese": "この問題は素人が解決すべくもない。",
+        "cloze": {
+          "start": 11,
+          "answer": "べくもない"
+        },
+        "romaji": "Kono mondai wa shirōto ga kaiketsu subeku mo nai.",
+        "german": "Dieses Problem kann von einem Laien unmöglich gelöst werden."
+      }
+    ],
+    "notes": "Sehr formell. Betont absolute Unmöglichkeit.",
+    "related": [
+      "n1-beku",
+      "n2-wake-ga-nai"
+    ]
+  },
+  {
+    "id": "n1-majiki",
+    "pattern": "～まじき",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "unverzeihlich für, unwürdig",
+    "explanation": "Drückt aus, dass etwas moralisch inakzeptabel oder unwürdig ist. Diese sehr formelle und archaische Struktur wird verwendet, um starke moralische Verurteilung auszudrücken. Hauptsächlich in literarischen oder sehr formellen Kontexten.",
+    "formation": "Verb-辞書形 + まじき + Nomen",
+    "examples": [
+      {
+        "japanese": "教師にあるまじき行為だ。",
+        "cloze": {
+          "start": 5,
+          "answer": "まじき",
+          "quiz": {
+            "level": "N1",
+            "japanese": "教師にあるまじき行為だ。",
+            "german": "Das ist ein Verhalten, das eines Lehrers unwürdig ist.",
+            "start": 5,
+            "answer": "まじき",
+            "acceptedAnswers": [
+              "まじき"
+            ],
+            "distractors": [
+              {
+                "text": "まじく",
+                "reason": "Die adverbiale Form kann hier 行為 nicht attributiv bestimmen."
+              },
+              {
+                "text": "まじきな",
+                "reason": "Vor 行為 steht hier kein zusätzliches な."
+              },
+              {
+                "text": "まじきます",
+                "reason": "ます kann nicht direkt an まじき angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kyōshi ni aru majiki kōi da.",
+        "german": "Das ist ein Verhalten, das eines Lehrers unwürdig ist."
+      },
+      {
+        "japanese": "人として許すまじき罪を犯した。",
+        "cloze": {
+          "start": 6,
+          "answer": "まじき"
+        },
+        "romaji": "Hito toshite yurusu majiki tsumi o okashita.",
+        "german": "Er beging ein Verbrechen, das für einen Menschen unverzeihlich ist."
+      }
+    ],
+    "notes": "Sehr formell und archaisch. Drückt starke moralische Verurteilung aus.",
+    "related": [
+      "n1-bekarazu",
+      "n4-beki-da"
+    ]
+  },
+  {
+    "id": "n1-made-da",
+    "pattern": "～までだ/～までのことだ",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "dann bleibt nichts anderes als",
+    "explanation": "Drückt aus, dass wenn eine Bedingung nicht erfüllt ist, man einfach etwas anderes tut. Diese Struktur wird verwendet, um eine alternative Lösung oder einen Notfallplan auszudrücken. Oft mit einem Gefühl der Resignation oder Pragmatismus.",
+    "formation": "Verb-辞書形 + までだ/までのことだ",
+    "examples": [
+      {
+        "japanese": "彼が来なければ、一人で行くまでだ。",
+        "cloze": {
+          "start": 13,
+          "answer": "までだ",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼が来なければ、一人で行くまでだ。",
+            "german": "Wenn er nicht kommt, gehe ich eben alleine.",
+            "start": 13,
+            "answer": "までだ",
+            "acceptedAnswers": [
+              "までだ"
+            ],
+            "distractors": [
+              {
+                "text": "までを",
+                "reason": "Die Objektpartikel schließt den Satz nicht ab."
+              },
+              {
+                "text": "までな",
+                "reason": "Die attributive Form schließt den Satz nicht ab."
+              },
+              {
+                "text": "までもます",
+                "reason": "ます kann nicht direkt an も angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare ga konakereba, hitori de iku made da.",
+        "german": "Wenn er nicht kommt, gehe ich eben alleine."
+      },
+      {
+        "japanese": "だめなら、諦めるまでのことだ。",
+        "cloze": {
+          "start": 8,
+          "answer": "までのことだ"
+        },
+        "romaji": "Dame nara, akirameru made no koto da.",
+        "german": "Wenn es nicht klappt, bleibt mir nichts anderes übrig, als aufzugeben."
+      }
+    ],
+    "notes": "Drückt eine pragmatische oder resignierte Haltung aus.",
+    "related": [
+      "shika-nai",
+      "dake"
+    ]
+  },
+  {
+    "id": "n1-made-mo-nai",
+    "pattern": "～までもない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "es ist nicht nötig zu",
+    "explanation": "Drückt aus, dass etwas so offensichtlich oder einfach ist, dass es nicht notwendig ist, es zu tun. Diese Struktur betont, dass eine Handlung überflüssig ist. Kann auch bedeuten, dass etwas selbstverständlich ist.",
+    "formation": "Verb-辞書形 + までもない",
+    "examples": [
+      {
+        "japanese": "そんなことは言うまでもない。",
+        "cloze": {
+          "start": 8,
+          "answer": "までもない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "そんなことは言うまでもない。",
+            "german": "So etwas zu sagen ist nicht nötig (das versteht sich von selbst).",
+            "start": 8,
+            "answer": "までもない",
+            "acceptedAnswers": [
+              "までもない"
+            ],
+            "distractors": [
+              {
+                "text": "までもないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "までもないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              },
+              {
+                "text": "までをない",
+                "reason": "Die Wendung benötigt も statt を."
+              }
+            ]
+          }
+        },
+        "romaji": "Sonna koto wa iu made mo nai.",
+        "german": "So etwas zu sagen ist nicht nötig (das versteht sich von selbst)."
+      },
+      {
+        "japanese": "説明するまでもなく、みんな理解している。",
+        "romaji": "Setsumei suru made mo naku, minna rikai shite iru.",
+        "german": "Ohne dass es nötig wäre zu erklären, verstehen es alle."
+      }
+    ],
+    "notes": "Betont, dass etwas selbstverständlich oder überflüssig ist.",
+    "related": [
+      "nakutemo-ii",
+      "n1-made-da",
+      "n2-hodo-no-koto-dewa-nai",
+      "n2-wa-iu-made-mo-nai",
+      "n1-nai-made-mo"
+    ]
+  },
+  {
+    "id": "n1-mono-wo",
+    "pattern": "～ものを",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "obwohl, aber (Bedauern)",
+    "explanation": "Drückt Bedauern oder Unzufriedenheit über eine Situation aus, die anders hätte sein können. Diese Struktur wird verwendet, um zu zeigen, dass die Realität nicht den Erwartungen entspricht. Oft am Satzende mit einem Gefühl der Enttäuschung.",
+    "formation": "Verb-辞書形/た-Form + ものを / い-Adjektiv + ものを",
+    "examples": [
+      {
+        "japanese": "早く言ってくれればよかったものを。",
+        "cloze": {
+          "start": 13,
+          "answer": "ものを",
+          "quiz": {
+            "level": "N1",
+            "japanese": "早く言ってくれればよかったものを。",
+            "german": "Hättest du es mir doch nur früher gesagt (aber du hast es nicht getan).",
+            "start": 13,
+            "answer": "ものを",
+            "acceptedAnswers": [
+              "ものを"
+            ],
+            "distractors": [
+              {
+                "text": "ものます",
+                "reason": "ます kann nicht direkt an もの angehängt werden."
+              },
+              {
+                "text": "ものをます",
+                "reason": "ます kann nicht an die Partikel を angehängt werden."
+              },
+              {
+                "text": "ものなを",
+                "reason": "Die Ausrufwendung benötigt kein な."
+              }
+            ]
+          }
+        },
+        "romaji": "Hayaku itte kurereba yokatta mono o.",
+        "german": "Hättest du es mir doch nur früher gesagt (aber du hast es nicht getan)."
+      },
+      {
+        "japanese": "謝れば許してもらえたものを、意地を張って損をした。",
+        "cloze": {
+          "start": 10,
+          "answer": "ものを"
+        },
+        "romaji": "Ayamareba yurushite moraeta mono o, iji o hatte son o shita.",
+        "german": "Hätte ich mich entschuldigt, wäre mir vergeben worden, aber ich war stur und habe verloren."
+      }
+    ],
+    "notes": "Drückt Bedauern über eine verpasste Gelegenheit oder schlechte Entscheidung aus.",
+    "related": [
+      "noni",
+      "n4-ba-yokatta"
+    ]
+  },
+  {
+    "id": "n1-ya-inaya",
+    "pattern": "～や否や",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "kaum dass, sobald",
+    "explanation": "Drückt aus, dass unmittelbar nach einer Handlung eine andere folgt. Diese formelle Struktur betont die Unmittelbarkeit und Schnelligkeit der aufeinanderfolgenden Ereignisse. Wird hauptsächlich in geschriebener Sprache verwendet.",
+    "formation": "Verb-辞書形 + や否や",
+    "examples": [
+      {
+        "japanese": "家に帰るや否や、電話が鳴った。",
+        "cloze": {
+          "start": 4,
+          "answer": "や否や",
+          "quiz": {
+            "level": "N1",
+            "japanese": "家に帰るや否や、電話が鳴った。",
+            "german": "Kaum war ich zu Hause, klingelte das Telefon.",
+            "start": 4,
+            "answer": "や否や",
+            "acceptedAnswers": [
+              "や否や",
+              "なり"
+            ],
+            "distractors": [
+              {
+                "text": "や否やな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "や否やを",
+                "reason": "を bildet hier keinen Zeitanschluss."
+              },
+              {
+                "text": "や否やます",
+                "reason": "ます kann nicht direkt an や否や angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Ie ni kaeru ya inaya, denwa ga natta.",
+        "german": "Kaum war ich zu Hause, klingelte das Telefon."
+      },
+      {
+        "japanese": "試験が終わるや否や、学生たちは教室を飛び出した。",
+        "cloze": {
+          "start": 6,
+          "answer": "や否や"
+        },
+        "romaji": "Shiken ga owaru ya inaya, gakuseitachi wa kyōshitsu o tobidashita.",
+        "german": "Sobald die Prüfung vorbei war, stürmten die Studenten aus dem Klassenzimmer."
+      }
+    ],
+    "notes": "Formell und literarisch. Betont die unmittelbare Aufeinanderfolge zweier Ereignisse.",
+    "related": [
+      "n3-totan",
+      "n2-ka-nai-ka-no-uchi-ni",
+      "n1-ga-hayai-ka"
+    ]
+  },
+  {
+    "id": "n1-you-ga-you-to",
+    "pattern": "～ようが/～ようと",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "egal wie/was man tut",
+    "explanation": "Drückt aus, dass unabhängig davon, was geschieht oder getan wird, das Ergebnis gleich bleibt. Diese Struktur wird verwendet, um zu betonen, dass etwas unter allen Umständen gilt. Oft in der Form AようがBようが verwendet.",
+    "formation": "Verb-意向形 + が/と / Verb-意向形 + が + Verb-意向形 + が",
+    "examples": [
+      {
+        "japanese": "雨が降ろうが降るまいが、試合は行われる。",
+        "romaji": "Ame ga furō ga furu mai ga, shiai wa okonawareru.",
+        "german": "Egal ob es regnet oder nicht, das Spiel findet statt."
+      },
+      {
+        "japanese": "何をしようと、結果は変わらない。",
+        "cloze": {
+          "start": 3,
+          "answer": "ようと",
+          "quiz": {
+            "level": "N1",
+            "japanese": "何をしようと、結果は変わらない。",
+            "german": "Egal was man tut, das Ergebnis ändert sich nicht.",
+            "start": 3,
+            "answer": "ようと",
+            "acceptedAnswers": [
+              "ようと",
+              "ようが"
+            ],
+            "distractors": [
+              {
+                "text": "ようを",
+                "reason": "Die konzessive Willensform verbindet sich nicht mit を."
+              },
+              {
+                "text": "ようます",
+                "reason": "ます kann nicht an die Willensform angehängt werden."
+              },
+              {
+                "text": "ようとな",
+                "reason": "な kann hier nicht angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Nani o shiyō to, kekka wa kawaranai.",
+        "german": "Egal was man tut, das Ergebnis ändert sich nicht."
+      }
+    ],
+    "notes": "ようが und ようと sind austauschbar. Oft in der Form AようがBようが.",
+    "related": [
+      "temo",
+      "n1-tomo"
+    ]
+  },
+  {
+    "id": "n1-you-ni-mo-nai",
+    "pattern": "～ようにも～ない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "selbst wenn man wollte, kann man nicht",
+    "explanation": "Drückt aus, dass man etwas tun möchte, aber aus objektiven Gründen nicht kann. Diese Struktur betont die Unmöglichkeit trotz des Wunsches oder der Absicht. Wird verwendet, um Frustration oder Hilflosigkeit auszudrücken.",
+    "formation": "Verb-意向形 + にも + Verb-可能形-ない",
+    "examples": [
+      {
+        "japanese": "お金がなくて、買おうにも買えない。",
+        "romaji": "Okane ga nakute, kaō ni mo kaenai.",
+        "german": "Ich habe kein Geld, selbst wenn ich es kaufen wollte, kann ich es nicht.",
+        "cloze": {
+          "start": 7,
+          "answer": "買おうにも買えない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "お金がなくて、買おうにも買えない。",
+            "german": "Ich habe kein Geld, selbst wenn ich es kaufen wollte, kann ich es nicht.",
+            "start": 7,
+            "answer": "買おうにも買えない",
+            "acceptedAnswers": [
+              "買おうにも買えない"
+            ],
+            "distractors": [
+              {
+                "text": "買おうにも買える",
+                "reason": "Dies bejaht die Kaufmöglichkeit."
+              },
+              {
+                "text": "買おうにも買えないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "買ううにも買えない",
+                "reason": "Die Willensform von 買う lautet 買おう."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "電話番号を知らないので、連絡しようにもできない。",
+        "romaji": "Denwa bangō o shiranai node, renraku shiyō ni mo dekinai.",
+        "german": "Ich kenne die Telefonnummer nicht, also kann ich nicht Kontakt aufnehmen, selbst wenn ich wollte."
+      }
+    ],
+    "notes": "Betont die Unmöglichkeit trotz des Wunsches oder der Absicht.",
+    "related": []
+  },
+  {
+    "id": "n1-wo-motte-shite-mo",
+    "pattern": "～をもってしても",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "selbst mit",
+    "explanation": "Drückt aus, dass selbst mit einem bestimmten Mittel oder unter einer bestimmten Bedingung etwas nicht erreicht werden kann. Diese formelle Struktur betont, dass ein normalerweise wirksames Mittel in diesem Fall nicht ausreicht. Wird verwendet, um die Schwierigkeit oder Unmöglichkeit von etwas zu unterstreichen.",
+    "formation": "Nomen + をもってしても",
+    "examples": [
+      {
+        "japanese": "現代の科学をもってしても、この病気は治せない。",
+        "cloze": {
+          "start": 5,
+          "answer": "をもってしても",
+          "quiz": {
+            "level": "N1",
+            "japanese": "現代の科学をもってしても、この病気は治せない。",
+            "german": "Selbst mit der modernen Wissenschaft kann diese Krankheit nicht geheilt werden.",
+            "start": 5,
+            "answer": "をもってしても",
+            "acceptedAnswers": [
+              "をもってしても"
+            ],
+            "distractors": [
+              {
+                "text": "をもってするも",
+                "reason": "Die konzessive Verbindung benötigt しても."
+              },
+              {
+                "text": "をもってしますも",
+                "reason": "も schließt hier nicht an die Höflichkeitsform an."
+              },
+              {
+                "text": "をもってしてを",
+                "reason": "を bildet hier keinen konzessiven Anschluss."
+              }
+            ]
+          }
+        },
+        "romaji": "Gendai no kagaku o motte shite mo, kono byōki wa naosenai.",
+        "german": "Selbst mit der modernen Wissenschaft kann diese Krankheit nicht geheilt werden."
+      },
+      {
+        "japanese": "彼の努力をもってしても、優勝は難しいだろう。",
+        "cloze": {
+          "start": 4,
+          "answer": "をもってしても"
+        },
+        "romaji": "Kare no doryoku o motte shite mo, yūshō wa muzukashii darō.",
+        "german": "Selbst mit seinen Bemühungen wird der Sieg schwierig sein."
+      }
+    ],
+    "notes": "Sehr formell. Betont, dass etwas trotz eines starken Mittels nicht möglich ist.",
+    "related": [
+      "temo",
+      "n2-wo-motte"
+    ]
+  },
+  {
+    "id": "n1-n-ga-tame-ni",
+    "pattern": "～んがために",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "um zu (formal)",
+    "explanation": "Sehr formelle Version von ために, die einen Zweck oder eine Absicht ausdrückt. Diese archaische Struktur wird hauptsächlich in literarischen oder sehr formellen Kontexten verwendet. Betont die Ernsthaftigkeit oder Wichtigkeit des Ziels.",
+    "formation": "Verb-ない-Stamm + んがために (する→せんがために)",
+    "examples": [
+      {
+        "japanese": "成功せんがために、彼は全てを犠牲にした。",
+        "cloze": {
+          "start": 3,
+          "answer": "んがために",
+          "quiz": {
+            "level": "N1",
+            "japanese": "成功せんがために、彼は全てを犠牲にした。",
+            "german": "Um erfolgreich zu sein, opferte er alles.",
+            "start": 3,
+            "answer": "んがために",
+            "acceptedAnswers": [
+              "んがために"
+            ],
+            "distractors": [
+              {
+                "text": "んがためを",
+                "reason": "Die Zweckverbindung schließt mit に an."
+              },
+              {
+                "text": "んがためな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "んがためます",
+                "reason": "ます kann nicht direkt an ため angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Seikō sen ga tame ni, kare wa subete o gisei ni shita.",
+        "german": "Um erfolgreich zu sein, opferte er alles."
+      },
+      {
+        "japanese": "真実を知らんがために、彼女は調査を続けた。",
+        "cloze": {
+          "start": 5,
+          "answer": "んがために"
+        },
+        "romaji": "Shinjitsu o shiran ga tame ni, kanojo wa chōsa o tsudzuketa.",
+        "german": "Um die Wahrheit zu erfahren, setzte sie die Untersuchung fort."
+      }
+    ],
+    "notes": "Sehr formell und archaisch. する wird zu せんがために. Literarischer Stil.",
+    "related": [
+      "n4-tame-ni",
+      "n1-beku"
+    ]
+  },
+  {
+    "id": "n1-n-bakari-ni",
+    "pattern": "～んばかり(に)",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "als ob gleich",
+    "explanation": "Drückt aus, dass etwas so aussieht oder sich so anfühlt, als würde es gleich passieren. Diese Struktur wird verwendet, um eine intensive oder extreme Situation bildhaft zu beschreiben. Betont die Unmittelbarkeit oder Intensität eines Zustands.",
+    "formation": "Verb-ない-Stamm + んばかり(に/の/だ) (する → せんばかりに)",
+    "examples": [
+      {
+        "japanese": "彼は今にも泣かんばかりの顔をしていた。",
+        "romaji": "Kare wa ima ni mo nakan bakari no kao o shite ita.",
+        "german": "Sein Gesicht sah aus, als würde er gleich weinen.",
+        "cloze": {
+          "start": 7,
+          "answer": "んばかりの",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は今にも泣かんばかりの顔をしていた。",
+            "german": "Sein Gesicht sah aus, als würde er gleich weinen.",
+            "start": 7,
+            "answer": "んばかりの",
+            "acceptedAnswers": [
+              "んばかりの"
+            ],
+            "distractors": [
+              {
+                "text": "んばかりに",
+                "reason": "Die adverbiale Form bestimmt hier 顔 nicht attributiv."
+              },
+              {
+                "text": "んばかりを",
+                "reason": "を kann hier 顔 nicht attributiv anschließen."
+              },
+              {
+                "text": "んばかります",
+                "reason": "ます kann nicht direkt an ばかり angehängt werden."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "群衆は喜びに溢れんばかりだった。",
+        "romaji": "Gunshū wa yorokobi ni afuren bakari datta.",
+        "german": "Die Menge war so erfüllt von Freude, als würde sie überlaufen."
+      },
+      {
+        "japanese": "今にも泣き出さんばかりの顔をしていた。",
+        "romaji": "Ima ni mo nakidasan bakari no kao o shite ita.",
+        "german": "Er hatte ein Gesicht, als würde er gleich anfangen zu weinen."
+      },
+      {
+        "japanese": "飛び上がらんばかりに喜んだ。",
+        "romaji": "Tobiagaran bakari ni yorokonda.",
+        "german": "Er freute sich so sehr, dass er fast in die Luft gesprungen wäre."
+      }
+    ],
+    "notes": "Literarisch und bildhaft. する wird zu せんばかりに.",
+    "related": [
+      "n4-sou-appearance",
+      "n4-bakari-p",
+      "n4-you-da"
+    ],
+    "legacyIds": [
+      "n1-nbakari"
+    ]
+  },
+  {
+    "id": "n1-ga-saigo-tara-saigo",
+    "pattern": "～が最後/～たら最後",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "wenn einmal dann kein Zurück",
+    "explanation": "Drückt aus, dass wenn etwas einmal passiert, eine unwiderrufliche oder extreme Konsequenz folgt. Diese Struktur betont die Endgültigkeit und oft negative Folgen. Wird verwendet, um vor schwerwiegenden oder unwiderruflichen Konsequenzen zu warnen.",
+    "formation": "Verb-辞書形/た-Form + が最後 / Verb-たら-Form + 最後",
+    "examples": [
+      {
+        "japanese": "彼に秘密を話したが最後、すぐに広まってしまう。",
+        "cloze": {
+          "start": 8,
+          "answer": "が最後",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼に秘密を話したが最後、すぐに広まってしまう。",
+            "german": "Wenn man ihm einmal ein Geheimnis erzählt, verbreitet es sich sofort.",
+            "start": 8,
+            "answer": "が最後",
+            "acceptedAnswers": [
+              "が最後"
+            ],
+            "distractors": [
+              {
+                "text": "が最後を",
+                "reason": "を bildet hier keinen Bedingungsanschluss."
+              },
+              {
+                "text": "が最後な",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "が最後ます",
+                "reason": "ます kann nicht direkt an 最後 angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare ni himitsu o hanashita ga saigo, sugu ni hiromatte shimau.",
+        "german": "Wenn man ihm einmal ein Geheimnis erzählt, verbreitet es sich sofort."
+      },
+      {
+        "japanese": "あの道に入ったら最後、二度と戻れない。",
+        "cloze": {
+          "start": 6,
+          "answer": "たら最後"
+        },
+        "romaji": "Ano michi ni haittara saigo, nido to modorenai.",
+        "german": "Wenn man einmal diesen Weg einschlägt, kann man nicht mehr zurück."
+      },
+      {
+        "japanese": "この薬を飲んだが最後、二度と元には戻れない。",
+        "romaji": "Kono kusuri o nonda ga saigo, nido to moto ni wa modorenai.",
+        "german": "Wenn man diese Medizin einmal genommen hat, kann man nie mehr zurück."
+      },
+      {
+        "japanese": "彼と喧嘩したが最後、もう仲直りできない。",
+        "romaji": "Kare to kenka shita ga saigo, mō nakanaori dekinai.",
+        "german": "Wenn man einmal mit ihm gestritten hat, kann man sich nicht mehr versöhnen."
+      }
+    ],
+    "notes": "Betont unwiderrufliche, oft negative Konsequenzen. Warnung vor Point of no return.",
+    "related": [
+      "n1-ba-sore-made-da"
+    ],
+    "legacyIds": [
+      "n1-ta-ga-saigo"
+    ]
+  },
+  {
+    "id": "n1-koto-nashi-ni",
+    "pattern": "～ことなしに",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "ohne zu",
+    "explanation": "Formelle Ausdrucksweise, die bedeutet 'ohne etwas zu tun'. Diese Struktur wird verwendet, um auszudrücken, dass etwas erreicht wird, ohne eine bestimmte Handlung auszuführen. Oft in literarischen oder akademischen Texten.",
+    "formation": "Verb-辞書形 + ことなしに",
+    "examples": [
+      {
+        "japanese": "努力することなしに、成功は得られない。",
+        "cloze": {
+          "start": 4,
+          "answer": "ことなしに",
+          "quiz": {
+            "level": "N1",
+            "japanese": "努力することなしに、成功は得られない。",
+            "german": "Ohne sich anzustrengen, kann man keinen Erfolg erlangen.",
+            "start": 4,
+            "answer": "ことなしに",
+            "acceptedAnswers": [
+              "ことなしに",
+              "ことなく"
+            ],
+            "distractors": [
+              {
+                "text": "ことありに",
+                "reason": "Dies bildet nicht die negative Bedingung ohne Anstrengung."
+              },
+              {
+                "text": "ことなしを",
+                "reason": "を bildet hier keinen Begleitumstandsanschluss."
+              },
+              {
+                "text": "ことなしな",
+                "reason": "な kann hier nicht angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Doryoku suru koto nashi ni, seikō wa erarenai.",
+        "german": "Ohne sich anzustrengen, kann man keinen Erfolg erlangen."
+      },
+      {
+        "japanese": "彼は一言も言うことなしに、部屋を出て行った。",
+        "cloze": {
+          "start": 7,
+          "answer": "ことなしに"
+        },
+        "romaji": "Kare wa hitokoto mo iu koto nashi ni, heya o dete itta.",
+        "german": "Ohne ein Wort zu sagen, verließ er das Zimmer."
+      }
+    ],
+    "notes": "Formell und literarisch. Formellere Alternative zu ないで oder ずに.",
+    "related": [
+      "n1-nashi-ni-nakushite",
+      "naide"
+    ]
+  },
+  {
+    "id": "n1-nashi-ni-nakushite",
+    "pattern": "～なしに/～なくして",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "ohne",
+    "explanation": "Drückt aus, dass etwas ohne eine bestimmte Bedingung oder ein bestimmtes Element nicht möglich ist. Diese Struktur betont die Notwendigkeit oder Unverzichtbarkeit von etwas. Wird oft in formellen oder emphatischen Kontexten verwendet.",
+    "formation": "Nomen + なしに/なくして / Verb-辞書形 + ことなしに",
+    "examples": [
+      {
+        "japanese": "努力なしに成功はない。",
+        "cloze": {
+          "start": 2,
+          "answer": "なしに",
+          "quiz": {
+            "level": "N1",
+            "japanese": "努力なしに成功はない。",
+            "german": "Ohne Anstrengung gibt es keinen Erfolg.",
+            "start": 2,
+            "answer": "なしに",
+            "acceptedAnswers": [
+              "なしに",
+              "なくして"
+            ],
+            "distractors": [
+              {
+                "text": "なしを",
+                "reason": "を bildet hier keinen Begleitumstandsanschluss."
+              },
+              {
+                "text": "なしな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "なします",
+                "reason": "ます kann nicht direkt an なし angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Doryoku nashi ni seikō wa nai.",
+        "german": "Ohne Anstrengung gibt es keinen Erfolg."
+      },
+      {
+        "japanese": "平和なくして発展はありえない。",
+        "cloze": {
+          "start": 2,
+          "answer": "なくして"
+        },
+        "romaji": "Heiwa nakushite hatten wa arienai.",
+        "german": "Ohne Frieden ist Entwicklung unmöglich."
+      }
+    ],
+    "notes": "なくして ist emphatischer als なしに. Beide betonen die Unverzichtbarkeit.",
+    "related": [
+      "n1-koto-nashi-ni",
+      "n1-nakushite"
+    ]
+  },
+  {
+    "id": "n1-tokoro-wo",
+    "pattern": "～ところを",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "obwohl gerade (unterbrochen)",
+    "explanation": "Drückt aus, dass jemand gerade dabei ist oder war, etwas zu tun, als er unterbrochen wurde oder etwas anderes geschah. Diese Struktur wird oft verwendet, um Entschuldigung oder Dankbarkeit auszudrücken. Betont den Timing-Aspekt der Unterbrechung.",
+    "formation": "Verb-辞書形/ている-Form/た-Form + ところを",
+    "examples": [
+      {
+        "japanese": "お忙しいところを、お時間をいただきありがとうございます。",
+        "cloze": {
+          "start": 4,
+          "answer": "ところを",
+          "quiz": {
+            "level": "N1",
+            "japanese": "お忙しいところを、お時間をいただきありがとうございます。",
+            "german": "Vielen Dank, dass Sie sich Zeit genommen haben, obwohl Sie beschäftigt sind.",
+            "start": 4,
+            "answer": "ところを",
+            "acceptedAnswers": [
+              "ところを"
+            ],
+            "distractors": [
+              {
+                "text": "ところな",
+                "reason": "な schließt hier nicht den Folgesatz an."
+              },
+              {
+                "text": "ところます",
+                "reason": "ます kann nicht direkt an ところ angehängt werden."
+              },
+              {
+                "text": "ところをます",
+                "reason": "ます kann nicht an を angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Oisogashii tokoro o, ojikan o itadaki arigatō gozaimasu.",
+        "german": "Vielen Dank, dass Sie sich Zeit genommen haben, obwohl Sie beschäftigt sind."
+      },
+      {
+        "japanese": "休んでいるところを邪魔してすみません。",
+        "cloze": {
+          "start": 5,
+          "answer": "ところを"
+        },
+        "romaji": "Yasunde iru tokoro o jama shite sumimasen.",
+        "german": "Entschuldigung, dass ich Sie störe, während Sie sich ausruhen."
+      }
+    ],
+    "notes": "Oft in höflichen Entschuldigungen oder Dankesbekundungen verwendet.",
+    "related": [
+      "n4-tokoro-da",
+      "n3-sai-ni"
+    ]
+  },
+  {
+    "id": "n1-ka-to-omoikiya",
+    "pattern": "～かと思いきや",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "gerade als man dachte",
+    "explanation": "Drückt aus, dass etwas Unerwartetes passiert, gerade als man etwas anderes erwartet hatte. Diese Struktur betont den Kontrast zwischen Erwartung und Realität. Wird verwendet, um Überraschung oder plötzliche Wendungen zu beschreiben.",
+    "formation": "Verb-辞書形/た-Form + かと思いきや / い-Adjektiv + かと思いきや",
+    "examples": [
+      {
+        "japanese": "雨が降るかと思いきや、急に晴れた。",
+        "cloze": {
+          "start": 4,
+          "answer": "かと思いきや",
+          "quiz": {
+            "level": "N1",
+            "japanese": "雨が降るかと思いきや、急に晴れた。",
+            "german": "Gerade als ich dachte, es würde regnen, klarte es plötzlich auf.",
+            "start": 4,
+            "answer": "かと思いきや",
+            "acceptedAnswers": [
+              "かと思いきや"
+            ],
+            "distractors": [
+              {
+                "text": "かを思いきや",
+                "reason": "Der Gedankeninhalt benötigt と."
+              },
+              {
+                "text": "かと思いきやな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "かと思いきやます",
+                "reason": "ます kann nicht an きや angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Ame ga furu ka to omoikiya, kyū ni hareta.",
+        "german": "Gerade als ich dachte, es würde regnen, klarte es plötzlich auf."
+      },
+      {
+        "japanese": "彼は怒っているかと思いきや、笑い出した。",
+        "cloze": {
+          "start": 7,
+          "answer": "かと思いきや"
+        },
+        "romaji": "Kare wa okotte iru ka to omoikiya, waraidashita.",
+        "german": "Gerade als ich dachte, er sei wütend, fing er an zu lachen."
+      }
+    ],
+    "notes": "Betont unerwartete Wendungen oder Kontraste zwischen Erwartung und Realität.",
+    "related": [
+      "n2-ka-to-omottara"
+    ]
+  },
+  {
+    "id": "n1-te-wa-kanawanai",
+    "pattern": "～てはかなわない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "es ist unerträglich",
+    "explanation": "Drückt aus, dass eine Situation so unangenehm oder belastend ist, dass man sie nicht ertragen kann. Diese Struktur wird verwendet, um starke Unzufriedenheit oder Beschwerden auszudrücken. Betont die Unerträglichkeit eines Zustands.",
+    "formation": "Verb-て-Form + はかなわない / い-Adjektiv-くて + はかなわない",
+    "examples": [
+      {
+        "japanese": "隣の部屋がうるさくてはかなわない。",
+        "cloze": {
+          "start": 9,
+          "answer": "てはかなわない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "隣の部屋がうるさくてはかなわない。",
+            "german": "Das Nachbarzimmer ist so laut, dass es unerträglich ist.",
+            "start": 9,
+            "answer": "てはかなわない",
+            "acceptedAnswers": [
+              "てはかなわない"
+            ],
+            "distractors": [
+              {
+                "text": "てはかなわないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "てはかなうません",
+                "reason": "ません wird nicht an die Wörterbuchform angehängt."
+              },
+              {
+                "text": "たはかなわない",
+                "reason": "Die Verbindung nach うるさく benötigt て."
+              }
+            ]
+          }
+        },
+        "romaji": "Tonari no heya ga urusakute wa kanawanai.",
+        "german": "Das Nachbarzimmer ist so laut, dass es unerträglich ist."
+      },
+      {
+        "japanese": "毎日残業させられてはかなわない。",
+        "cloze": {
+          "start": 8,
+          "answer": "てはかなわない"
+        },
+        "romaji": "Mainichi zangyō saserarete wa kanawanai.",
+        "german": "Jeden Tag Überstunden machen zu müssen, ist unerträglich."
+      }
+    ],
+    "notes": "Drückt starke Beschwerde oder Unzufriedenheit über eine Situation aus.",
+    "related": [
+      "n3-te-tamaranai",
+      "n1-ni-taenai"
+    ]
+  },
+  {
+    "id": "n1-ni-katakunai",
+    "pattern": "～にかたくない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "es ist nicht schwer zu",
+    "explanation": "Drückt aus, dass etwas leicht vorstellbar, verständlich oder vorhersehbar ist. Diese formelle Struktur wird verwendet, um zu sagen, dass man sich etwas leicht vorstellen kann. Hauptsächlich in geschriebener Sprache verwendet.",
+    "formation": "Verb-辞書形 + にかたくない (推察、想像、理解 etc.)",
+    "examples": [
+      {
+        "japanese": "彼の気持ちは想像にかたくない。",
+        "cloze": {
+          "start": 8,
+          "answer": "にかたくない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼の気持ちは想像にかたくない。",
+            "german": "Seine Gefühle sind nicht schwer vorstellbar.",
+            "start": 8,
+            "answer": "にかたくない",
+            "acceptedAnswers": [
+              "にかたくない"
+            ],
+            "distractors": [
+              {
+                "text": "にかたくないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "にかたくないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              },
+              {
+                "text": "をかたくない",
+                "reason": "Die Wendung verbindet den Vorstellungsakt mit に."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare no kimochi wa sōzō ni katakunai.",
+        "german": "Seine Gefühle sind nicht schwer vorstellbar."
+      },
+      {
+        "japanese": "その結果は予想にかたくない。",
+        "cloze": {
+          "start": 7,
+          "answer": "にかたくない"
+        },
+        "romaji": "Sono kekka wa yosō ni katakunai.",
+        "german": "Dieses Ergebnis ist nicht schwer vorherzusagen."
+      }
+    ],
+    "notes": "Formell und literarisch. Meist mit 想像、推察、予測 etc. verwendet.",
+    "related": [
+      "n4-yasui"
+    ]
+  },
+  {
+    "id": "n1-ni-soku-suru",
+    "pattern": "～に即する",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "entsprechend, gemäß",
+    "explanation": "Drückt aus, dass etwas einer Regel, einem Prinzip oder einer Realität entspricht. Diese formelle Struktur wird verwendet, um Übereinstimmung oder Angemessenheit zu betonen. Häufig in akademischen oder geschäftlichen Kontexten.",
+    "formation": "Nomen + に即する/に即して/に即した",
+    "examples": [
+      {
+        "japanese": "実情に即した対策を立てる必要がある。",
+        "romaji": "Jitsujō ni sokushita taisaku o tateru hitsuyō ga aru.",
+        "german": "Es ist notwendig, Maßnahmen zu ergreifen, die der tatsächlichen Situation entsprechen.",
+        "cloze": {
+          "start": 2,
+          "answer": "に即した",
+          "quiz": {
+            "level": "N1",
+            "japanese": "実情に即した対策を立てる必要がある。",
+            "german": "Es ist notwendig, Maßnahmen zu ergreifen, die der tatsächlichen Situation entsprechen.",
+            "start": 2,
+            "answer": "に即した",
+            "acceptedAnswers": [
+              "に即した",
+              "に即する"
+            ],
+            "distractors": [
+              {
+                "text": "に即し",
+                "reason": "Die Stammform kann hier 対策 nicht attributiv bestimmen."
+              },
+              {
+                "text": "に即しまする",
+                "reason": "る kann nicht an ます angehängt werden."
+              },
+              {
+                "text": "を即した",
+                "reason": "Der Maßstab benötigt に."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "法律に即して判断すべきだ。",
+        "romaji": "Hōritsu ni sokushite handan subeki da.",
+        "german": "Man sollte gemäß dem Gesetz urteilen."
+      }
+    ],
+    "notes": "Formell. Wird in geschäftlichen, rechtlichen oder akademischen Kontexten verwendet.",
+    "related": [
+      "n3-ni-motozuite"
+    ]
+  },
+  {
+    "id": "n1-te-wa-habakaranai",
+    "pattern": "～てはばからない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "nicht zögern zu",
+    "explanation": "Drückt aus, dass jemand ohne Zurückhaltung oder Scham etwas sagt oder tut. Diese Struktur wird oft verwendet, um übermäßiges Selbstvertrauen oder Dreistigkeit zu beschreiben. Kann sowohl positiv (mutig) als auch negativ (anmaßend) konnotiert sein.",
+    "formation": "Verb-て-Form + はばからない",
+    "examples": [
+      {
+        "japanese": "彼は自分が一番だと言ってはばからない。",
+        "cloze": {
+          "start": 11,
+          "answer": "てはばからない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は自分が一番だと言ってはばからない。",
+            "german": "Er zögert nicht zu sagen, dass er der Beste ist.",
+            "start": 11,
+            "answer": "てはばからない",
+            "acceptedAnswers": [
+              "てはばからない"
+            ],
+            "distractors": [
+              {
+                "text": "たはばからない",
+                "reason": "Die Verbindung nach 言っ benötigt die て-Form."
+              },
+              {
+                "text": "てはばからないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "てはばかるません",
+                "reason": "ません wird nicht an die Wörterbuchform angehängt."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa jibun ga ichiban da to itte habakaranai.",
+        "german": "Er zögert nicht zu sagen, dass er der Beste ist."
+      },
+      {
+        "japanese": "彼女は堂々と自分の意見を述べてはばからない。",
+        "cloze": {
+          "start": 14,
+          "answer": "てはばからない"
+        },
+        "romaji": "Kanojo wa dōdō to jibun no iken o nobete habakaranai.",
+        "german": "Sie scheut sich nicht, ihre Meinung offen zu äußern."
+      }
+    ],
+    "notes": "Kann bewundernd oder kritisch sein, je nach Kontext. Betont Mangel an Zurückhaltung.",
+    "related": [
+      "temo-ii"
+    ]
+  },
+  {
+    "id": "n1-wo-kinji-enai",
+    "pattern": "～を禁じ得ない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "kann nicht umhin zu (Gefühl)",
+    "explanation": "Drückt aus, dass man ein starkes Gefühl nicht unterdrücken kann. Diese formelle Struktur wird verwendet, um unwillkürliche emotionale Reaktionen zu beschreiben. Hauptsächlich mit Gefühlsverben wie 感動 (Bewegung), 驚き (Überraschung), 怒り (Ärger) verwendet.",
+    "formation": "Gefühls-Nomen + を禁じ得ない",
+    "examples": [
+      {
+        "japanese": "彼の勇気には感動を禁じ得ない。",
+        "cloze": {
+          "start": 8,
+          "answer": "を禁じ得ない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼の勇気には感動を禁じ得ない。",
+            "german": "Ich kann nicht umhin, von seinem Mut bewegt zu sein.",
+            "start": 8,
+            "answer": "を禁じ得ない",
+            "acceptedAnswers": [
+              "を禁じ得ない"
+            ],
+            "distractors": [
+              {
+                "text": "を禁じ得ないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "を禁じ得ないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              },
+              {
+                "text": "に禁じ得ない",
+                "reason": "Das nicht unterdrückbare Gefühl benötigt を."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare no yūki ni wa kandō o kinji enai.",
+        "german": "Ich kann nicht umhin, von seinem Mut bewegt zu sein."
+      },
+      {
+        "japanese": "この結果には驚きを禁じ得ない。",
+        "cloze": {
+          "start": 8,
+          "answer": "を禁じ得ない"
+        },
+        "romaji": "Kono kekka ni wa odoroki o kinji enai.",
+        "german": "Ich kann nicht umhin, von diesem Ergebnis überrascht zu sein."
+      }
+    ],
+    "notes": "Sehr formell. Wird hauptsächlich mit Gefühlsnomen verwendet.",
+    "related": [
+      "n1-zu-ni-wa-okanai",
+      "n2-zu-niwa-irarenai"
+    ]
+  },
+  {
+    "id": "n1-ni-taenai",
+    "pattern": "～に堪えない",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "unerträglich / unwürdig",
+    "explanation": "Hat zwei Bedeutungen: 1) Ein Gefühl ist so stark, dass man es nicht zurückhalten kann. 2) Etwas ist unerträglich oder unwürdig. Diese formelle Struktur wird je nach Kontext unterschiedlich interpretiert. Bei Gefühlsnomen oft 'nicht zurückhalten können'.",
+    "formation": "Gefühls-Nomen + に堪えない / Verb-辞書形 + に堪えない",
+    "examples": [
+      {
+        "japanese": "彼の死は悲しみに堪えない。",
+        "cloze": {
+          "start": 7,
+          "answer": "に堪えない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼の死は悲しみに堪えない。",
+            "german": "Sein Tod ist unerträglich traurig.",
+            "start": 7,
+            "answer": "に堪えない",
+            "acceptedAnswers": [
+              "に堪えない"
+            ],
+            "distractors": [
+              {
+                "text": "に堪えないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "に堪えないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              },
+              {
+                "text": "を堪えない",
+                "reason": "Die feste Gefühlswendung benötigt に."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare no shi wa kanashimi ni taenai.",
+        "german": "Sein Tod ist unerträglich traurig."
+      },
+      {
+        "japanese": "この光景は見るに堪えない。",
+        "cloze": {
+          "start": 7,
+          "answer": "に堪えない"
+        },
+        "romaji": "Kono kōkei wa miru ni taenai.",
+        "german": "Dieser Anblick ist unerträglich anzusehen."
+      }
+    ],
+    "notes": "Zwei Bedeutungen: 1) Gefühl nicht zurückhalten können, 2) Unerträglich sein.",
+    "related": [
+      "n1-te-wa-kanawanai",
+      "n1-wo-kinji-enai"
+    ]
+  },
+  {
+    "id": "n1-wo-yoginaku-saseru",
+    "pattern": "～を余儀なくさせる",
+    "level": "N1",
+    "category": "Verben",
+    "meaning": "zwingen zu (aktiv)",
+    "explanation": "Drückt aus, dass äußere Umstände jemanden zwingen, etwas zu tun. Diese formelle Struktur betont, dass keine andere Wahl bleibt. Wird oft in Nachrichten oder formellen Berichten verwendet, um unfreiwillige Handlungen zu beschreiben.",
+    "formation": "Nomen + を余儀なくさせる / Verb-辞書形 + ことを余儀なくさせる",
+    "examples": [
+      {
+        "japanese": "台風は多くの人々に避難を余儀なくさせた。",
+        "romaji": "Taifū wa ōku no hitobito ni hinan o yoginaku saseta.",
+        "german": "Der Taifun zwang viele Menschen zur Evakuierung.",
+        "cloze": {
+          "start": 11,
+          "answer": "を余儀なくさせた",
+          "quiz": {
+            "level": "N1",
+            "japanese": "台風は多くの人々に避難を余儀なくさせた。",
+            "german": "Der Taifun zwang viele Menschen zur Evakuierung.",
+            "start": 11,
+            "answer": "を余儀なくさせた",
+            "acceptedAnswers": [
+              "を余儀なくさせた"
+            ],
+            "distractors": [
+              {
+                "text": "を余儀なくさせるました",
+                "reason": "Die höfliche Vergangenheit benötigt den Verbstamm."
+              },
+              {
+                "text": "を余儀なくさせたます",
+                "reason": "ます kann nicht an die einfache Vergangenheit angehängt werden."
+              },
+              {
+                "text": "を余儀なくさせませんない",
+                "reason": "Die negativen Endungen können nicht so kombiniert werden."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "不況は会社に人員削減を余儀なくさせている。",
+        "romaji": "Fukyō wa kaisha ni jin'in sakugen o yoginaku sasete iru.",
+        "german": "Die Rezession zwingt die Firma zu Personalabbau."
+      }
+    ],
+    "notes": "Formell. Aktive Form von を余儀なくされる. Betont äußeren Zwang.",
+    "related": [
+      "n1-wo-yoginaku-sareru",
+      "n4-saserareru"
+    ]
+  },
+  {
+    "id": "n1-towa",
+    "pattern": "～とは",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "dass ... (Überraschung/Definition)",
+    "explanation": "Drückt Überraschung, Empörung oder Ungläubigkeit über eine Tatsache aus. Wird auch verwendet, um etwas zu definieren oder zu erklären, was etwas bedeutet.",
+    "formation": "Satz + とは\nフレーズ + とは",
+    "examples": [
+      {
+        "japanese": "彼がそんなことをするとは思わなかった。",
+        "cloze": {
+          "start": 10,
+          "answer": "とは",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼がそんなことをするとは思わなかった。",
+            "german": "Ich hätte nicht gedacht, dass er so etwas tun würde.",
+            "start": 10,
+            "answer": "とは",
+            "acceptedAnswers": [
+              "とは",
+              "と"
+            ],
+            "distractors": [
+              {
+                "text": "をは",
+                "reason": "Der Gedankeninhalt benötigt と statt を."
+              },
+              {
+                "text": "とはな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "とはます",
+                "reason": "ます kann nicht an は angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare ga sonna koto o suru to wa omowanakatta.",
+        "german": "Ich hätte nicht gedacht, dass er so etwas tun würde."
+      },
+      {
+        "japanese": "まさか彼女が辞めるとは驚きだ。",
+        "cloze": {
+          "start": 9,
+          "answer": "とは"
+        },
+        "romaji": "Masaka kanojo ga yameru to wa odoroki da.",
+        "german": "Es ist überraschend, dass sie tatsächlich kündigt."
+      }
+    ],
+    "notes": "Das 'は' nach 'と' betont die Aussage und drückt oft Erstaunen aus.",
+    "related": [
+      "n1-tomo",
+      "n4-nado",
+      "n3-to-iu-no-wa"
+    ]
+  },
+  {
+    "id": "n1-tobakarini",
+    "pattern": "～とばかりに",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "als ob, gleichsam",
+    "explanation": "Beschreibt eine Handlung oder einen Zustand, als ob die Person etwas Bestimmtes sagen oder ausdrücken würde. Die tatsächlichen Worte werden nicht gesprochen, aber die Handlung vermittelt diese Bedeutung.",
+    "formation": "普通形 + とばかりに\nフレーズ + とばかりに",
+    "examples": [
+      {
+        "japanese": "彼は「任せろ」とばかりに胸をたたいた。",
+        "cloze": {
+          "start": 7,
+          "answer": "とばかりに",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は「任せろ」とばかりに胸をたたいた。",
+            "german": "Er klopfte sich auf die Brust, als wollte er sagen 'Verlass dich auf mich'.",
+            "start": 7,
+            "answer": "とばかりに",
+            "acceptedAnswers": [
+              "とばかりに"
+            ],
+            "distractors": [
+              {
+                "text": "とばかりを",
+                "reason": "を bildet hier keinen adverbialen Anschluss."
+              },
+              {
+                "text": "とばかりな",
+                "reason": "な verbindet hier nicht mit 胸をたたいた."
+              },
+              {
+                "text": "とばかります",
+                "reason": "ます kann nicht direkt an ばかり angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa \"makasero\" to bakari ni mune o tataita.",
+        "german": "Er klopfte sich auf die Brust, als wollte er sagen 'Verlass dich auf mich'."
+      },
+      {
+        "japanese": "子供たちは待ってましたとばかりに外へ飛び出した。",
+        "cloze": {
+          "start": 11,
+          "answer": "とばかりに"
+        },
+        "romaji": "Kodomotachi wa mattemashita to bakari ni soto e tobidashita.",
+        "german": "Die Kinder stürmten nach draußen, als hätten sie darauf gewartet."
+      }
+    ],
+    "notes": "Oft mit Verben der Bewegung oder Gesten verwendet.",
+    "related": [
+      "n2-ka-no-you-ni",
+      "n4-you-ni-purpose"
+    ]
+  },
+  {
+    "id": "n1-tomonaku-tomonashini",
+    "pattern": "～ともなく/ともなしに",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "ohne bestimmte Absicht",
+    "explanation": "Drückt aus, dass eine Handlung ohne klare Absicht oder bestimmtes Ziel durchgeführt wird. Die Person handelt unbewusst oder ziellos.",
+    "formation": "Verb (Wörterbuchform) + ともなく/ともなしに + dasselbe Verb\n見る → 見るともなく見る\nFragewort + ともなく: どこともなく, 何ともなく",
+    "examples": [
+      {
+        "japanese": "テレビを見るともなく見ていた。",
+        "cloze": {
+          "start": 6,
+          "answer": "ともなく",
+          "quiz": {
+            "level": "N1",
+            "japanese": "テレビを見るともなく見ていた。",
+            "german": "Ich schaute geistesabwesend fern, ohne wirklich hinzusehen.",
+            "start": 6,
+            "answer": "ともなく",
+            "acceptedAnswers": [
+              "ともなく",
+              "ともなしに"
+            ],
+            "distractors": [
+              {
+                "text": "ともないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "ともなくな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "ともなくを",
+                "reason": "を bildet hier keinen Begleitumstandsanschluss."
+              }
+            ]
+          }
+        },
+        "romaji": "Terebi o miru to mo naku mite ita.",
+        "german": "Ich schaute geistesabwesend fern, ohne wirklich hinzusehen."
+      },
+      {
+        "japanese": "空を眺めるともなしに眺めていた。",
+        "cloze": {
+          "start": 5,
+          "answer": "ともなしに"
+        },
+        "romaji": "Sora o nagameru to mo nashi ni nagamete ita.",
+        "german": "Ich blickte in den Himmel, ohne bewusst hinzuschauen."
+      },
+      {
+        "japanese": "どこともなく歩き続けた。",
+        "romaji": "Doko to mo naku aruki tsuzuketa.",
+        "german": "Ich ging weiter, ohne ein bestimmtes Ziel zu haben."
+      },
+      {
+        "japanese": "何ともなく彼女のことを思い出した。",
+        "romaji": "Nani to mo naku kanojo no koto o omoidashita.",
+        "german": "Ich erinnerte mich ohne besonderen Grund an sie."
+      }
+    ],
+    "notes": "Betont die Abwesenheit von Absicht oder Bewusstsein.",
+    "related": [],
+    "legacyIds": [
+      "n1-tomonaku2"
+    ]
+  },
+  {
+    "id": "n1-naimonodemonai",
+    "pattern": "～ないものでもない",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "es ist nicht so, dass man nicht könnte",
+    "explanation": "Doppelte Verneinung, die ausdrückt, dass etwas möglich ist, wenn auch mit Vorbehalten. Es gibt eine gewisse Möglichkeit oder Bereitschaft.",
+    "formation": "Verb ない-Form + ものでもない",
+    "examples": [
+      {
+        "japanese": "頼まれれば、手伝わないものでもない。",
+        "cloze": {
+          "start": 9,
+          "answer": "ないものでもない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "頼まれれば、手伝わないものでもない。",
+            "german": "Wenn man mich bittet, ist es nicht so, dass ich nicht helfen würde.",
+            "start": 9,
+            "answer": "ないものでもない",
+            "acceptedAnswers": [
+              "ないものでもない"
+            ],
+            "distractors": [
+              {
+                "text": "ないものでもないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "ないものでもないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              },
+              {
+                "text": "ないものをない",
+                "reason": "Die Wendung benötigt die nominale Verbindung でも."
+              }
+            ]
+          }
+        },
+        "romaji": "Tanomarereba, tetsudawanai mono de mo nai.",
+        "german": "Wenn man mich bittet, ist es nicht so, dass ich nicht helfen würde."
+      },
+      {
+        "japanese": "条件次第では、考えないものでもない。",
+        "cloze": {
+          "start": 9,
+          "answer": "ないものでもない"
+        },
+        "romaji": "Jōken shidai de wa, kangaenai mono demo nai.",
+        "german": "Je nach Bedingungen ist es nicht ausgeschlossen, dass ich es mir überlege."
+      }
+    ],
+    "notes": "Drückt eine zurückhaltende Zustimmung oder Möglichkeit aus.",
+    "related": [
+      "n1-naku-mo-nai",
+      "n3-nai-koto-wa-nai"
+    ]
+  },
+  {
+    "id": "n1-nakushite",
+    "pattern": "～なくして(は)",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "ohne ... (ist es unmöglich)",
+    "explanation": "Drückt aus, dass etwas eine unverzichtbare Bedingung ist. Ohne diese Bedingung kann das Ergebnis nicht erreicht werden.",
+    "formation": "Nomen + なくして(は)\nVerb (Wörterbuchform) + こと + なくして(は)",
+    "examples": [
+      {
+        "japanese": "努力なくして成功はない。",
+        "romaji": "Doryoku nakushite seikō wa nai.",
+        "german": "Ohne Anstrengung gibt es keinen Erfolg.",
+        "cloze": {
+          "start": 2,
+          "answer": "なくして",
+          "quiz": {
+            "level": "N1",
+            "japanese": "努力なくして成功はない。",
+            "german": "Ohne Anstrengung gibt es keinen Erfolg.",
+            "start": 2,
+            "answer": "なくして",
+            "acceptedAnswers": [
+              "なくして",
+              "なしに"
+            ],
+            "distractors": [
+              {
+                "text": "なくする",
+                "reason": "Die Wörterbuchform bildet hier keinen negativen Begleitumstandsanschluss."
+              },
+              {
+                "text": "なくします",
+                "reason": "Die finite Form bildet hier keinen Anschluss."
+              },
+              {
+                "text": "なくしてな",
+                "reason": "な kann hier nicht angehängt werden."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "信頼なくしては、良い関係は築けない。",
+        "romaji": "Shinrai nakushite wa, yoi kankei wa kizukenai.",
+        "german": "Ohne Vertrauen kann man keine gute Beziehung aufbauen."
+      }
+    ],
+    "notes": "Formeller Ausdruck, oft in Reden oder schriftlicher Sprache.",
+    "related": [
+      "n1-nashi-ni-nakushite",
+      "n3-nai-koto-ni-wa"
+    ]
+  },
+  {
+    "id": "n1-naraizashirazu",
+    "pattern": "～ならいざしらず",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "wenn es ... wäre, mag das sein, aber",
+    "explanation": "Gibt zu, dass etwas in einem Fall verständlich wäre, drückt aber aus, dass es im aktuellen Fall nicht akzeptabel oder verständlich ist.",
+    "formation": "Nomen + ならいざしらず\n普通形 + ならいざしらず",
+    "examples": [
+      {
+        "japanese": "子供ならいざしらず、大人がそんなことをするとは。",
+        "cloze": {
+          "start": 2,
+          "answer": "ならいざしらず",
+          "quiz": {
+            "level": "N1",
+            "japanese": "子供ならいざしらず、大人がそんなことをするとは。",
+            "german": "Wenn es ein Kind wäre, mag das sein, aber dass ein Erwachsener so etwas tut!",
+            "start": 2,
+            "answer": "ならいざしらず",
+            "acceptedAnswers": [
+              "ならいざしらず"
+            ],
+            "distractors": [
+              {
+                "text": "ならいざしらずな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "ならいざしらずを",
+                "reason": "を bildet hier keinen Gegensatzanschluss."
+              },
+              {
+                "text": "ならいざしらずます",
+                "reason": "ます kann nicht an ず angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kodomo nara iza shirazu, otona ga sonna koto o suru to wa.",
+        "german": "Wenn es ein Kind wäre, mag das sein, aber dass ein Erwachsener so etwas tut!"
+      },
+      {
+        "japanese": "昔ならいざしらず、今の時代にそれは通用しない。",
+        "cloze": {
+          "start": 1,
+          "answer": "ならいざしらず"
+        },
+        "romaji": "Mukashi nara iza shirazu, ima no jidai ni sore wa tsūyō shinai.",
+        "german": "In der Vergangenheit mag das sein, aber in der heutigen Zeit funktioniert das nicht."
+      }
+    ],
+    "notes": "Drückt einen starken Kontrast zwischen zwei Situationen aus.",
+    "related": [
+      "n1-naramad ashimo"
+    ]
+  },
+  {
+    "id": "n1-nari",
+    "pattern": "～なり",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "sobald, sofort als",
+    "explanation": "Drückt aus, dass eine Handlung unmittelbar nach einer anderen erfolgt. Oft mit einem überraschenden oder unerwarteten Ergebnis.",
+    "formation": "Verb 辞書形 + なり\nVerb た-Form + なり",
+    "examples": [
+      {
+        "japanese": "家に帰るなり、ベッドに倒れ込んだ。",
+        "cloze": {
+          "start": 4,
+          "answer": "なり",
+          "quiz": {
+            "level": "N1",
+            "japanese": "家に帰るなり、ベッドに倒れ込んだ。",
+            "german": "Sobald ich nach Hause kam, fiel ich ins Bett.",
+            "start": 4,
+            "answer": "なり",
+            "acceptedAnswers": [
+              "なり",
+              "や否や"
+            ],
+            "distractors": [
+              {
+                "text": "なりまする",
+                "reason": "る kann nicht an ます angehängt werden."
+              },
+              {
+                "text": "なりな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "なりを",
+                "reason": "を bildet hier keinen Zeitanschluss."
+              }
+            ]
+          }
+        },
+        "romaji": "Ie ni kaeru nari, beddo ni taorekon da.",
+        "german": "Sobald ich nach Hause kam, fiel ich ins Bett."
+      },
+      {
+        "japanese": "彼は会議室に入るなり、怒鳴り始めた。",
+        "cloze": {
+          "start": 8,
+          "answer": "なり"
+        },
+        "romaji": "Kare wa kaigishitsu ni hairu nari, donari hajimeta.",
+        "german": "Kaum betrat er das Konferenzzimmer, fing er an zu schreien."
+      }
+    ],
+    "notes": "Literarischer als やいなや, betont die Unmittelbarkeit.",
+    "related": [
+      "n1-ya-inaya",
+      "n3-totan",
+      "n1-sobakara",
+      "n2-nari-ni",
+      "n1-ga-hayai-ka"
+    ]
+  },
+  {
+    "id": "n1-nari-nari",
+    "pattern": "～なり～なり",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "entweder ... oder ... (Vorschläge)",
+    "explanation": "Gibt Beispiele oder Alternativen an, die als Möglichkeiten dienen. Der Sprecher schlägt vor, dass man eine von mehreren Optionen wählen sollte.",
+    "formation": "Verb 辞書形 + なり + Verb 辞書形 + なり\nNomen + なり + Nomen + なり",
+    "examples": [
+      {
+        "japanese": "電話するなりメールするなりして連絡してください。",
+        "romaji": "Denwa suru nari mēru suru nari shite renraku shite kudasai.",
+        "german": "Bitte kontaktieren Sie mich, sei es per Telefon oder E-Mail.",
+        "cloze": {
+          "start": 4,
+          "answer": "なり",
+          "quiz": {
+            "level": "N1",
+            "japanese": "電話するなりメールするなりして連絡してください。",
+            "german": "Bitte kontaktieren Sie mich, sei es per Telefon oder E-Mail.",
+            "start": 4,
+            "answer": "なり",
+            "acceptedAnswers": [
+              "なり"
+            ],
+            "distractors": [
+              {
+                "text": "なりを",
+                "reason": "を bildet hier keinen Alternativenanschluss."
+              },
+              {
+                "text": "なりな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "なりまする",
+                "reason": "る kann nicht an ます angehängt werden."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "本を読むなり音楽を聴くなりして時間を過ごした。",
+        "romaji": "Hon o yomu nari ongaku o kiku nari shite jikan o sugoshita.",
+        "german": "Ich verbrachte die Zeit mit Lesen oder Musikhören."
+      }
+    ],
+    "notes": "Drückt aus, dass es mehrere gleichwertige Optionen gibt.",
+    "related": [
+      "n4-toka",
+      "ka",
+      "n1-nari-tomo"
+    ]
+  },
+  {
+    "id": "n1-niaramajiki",
+    "pattern": "～にあるまじき",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "unwürdig für, unangemessen für",
+    "explanation": "Drückt aus, dass eine Handlung oder ein Verhalten für eine bestimmte Position oder Rolle unangemessen oder unwürdig ist. Sehr formeller und kritischer Ausdruck.",
+    "formation": "Nomen + にあるまじき + Nomen",
+    "examples": [
+      {
+        "japanese": "それは教師にあるまじき行為だ。",
+        "cloze": {
+          "start": 5,
+          "answer": "にあるまじき",
+          "quiz": {
+            "level": "N1",
+            "japanese": "それは教師にあるまじき行為だ。",
+            "german": "Das ist ein für einen Lehrer unwürdiges Verhalten.",
+            "start": 5,
+            "answer": "にあるまじき",
+            "acceptedAnswers": [
+              "にあるまじき"
+            ],
+            "distractors": [
+              {
+                "text": "にあるまじく",
+                "reason": "Die adverbiale Form kann hier 行為 nicht attributiv bestimmen."
+              },
+              {
+                "text": "にあるまじきな",
+                "reason": "Vor 行為 steht hier kein zusätzliches な."
+              },
+              {
+                "text": "にあるまじきます",
+                "reason": "ます kann nicht direkt an まじき angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Sore wa kyōshi ni arumajiki kōi da.",
+        "german": "Das ist ein für einen Lehrer unwürdiges Verhalten."
+      },
+      {
+        "japanese": "医者にあるまじき発言をした。",
+        "cloze": {
+          "start": 2,
+          "answer": "にあるまじき"
+        },
+        "romaji": "Isha ni arumajiki hatsugen o shita.",
+        "german": "Er machte eine für einen Arzt unangemessene Bemerkung."
+      }
+    ],
+    "notes": "Sehr formell, oft in Kritik oder offiziellen Stellungnahmen verwendet.",
+    "related": []
+  },
+  {
+    "id": "n1-nikakotsukete",
+    "pattern": "～にかこつけて",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "unter dem Vorwand von",
+    "explanation": "Drückt aus, dass jemand einen Vorwand oder eine Ausrede benutzt, um etwas zu tun, was er eigentlich tun möchte. Die angegebene Begründung ist nicht der wahre Grund.",
+    "formation": "Nomen + にかこつけて\nVerb 辞書形/た-Form + のにかこつけて",
+    "examples": [
+      {
+        "japanese": "仕事にかこつけて、彼女に会いに行った。",
+        "cloze": {
+          "start": 2,
+          "answer": "にかこつけて",
+          "quiz": {
+            "level": "N1",
+            "japanese": "仕事にかこつけて、彼女に会いに行った。",
+            "german": "Unter dem Vorwand der Arbeit ging ich sie besuchen.",
+            "start": 2,
+            "answer": "にかこつけて",
+            "acceptedAnswers": [
+              "にかこつけて"
+            ],
+            "distractors": [
+              {
+                "text": "をかこつけて",
+                "reason": "Der Vorwand benötigt in dieser Wendung に."
+              },
+              {
+                "text": "にかこつけた",
+                "reason": "Die attributive Vergangenheit bildet hier keinen Anschluss."
+              },
+              {
+                "text": "にかこつけます",
+                "reason": "Die finite Form bildet hier keinen Anschluss."
+              }
+            ]
+          }
+        },
+        "romaji": "Shigoto ni kakotsukete, kanojo ni ai ni itta.",
+        "german": "Unter dem Vorwand der Arbeit ging ich sie besuchen."
+      },
+      {
+        "japanese": "体調不良にかこつけて、会議を欠席した。",
+        "cloze": {
+          "start": 4,
+          "answer": "にかこつけて"
+        },
+        "romaji": "Taichō furyō ni kakotsukete, kaigi o kesseki shita.",
+        "german": "Unter dem Vorwand schlechter Gesundheit fehlte ich bei der Besprechung."
+      }
+    ],
+    "notes": "Hat oft eine negative Konnotation, impliziert Unehrlichkeit.",
+    "related": []
+  },
+  {
+    "id": "n1-nikamakete",
+    "pattern": "～にかまけて",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "sich von ... ablenken lassen, in ... versinken",
+    "explanation": "Drückt aus, dass man so sehr mit etwas beschäftigt ist, dass man andere wichtige Dinge vernachlässigt. Hat eine negative Konnotation.",
+    "formation": "Nomen + にかまけて",
+    "examples": [
+      {
+        "japanese": "遊びにかまけて、勉強を怠った。",
+        "cloze": {
+          "start": 2,
+          "answer": "にかまけて",
+          "quiz": {
+            "level": "N1",
+            "japanese": "遊びにかまけて、勉強を怠った。",
+            "german": "Ich ließ mich vom Spielen ablenken und vernachlässigte mein Studium.",
+            "start": 2,
+            "answer": "にかまけて",
+            "acceptedAnswers": [
+              "にかまけて"
+            ],
+            "distractors": [
+              {
+                "text": "をかまけて",
+                "reason": "Der Gegenstand der Beschäftigung benötigt に."
+              },
+              {
+                "text": "にかまけた",
+                "reason": "Die attributive Vergangenheit bildet hier keinen Anschluss."
+              },
+              {
+                "text": "にかまけます",
+                "reason": "Die finite Form bildet hier keinen Anschluss."
+              }
+            ]
+          }
+        },
+        "romaji": "Asobi ni kamakete, benkyō o okotatta.",
+        "german": "Ich ließ mich vom Spielen ablenken und vernachlässigte mein Studium."
+      },
+      {
+        "japanese": "仕事にかまけて、家族との時間を持たなかった。",
+        "cloze": {
+          "start": 2,
+          "answer": "にかまけて"
+        },
+        "romaji": "Shigoto ni kamakete, kazoku to no jikan o motanakatta.",
+        "german": "Ich war so in die Arbeit vertieft, dass ich keine Zeit mit der Familie verbrachte."
+      }
+    ],
+    "notes": "Impliziert Kritik oder Bedauern über die Vernachlässigung.",
+    "related": []
+  },
+  {
+    "id": "n1-nishitehajimete",
+    "pattern": "～にして初めて",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "erst wenn/nachdem, nur durch",
+    "explanation": "Betont, dass etwas erst nach einem bestimmten Ereignis oder unter bestimmten Umständen möglich oder erkennbar wird. Unterstreicht die Bedeutung der Voraussetzung.",
+    "formation": "Nomen (Alter, Stellung, Person) + にして初めて\nMit Verben: て-Form + 初めて (siehe ～て初めて)",
+    "examples": [
+      {
+        "japanese": "四十歳にして初めて、親の苦労が分かった。",
+        "cloze": {
+          "start": 3,
+          "answer": "にして初めて",
+          "quiz": {
+            "level": "N1",
+            "japanese": "四十歳にして初めて、親の苦労が分かった。",
+            "german": "Erst mit vierzig verstand ich, wie viel Mühe sich meine Eltern gemacht hatten.",
+            "start": 3,
+            "answer": "にして初めて",
+            "acceptedAnswers": [
+              "にして初めて"
+            ],
+            "distractors": [
+              {
+                "text": "にして初めた",
+                "reason": "Die finite Vergangenheit bildet hier keinen Anschluss."
+              },
+              {
+                "text": "にして初めます",
+                "reason": "Die finite Höflichkeitsform bildet hier keinen Anschluss."
+              },
+              {
+                "text": "にする初めて",
+                "reason": "Die Verbindung benötigt die て-Form."
+              }
+            ]
+          }
+        },
+        "romaji": "Yonjuussai ni shite hajimete, oya no kurō ga wakatta.",
+        "german": "Erst mit vierzig verstand ich, wie viel Mühe sich meine Eltern gemacht hatten."
+      },
+      {
+        "japanese": "親になって初めて、親の気持ちが理解できた。",
+        "romaji": "Oya ni natte hajimete, oya no kimochi ga rikai dekita.",
+        "german": "Erst als ich Elternteil wurde, konnte ich die Gefühle meiner Eltern verstehen."
+      }
+    ],
+    "notes": "Betont den Wendepunkt oder die entscheidende Erkenntnis.",
+    "related": [
+      "n2-te-hajimete"
+    ]
+  },
+  {
+    "id": "n1-nisura",
+    "pattern": "～にすら",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "sogar bei, selbst bei",
+    "explanation": "Betont, dass etwas sogar in einem unerwarteten oder extremen Fall zutrifft. Stärker als einfaches 'さえ'.",
+    "formation": "Nomen + にすら",
+    "examples": [
+      {
+        "japanese": "彼は親にすら本当のことを言わなかった。",
+        "cloze": {
+          "start": 3,
+          "answer": "にすら",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は親にすら本当のことを言わなかった。",
+            "german": "Er sagte nicht einmal seinen Eltern die Wahrheit.",
+            "start": 3,
+            "answer": "にすら",
+            "acceptedAnswers": [
+              "にすら",
+              "にさえ",
+              "にも"
+            ],
+            "distractors": [
+              {
+                "text": "にすらを",
+                "reason": "を kann hier nicht an die Empfängermarkierung anschließen."
+              },
+              {
+                "text": "にすらな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "にすらます",
+                "reason": "ます kann nicht an すら angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa oya ni sura hontō no koto o iwanakatta.",
+        "german": "Er sagte nicht einmal seinen Eltern die Wahrheit."
+      },
+      {
+        "japanese": "この問題は専門家にすら解けない。",
+        "cloze": {
+          "start": 8,
+          "answer": "にすら"
+        },
+        "romaji": "Kono mondai wa senmonka ni sura tokenai.",
+        "german": "Selbst Experten können dieses Problem nicht lösen."
+      }
+    ],
+    "notes": "Literarischer und formeller als さえ oder でさえ.",
+    "related": [
+      "n1-sura",
+      "n1-desura"
+    ]
+  },
+  {
+    "id": "n1-ninaku",
+    "pattern": "～になく",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "anders als sonst, ungewöhnlich",
+    "explanation": "Drückt aus, dass etwas anders ist als gewöhnlich oder als in vergleichbaren Fällen. Am häufigsten sind いつになく (anders als sonst) und 例年になく (anders als in anderen Jahren). Betont die Außergewöhnlichkeit.",
+    "formation": "いつ / 例年 + になく + Adjektiv/Verb\nVor einem Nomen: いつにない + Nomen",
+    "examples": [
+      {
+        "japanese": "彼はいつになく真剣な表情だった。",
+        "cloze": {
+          "start": 4,
+          "answer": "になく",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼はいつになく真剣な表情だった。",
+            "german": "Er machte ein ungewöhnlich ernstes Gesicht.",
+            "start": 4,
+            "answer": "になく",
+            "acceptedAnswers": [
+              "になく"
+            ],
+            "distractors": [
+              {
+                "text": "をなく",
+                "reason": "Die feste Wendung verlangt に, nicht を."
+              },
+              {
+                "text": "になくます",
+                "reason": "ます kann nicht an die adverbiale Form なく angehängt werden."
+              },
+              {
+                "text": "でなく",
+                "reason": "でなく bedeutet „nicht …, sondern“ und ergibt nach いつ keinen Sinn."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa itsu ni naku shinken na hyōjō datta.",
+        "german": "Er machte ein ungewöhnlich ernstes Gesicht."
+      },
+      {
+        "japanese": "今年は例年になく雪が多い。",
+        "cloze": {
+          "start": 5,
+          "answer": "になく"
+        },
+        "romaji": "Kotoshi wa reinen ni naku yuki ga ōi.",
+        "german": "Dieses Jahr fällt mehr Schnee als in anderen Jahren."
+      }
+    ],
+    "notes": "Betont den Kontrast zum normalen Verhalten oder Zustand. Vor einem Nomen steht いつにない: いつにない真剣な表情. Ähnlich: 柄にもなく (ganz untypisch für jemanden).",
+    "related": [
+      "n4-rashii-adj",
+      "n1-niaramajiki"
+    ]
+  },
+  {
+    "id": "n1-nioyo banai",
+    "pattern": "～には及ばない",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "es besteht keine Notwendigkeit, nicht nötig",
+    "explanation": "Drückt aus, dass etwas nicht notwendig ist oder dass man etwas nicht tun muss. Oft verwendet, um jemanden zu beruhigen oder Bedenken zu zerstreuen.",
+    "formation": "Verb 辞書形 + には及ばない\nNomen + には及ばない",
+    "examples": [
+      {
+        "japanese": "心配するには及ばない。",
+        "cloze": {
+          "start": 4,
+          "answer": "には及ばない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "心配するには及ばない。",
+            "german": "Es besteht kein Grund zur Sorge.",
+            "start": 4,
+            "answer": "には及ばない",
+            "acceptedAnswers": [
+              "には及ばない"
+            ],
+            "distractors": [
+              {
+                "text": "には及ばないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "には及ぶません",
+                "reason": "ません wird nicht an die Wörterbuchform angehängt."
+              },
+              {
+                "text": "には及ばないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              }
+            ]
+          }
+        },
+        "romaji": "Shinpai suru ni wa oyobanai.",
+        "german": "Es besteht kein Grund zur Sorge."
+      },
+      {
+        "japanese": "謝罪には及びません。",
+        "romaji": "Shazai ni wa oyobimasen.",
+        "german": "Eine Entschuldigung ist nicht nötig."
+      }
+    ],
+    "notes": "Formeller Ausdruck, oft in höflichen Kontexten.",
+    "related": [
+      "nakutemo-ii",
+      "n2-koto-wa-nai"
+    ]
+  },
+  {
+    "id": "n1-niiwasereb a",
+    "pattern": "～に言わせれば",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "wenn man ... fragt, nach Meinung von",
+    "explanation": "Führt die Meinung oder Perspektive einer bestimmten Person ein. Betont, dass es sich um die subjektive Sicht dieser Person handelt.",
+    "formation": "Person + に言わせれば\nPerson + に言わせると",
+    "examples": [
+      {
+        "japanese": "専門家に言わせれば、これは危険だそうだ。",
+        "cloze": {
+          "start": 3,
+          "answer": "に言わせれば",
+          "quiz": {
+            "level": "N1",
+            "japanese": "専門家に言わせれば、これは危険だそうだ。",
+            "german": "Wenn man die Experten fragt, ist das gefährlich.",
+            "start": 3,
+            "answer": "に言わせれば",
+            "acceptedAnswers": [
+              "に言わせれば"
+            ],
+            "distractors": [
+              {
+                "text": "に言わせるれば",
+                "reason": "Die Bedingung lautet 言わせれば."
+              },
+              {
+                "text": "を言わせれば",
+                "reason": "Die Person, die man urteilen lässt, benötigt hier に."
+              },
+              {
+                "text": "に言わせますば",
+                "reason": "Die Bedingung wird nicht mit ますば gebildet."
+              }
+            ]
+          }
+        },
+        "romaji": "Senmonka ni iwasereba, kore wa kiken da sō da.",
+        "german": "Wenn man die Experten fragt, ist das gefährlich."
+      },
+      {
+        "japanese": "彼女に言わせれば、私が悪いらしい。",
+        "cloze": {
+          "start": 2,
+          "answer": "に言わせれば"
+        },
+        "romaji": "Kanojo ni iwasereba, watashi ga warui rashii.",
+        "german": "Ihrer Meinung nach bin anscheinend ich im Unrecht."
+      }
+    ],
+    "notes": "Kann verwendet werden, um sich von der geäußerten Meinung zu distanzieren.",
+    "related": [
+      "n4-ni-yoru-to",
+      "n2-kara-miru-to"
+    ]
+  },
+  {
+    "id": "n1-kiwamarinai",
+    "pattern": "～極まりない/極まる",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "äußerst, extrem, höchst",
+    "explanation": "Drückt aus, dass etwas einen extremen Grad erreicht hat. Wird oft mit na-Adjektiven verwendet, um starke Gefühle oder Zustände auszudrücken.",
+    "formation": "な-Adjektiv + 極まりない/極まる\nNomen + 極まりない/極まる",
+    "examples": [
+      {
+        "japanese": "それは失礼極まりない行為だ。",
+        "cloze": {
+          "start": 5,
+          "answer": "極まりない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "それは失礼極まりない行為だ。",
+            "german": "Das ist ein äußerst unhöfliches Verhalten.",
+            "start": 5,
+            "answer": "極まりない",
+            "acceptedAnswers": [
+              "極まりない",
+              "極まる"
+            ],
+            "distractors": [
+              {
+                "text": "極まりないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "極まりないな",
+                "reason": "Vor 行為 steht hier kein zusätzliches な."
+              },
+              {
+                "text": "極まりなく",
+                "reason": "Die adverbiale Form bestimmt hier 行為 nicht attributiv."
+              }
+            ]
+          }
+        },
+        "romaji": "Sore wa shitsurei kiwamarinai kōi da.",
+        "german": "Das ist ein äußerst unhöfliches Verhalten."
+      },
+      {
+        "japanese": "危険極まる状況に陥った。",
+        "cloze": {
+          "start": 2,
+          "answer": "極まる"
+        },
+        "romaji": "Kiken kiwamaru jōkyō ni ochiitta.",
+        "german": "Wir gerieten in eine extrem gefährliche Situation."
+      },
+      {
+        "japanese": "危険極まりない計画だ。",
+        "cloze": {
+          "start": 2,
+          "answer": "極まりない"
+        },
+        "romaji": "Kiken kiwamarinai keikaku da.",
+        "german": "Das ist ein extrem gefährlicher Plan."
+      },
+      {
+        "japanese": "不便極まりない場所に住んでいる。",
+        "cloze": {
+          "start": 2,
+          "answer": "極まりない"
+        },
+        "romaji": "Fuben kiwamarinai basho ni sunde iru.",
+        "german": "Ich wohne an einem äußerst ungünstigen Ort."
+      }
+    ],
+    "notes": "Sehr formeller Ausdruck, oft in schriftlicher Sprache.",
+    "related": [
+      "n1-kagirida",
+      "n2-ni-mo-hodo-ga-aru",
+      "n1-ttara-nai"
+    ],
+    "legacyIds": [
+      "n1-kiwamari-nai"
+    ]
+  },
+  {
+    "id": "n1-sura",
+    "pattern": "～すら",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "sogar, selbst",
+    "explanation": "Betont, dass etwas sogar in einem unerwarteten Fall zutrifft. Literarischer und formeller als さえ.",
+    "formation": "Nomen + すら",
+    "examples": [
+      {
+        "japanese": "彼は名前すら覚えていない。",
+        "cloze": {
+          "start": 4,
+          "answer": "すら",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は名前すら覚えていない。",
+            "german": "Er erinnert sich nicht einmal an den Namen.",
+            "start": 4,
+            "answer": "すら",
+            "acceptedAnswers": [
+              "すら",
+              "さえ",
+              "も"
+            ],
+            "distractors": [
+              {
+                "text": "すらをな",
+                "reason": "Diese Partikelkombination schließt hier nicht an 覚えていない an."
+              },
+              {
+                "text": "すらな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "すらます",
+                "reason": "ます kann nicht direkt an すら angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa namae sura oboete inai.",
+        "german": "Er erinnert sich nicht einmal an den Namen."
+      },
+      {
+        "japanese": "水すら飲めない状況だった。",
+        "cloze": {
+          "start": 1,
+          "answer": "すら"
+        },
+        "romaji": "Mizu sura nomenai jōkyō datta.",
+        "german": "Es war eine Situation, in der man nicht einmal Wasser trinken konnte."
+      }
+    ],
+    "notes": "Literarischer Stil, oft in schriftlicher Sprache.",
+    "related": [
+      "n4-sae",
+      "n1-desura",
+      "mo"
+    ]
+  },
+  {
+    "id": "n1-dani",
+    "pattern": "～だに",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "allein schon (die Vorstellung)",
+    "explanation": "Sehr literarischer Ausdruck, der betont, dass allein die Vorstellung von etwas eine starke Reaktion hervorruft. Wird fast ausschließlich in geschriebener Sprache verwendet.",
+    "formation": "Verb 辞書形 + だに\nNomen + だに",
+    "examples": [
+      {
+        "japanese": "想像するだに恐ろしい。",
+        "cloze": {
+          "start": 4,
+          "answer": "だに",
+          "quiz": {
+            "level": "N1",
+            "japanese": "想像するだに恐ろしい。",
+            "german": "Allein die Vorstellung ist schrecklich.",
+            "start": 4,
+            "answer": "だに",
+            "acceptedAnswers": [
+              "だに"
+            ],
+            "distractors": [
+              {
+                "text": "だにを",
+                "reason": "を bildet hier keinen adverbialen Anschluss."
+              },
+              {
+                "text": "だにな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "だにます",
+                "reason": "ます kann nicht direkt an だに angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Sōzō suru dani osoroshii.",
+        "german": "Allein die Vorstellung ist schrecklich."
+      },
+      {
+        "japanese": "思い出すだに腹が立つ。",
+        "cloze": {
+          "start": 4,
+          "answer": "だに"
+        },
+        "romaji": "Omoidasu dani hara ga tatsu.",
+        "german": "Allein die Erinnerung macht mich wütend."
+      }
+    ],
+    "notes": "Sehr literarisch und archaisch, in moderner Sprache selten.",
+    "related": [
+      "n1-sura",
+      "n4-sae"
+    ]
+  },
+  {
+    "id": "n1-taru",
+    "pattern": "～たる",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "als (Position/Status)",
+    "explanation": "Drückt den Status oder die Position einer Person aus. Wird verwendet, um Pflichten oder Erwartungen zu betonen, die mit dieser Position verbunden sind.",
+    "formation": "Nomen + たる + Nomen",
+    "examples": [
+      {
+        "japanese": "教師たる者、生徒の模範でなければならない。",
+        "cloze": {
+          "start": 2,
+          "answer": "たる",
+          "quiz": {
+            "level": "N1",
+            "japanese": "教師たる者、生徒の模範でなければならない。",
+            "german": "Als Lehrer muss man ein Vorbild für die Schüler sein.",
+            "start": 2,
+            "answer": "たる",
+            "acceptedAnswers": [
+              "たる",
+              "である"
+            ],
+            "distractors": [
+              {
+                "text": "たりまする",
+                "reason": "る kann nicht an ます angehängt werden."
+              },
+              {
+                "text": "たるな",
+                "reason": "Vor 者 steht hier kein zusätzliches な."
+              },
+              {
+                "text": "たるを",
+                "reason": "を kann hier 者 nicht attributiv anschließen."
+              }
+            ]
+          }
+        },
+        "romaji": "Kyōshi taru mono, seito no mohan de nakereba naranai.",
+        "german": "Als Lehrer muss man ein Vorbild für die Schüler sein."
+      },
+      {
+        "japanese": "リーダーたる者、責任を持つべきだ。",
+        "cloze": {
+          "start": 4,
+          "answer": "たる"
+        },
+        "romaji": "Rīdā taru mono, sekinin o motsu beki da.",
+        "german": "Als Führungskraft sollte man Verantwortung übernehmen."
+      }
+    ],
+    "notes": "Sehr formell, oft in moralischen oder philosophischen Aussagen.",
+    "related": [
+      "desu",
+      "n4-toshite"
+    ]
+  },
+  {
+    "id": "n1-taruya",
+    "pattern": "～たるや",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "was ... betrifft (emphatisch)",
+    "explanation": "Hebt ein bestimmtes Thema emphatisch hervor, oft gefolgt von einer extremen Beschreibung oder Bewertung. Sehr literarischer Ausdruck.",
+    "formation": "Nomen + たるや",
+    "examples": [
+      {
+        "japanese": "その美しさたるや、言葉では表せない。",
+        "cloze": {
+          "start": 5,
+          "answer": "たるや",
+          "quiz": {
+            "level": "N1",
+            "japanese": "その美しさたるや、言葉では表せない。",
+            "german": "Was ihre Schönheit betrifft, lässt sie sich mit Worten nicht beschreiben.",
+            "start": 5,
+            "answer": "たるや",
+            "acceptedAnswers": [
+              "たるや"
+            ],
+            "distractors": [
+              {
+                "text": "たるやな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "たるやを",
+                "reason": "を bildet hier keinen Themenanschluss."
+              },
+              {
+                "text": "たるやます",
+                "reason": "ます kann nicht direkt an たるや angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Sono utsukushisa taruya, kotoba de wa arawasenai.",
+        "german": "Was ihre Schönheit betrifft, lässt sie sich mit Worten nicht beschreiben."
+      },
+      {
+        "japanese": "彼の怠慢たるや、目に余るものがある。",
+        "cloze": {
+          "start": 4,
+          "answer": "たるや"
+        },
+        "romaji": "Kare no taiman taruya, me ni amaru mono ga aru.",
+        "german": "Seine Nachlässigkeit ist unerträglich."
+      }
+    ],
+    "notes": "Sehr literarisch und formell, in moderner Umgangssprache nicht gebräuchlich.",
+    "related": [
+      "n1-to-kitara"
+    ]
+  },
+  {
+    "id": "n1-tsu-tsu",
+    "pattern": "～つ～つ",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "abwechselnd (zwei Handlungen)",
+    "explanation": "Sehr literarischer und archaischer Ausdruck, der beschreibt, dass zwei Handlungen abwechselnd ausgeführt werden. Wird fast nur in klassischen Texten verwendet.",
+    "formation": "Verb ます-Stamm + つ + Verb ます-Stamm + つ",
+    "examples": [
+      {
+        "japanese": "行きつ戻りつしながら進んだ。",
+        "romaji": "Ikitsu modoritsu shinagara susunda.",
+        "german": "Wir gingen abwechselnd vor und zurück.",
+        "cloze": {
+          "start": 0,
+          "answer": "行きつ戻りつ",
+          "quiz": {
+            "level": "N1",
+            "japanese": "行きつ戻りつしながら進んだ。",
+            "german": "Wir gingen abwechselnd vor und zurück.",
+            "start": 0,
+            "answer": "行きつ戻りつ",
+            "acceptedAnswers": [
+              "行きつ戻りつ"
+            ],
+            "distractors": [
+              {
+                "text": "行くつ戻るつ",
+                "reason": "つ wird an die Verbstämme 行き und 戻り angehängt."
+              },
+              {
+                "text": "行きつ戻りますつ",
+                "reason": "つ wird nicht an die Höflichkeitsform angehängt."
+              },
+              {
+                "text": "行ったつ戻ったつ",
+                "reason": "Die Wendung verwendet Verbstämme statt Vergangenheitsformen."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "泣きつ笑いつ、感情が揺れ動いた。",
+        "romaji": "Nakitsu waraitsu, kanjō ga yure ugoita.",
+        "german": "Abwechselnd weinend und lachend schwankten die Gefühle."
+      }
+    ],
+    "notes": "Sehr archaisch, wird in moderner Sprache kaum verwendet.",
+    "related": [
+      "tari-tari",
+      "nagara"
+    ]
+  },
+  {
+    "id": "n1-denakutena ndarou",
+    "pattern": "～でなくてなんだろう",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "wenn nicht X, was dann; nichts anderes als X",
+    "explanation": "Rhetorische Frage, die stark betont, dass etwas definitiv der Fall ist. Drückt Überzeugung oder Empörung aus.",
+    "formation": "Nomen + でなくてなんだろう\nな-Adjektiv + でなくてなんだろう",
+    "examples": [
+      {
+        "japanese": "これが奇跡でなくてなんだろう。",
+        "cloze": {
+          "start": 5,
+          "answer": "でなくてなんだろう",
+          "quiz": {
+            "level": "N1",
+            "japanese": "これが奇跡でなくてなんだろう。",
+            "german": "Wenn das kein Wunder ist, was ist es dann?",
+            "start": 5,
+            "answer": "でなくてなんだろう",
+            "acceptedAnswers": [
+              "でなくてなんだろう"
+            ],
+            "distractors": [
+              {
+                "text": "でなくてなんだろうます",
+                "reason": "ます kann nicht an だろう angehängt werden."
+              },
+              {
+                "text": "でなくてなんをだろう",
+                "reason": "を kann hier nicht vor だろう stehen."
+              },
+              {
+                "text": "でないてなんだろう",
+                "reason": "Die verbindende Form von ない lautet なくて."
+              }
+            ]
+          }
+        },
+        "romaji": "Kore ga kiseki de nakute nan darō.",
+        "german": "Wenn das kein Wunder ist, was ist es dann?"
+      },
+      {
+        "japanese": "それは裏切りでなくてなんだろうか。",
+        "cloze": {
+          "start": 6,
+          "answer": "でなくてなんだろう"
+        },
+        "romaji": "Sore wa uragiri de nakute nan darō ka.",
+        "german": "Wenn das kein Verrat ist, was ist es dann?"
+      }
+    ],
+    "notes": "Drückt starke Überzeugung oder rhetorische Betonung aus.",
+    "related": [
+      "n2-ni-hoka-naranai"
+    ]
+  },
+  {
+    "id": "n1-dewaaru maika",
+    "pattern": "～ではあるまいか",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "ist es nicht so, dass; könnte es nicht sein, dass",
+    "explanation": "Drückt eine vorsichtige Vermutung oder Spekulation aus. Der Sprecher glaubt, dass etwas wahrscheinlich der Fall ist.",
+    "formation": "普通形 + のではあるまいか\nNomen/な-Adjektiv + ではあるまいか",
+    "examples": [
+      {
+        "japanese": "彼が犯人ではあるまいか。",
+        "cloze": {
+          "start": 4,
+          "answer": "ではあるまいか",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼が犯人ではあるまいか。",
+            "german": "Könnte er nicht der Täter sein?",
+            "start": 4,
+            "answer": "ではあるまいか",
+            "acceptedAnswers": [
+              "ではあるまいか"
+            ],
+            "distractors": [
+              {
+                "text": "ではあるまいかます",
+                "reason": "ます kann nicht an die Fragepartikel angehängt werden."
+              },
+              {
+                "text": "ではあるまいなか",
+                "reason": "Die rhetorische Frage benötigt kein な."
+              },
+              {
+                "text": "ではあるませんか",
+                "reason": "ません wird nicht an die Wörterbuchform angehängt."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare ga hannin de wa arumai ka.",
+        "german": "Könnte er nicht der Täter sein?"
+      },
+      {
+        "japanese": "これが最善の方法ではあるまいか。",
+        "cloze": {
+          "start": 8,
+          "answer": "ではあるまいか"
+        },
+        "romaji": "Kore ga saizen no hōhō de wa arumai ka.",
+        "german": "Ist das nicht der beste Weg?"
+      }
+    ],
+    "notes": "Formeller literarischer Ausdruck, oft in schriftlicher Sprache.",
+    "related": []
+  },
+  {
+    "id": "n1-tomo",
+    "pattern": "～とも",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "auch wenn, selbst wenn (literarisch)",
+    "explanation": "Literarischer Ausdruck für 'auch wenn' oder 'selbst wenn'. Wird hauptsächlich in formellen oder literarischen Texten verwendet.",
+    "formation": "Verb 辞書形 + とも\nい-Adjektiv + とも",
+    "examples": [
+      {
+        "japanese": "雨が降ろうとも、行きます。",
+        "cloze": {
+          "start": 5,
+          "answer": "とも",
+          "quiz": {
+            "level": "N1",
+            "japanese": "雨が降ろうとも、行きます。",
+            "german": "Selbst wenn es regnet, werde ich gehen.",
+            "start": 5,
+            "answer": "とも",
+            "acceptedAnswers": [
+              "とも",
+              "と"
+            ],
+            "distractors": [
+              {
+                "text": "ともを",
+                "reason": "を bildet hier keinen konzessiven Anschluss."
+              },
+              {
+                "text": "ともな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "ともます",
+                "reason": "ます kann nicht direkt an とも angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Ame ga furō tomo, ikimasu.",
+        "german": "Selbst wenn es regnet, werde ich gehen."
+      },
+      {
+        "japanese": "困難であろうとも、挑戦する。",
+        "cloze": {
+          "start": 6,
+          "answer": "とも"
+        },
+        "romaji": "Konnan de arō tomo, chōsen suru.",
+        "german": "Auch wenn es schwierig ist, werde ich es versuchen."
+      }
+    ],
+    "notes": "Sehr literarisch, in der gesprochenen Sprache selten.",
+    "related": [
+      "temo",
+      "n1-de-are"
+    ]
+  },
+  {
+    "id": "n1-naitomok agiranai",
+    "pattern": "～ないとも限らない",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "es ist nicht ausgeschlossen, dass; es könnte sein, dass",
+    "explanation": "Doppelte Verneinung, die ausdrückt, dass etwas möglich ist, auch wenn es unwahrscheinlich erscheint. Lässt Raum für Möglichkeit.",
+    "formation": "Verb ない-Form + とも限らない",
+    "examples": [
+      {
+        "japanese": "彼が来ないとも限らない。",
+        "cloze": {
+          "start": 3,
+          "answer": "ないとも限らない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼が来ないとも限らない。",
+            "german": "Es ist nicht ausgeschlossen, dass er kommt.",
+            "start": 3,
+            "answer": "ないとも限らない",
+            "acceptedAnswers": [
+              "ないとも限らない"
+            ],
+            "distractors": [
+              {
+                "text": "ないとも限らないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "ないとも限るません",
+                "reason": "ません wird nicht an die Wörterbuchform angehängt."
+              },
+              {
+                "text": "ないとも限らないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare ga konai to mo kagiranai.",
+        "german": "Es ist nicht ausgeschlossen, dass er kommt."
+      },
+      {
+        "japanese": "失敗しないとも限らないから、注意が必要だ。",
+        "cloze": {
+          "start": 3,
+          "answer": "ないとも限らない"
+        },
+        "romaji": "Shippai shinai to mo kagiranai kara, chūi ga hitsuyō da.",
+        "german": "Es könnte sein, dass wir scheitern, also müssen wir vorsichtig sein."
+      }
+    ],
+    "notes": "Drückt vorsichtige Möglichkeit oder Warnung aus.",
+    "related": [
+      "kamoshirenai"
+    ]
+  },
+  {
+    "id": "n1-naramad ashimo",
+    "pattern": "～ならまだしも",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "wenn es ... wäre, wäre es noch verständlich, aber",
+    "explanation": "Gibt zu, dass etwas in einem Fall verständlich oder akzeptabel wäre, drückt aber aus, dass es im aktuellen Fall nicht der Fall ist.",
+    "formation": "Nomen + ならまだしも\n普通形 + ならまだしも",
+    "examples": [
+      {
+        "japanese": "若者ならまだしも、大人がそんなことをするとは。",
+        "cloze": {
+          "start": 2,
+          "answer": "ならまだしも",
+          "quiz": {
+            "level": "N1",
+            "japanese": "若者ならまだしも、大人がそんなことをするとは。",
+            "german": "Wenn es ein junger Mensch wäre, wäre es noch verständlich, aber dass ein Erwachsener so etwas tut!",
+            "start": 2,
+            "answer": "ならまだしも",
+            "acceptedAnswers": [
+              "ならまだしも"
+            ],
+            "distractors": [
+              {
+                "text": "ならまだしもな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "ならまだしもを",
+                "reason": "を bildet hier keinen Gegensatzanschluss."
+              },
+              {
+                "text": "ならまだしもます",
+                "reason": "ます kann nicht an も angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Wakamono nara madashimo, otona ga sonna koto o suru to wa.",
+        "german": "Wenn es ein junger Mensch wäre, wäre es noch verständlich, aber dass ein Erwachsener so etwas tut!"
+      },
+      {
+        "japanese": "一度ならまだしも、何度も同じ失敗をするのは問題だ。",
+        "cloze": {
+          "start": 2,
+          "answer": "ならまだしも"
+        },
+        "romaji": "Ichido nara madashimo, nando mo onaji shippai o suru no wa mondai da.",
+        "german": "Einmal wäre noch verständlich, aber denselben Fehler mehrmals zu machen ist ein Problem."
+      }
+    ],
+    "notes": "Drückt einen Kontrast mit leichter Kritik aus.",
+    "related": [
+      "n1-naraizashirazu"
+    ]
+  },
+  {
+    "id": "n1-nishitatokoro de",
+    "pattern": "～にしたところで/にしたって",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "selbst wenn, auch wenn",
+    "explanation": "Drückt aus, dass selbst unter der angenommenen Bedingung das Ergebnis nicht anders wäre. Betont, dass die Bedingung keinen Unterschied macht.",
+    "formation": "Nomen + にしたところで/にしたって\n普通形 + にしたところで",
+    "examples": [
+      {
+        "japanese": "彼にしたところで、この問題は解けないだろう。",
+        "cloze": {
+          "start": 1,
+          "answer": "にしたところで",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼にしたところで、この問題は解けないだろう。",
+            "german": "Selbst er könnte dieses Problem wahrscheinlich nicht lösen.",
+            "start": 1,
+            "answer": "にしたところで",
+            "acceptedAnswers": [
+              "にしたところで",
+              "にしても"
+            ],
+            "distractors": [
+              {
+                "text": "にしたところをで",
+                "reason": "を und で können hier nicht so kombiniert werden."
+              },
+              {
+                "text": "にしたところな",
+                "reason": "な bildet hier keinen konzessiven Anschluss."
+              },
+              {
+                "text": "にしたところます",
+                "reason": "ます kann nicht direkt an ところ angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare ni shita tokoro de, kono mondai wa tokenai darō.",
+        "german": "Selbst er könnte dieses Problem wahrscheinlich nicht lösen."
+      },
+      {
+        "japanese": "今から出発したって、間に合わない。",
+        "romaji": "Ima kara shuppatsu shitatte, maniawanai.",
+        "german": "Auch wenn wir jetzt losfahren, schaffen wir es nicht rechtzeitig."
+      }
+    ],
+    "notes": "Betont die Vergeblichkeit oder Unveränderlichkeit des Ergebnisses.",
+    "related": [
+      "n2-ni-shite-mo",
+      "n3-to-shitemo"
+    ]
+  },
+  {
+    "id": "n1-nihajinai",
+    "pattern": "～に恥じない",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "würdig, einer Sache gerecht werden",
+    "explanation": "Drückt aus, dass jemand oder etwas würdig ist und den Erwartungen oder dem Ruf entspricht. Positiver Ausdruck.",
+    "formation": "Nomen + に恥じない",
+    "examples": [
+      {
+        "japanese": "彼はその称号に恥じない活躍をした。",
+        "cloze": {
+          "start": 6,
+          "answer": "に恥じない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼はその称号に恥じない活躍をした。",
+            "german": "Er leistete Arbeit, die dem Titel würdig war.",
+            "start": 6,
+            "answer": "に恥じない",
+            "acceptedAnswers": [
+              "に恥じない"
+            ],
+            "distractors": [
+              {
+                "text": "に恥じないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "に恥じないな",
+                "reason": "Vor 活躍 steht hier kein zusätzliches な."
+              },
+              {
+                "text": "を恥じない",
+                "reason": "を macht den Titel zum Objekt des Sich-Schämens statt zum Maßstab würdiger Leistung."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa sono shōgō ni hajinai katsuyaku o shita.",
+        "german": "Er leistete Arbeit, die dem Titel würdig war."
+      },
+      {
+        "japanese": "チャンピオンの名に恥じない戦いぶりだった。",
+        "cloze": {
+          "start": 8,
+          "answer": "に恥じない"
+        },
+        "romaji": "Chanpion no na ni hajinai tatakaibu ri datta.",
+        "german": "Es war ein Kampf, der des Namens Champion würdig war."
+      }
+    ],
+    "notes": "Positiver Ausdruck, der Würdigkeit betont.",
+    "related": [
+      "n1-ni-taru"
+    ]
+  },
+  {
+    "id": "n1-waiun ioyobazu",
+    "pattern": "～は言うに及ばず",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "ganz zu schweigen von, geschweige denn",
+    "explanation": "Drückt aus, dass etwas offensichtlich oder selbstverständlich ist und nicht extra erwähnt werden muss. Betont dann zusätzliche Beispiele.",
+    "formation": "Nomen + は言うに及ばず",
+    "examples": [
+      {
+        "japanese": "彼は英語は言うに及ばず、フランス語も話せる。",
+        "cloze": {
+          "start": 4,
+          "answer": "は言うに及ばず",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は英語は言うに及ばず、フランス語も話せる。",
+            "german": "Er kann nicht nur Englisch, sondern natürlich auch Französisch sprechen.",
+            "start": 4,
+            "answer": "は言うに及ばず",
+            "acceptedAnswers": [
+              "は言うに及ばず",
+              "はもちろん"
+            ],
+            "distractors": [
+              {
+                "text": "は言うに及ばずな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "は言うに及ばずを",
+                "reason": "を bildet hier keinen additiven Anschluss."
+              },
+              {
+                "text": "は言うに及ばずます",
+                "reason": "ます kann nicht an ず angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa eigo wa iu ni oyobazu, furansugo mo hanaseru.",
+        "german": "Er kann nicht nur Englisch, sondern natürlich auch Französisch sprechen."
+      },
+      {
+        "japanese": "東京は言うに及ばず、地方でも人気がある。",
+        "cloze": {
+          "start": 2,
+          "answer": "は言うに及ばず"
+        },
+        "romaji": "Tōkyō wa iu ni oyobazu, chihō demo ninki ga aru.",
+        "german": "Ganz zu schweigen von Tokyo, ist es auch in ländlichen Gebieten beliebt."
+      }
+    ],
+    "notes": "Sehr formeller Ausdruck, oft in schriftlicher Sprache.",
+    "related": [
+      "n2-wa-mochiron"
+    ]
+  },
+  {
+    "id": "n1-wasateoite",
+    "pattern": "～はさておき/はさておいて",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "mal abgesehen von, beiseite lassend",
+    "explanation": "Lässt ein Thema vorübergehend beiseite, um über etwas anderes zu sprechen. Signalisiert einen Themenwechsel.",
+    "formation": "Nomen + はさておき/はさておいて",
+    "examples": [
+      {
+        "japanese": "冗談はさておき、本題に入りましょう。",
+        "cloze": {
+          "start": 2,
+          "answer": "はさておき",
+          "quiz": {
+            "level": "N1",
+            "japanese": "冗談はさておき、本題に入りましょう。",
+            "german": "Spaß beiseite, kommen wir zum eigentlichen Thema.",
+            "start": 2,
+            "answer": "はさておき",
+            "acceptedAnswers": [
+              "はさておき"
+            ],
+            "distractors": [
+              {
+                "text": "はさておいた",
+                "reason": "Die attributive Vergangenheit bildet hier keinen Anschluss."
+              },
+              {
+                "text": "はさておきます",
+                "reason": "Die finite Form bildet hier keinen Anschluss."
+              },
+              {
+                "text": "はさておきな",
+                "reason": "な kann hier nicht angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Jōdan wa sateoki, hondai ni hairimashō.",
+        "german": "Spaß beiseite, kommen wir zum eigentlichen Thema."
+      },
+      {
+        "japanese": "お金の話はさておいて、まず計画を立てよう。",
+        "cloze": {
+          "start": 4,
+          "answer": "はさておいて"
+        },
+        "romaji": "Okane no hanashi wa sateoite, mazu keikaku o tateyō.",
+        "german": "Abgesehen vom Geld, lass uns erst einmal einen Plan machen."
+      }
+    ],
+    "notes": "Nützlich, um ein Thema zu wechseln oder zu priorisieren.",
+    "related": [
+      "n2-wa-tomokaku"
+    ]
+  },
+  {
+    "id": "n1-bakarikamade",
+    "pattern": "～ばかりか～まで",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "nicht nur ... sondern sogar",
+    "explanation": "Betont, dass zusätzlich zu etwas noch etwas Überraschendes oder Extremeres hinzukommt. Verstärkt die Aussage.",
+    "formation": "Nomen + ばかりか + Nomen + まで\n普通形 + ばかりか～まで",
+    "examples": [
+      {
+        "japanese": "彼は日本語ばかりか、中国語まで話せる。",
+        "romaji": "Kare wa nihongo bakari ka, chūgokugo made hanaseru.",
+        "german": "Er kann nicht nur Japanisch, sondern sogar Chinesisch sprechen.",
+        "cloze": {
+          "start": 5,
+          "answer": "ばかりか",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は日本語ばかりか、中国語まで話せる。",
+            "german": "Er kann nicht nur Japanisch, sondern sogar Chinesisch sprechen.",
+            "start": 5,
+            "answer": "ばかりか",
+            "acceptedAnswers": [
+              "ばかりか",
+              "だけでなく"
+            ],
+            "distractors": [
+              {
+                "text": "ばかりかを",
+                "reason": "を bildet hier keinen additiven Anschluss."
+              },
+              {
+                "text": "ばかりかな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "ばかりかます",
+                "reason": "ます kann nicht an か angehängt werden."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "彼女は勉強ばかりか、スポーツまで得意だ。",
+        "romaji": "Kanojo wa benkyō bakari ka, supōtsu made tokui da.",
+        "german": "Sie ist nicht nur gut im Lernen, sondern sogar im Sport."
+      }
+    ],
+    "notes": "Betont die zusätzliche, überraschende Information.",
+    "related": [
+      "n4-dake-de-naku",
+      "n3-bakari-ka"
+    ]
+  },
+  {
+    "id": "n1-hitoridake denaku",
+    "pattern": "～ひとり～だけでなく",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "nicht nur ... allein",
+    "explanation": "Betont, dass etwas nicht auf eine einzelne Person oder Sache beschränkt ist, sondern auch andere betrifft.",
+    "formation": "Nomen + ひとり + だけでなく\nNomen + のみならず",
+    "examples": [
+      {
+        "japanese": "これは彼ひとりの問題だけでなく、全員の問題だ。",
+        "romaji": "Kore wa kare hitori no mondai dake de naku, zen'in no mondai da.",
+        "german": "Das ist nicht nur sein Problem allein, sondern ein Problem für alle.",
+        "cloze": {
+          "start": 4,
+          "answer": "ひとりの問題だけでなく",
+          "quiz": {
+            "level": "N1",
+            "japanese": "これは彼ひとりの問題だけでなく、全員の問題だ。",
+            "german": "Das ist nicht nur sein Problem allein, sondern ein Problem für alle.",
+            "start": 4,
+            "answer": "ひとりの問題だけでなく",
+            "acceptedAnswers": [
+              "ひとりの問題だけでなく",
+              "ひとりの問題だけではなく"
+            ],
+            "distractors": [
+              {
+                "text": "ひとりの問題だけでないく",
+                "reason": "Die adverbiale Form von ない lautet なく."
+              },
+              {
+                "text": "ひとりの問題だけでなくな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "ひとりの問題だけでなくを",
+                "reason": "を bildet hier keinen Gegensatzanschluss."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "日本ひとりだけでなく、アジア全体の課題だ。",
+        "romaji": "Nihon hitori dake de naku, Ajia zentai no kadai da.",
+        "german": "Das ist nicht nur Japans Herausforderung, sondern die von ganz Asien."
+      }
+    ],
+    "notes": "Betont die Ausdehnung über eine einzelne Einheit hinaus.",
+    "related": [
+      "n4-dake-de-naku",
+      "n1-nomi-narazu"
+    ]
+  },
+  {
+    "id": "n1-mono-explanation",
+    "pattern": "～もの (Erklärung)",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "schließlich, denn (Erklärung/Rechtfertigung)",
+    "explanation": "Gibt eine Erklärung oder Rechtfertigung für eine Handlung oder Situation. Drückt oft einen subjektiven Grund aus.",
+    "formation": "普通形 + もの\n普通形 + もん (umgangssprachlich)",
+    "examples": [
+      {
+        "japanese": "行きたくないもの。",
+        "romaji": "Ikitakunai mono.",
+        "german": "Ich will halt nicht gehen.",
+        "cloze": {
+          "start": 6,
+          "answer": "もの",
+          "quiz": {
+            "level": "N1",
+            "japanese": "行きたくないもの。",
+            "german": "Ich will halt nicht gehen.",
+            "start": 6,
+            "answer": "もの",
+            "acceptedAnswers": [
+              "もの",
+              "もん"
+            ],
+            "distractors": [
+              {
+                "text": "ものます",
+                "reason": "ます kann nicht direkt an もの angehängt werden."
+              },
+              {
+                "text": "ものなです",
+                "reason": "Vor です steht hier kein な."
+              },
+              {
+                "text": "ものをます",
+                "reason": "ます kann nicht an を angehängt werden."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "疲れているんだもの、休みたい。",
+        "romaji": "Tsukarete irun da mono, yasumitai.",
+        "german": "Ich bin müde, deshalb will ich mich ausruhen."
+      }
+    ],
+    "notes": "Oft von Frauen und Kindern verwendet, klingt leicht trotzig.",
+    "related": [
+      "kara-because",
+      "node"
+    ]
+  },
+  {
+    "id": "n1-monogaaru",
+    "pattern": "～ものがある",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "es hat etwas, es gibt etwas (Besonderes)",
+    "explanation": "Drückt aus, dass etwas eine gewisse Qualität oder einen Eindruck hat, der schwer zu beschreiben ist. Oft für emotionale oder ästhetische Eindrücke.",
+    "formation": "Verb 辞書形 + ものがある\nい-Adjektiv + ものがある",
+    "examples": [
+      {
+        "japanese": "彼の演奏には心を打つものがある。",
+        "cloze": {
+          "start": 10,
+          "answer": "ものがある",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼の演奏には心を打つものがある。",
+            "german": "Seine Darbietung hat etwas, das das Herz berührt.",
+            "start": 10,
+            "answer": "ものがある",
+            "acceptedAnswers": [
+              "ものがある"
+            ],
+            "distractors": [
+              {
+                "text": "ものをある",
+                "reason": "ある benötigt hier が statt を."
+              },
+              {
+                "text": "ものがあるます",
+                "reason": "ます benötigt den Stamm あり."
+              },
+              {
+                "text": "ものがない",
+                "reason": "Dies verneint die berührende Qualität."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare no ensō ni wa kokoro o utsu mono ga aru.",
+        "german": "Seine Darbietung hat etwas, das das Herz berührt."
+      },
+      {
+        "japanese": "この絵には考えさせられるものがある。",
+        "cloze": {
+          "start": 12,
+          "answer": "ものがある"
+        },
+        "romaji": "Kono e ni wa kangaesaserareru mono ga aru.",
+        "german": "Dieses Gemälde hat etwas, das zum Nachdenken anregt."
+      }
+    ],
+    "notes": "Drückt einen subjektiven, oft positiven Eindruck aus.",
+    "related": []
+  },
+  {
+    "id": "n1-monotoshite",
+    "pattern": "～ものとして",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "unter der Annahme dass, als ob",
+    "explanation": "Drückt aus, dass man etwas als gegeben oder wahr annimmt und entsprechend handelt. Oft in formellen oder offiziellen Kontexten.",
+    "formation": "普通形 + ものとして\nNomen + (である) + ものとして",
+    "examples": [
+      {
+        "japanese": "彼が来ないものとして、計画を進めよう。",
+        "cloze": {
+          "start": 5,
+          "answer": "ものとして",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼が来ないものとして、計画を進めよう。",
+            "german": "Unter der Annahme, dass er nicht kommt, lass uns mit dem Plan fortfahren.",
+            "start": 5,
+            "answer": "ものとして",
+            "acceptedAnswers": [
+              "ものとして"
+            ],
+            "distractors": [
+              {
+                "text": "ものとする",
+                "reason": "Die Wörterbuchform bildet hier keinen Annahmeanschluss."
+              },
+              {
+                "text": "ものとします",
+                "reason": "Die finite Form bildet hier keinen Anschluss."
+              },
+              {
+                "text": "ものをして",
+                "reason": "Die Annahmewendung benötigt と."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare ga konai mono to shite, keikaku o susumeyō.",
+        "german": "Unter der Annahme, dass er nicht kommt, lass uns mit dem Plan fortfahren."
+      },
+      {
+        "japanese": "この件は解決したものとして処理する。",
+        "cloze": {
+          "start": 8,
+          "answer": "ものとして"
+        },
+        "romaji": "Kono ken wa kaiketsu shita mono to shite shori suru.",
+        "german": "Wir behandeln diese Angelegenheit als gelöst."
+      }
+    ],
+    "notes": "Oft in geschäftlichen oder formellen Situationen verwendet.",
+    "related": [
+      "n4-toshite"
+    ]
+  },
+  {
+    "id": "n1-mononara",
+    "pattern": "～ものなら",
+    "level": "N2",
+    "category": "Satzstrukturen",
+    "meaning": "wenn man könnte, wenn es möglich wäre",
+    "explanation": "Drückt einen starken Wunsch aus, oft mit der Implikation, dass es schwierig oder unmöglich ist. Auch für hypothetische negative Konsequenzen verwendet.",
+    "formation": "Verb 辞書形 + ものなら\nできる + ものなら",
+    "examples": [
+      {
+        "japanese": "できるものなら、やり直したい。",
+        "romaji": "Dekiru mono nara, yari naoshitai.",
+        "german": "Wenn ich könnte, würde ich es gerne noch einmal machen.",
+        "cloze": {
+          "start": 3,
+          "answer": "ものなら",
+          "quiz": {
+            "level": "N2",
+            "japanese": "できるものなら、やり直したい。",
+            "german": "Wenn ich könnte, würde ich es gerne noch einmal machen.",
+            "start": 3,
+            "answer": "ものなら",
+            "acceptedAnswers": [
+              "ものなら",
+              "なら"
+            ],
+            "distractors": [
+              {
+                "text": "ものだなら",
+                "reason": "Die nominale Bedingung benötigt kein zusätzliches だ."
+              },
+              {
+                "text": "ものをなら",
+                "reason": "を kann hier nicht vor die Bedingung treten."
+              },
+              {
+                "text": "ものますなら",
+                "reason": "ます kann nicht direkt an もの angehängt werden."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "嘘をついたものなら、ただでは済まない。",
+        "romaji": "Uso o tsuita mono nara, tada de wa sumanai.",
+        "german": "Wenn du lügst, kommst du nicht ungeschoren davon."
+      },
+      {
+        "japanese": "戻れるものなら、学生時代に戻りたい。",
+        "romaji": "Modoreru mono nara, gakusei jidai ni modoritai.",
+        "german": "Wenn ich könnte, würde ich gerne in die Studentenzeit zurückkehren."
+      }
+    ],
+    "notes": "Kann Wunsch oder Warnung ausdrücken, je nach Kontext.",
+    "related": [
+      "tara",
+      "n4-nara",
+      "n3-mono-no",
+      "n2-kurai-nara"
+    ],
+    "legacyIds": [
+      "n2-mono-nara"
+    ]
+  },
+  {
+    "id": "n1-ya",
+    "pattern": "～や",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "sobald (literarisch)",
+    "explanation": "Sehr literarischer Ausdruck, der bedeutet 'sobald' oder 'kaum dass'. Wird fast nur in geschriebener Sprache verwendet.",
+    "formation": "Verb 辞書形 + や",
+    "examples": [
+      {
+        "japanese": "彼は私を見るや、逃げ出した。",
+        "cloze": {
+          "start": 6,
+          "answer": "や",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は私を見るや、逃げ出した。",
+            "german": "Kaum sah er mich, rannte er davon.",
+            "start": 6,
+            "answer": "や",
+            "acceptedAnswers": [
+              "や",
+              "や否や",
+              "なり"
+            ],
+            "distractors": [
+              {
+                "text": "やを",
+                "reason": "を bildet hier keinen Zeitanschluss."
+              },
+              {
+                "text": "やな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "やます",
+                "reason": "ます kann nicht direkt an や angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa watashi o miru ya, nigedashita.",
+        "german": "Kaum sah er mich, rannte er davon."
+      },
+      {
+        "japanese": "その知らせを聞くや、彼女は泣き出した。",
+        "cloze": {
+          "start": 8,
+          "answer": "や"
+        },
+        "romaji": "Sono shirase o kiku ya, kanojo wa nakidashita.",
+        "german": "Sobald sie die Nachricht hörte, fing sie an zu weinen."
+      }
+    ],
+    "notes": "Sehr literarisch und archaisch, in moderner Sprache selten.",
+    "related": [
+      "n1-ya-inaya",
+      "n1-nari",
+      "n3-totan"
+    ]
+  },
+  {
+    "id": "n1-youdewanaika",
+    "pattern": "～ようではないか",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "lasst uns doch, wollen wir nicht",
+    "explanation": "Ermutigung oder Aufforderung an eine Gruppe, etwas gemeinsam zu tun. Oft in Reden oder formellen Ansprachen.",
+    "formation": "Verb 意向形 + ではないか\nVerb 意向形 + じゃないか",
+    "examples": [
+      {
+        "japanese": "みんなで力を合わせて頑張ろうではないか。",
+        "romaji": "Minna de chikara o awasete ganbarō de wa nai ka.",
+        "german": "Lasst uns alle zusammenarbeiten und unser Bestes geben!",
+        "cloze": {
+          "start": 10,
+          "answer": "頑張ろうではないか",
+          "quiz": {
+            "level": "N1",
+            "japanese": "みんなで力を合わせて頑張ろうではないか。",
+            "german": "Lasst uns alle zusammenarbeiten und unser Bestes geben!",
+            "start": 10,
+            "answer": "頑張ろうではないか",
+            "acceptedAnswers": [
+              "頑張ろうではないか",
+              "頑張ろうじゃないか"
+            ],
+            "distractors": [
+              {
+                "text": "頑張るうではないか",
+                "reason": "Die Willensform lautet 頑張ろう."
+              },
+              {
+                "text": "頑張ろうではないますか",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "頑張ろうではないかます",
+                "reason": "ます kann nicht an die Fragepartikel angehängt werden."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "この機会に挑戦してみようではありませんか。",
+        "romaji": "Kono kikai ni chōsen shite miyō de wa arimasen ka.",
+        "german": "Wollen wir nicht diese Gelegenheit nutzen und es versuchen?"
+      }
+    ],
+    "notes": "Oft in inspirierenden Reden oder Aufrufen verwendet.",
+    "related": [
+      "mashou",
+      "n4-volitional"
+    ]
+  },
+  {
+    "id": "n1-kagirida",
+    "pattern": "～限りだ",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "äußerst, zutiefst (Gefühl)",
+    "explanation": "Drückt ein extremes Gefühl oder einen extremen Zustand aus. Wird oft mit Gefühlsadjektiven verwendet.",
+    "formation": "い-Adjektiv + 限りだ\nな-Adjektiv + な + 限りだ",
+    "examples": [
+      {
+        "japanese": "彼の成功は喜ばしい限りだ。",
+        "cloze": {
+          "start": 9,
+          "answer": "限りだ",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼の成功は喜ばしい限りだ。",
+            "german": "Sein Erfolg ist höchst erfreulich.",
+            "start": 9,
+            "answer": "限りだ",
+            "acceptedAnswers": [
+              "限りだ"
+            ],
+            "distractors": [
+              {
+                "text": "限りを",
+                "reason": "Die Objektpartikel schließt den Satz nicht ab."
+              },
+              {
+                "text": "限りな",
+                "reason": "Die attributive Form schließt den Satz nicht ab."
+              },
+              {
+                "text": "限ります",
+                "reason": "ます kann hier nicht direkt an das Nomen 限り angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare no seikō wa yorokobashii kagiri da.",
+        "german": "Sein Erfolg ist höchst erfreulich."
+      },
+      {
+        "japanese": "このような結果になって、残念な限りです。",
+        "romaji": "Kono yō na kekka ni natte, zannen na kagiri desu.",
+        "german": "Dass es zu einem solchen Ergebnis kam, ist äußerst bedauerlich."
+      }
+    ],
+    "notes": "Drückt starke Gefühle oder Bewertungen aus.",
+    "related": [
+      "n1-kiwamarinai"
+    ]
+  },
+  {
+    "id": "n1-gayueni",
+    "pattern": "～がゆえに/が故に",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "gerade weil, aufgrund von",
+    "explanation": "Sehr formeller Ausdruck für 'weil' oder 'aufgrund von'. Betont die Kausalität und wird hauptsächlich in geschriebener Sprache verwendet.",
+    "formation": "普通形 + がゆえに\nNomen + (である) + がゆえに",
+    "examples": [
+      {
+        "japanese": "若さゆえの過ちだった。",
+        "romaji": "Wakasa yue no ayamachi datta.",
+        "german": "Es war ein Fehler aufgrund seiner Jugend."
+      },
+      {
+        "japanese": "経験不足であるがゆえに、失敗した。",
+        "cloze": {
+          "start": 7,
+          "answer": "がゆえに",
+          "quiz": {
+            "level": "N1",
+            "japanese": "経験不足であるがゆえに、失敗した。",
+            "german": "Gerade weil ich unerfahren war, bin ich gescheitert.",
+            "start": 7,
+            "answer": "がゆえに",
+            "acceptedAnswers": [
+              "がゆえに",
+              "ために"
+            ],
+            "distractors": [
+              {
+                "text": "がゆえを",
+                "reason": "Die Grundverbindung schließt mit に an."
+              },
+              {
+                "text": "がゆえな",
+                "reason": "な bildet hier keinen Grundanschluss."
+              },
+              {
+                "text": "がゆえます",
+                "reason": "ます kann nicht direkt an ゆえ angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Keiken busoku de aru ga yue ni, shippai shita.",
+        "german": "Gerade weil ich unerfahren war, bin ich gescheitert."
+      }
+    ],
+    "notes": "Sehr formell und literarisch, in gesprochener Sprache selten.",
+    "related": [
+      "n4-tame-ni",
+      "kara-because",
+      "node"
+    ]
+  },
+  {
+    "id": "n1-kosoare",
+    "pattern": "～こそあれ",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "zwar (gibt es) ..., aber",
+    "explanation": "Räumt ein, dass etwas vorhanden ist (程度の差こそあれ: Unterschiede im Grad gibt es zwar), und stellt dem etwas Gegensätzliches gegenüber. Sehr literarischer Ausdruck. Nach Verben steht stattdessen ～こそすれ.",
+    "formation": "Nomen + こそあれ\nな-Adjektiv + でこそあれ",
+    "examples": [
+      {
+        "japanese": "彼の言葉には皮肉こそあれ、悪意はなかった。",
+        "cloze": {
+          "start": 8,
+          "answer": "こそあれ",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼の言葉には皮肉こそあれ、悪意はなかった。",
+            "german": "In seinen Worten lag zwar Ironie, aber keine Bosheit.",
+            "start": 8,
+            "answer": "こそあれ",
+            "acceptedAnswers": [
+              "こそあれ"
+            ],
+            "distractors": [
+              {
+                "text": "こそあるを",
+                "reason": "を kann hier nicht an ある anschließen."
+              },
+              {
+                "text": "こそあれな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "こそありまする",
+                "reason": "る kann nicht an ます angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare no kotoba ni wa hiniku koso are, akui wa nakatta.",
+        "german": "In seinen Worten lag zwar Ironie, aber keine Bosheit."
+      },
+      {
+        "japanese": "程度の差こそあれ、誰にでも欠点はある。",
+        "romaji": "Teido no sa koso are, dare ni demo ketten wa aru.",
+        "german": "Mehr oder weniger hat jeder seine Schwächen."
+      }
+    ],
+    "notes": "Sehr literarisch, in moderner Umgangssprache nicht gebräuchlich.",
+    "related": [
+      "n4-koto-wa-ga",
+      "n3-to-shitemo"
+    ]
+  },
+  {
+    "id": "n1-kososure",
+    "pattern": "～こそすれ",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "zwar (eher so), aber keinesfalls das Gegenteil",
+    "explanation": "Ähnlich wie こそあれ, betont dass etwas in eine Richtung tendiert, aber definitiv nicht das Gegenteil ist. Sehr literarisch.",
+    "formation": "Verb-ます-Stamm + こそすれ\nする-Nomen + こそすれ (感謝こそすれ)",
+    "examples": [
+      {
+        "japanese": "困難は増しこそすれ、減りはしない。",
+        "cloze": {
+          "start": 5,
+          "answer": "こそすれ",
+          "quiz": {
+            "level": "N1",
+            "japanese": "困難は増しこそすれ、減りはしない。",
+            "german": "Die Schwierigkeiten nehmen eher zu, als dass sie abnehmen.",
+            "start": 5,
+            "answer": "こそすれ",
+            "acceptedAnswers": [
+              "こそすれ"
+            ],
+            "distractors": [
+              {
+                "text": "こそするを",
+                "reason": "を kann hier nicht an する anschließen."
+              },
+              {
+                "text": "こそすれな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "こそしまする",
+                "reason": "る kann nicht an ます angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Konnan wa mashi koso sure, heri wa shinai.",
+        "german": "Die Schwierigkeiten nehmen eher zu, als dass sie abnehmen."
+      },
+      {
+        "japanese": "彼の態度は硬化しこそすれ、軟化しない。",
+        "cloze": {
+          "start": 8,
+          "answer": "こそすれ"
+        },
+        "romaji": "Kare no taido wa kōka shi koso sure, nanka shinai.",
+        "german": "Seine Haltung verhärtet sich eher, als dass sie weicher wird."
+      }
+    ],
+    "notes": "Sehr literarisch und formell, archaischer Stil.",
+    "related": [
+      "n1-kosoare",
+      "n4-koto-wa-ga"
+    ]
+  },
+  {
+    "id": "n1-sobakara",
+    "pattern": "～そばから",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "kaum dass ... schon wieder, sobald ... sofort wieder",
+    "explanation": "Drückt aus, dass unmittelbar nachdem etwas getan wurde, das Gegenteil oder etwas Negatives passiert. Betont die Vergeblichkeit.",
+    "formation": "Verb 辞書形/た-Form + そばから",
+    "examples": [
+      {
+        "japanese": "掃除したそばから、また散らかす。",
+        "cloze": {
+          "start": 4,
+          "answer": "そばから",
+          "quiz": {
+            "level": "N1",
+            "japanese": "掃除したそばから、また散らかす。",
+            "german": "Kaum habe ich sauber gemacht, macht er schon wieder Unordnung.",
+            "start": 4,
+            "answer": "そばから",
+            "acceptedAnswers": [
+              "そばから"
+            ],
+            "distractors": [
+              {
+                "text": "そばからを",
+                "reason": "を bildet hier keinen Zeitanschluss."
+              },
+              {
+                "text": "そばからな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "そばからます",
+                "reason": "ます kann nicht direkt an から angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Sōji shita soba kara, mata chirakasu.",
+        "german": "Kaum habe ich sauber gemacht, macht er schon wieder Unordnung."
+      },
+      {
+        "japanese": "覚えたそばから忘れてしまう。",
+        "cloze": {
+          "start": 3,
+          "answer": "そばから"
+        },
+        "romaji": "Oboeta soba kara wasurete shimau.",
+        "german": "Sobald ich etwas lerne, vergesse ich es auch schon wieder."
+      }
+    ],
+    "notes": "Drückt oft Frustration über sich wiederholende negative Ereignisse aus.",
+    "related": [
+      "n3-totan",
+      "n1-nari"
+    ]
+  },
+  {
+    "id": "n1-dakemashi",
+    "pattern": "～だけまし",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "wenigstens besser als, immerhin",
+    "explanation": "Drückt aus, dass eine Situation zwar nicht ideal ist, aber immerhin besser als eine Alternative. Betont das Positive in einer negativen Situation.",
+    "formation": "普通形 + だけまし\nNomen + だけまし",
+    "examples": [
+      {
+        "japanese": "少しでももらえるだけましだ。",
+        "cloze": {
+          "start": 8,
+          "answer": "だけまし",
+          "quiz": {
+            "level": "N1",
+            "japanese": "少しでももらえるだけましだ。",
+            "german": "Es ist wenigstens besser, als gar nichts zu bekommen.",
+            "start": 8,
+            "answer": "だけまし",
+            "acceptedAnswers": [
+              "だけまし"
+            ],
+            "distractors": [
+              {
+                "text": "だけましな",
+                "reason": "Vor だ steht hier kein な."
+              },
+              {
+                "text": "だけましを",
+                "reason": "を passt hier nicht vor だ."
+              },
+              {
+                "text": "だけまします",
+                "reason": "ます kann nicht direkt an まし angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Sukoshi demo moraeru dake mashi da.",
+        "german": "Es ist wenigstens besser, als gar nichts zu bekommen."
+      },
+      {
+        "japanese": "怪我がなかっただけましだった。",
+        "cloze": {
+          "start": 7,
+          "answer": "だけまし"
+        },
+        "romaji": "Kega ga nakatta dake mashi datta.",
+        "german": "Immerhin gab es keine Verletzungen."
+      }
+    ],
+    "notes": "Drückt Erleichterung trotz negativer Umstände aus.",
+    "related": []
+  },
+  {
+    "id": "n1-dearouto",
+    "pattern": "～であろうと",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "selbst wenn es ... wäre, auch wenn",
+    "explanation": "Drückt aus, dass etwas unabhängig von den Umständen gilt. Sehr formeller Ausdruck.",
+    "formation": "Nomen + であろうと\n疑問詞 + であろうと",
+    "examples": [
+      {
+        "japanese": "誰であろうと、ルールは守らなければならない。",
+        "cloze": {
+          "start": 1,
+          "answer": "であろうと",
+          "quiz": {
+            "level": "N1",
+            "japanese": "誰であろうと、ルールは守らなければならない。",
+            "german": "Wer auch immer es ist, muss die Regeln befolgen.",
+            "start": 1,
+            "answer": "であろうと",
+            "acceptedAnswers": [
+              "であろうと",
+              "であっても",
+              "であれ"
+            ],
+            "distractors": [
+              {
+                "text": "であるうと",
+                "reason": "Die Willensform von ある lautet あろう."
+              },
+              {
+                "text": "であろうを",
+                "reason": "Die konzessive Verbindung benötigt と statt を."
+              },
+              {
+                "text": "であろうとな",
+                "reason": "な kann hier nicht angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Dare de arō to, rūru wa mamoranakereba naranai.",
+        "german": "Wer auch immer es ist, muss die Regeln befolgen."
+      },
+      {
+        "japanese": "どんな困難であろうと、諦めない。",
+        "cloze": {
+          "start": 5,
+          "answer": "であろうと"
+        },
+        "romaji": "Donna konnan de arō to, akiramenai.",
+        "german": "Egal wie schwierig es ist, ich gebe nicht auf."
+      }
+    ],
+    "notes": "Sehr formell, oft in schriftlicher Sprache.",
+    "related": [
+      "n1-de-are",
+      "temo"
+    ]
+  },
+  {
+    "id": "n1-temosashitsukaenai",
+    "pattern": "～ても差し支えない",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "es macht nichts wenn, es ist in Ordnung zu",
+    "explanation": "Formeller Ausdruck, der Erlaubnis oder Zustimmung gibt. Drückt aus, dass etwas akzeptabel ist und keine Probleme verursacht.",
+    "formation": "Verb て-Form + も差し支えない",
+    "examples": [
+      {
+        "japanese": "ここで写真を撮っても差し支えありません。",
+        "romaji": "Koko de shashin o totte mo sashitsukae arimasen.",
+        "german": "Es macht nichts, wenn Sie hier Fotos machen."
+      },
+      {
+        "japanese": "明日来ても差し支えない。",
+        "cloze": {
+          "start": 3,
+          "answer": "ても差し支えない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "明日来ても差し支えない。",
+            "german": "Es ist in Ordnung, wenn Sie morgen kommen.",
+            "start": 3,
+            "answer": "ても差し支えない",
+            "acceptedAnswers": [
+              "ても差し支えない",
+              "ても構わない"
+            ],
+            "distractors": [
+              {
+                "text": "ても差し支えないます",
+                "reason": "ない erhält kein angehängtes ます."
+              },
+              {
+                "text": "ても差し支えるません",
+                "reason": "ません wird nicht an die Wörterbuchform angehängt."
+              },
+              {
+                "text": "ても差し支えないました",
+                "reason": "Die höfliche Vergangenheit wird nicht mit ないました gebildet."
+              }
+            ]
+          }
+        },
+        "romaji": "Ashita kite mo sashitsukae nai.",
+        "german": "Es ist in Ordnung, wenn Sie morgen kommen."
+      }
+    ],
+    "notes": "Sehr formell, oft in geschäftlichen oder offiziellen Kontexten.",
+    "related": [
+      "temo-ii"
+    ]
+  },
+  {
+    "id": "n1-toattewa",
+    "pattern": "～とあっては",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "wenn es so ist dass, unter diesen Umständen",
+    "explanation": "Drückt aus, dass unter bestimmten besonderen Umständen eine entsprechende Reaktion oder Handlung natürlich oder unvermeidlich ist.",
+    "formation": "普通形 + とあっては\nNomen + とあっては",
+    "examples": [
+      {
+        "japanese": "社長の命令とあっては、断れない。",
+        "cloze": {
+          "start": 5,
+          "answer": "とあっては",
+          "quiz": {
+            "level": "N1",
+            "japanese": "社長の命令とあっては、断れない。",
+            "german": "Wenn es ein Befehl des Geschäftsführers ist, kann ich nicht ablehnen.",
+            "start": 5,
+            "answer": "とあっては",
+            "acceptedAnswers": [
+              "とあっては"
+            ],
+            "distractors": [
+              {
+                "text": "とあるは",
+                "reason": "は schließt hier nicht an die Wörterbuchform an."
+              },
+              {
+                "text": "とありますは",
+                "reason": "は schließt hier nicht an die Höflichkeitsform an."
+              },
+              {
+                "text": "とあってを",
+                "reason": "を bildet hier keinen Bedingungsanschluss."
+              }
+            ]
+          }
+        },
+        "romaji": "Shachō no meirei to atte wa, kotowarenai.",
+        "german": "Wenn es ein Befehl des Geschäftsführers ist, kann ich nicht ablehnen."
+      },
+      {
+        "japanese": "このような状況とあっては、仕方がない。",
+        "cloze": {
+          "start": 7,
+          "answer": "とあっては"
+        },
+        "romaji": "Kono yō na jōkyō to atte wa, shikata ga nai.",
+        "german": "Unter diesen Umständen lässt sich nichts machen."
+      }
+    ],
+    "notes": "Betont die Unvermeidlichkeit oder Natürlichkeit der Reaktion.",
+    "related": [
+      "n1-to-mo-naru-to",
+      "n4-toshite"
+    ]
+  },
+  {
+    "id": "n1-toiumono",
+    "pattern": "～というもの",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "die ganze Zeit über, seit",
+    "explanation": "Betont, dass ein Zustand über einen längeren Zeitraum kontinuierlich andauert. Wird oft mit Zeitausdrücken verwendet.",
+    "formation": "Zeitausdruck + というもの",
+    "examples": [
+      {
+        "japanese": "あれ以来というもの、彼とは会っていない。",
+        "cloze": {
+          "start": 4,
+          "answer": "というもの",
+          "quiz": {
+            "level": "N1",
+            "japanese": "あれ以来というもの、彼とは会っていない。",
+            "german": "Seit damals habe ich ihn überhaupt nicht mehr gesehen.",
+            "start": 4,
+            "answer": "というもの",
+            "acceptedAnswers": [
+              "というもの"
+            ],
+            "distractors": [
+              {
+                "text": "をいうもの",
+                "reason": "Die zitierende Verbindung benötigt と."
+              },
+              {
+                "text": "というものな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "というものます",
+                "reason": "ます kann nicht direkt an もの angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Are irai to iu mono, kare to wa atte inai.",
+        "german": "Seit damals habe ich ihn überhaupt nicht mehr gesehen."
+      },
+      {
+        "japanese": "この一週間というもの、雨ばかりだ。",
+        "cloze": {
+          "start": 5,
+          "answer": "というもの"
+        },
+        "romaji": "Kono isshūkan to iu mono, ame bakari da.",
+        "german": "Diese ganze Woche über regnet es ständig."
+      }
+    ],
+    "notes": "Betont die Kontinuität über den gesamten Zeitraum.",
+    "related": [
+      "n4-aida-ni"
+    ]
+  },
+  {
+    "id": "n1-toittatokoroda",
+    "pattern": "～といったところだ",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "so ungefähr, etwa, bestenfalls",
+    "explanation": "Gibt eine ungefähre Schätzung oder Bewertung an. Drückt oft aus, dass etwas bescheiden oder begrenzt ist.",
+    "formation": "Zahl/Menge + といったところだ\n普通形 + といったところだ",
+    "examples": [
+      {
+        "japanese": "参加者は30人といったところだ。",
+        "cloze": {
+          "start": 7,
+          "answer": "といったところだ",
+          "quiz": {
+            "level": "N1",
+            "japanese": "参加者は30人といったところだ。",
+            "german": "Es sind etwa 30 Teilnehmer, würde ich sagen.",
+            "start": 7,
+            "answer": "といったところだ",
+            "acceptedAnswers": [
+              "といったところだ"
+            ],
+            "distractors": [
+              {
+                "text": "といったところを",
+                "reason": "Die Objektpartikel schließt den Satz nicht ab."
+              },
+              {
+                "text": "といったところな",
+                "reason": "Die attributive Form schließt den Satz nicht ab."
+              },
+              {
+                "text": "といったところます",
+                "reason": "ます kann nicht direkt an ところ angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Sankasha wa sanjuunin to itta tokoro da.",
+        "german": "Es sind etwa 30 Teilnehmer, würde ich sagen."
+      },
+      {
+        "japanese": "彼の実力はせいぜい中級といったところだ。",
+        "cloze": {
+          "start": 11,
+          "answer": "といったところだ"
+        },
+        "romaji": "Kare no jitsuryoku wa seizei chūkyū to itta tokoro da.",
+        "german": "Seine Fähigkeiten sind bestenfalls auf mittlerem Niveau."
+      }
+    ],
+    "notes": "Drückt oft eine bescheidene oder realistische Einschätzung aus.",
+    "related": [
+      "n3-kurai-gurai"
+    ]
+  },
+  {
+    "id": "n1-toshitatokorode",
+    "pattern": "～としたところで",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "selbst wenn man annimmt, auch angenommen",
+    "explanation": "Nimmt hypothetisch an, dass etwas der Fall ist, und zeigt dann, dass das Ergebnis trotzdem nicht anders wäre.",
+    "formation": "普通形 + としたところで\nNomen + としたところで",
+    "examples": [
+      {
+        "japanese": "今から急いだとしたところで、間に合わない。",
+        "cloze": {
+          "start": 6,
+          "answer": "としたところで",
+          "quiz": {
+            "level": "N1",
+            "japanese": "今から急いだとしたところで、間に合わない。",
+            "german": "Selbst wenn wir uns jetzt beeilen, schaffen wir es nicht rechtzeitig.",
+            "start": 6,
+            "answer": "としたところで",
+            "acceptedAnswers": [
+              "としたところで",
+              "としても"
+            ],
+            "distractors": [
+              {
+                "text": "としたところをで",
+                "reason": "を und で können hier nicht so kombiniert werden."
+              },
+              {
+                "text": "としたところな",
+                "reason": "な bildet hier keinen konzessiven Anschluss."
+              },
+              {
+                "text": "としたところます",
+                "reason": "ます kann nicht direkt an ところ angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Ima kara isoida to shita tokoro de, maniawanai.",
+        "german": "Selbst wenn wir uns jetzt beeilen, schaffen wir es nicht rechtzeitig."
+      },
+      {
+        "japanese": "彼に頼んだとしたところで、助けてくれないだろう。",
+        "cloze": {
+          "start": 5,
+          "answer": "としたところで"
+        },
+        "romaji": "Kare ni tanonda to shita tokoro de, tasukete kurenai darō.",
+        "german": "Auch wenn wir ihn bitten würden, würde er uns wahrscheinlich nicht helfen."
+      }
+    ],
+    "notes": "Betont die Vergeblichkeit oder Unveränderlichkeit des Ergebnisses.",
+    "related": [
+      "n3-to-shitemo",
+      "n3-ta-tokoro-de"
+    ]
+  },
+  {
+    "id": "n1-tomiruya",
+    "pattern": "～とみるや",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "sobald man sieht/bemerkt dass",
+    "explanation": "Drückt aus, dass unmittelbar nachdem man etwas bemerkt oder sieht, eine Handlung folgt. Betont die Schnelligkeit der Reaktion.",
+    "formation": "Verb 辞書形/た-Form + とみるや",
+    "examples": [
+      {
+        "japanese": "彼は私を見るや、走り去った。",
+        "romaji": "Kare wa watashi o miru ya, hashiri satta.",
+        "german": "Sobald er mich sah, rannte er davon."
+      },
+      {
+        "japanese": "チャンスとみるや、すぐに行動に移した。",
+        "cloze": {
+          "start": 4,
+          "answer": "とみるや",
+          "quiz": {
+            "level": "N1",
+            "japanese": "チャンスとみるや、すぐに行動に移した。",
+            "german": "Sobald er eine Chance sah, handelte er sofort.",
+            "start": 4,
+            "answer": "とみるや",
+            "acceptedAnswers": [
+              "とみるや"
+            ],
+            "distractors": [
+              {
+                "text": "をみるや",
+                "reason": "Die betrachtete Einordnung benötigt と."
+              },
+              {
+                "text": "とみるやな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "とみるやます",
+                "reason": "ます kann nicht direkt an や angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Chansu to miru ya, sugu ni kōdō ni utsushita.",
+        "german": "Sobald er eine Chance sah, handelte er sofort."
+      }
+    ],
+    "notes": "Literarischer Ausdruck, betont schnelle Reaktion.",
+    "related": [
+      "n1-ya",
+      "n1-ya-inaya",
+      "n1-nari"
+    ]
+  },
+  {
+    "id": "n1-jimita",
+    "pattern": "～じみた / ～じみる",
+    "level": "N1",
+    "category": "Adjektive",
+    "meaning": "wie ..., -artig (meist negativ oder abwertend)",
+    "explanation": "Drückt aus, dass etwas wie etwas anderes wirkt oder aussieht, oft mit negativer oder kritischer Konnotation. Wird verwendet, um auszudrücken, dass etwas unpassend oder unangenehm wirkt. じみた wird vor Nomen, じみる als Verb verwendet.",
+    "formation": "名詞 + じみた + 名詞\n名詞 + じみる",
+    "examples": [
+      {
+        "japanese": "説教じみた話はやめてください。",
+        "cloze": {
+          "start": 2,
+          "answer": "じみた",
+          "quiz": {
+            "level": "N1",
+            "japanese": "説教じみた話はやめてください。",
+            "german": "Bitte hör auf mit diesen predigtartigen Reden.",
+            "start": 2,
+            "answer": "じみた",
+            "acceptedAnswers": [
+              "じみた"
+            ],
+            "distractors": [
+              {
+                "text": "じみ",
+                "reason": "Die Stammform bestimmt hier 話 nicht attributiv."
+              },
+              {
+                "text": "じみるました",
+                "reason": "Die höfliche Vergangenheit benötigt den Stamm じみ."
+              },
+              {
+                "text": "じみたな",
+                "reason": "Vor 話 steht hier kein zusätzliches な."
+              }
+            ]
+          }
+        },
+        "romaji": "Sekkyō jimita hanashi wa yamete kudasai.",
+        "german": "Bitte hör auf mit diesen predigtartigen Reden."
+      },
+      {
+        "japanese": "彼の服装は年寄りじみている。",
+        "romaji": "Kare no fukusō wa toshiyori jimite iru.",
+        "german": "Seine Kleidung wirkt altmodisch/wie ein alter Mann."
+      },
+      {
+        "japanese": "愚痴じみたことを言うな。",
+        "cloze": {
+          "start": 2,
+          "answer": "じみた"
+        },
+        "romaji": "Guchi jimita koto o iu na.",
+        "german": "Sag nicht solche jammervollen Dinge."
+      }
+    ],
+    "notes": "Meist mit negativer Konnotation. Drückt aus, dass etwas unpassend oder unangemessen wirkt.",
+    "related": [
+      "n4-ppoi",
+      "n2-meku",
+      "n1-gamashii"
+    ]
+  },
+  {
+    "id": "n1-gamashii",
+    "pattern": "～がましい",
+    "level": "N1",
+    "category": "Adjektive",
+    "meaning": "anmaßend, wie ... wirkend, unangemessen ... erscheinend",
+    "explanation": "Drückt aus, dass etwas oder jemand wie etwas wirkt, das unangemessen oder anmaßend ist. Hat eine negative Konnotation und zeigt an, dass das Verhalten oder die Erscheinung nicht zur Situation passt. Kritischer Ausdruck.",
+    "formation": "名詞 + がましい\n名詞 + がましく",
+    "examples": [
+      {
+        "japanese": "わざとらしい、わざとがましい演技だ。",
+        "cloze": {
+          "start": 10,
+          "answer": "がましい",
+          "quiz": {
+            "level": "N1",
+            "japanese": "わざとらしい、わざとがましい演技だ。",
+            "german": "Das ist eine gekünstelte, gestellte Aufführung.",
+            "start": 10,
+            "answer": "がましい",
+            "acceptedAnswers": [
+              "がましい"
+            ],
+            "distractors": [
+              {
+                "text": "がましく",
+                "reason": "Die adverbiale Form bestimmt hier 演技 nicht attributiv."
+              },
+              {
+                "text": "がましいな",
+                "reason": "Das い-Adjektiv benötigt vor 演技 kein な."
+              },
+              {
+                "text": "がましいます",
+                "reason": "ます kann nicht direkt an das Adjektiv angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Wazatorashii, wazato gamashii engi da.",
+        "german": "Das ist eine gekünstelte, gestellte Aufführung."
+      },
+      {
+        "japanese": "押し付けがましい態度は好きではない。",
+        "cloze": {
+          "start": 4,
+          "answer": "がましい"
+        },
+        "romaji": "Oshitsuke gamashii taido wa suki dewa nai.",
+        "german": "Ich mag diese aufdringliche Haltung nicht."
+      },
+      {
+        "japanese": "恩着せがましいことを言うな。",
+        "cloze": {
+          "start": 3,
+          "answer": "がましい"
+        },
+        "romaji": "Onkise gamashii koto o iu na.",
+        "german": "Sage nichts, was nach Gefälligkeitsheischerei klingt."
+      }
+    ],
+    "notes": "Stark negative Konnotation. Wird verwendet, um unangemessenes oder anmaßendes Verhalten zu kritisieren.",
+    "related": [
+      "n1-jimita",
+      "n4-ppoi"
+    ]
+  },
+  {
+    "id": "n1-gatai",
+    "pattern": "～がたい / ～難い",
+    "level": "N3",
+    "category": "Adjektive",
+    "meaning": "schwer zu ..., kaum möglich zu ..., schwierig zu ...",
+    "explanation": "Drückt aus, dass etwas schwierig oder kaum möglich ist zu tun. Formeller als にくい und wird oft in geschriebener Sprache verwendet. Betont die objektive Schwierigkeit oder Unmöglichkeit einer Handlung.",
+    "formation": "動詞ます形 + がたい\n動詞ます形 + 難い",
+    "examples": [
+      {
+        "japanese": "彼の説明は理解しがたい。",
+        "cloze": {
+          "start": 8,
+          "answer": "がたい",
+          "quiz": {
+            "level": "N3",
+            "japanese": "彼の説明は理解しがたい。",
+            "german": "Seine Erklärung ist schwer zu verstehen.",
+            "start": 8,
+            "answer": "がたい",
+            "acceptedAnswers": [
+              "がたい",
+              "にくい"
+            ],
+            "distractors": [
+              {
+                "text": "がたいます",
+                "reason": "ます kann nicht direkt an das Adjektiv angehängt werden."
+              },
+              {
+                "text": "がたくです",
+                "reason": "Die adverbiale Form passt hier nicht vor です."
+              },
+              {
+                "text": "がたかったい",
+                "reason": "Die Vergangenheitsform endet auf かった ohne zusätzliches い."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare no setsumei wa rikai shigatai.",
+        "german": "Seine Erklärung ist schwer zu verstehen."
+      },
+      {
+        "japanese": "許しがたい行為だ。",
+        "cloze": {
+          "start": 2,
+          "answer": "がたい"
+        },
+        "romaji": "Yurushi gatai kōi da.",
+        "german": "Das ist eine unverzeihliche Tat."
+      },
+      {
+        "japanese": "信じがたい話だが、本当らしい。",
+        "cloze": {
+          "start": 2,
+          "answer": "がたい"
+        },
+        "romaji": "Shinji gatai hanashi da ga, hontō rashii.",
+        "german": "Es ist eine kaum zu glaubende Geschichte, aber sie scheint wahr zu sein."
+      },
+      {
+        "japanese": "彼の行動は理解しがたい。",
+        "romaji": "Kare no kōdō wa rikai shigatai.",
+        "german": "Sein Verhalten ist schwer zu verstehen."
+      },
+      {
+        "japanese": "忘れがたい思い出だ。",
+        "romaji": "Wasuregatai omoide da.",
+        "german": "Eine unvergessliche Erinnerung."
+      }
+    ],
+    "notes": "Formeller als にくい. Wird oft in schriftlicher Sprache oder formellen Situationen verwendet.",
+    "related": [
+      "n4-nikui",
+      "n2-kaneru",
+      "n3-zurai"
+    ],
+    "legacyIds": [
+      "n3-gatai"
+    ]
+  },
+  {
+    "id": "n1-ge",
+    "pattern": "～げ / ～気",
+    "level": "N2",
+    "category": "Adjektive",
+    "meaning": "den Anschein haben ..., aussehen als ob ..., -artig (Gefühl)",
+    "explanation": "Wird verwendet, um den äußeren Eindruck oder Anschein eines Zustandes oder Gefühls auszudrücken. Verwandelt Adjektive in Nomen, die das Erscheinungsbild beschreiben. Wird oft mit Verben der Wahrnehmung kombiniert.",
+    "formation": "イ形容詞語幹 + げ\nナ形容詞語幹 + げ\n名詞 + げ + な/に",
+    "examples": [
+      {
+        "japanese": "彼は寂しげな表情をしていた。",
+        "cloze": {
+          "start": 4,
+          "answer": "げ",
+          "quiz": {
+            "level": "N2",
+            "japanese": "彼は寂しげな表情をしていた。",
+            "german": "Er hatte einen einsamen Gesichtsausdruck.",
+            "start": 4,
+            "answer": "げ",
+            "acceptedAnswers": [
+              "げ"
+            ],
+            "distractors": [
+              {
+                "text": "げな",
+                "reason": "Das folgende な würde unzulässig verdoppelt."
+              },
+              {
+                "text": "げを",
+                "reason": "を passt hier nicht vor な表情."
+              },
+              {
+                "text": "げます",
+                "reason": "ます kann nicht direkt an げ angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Kare wa sabishi ge na hyōjō o shite ita.",
+        "german": "Er hatte einen einsamen Gesichtsausdruck."
+      },
+      {
+        "japanese": "彼女は嬉しげに話していた。",
+        "cloze": {
+          "start": 5,
+          "answer": "げ"
+        },
+        "romaji": "Kanojo wa ureshi ge ni hanashite ita.",
+        "german": "Sie sprach mit freudigem Anschein."
+      },
+      {
+        "japanese": "意味ありげな視線を送った。",
+        "cloze": {
+          "start": 4,
+          "answer": "げ"
+        },
+        "romaji": "Imi ari ge na shisen o okutta.",
+        "german": "Er warf einen bedeutungsvollen Blick."
+      },
+      {
+        "japanese": "彼女は悲しげな顔をしていた。",
+        "romaji": "Kanojo wa kanashige na kao o shiteita.",
+        "german": "Sie hatte ein traurig aussehendes Gesicht."
+      },
+      {
+        "japanese": "子供たちは楽しげに遊んでいる。",
+        "romaji": "Kodomotachi wa tanoshige ni asondeiru.",
+        "german": "Die Kinder spielen vergnügt."
+      }
+    ],
+    "notes": "Wird verwendet, um den äußeren Anschein von Gefühlen oder Zuständen zu beschreiben. げな vor Nomen, げに als Adverb.",
+    "related": [
+      "n4-sou-appearance",
+      "n4-rashii",
+      "n2-meku"
+    ],
+    "legacyIds": [
+      "n3-ge"
+    ]
+  },
+  {
+    "id": "n1-kai-ga-aru",
+    "pattern": "～甲斐がある / ～甲斐がない",
+    "level": "N1",
+    "category": "Adjektive",
+    "meaning": "es lohnt sich zu ... / es lohnt sich nicht zu ..., der Mühe wert",
+    "explanation": "Drückt aus, ob sich eine Handlung oder Mühe gelohnt hat oder lohnt. 甲斐がある bedeutet, dass die Mühe Früchte trägt, während 甲斐がない bedeutet, dass die Mühe vergeblich war. Wird verwendet, um den Wert oder Nutzen einer Anstrengung zu bewerten.",
+    "formation": "動詞辞書形/た形 + 甲斐がある/ない\n名詞 + の甲斐がある/ない",
+    "examples": [
+      {
+        "japanese": "一生懸命勉強した甲斐があって、合格できた。",
+        "romaji": "Isshōkenmei benkyō shita kai ga atte, gōkaku dekita.",
+        "german": "Die harte Arbeit beim Lernen hat sich gelohnt, und ich konnte bestehen.",
+        "cloze": {
+          "start": 8,
+          "answer": "甲斐があって",
+          "quiz": {
+            "level": "N1",
+            "japanese": "一生懸命勉強した甲斐があって、合格できた。",
+            "german": "Die harte Arbeit beim Lernen hat sich gelohnt, und ich konnte bestehen.",
+            "start": 8,
+            "answer": "甲斐があって",
+            "acceptedAnswers": [
+              "甲斐があって"
+            ],
+            "distractors": [
+              {
+                "text": "甲斐をあって",
+                "reason": "ある benötigt hier が statt を."
+              },
+              {
+                "text": "甲斐があった",
+                "reason": "Die attributive Vergangenheit bildet hier keinen Anschluss."
+              },
+              {
+                "text": "甲斐があります",
+                "reason": "Die finite Form bildet hier keinen Anschluss."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "説得した甲斐がなかった。",
+        "romaji": "Settoku shita kai ga nakatta.",
+        "german": "Die Mühe, ihn zu überzeugen, war vergeblich."
+      },
+      {
+        "japanese": "生き甲斐を見つけることが大切だ。",
+        "romaji": "Iki gai o mitsukeru koto ga taisetsu da.",
+        "german": "Es ist wichtig, einen Lebenssinn zu finden."
+      }
+    ],
+    "notes": "Oft verwendet, um rückblickend zu bewerten, ob eine Anstrengung erfolgreich war. 〜甲斐 kann auch eigenständig verwendet werden (生き甲斐, やり甲斐).",
+    "related": [
+      "n1-ni-taru"
+    ]
+  },
+  {
+    "id": "n1-gotoki",
+    "pattern": "～ごとき / ～ごとく / ～如き / ～如く",
+    "level": "N1",
+    "category": "Adjektive",
+    "meaning": "wie ..., gleich ..., solch ... (literarisch)",
+    "explanation": "Literarischer Ausdruck für Vergleiche. ごとき wird vor Nomen verwendet, ごとく als Adverb. Sehr formell und wird hauptsächlich in geschriebener Sprache, Literatur oder formellen Reden verwendet. Kann auch abwertend verwendet werden.",
+    "formation": "名詞 + ごとき/ごとく\n動詞辞書形 + ごとき/ごとく\nイ形容詞 + ごとき/ごとく",
+    "examples": [
+      {
+        "japanese": "嵐のごとく去って行った。",
+        "cloze": {
+          "start": 2,
+          "answer": "ごとく",
+          "quiz": {
+            "level": "N1",
+            "japanese": "嵐のごとく去って行った。",
+            "german": "Er ging wie ein Sturm davon.",
+            "start": 2,
+            "answer": "ごとく",
+            "acceptedAnswers": [
+              "ごとく",
+              "ように"
+            ],
+            "distractors": [
+              {
+                "text": "ごとき",
+                "reason": "Die attributive Form bestimmt hier 去って行った nicht adverbial."
+              },
+              {
+                "text": "ごとくな",
+                "reason": "な kann hier nicht angehängt werden."
+              },
+              {
+                "text": "ごとくます",
+                "reason": "ます kann nicht direkt an ごとく angehängt werden."
+              }
+            ]
+          }
+        },
+        "romaji": "Arashi no gotoku satte itta.",
+        "german": "Er ging wie ein Sturm davon."
+      },
+      {
+        "japanese": "私ごとき者が意見を言うのは恐れ多い。",
+        "cloze": {
+          "start": 1,
+          "answer": "ごとき"
+        },
+        "romaji": "Watashi gotoki mono ga iken o iu no wa osore ōi.",
+        "german": "Es ist anmaßend für jemanden wie mich, eine Meinung zu äußern."
+      },
+      {
+        "japanese": "火を見るごとく明らかだ。",
+        "cloze": {
+          "start": 4,
+          "answer": "ごとく"
+        },
+        "romaji": "Hi o miru gotoku akiraka da.",
+        "german": "Es ist so klar wie Feuer zu sehen (sonnenklar)."
+      },
+      {
+        "japanese": "嵐のごとく現れて、すぐに去った。",
+        "romaji": "Arashi no gotoku arawarete, sugu ni satta.",
+        "german": "Er erschien wie ein Sturm und ging sofort wieder."
+      },
+      {
+        "japanese": "彼は鬼神のごとき強さを見せた。",
+        "romaji": "Kare wa kijin no gotoki tsuyosa o miseta.",
+        "german": "Er zeigte eine dämonengleiche Stärke."
+      }
+    ],
+    "notes": "Sehr literarisch und formell. In moderner Alltagssprache wird eher ような verwendet. Kann auch bescheiden oder abwertend sein.",
+    "related": [
+      "n4-you-na",
+      "n2-ka-no-you-ni",
+      "n4-you-ni-purpose"
+    ],
+    "legacyIds": [
+      "n1-gotoku-gotoki"
+    ]
+  },
+  {
+    "id": "n1-nagara-no",
+    "pattern": "～ながらに / ～ながらの",
+    "level": "N1",
+    "category": "Adjektive",
+    "meaning": "im Zustand von ..., wie gewohnt, typisch für ..., trotz ...",
+    "explanation": "Drückt aus, dass etwas seinen ursprünglichen oder charakteristischen Zustand beibehält. Wird verwendet, um zu betonen, dass etwas in seinem natürlichen oder gewohnten Zustand ist. Kann auch einen Kontrast oder eine unerwartete Kombination ausdrücken.",
+    "formation": "名詞 + ながらの + 名詞\nイ形容詞 + ながらの + 名詞\n動詞辞書形 + ながらの + 名詞",
+    "examples": [
+      {
+        "japanese": "ありのままの姿、生まれながらの才能。",
+        "cloze": {
+          "start": 11,
+          "answer": "ながらの",
+          "quiz": {
+            "level": "N1",
+            "japanese": "ありのままの姿、生まれながらの才能。",
+            "german": "Die Gestalt wie sie ist, angeborenes Talent.",
+            "start": 11,
+            "answer": "ながらの",
+            "acceptedAnswers": [
+              "ながらの"
+            ],
+            "distractors": [
+              {
+                "text": "ながらを",
+                "reason": "を kann hier 才能 nicht attributiv anschließen."
+              },
+              {
+                "text": "ながらます",
+                "reason": "ます kann nicht direkt an ながら angehängt werden."
+              },
+              {
+                "text": "ながらのな",
+                "reason": "Vor 才能 steht nach の kein zusätzliches な."
+              }
+            ]
+          }
+        },
+        "romaji": "Ari no mama no sugata, umare nagara no sainō.",
+        "german": "Die Gestalt wie sie ist, angeborenes Talent."
+      },
+      {
+        "japanese": "昔ながらの製法で作られている。",
+        "cloze": {
+          "start": 1,
+          "answer": "ながらの"
+        },
+        "romaji": "Mukashi nagara no seihō de tsukurarete iru.",
+        "german": "Es wird nach der traditionellen Herstellungsmethode gemacht."
+      },
+      {
+        "japanese": "彼女は学生ながらの新鮮な視点を持っている。",
+        "cloze": {
+          "start": 5,
+          "answer": "ながらの"
+        },
+        "romaji": "Kanojo wa gakusei nagara no shinsen na shiten o motte iru.",
+        "german": "Sie hat die frische Perspektive, die für einen Studenten typisch ist."
+      },
+      {
+        "japanese": "彼は生まれながらの才能を持っている。",
+        "romaji": "Kare wa umarenagara no sainō o motte iru.",
+        "german": "Er besitzt ein angeborenes Talent."
+      }
+    ],
+    "notes": "Wird verwendet, um den ursprünglichen oder charakteristischen Zustand zu betonen. Oft mit zeitlichen Bezügen wie 昔 (früher) verwendet.",
+    "related": [
+      "n4-mama",
+      "n4-rashii"
+    ],
+    "legacyIds": [
+      "n1-nagarani-nagarano"
+    ]
+  },
+  {
+    "id": "n1-ga-hayai-ka",
+    "pattern": "～が早いか",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "kaum dass; im selben Augenblick, als",
+    "explanation": "Beschreibt, dass unmittelbar nach einer Handlung schon die nächste geschieht – fast gleichzeitig. Schriftsprachlich; für tatsächliche, meist vergangene Ereignisse, nicht für Wünsche oder Aufforderungen.",
+    "formation": "Verb (Wörterbuchform / た-Form) + が早いか",
+    "examples": [
+      {
+        "japanese": "子どもたちはベルが鳴るが早いか、教室を飛び出した。",
+        "romaji": "Kodomotachi wa beru ga naru ga hayai ka, kyōshitsu o tobidashita.",
+        "german": "Kaum hatte die Glocke geläutet, stürmten die Kinder aus dem Klassenzimmer.",
+        "cloze": {
+          "start": 11,
+          "answer": "が早いか",
+          "quiz": {
+            "level": "N1",
+            "japanese": "子どもたちはベルが鳴るが早いか、教室を飛び出した。",
+            "german": "Kaum hatte die Glocke geläutet, stürmten die Kinder aus dem Klassenzimmer.",
+            "start": 11,
+            "answer": "が早いか",
+            "acceptedAnswers": [
+              "が早いか",
+              "や否や",
+              "やいなや",
+              "なり"
+            ],
+            "distractors": [
+              {
+                "text": "ばかりか",
+                "reason": "ばかりか heißt „nicht nur … sondern auch“ und drückt keine zeitliche Abfolge aus."
+              },
+              {
+                "text": "くせに",
+                "reason": "くせに („obwohl“) enthält einen Vorwurf und keine unmittelbare Abfolge."
+              },
+              {
+                "text": "ものなら",
+                "reason": "ものなら („wenn … überhaupt“) ist hypothetisch und passt nicht zu einem tatsächlichen Ereignis."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "彼は給料をもらうが早いか、全部使ってしまった。",
+        "romaji": "Kare wa kyūryō o morau ga hayai ka, zenbu tsukatte shimatta.",
+        "german": "Kaum hatte er sein Gehalt bekommen, hatte er schon alles ausgegeben."
+      },
+      {
+        "japanese": "店が開くが早いか、客が一斉に入ってきた。",
+        "romaji": "Mise ga aku ga hayai ka, kyaku ga issei ni haitte kita.",
+        "german": "Kaum öffnete der Laden, strömten die Kunden alle gleichzeitig herein."
+      }
+    ],
+    "notes": "Sinnverwandt mit ～や否や und ～なり (beide N1) sowie ～たとたん (N3). が早いか betont besonders die Schnelligkeit. Der zweite Satzteil steht nicht im Willens- oder Befehlsmodus.",
+    "related": [
+      "n1-ya-inaya",
+      "n1-nari",
+      "n3-totan"
+    ]
+  },
+  {
+    "id": "n1-kirai-ga-aru",
+    "pattern": "～きらいがある",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "neigt (unerfreulich) dazu, …",
+    "explanation": "Drückt eine unerwünschte Neigung einer Person oder Gruppe aus. Kritisch-distanziert und schriftsprachlich; きらい (嫌い) wird dabei meist in Hiragana geschrieben.",
+    "formation": "Verb (Wörterbuchform / ない-Form) + きらいがある; Nomen + の + きらいがある",
+    "examples": [
+      {
+        "japanese": "彼は物事を悪い方に考えるきらいがある。",
+        "romaji": "Kare wa monogoto o warui hō ni kangaeru kirai ga aru.",
+        "german": "Er neigt dazu, die Dinge schwarzzusehen.",
+        "cloze": {
+          "start": 12,
+          "answer": "きらいがある",
+          "quiz": {
+            "level": "N1",
+            "japanese": "彼は物事を悪い方に考えるきらいがある。",
+            "german": "Er neigt dazu, die Dinge schwarzzusehen.",
+            "start": 12,
+            "answer": "きらいがある",
+            "acceptedAnswers": [
+              "きらいがある",
+              "傾向がある"
+            ],
+            "distractors": [
+              {
+                "text": "ことがある",
+                "reason": "考えることがある heißt nur „denkt manchmal so“ und drückt keine kritisierte Neigung aus."
+              },
+              {
+                "text": "わけがない",
+                "reason": "わけがない („unmöglich, dass“) widerspricht der Aussage."
+              },
+              {
+                "text": "べきだ",
+                "reason": "べきだ („sollte“) drückt eine Pflicht aus, keine Neigung."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "最近の若者は活字離れのきらいがあると言われる。",
+        "romaji": "Saikin no wakamono wa katsuji banare no kirai ga aru to iwareru.",
+        "german": "Man sagt, junge Leute neigen heute dazu, immer weniger zu lesen."
+      },
+      {
+        "japanese": "この政府は問題を先送りにするきらいがある。",
+        "romaji": "Kono seifu wa mondai o sakiokuri ni suru kirai ga aru.",
+        "german": "Diese Regierung neigt dazu, Probleme auf die lange Bank zu schieben."
+      }
+    ],
+    "notes": "Nur für negative Neigungen. Neutraler: ～傾向がある (Tendenz); alltäglicher: ～がち (N3). Nicht verwechseln mit 嫌い (nicht mögen).",
+    "related": [
+      "n4-gachi"
+    ]
+  },
+  {
+    "id": "n1-gurumi",
+    "pattern": "～ぐるみ",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "mitsamt; … als Ganzes",
+    "explanation": "Nach einem Nomen bedeutet ぐるみ „alles zusammen, … eingeschlossen“. Typisch in festen Verbindungen wie 家族ぐるみ (die ganze Familie), 町ぐるみ (die ganze Stadt) oder 会社ぐるみ (das ganze Unternehmen, oft bei Skandalen).",
+    "formation": "Nomen + ぐるみ (+ で / + の + Nomen)",
+    "examples": [
+      {
+        "japanese": "隣の家とは家族ぐるみで付き合っています。",
+        "romaji": "Tonari no ie to wa kazoku gurumi de tsukiatte imasu.",
+        "german": "Mit den Nachbarn sind wir als ganze Familie befreundet.",
+        "cloze": {
+          "start": 7,
+          "answer": "ぐるみ",
+          "quiz": {
+            "level": "N1",
+            "japanese": "隣の家とは家族ぐるみで付き合っています。",
+            "german": "Mit den Nachbarn sind wir als ganze Familie befreundet.",
+            "start": 7,
+            "answer": "ぐるみ",
+            "acceptedAnswers": [
+              "ぐるみ"
+            ],
+            "distractors": [
+              {
+                "text": "まみれ",
+                "reason": "まみれ heißt „über und über bedeckt mit“ (Schmutz, Schweiß) und passt nicht zu Familie."
+              },
+              {
+                "text": "だらけ",
+                "reason": "だらけ heißt „voller“ (meist Negatives) und beschreibt keine Gemeinschaft."
+              },
+              {
+                "text": "ずくめ",
+                "reason": "ずくめ heißt „nur aus … bestehend“ (黒ずくめ) und passt nicht zu Personen."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "これは会社ぐるみの不正だった。",
+        "romaji": "Kore wa kaisha gurumi no fusei datta.",
+        "german": "Das war ein Betrug, an dem die ganze Firma beteiligt war."
+      },
+      {
+        "japanese": "町ぐるみで祭りの準備をしている。",
+        "romaji": "Machi gurumi de matsuri no junbi o shite iru.",
+        "german": "Die ganze Stadt bereitet das Fest vor."
+      }
+    ],
+    "notes": "Nur mit wenigen Nomen gebräuchlich (家族, 町, 村, 地域, 会社, 組織). Bei 会社ぐるみ und 組織ぐるみ schwingt oft Kritik mit. Nicht verwechseln mit ～ごと (mitsamt, z. B. 皮ごと食べる) oder ぬいぐるみ (Plüschtier).",
+    "related": []
+  },
+  {
+    "id": "n1-nai-made-mo",
+    "pattern": "～ないまでも",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "wenn auch nicht …, so doch wenigstens …",
+    "explanation": "Man räumt ein, dass ein hoher Grad nicht erreicht wird, erwartet aber wenigstens einen niedrigeren. Der zweite Teil enthält oft せめて oder 少なくとも oder eine Aufforderung (～べきだ, ～たほうがいい).",
+    "formation": "Verb (ない-Form) + までも",
+    "examples": [
+      {
+        "japanese": "毎日とは言わないまでも、週に一度は運動したほうがいい。",
+        "romaji": "Mainichi to wa iwanai made mo, shū ni ichido wa undō shita hō ga ii.",
+        "german": "Wenn schon nicht jeden Tag, solltest du doch wenigstens einmal pro Woche Sport treiben.",
+        "cloze": {
+          "start": 6,
+          "answer": "ないまでも",
+          "quiz": {
+            "level": "N1",
+            "japanese": "毎日とは言わないまでも、週に一度は運動したほうがいい。",
+            "german": "Wenn schon nicht jeden Tag, solltest du doch wenigstens einmal pro Woche Sport treiben.",
+            "start": 6,
+            "answer": "ないまでも",
+            "acceptedAnswers": [
+              "ないまでも",
+              "ないにしても",
+              "ないにせよ"
+            ],
+            "distractors": [
+              {
+                "text": "ないばかりか",
+                "reason": "ないばかりか steigert („nicht nur nicht …“) statt einzuräumen."
+              },
+              {
+                "text": "ないからには",
+                "reason": "からには begründet eine Pflicht und räumt nichts ein."
+              },
+              {
+                "text": "ないことには",
+                "reason": "ないことには („solange nicht …“) verlangt ein negatives Ergebnis im zweiten Teil."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "優勝できないまでも、せめて決勝には進みたい。",
+        "romaji": "Yūshō dekinai made mo, semete kesshō ni wa susumitai.",
+        "german": "Auch wenn wir nicht gewinnen können, wollen wir zumindest ins Finale kommen."
+      },
+      {
+        "japanese": "謝らないまでも、説明ぐらいはするべきだ。",
+        "romaji": "Ayamaranai made mo, setsumei gurai wa suru beki da.",
+        "german": "Wenn er sich schon nicht entschuldigt, sollte er es wenigstens erklären."
+      }
+    ],
+    "notes": "Häufig als ～とは言わないまでも („ich will nicht sagen …, aber“). Trotz ähnlicher Form eine andere Bedeutung als ～までもない (N1, „nicht nötig“).",
+    "related": [
+      "n1-made-mo-nai"
+    ]
+  },
+  {
+    "id": "n1-nari-tomo",
+    "pattern": "～なりとも",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "wenigstens; wenn auch nur (ein wenig)",
+    "explanation": "Nach Ausdrücken für eine kleine Menge (少し, 一目, 多少, わずか) bedeutet なりとも „auch wenn es nur … ist“. Schriftsprachlich und höflich; oft in Bitten und Wünschen.",
+    "formation": "Nomen / Mengenangabe + なりとも",
+    "examples": [
+      {
+        "japanese": "少しなりともお役に立てれば幸いです。",
+        "romaji": "Sukoshi nari tomo oyaku ni tatereba saiwai desu.",
+        "german": "Ich wäre froh, wenn ich Ihnen wenigstens ein wenig helfen könnte.",
+        "cloze": {
+          "start": 2,
+          "answer": "なりとも",
+          "quiz": {
+            "level": "N1",
+            "japanese": "少しなりともお役に立てれば幸いです。",
+            "german": "Ich wäre froh, wenn ich Ihnen wenigstens ein wenig helfen könnte.",
+            "start": 2,
+            "answer": "なりとも",
+            "acceptedAnswers": [
+              "なりとも",
+              "でも"
+            ],
+            "distractors": [
+              {
+                "text": "たりとも",
+                "reason": "たりとも steht mit einer Verneinung („nicht im Geringsten“) und passt nicht zu einem Wunsch."
+              },
+              {
+                "text": "ばかりか",
+                "reason": "ばかりか („nicht nur … sondern auch“) ergibt hier keinen Sinn."
+              },
+              {
+                "text": "ずくめ",
+                "reason": "ずくめ („nur aus … bestehend“) kann nicht auf 少し folgen."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "一目なりとも会いたい。",
+        "romaji": "Hitome nari tomo aitai.",
+        "german": "Ich möchte ihn wenigstens einmal kurz sehen."
+      },
+      {
+        "japanese": "多少なりとも経験のある方を募集しています。",
+        "romaji": "Tashō nari tomo keiken no aru kata o boshū shite imasu.",
+        "german": "Wir suchen Personen mit zumindest etwas Erfahrung."
+      }
+    ],
+    "notes": "Formelhaft in 多少なりとも und 少しなりとも. Gleichbedeutend, aber alltäglich: ～でも (少しでも). Nicht verwechseln mit ～たりとも～ない („nicht einmal …“) oder ～なり～なり („entweder … oder“).",
+    "related": [
+      "n1-tari-tomo-nai",
+      "n1-nari-nari"
+    ]
+  },
+  {
+    "id": "n1-ttara-nai",
+    "pattern": "～ったらない",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "unbeschreiblich, extrem (Gefühl)",
+    "explanation": "Nach Wörtern für ein Gefühl oder einen Eindruck bedeutet ったらない „so sehr, dass es sich nicht beschreiben lässt“. Umgangssprachlich; schriftlicher: ～といったらない.",
+    "formation": "い-Adj (Wörterbuchform) + ったらない; Nomen (oft auf ～さ) + といったらない",
+    "examples": [
+      {
+        "japanese": "一人で夜道を歩くのは怖いったらない。",
+        "romaji": "Hitori de yomichi o aruku no wa kowai ttara nai.",
+        "german": "Nachts allein unterwegs zu sein ist unglaublich unheimlich.",
+        "cloze": {
+          "start": 12,
+          "answer": "ったらない",
+          "quiz": {
+            "level": "N1",
+            "japanese": "一人で夜道を歩くのは怖いったらない。",
+            "german": "Nachts allein unterwegs zu sein ist unglaublich unheimlich.",
+            "start": 12,
+            "answer": "ったらない",
+            "acceptedAnswers": [
+              "ったらない",
+              "ったらありゃしない",
+              "といったらない"
+            ],
+            "distractors": [
+              {
+                "text": "ことはない",
+                "reason": "怖いことはない heißt „man braucht keine Angst zu haben“ – das Gegenteil."
+              },
+              {
+                "text": "わけがない",
+                "reason": "わけがない („kann unmöglich …“) bestreitet das Gefühl, statt es zu steigern."
+              },
+              {
+                "text": "ほどではない",
+                "reason": "ほどではない („nicht so sehr“) schwächt ab, statt zu steigern."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "満員電車で転んで、恥ずかしいったらなかった。",
+        "romaji": "Man'in densha de koronde, hazukashii ttara nakatta.",
+        "german": "Ich bin im vollen Zug hingefallen – es war mir wahnsinnig peinlich."
+      },
+      {
+        "japanese": "彼の自慢話のしつこさといったらない。",
+        "romaji": "Kare no jiman banashi no shitsukosa to ittara nai.",
+        "german": "Seine Angeberei ist unerträglich penetrant."
+      }
+    ],
+    "notes": "Meist für negative Gefühle (怖い, 寂しい, 腹立たしい), seltener positiv (うれしいったらない). Nicht verwechseln mit ～ったら (N2), das eine Person genervt hervorhebt. Ähnlich: ～極まりない (N1, schriftlich) und ～てしょうがない (N2).",
+    "related": [
+      "n2-ttara",
+      "n1-kiwamarinai",
+      "n2-te-shou-ga-nai"
+    ]
+  },
+  {
+    "id": "n1-koto-tote",
+    "pattern": "～こととて",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "da (ja) …; weil … (entschuldigend)",
+    "explanation": "Schriftsprachliche Begründung, meist um Nachsicht zu bitten oder sich zu entschuldigen: Weil die Umstände so sind, ist das Folgende verständlich. Klingt altmodisch-höflich.",
+    "formation": "Verb (einfache Form) / な-Adj + な / Nomen + の + こととて",
+    "examples": [
+      {
+        "japanese": "慣れないこととて、ご迷惑をおかけしました。",
+        "romaji": "Narenai koto tote, gomeiwaku o okake shimashita.",
+        "german": "Da ich damit nicht vertraut war, habe ich Ihnen Unannehmlichkeiten bereitet.",
+        "cloze": {
+          "start": 4,
+          "answer": "こととて",
+          "quiz": {
+            "level": "N1",
+            "japanese": "慣れないこととて、ご迷惑をおかけしました。",
+            "german": "Da ich damit nicht vertraut war, habe ich Ihnen Unannehmlichkeiten bereitet.",
+            "start": 4,
+            "answer": "こととて",
+            "acceptedAnswers": [
+              "こととて",
+              "ので",
+              "ものだから"
+            ],
+            "distractors": [
+              {
+                "text": "ことなく",
+                "reason": "ことなく („ohne zu …“) begründet nichts."
+              },
+              {
+                "text": "ことか",
+                "reason": "ことか ist ein Ausruf („wie sehr!“) und kann keinen Nebensatz einleiten."
+              },
+              {
+                "text": "ことには",
+                "reason": "慣れないことには heißt „solange man sich nicht daran gewöhnt“ und verlangt einen negativen Folgesatz, keine Entschuldigung."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "子どものしたこととて、どうか許してやってください。",
+        "romaji": "Kodomo no shita koto tote, dōka yurushite yatte kudasai.",
+        "german": "Es war ja nur ein Kind – bitte verzeihen Sie ihm."
+      },
+      {
+        "japanese": "急なこととて、十分な準備ができませんでした。",
+        "romaji": "Kyū na koto tote, jūbun na junbi ga dekimasen deshita.",
+        "german": "Da alles so plötzlich kam, konnten wir uns nicht ausreichend vorbereiten."
+      }
+    ],
+    "notes": "Fast nur in Entschuldigungen und formellen Briefen; auch mit klassischer Verneinung: 慣れぬこととて. Alltäglich: ～ので／～ものだから. Nicht verwechseln mit ～とて allein („auch“, 私とて).",
+    "related": [
+      "n2-mono-dakara"
+    ]
+  },
+  {
+    "id": "n1-temae",
+    "pattern": "～手前",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "da man nun einmal … (und das Gesicht wahren muss)",
+    "explanation": "手前 (wörtlich „vor einem“) begründet eine Handlung mit Rücksicht auf das eigene Ansehen: Weil man etwas gesagt oder getan hat oder vor anderen steht, kann man nicht anders.",
+    "formation": "Verb (Wörterbuchform / た-Form) + 手前; Nomen + の + 手前",
+    "examples": [
+      {
+        "japanese": "手伝うと約束した手前、今さら断れない。",
+        "romaji": "Tetsudau to yakusoku shita temae, imasara kotowarenai.",
+        "german": "Da ich nun mal versprochen habe zu helfen, kann ich jetzt nicht mehr absagen.",
+        "cloze": {
+          "start": 8,
+          "answer": "手前",
+          "quiz": {
+            "level": "N1",
+            "japanese": "手伝うと約束した手前、今さら断れない。",
+            "german": "Da ich nun mal versprochen habe zu helfen, kann ich jetzt nicht mehr absagen.",
+            "start": 8,
+            "answer": "手前",
+            "acceptedAnswers": [
+              "手前",
+              "以上",
+              "以上は",
+              "からには"
+            ],
+            "distractors": [
+              {
+                "text": "くせに",
+                "reason": "くせに („obwohl“) wirft anderen etwas vor und begründet keinen Zwang."
+              },
+              {
+                "text": "とたん",
+                "reason": "とたん („in dem Moment, als“) ist rein zeitlich."
+              },
+              {
+                "text": "ついでに",
+                "reason": "ついでに („bei der Gelegenheit“) passt nicht zu einem Zwang."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "子どもの手前、親が約束を破るわけにはいかない。",
+        "romaji": "Kodomo no temae, oya ga yakusoku o yaburu wake ni wa ikanai.",
+        "german": "Vor den Kindern können die Eltern ihr Versprechen nicht brechen."
+      },
+      {
+        "japanese": "「絶対に勝つ」と言った手前、負けるわけにはいかない。",
+        "romaji": "\"Zettai ni katsu\" to itta temae, makeru wake ni wa ikanai.",
+        "german": "Nachdem ich gesagt habe „Ich gewinne auf jeden Fall“, darf ich nicht verlieren."
+      }
+    ],
+    "notes": "Der zweite Teil drückt meist einen Zwang aus: ～わけにはいかない, ～なければならない, ～しかない. Verwandt: ～以上(は) und ～上は (N2), die neutraler begründen. Als Nomen heißt 手前 auch „kurz vor, diesseits“ (駅の手前).",
+    "related": [
+      "n2-ijou-wa",
+      "n2-ue-wa"
+    ]
+  },
+  {
+    "id": "n1-ikansen",
+    "pattern": "いかんせん",
+    "level": "N1",
+    "category": "Satzstrukturen",
+    "meaning": "leider (lässt sich nichts machen)",
+    "explanation": "Einleitendes Adverb: Man würde gern, aber die Umstände lassen es leider nicht zu. Schriftsprachlich; aus dem klassischen 如何せん „was soll man machen“.",
+    "formation": "(positiver Satz + が／けれど,) いかんせん + Hindernis",
+    "examples": [
+      {
+        "japanese": "手伝いたいのだが、いかんせん時間がない。",
+        "romaji": "Tetsudaitai no da ga, ikansen jikan ga nai.",
+        "german": "Ich würde ja gern helfen, aber leider fehlt mir die Zeit.",
+        "cloze": {
+          "start": 9,
+          "answer": "いかんせん",
+          "quiz": {
+            "level": "N1",
+            "japanese": "手伝いたいのだが、いかんせん時間がない。",
+            "german": "Ich würde ja gern helfen, aber leider fehlt mir die Zeit.",
+            "start": 9,
+            "answer": "いかんせん",
+            "acceptedAnswers": [
+              "いかんせん",
+              "残念ながら",
+              "あいにく"
+            ],
+            "distractors": [
+              {
+                "text": "いかにも",
+                "reason": "いかにも („wirklich, ganz typisch“) bekräftigt und leitet kein Hindernis ein."
+              },
+              {
+                "text": "せっかく",
+                "reason": "せっかく („extra, eigens“) passt nicht vor ein Hindernis wie Zeitmangel."
+              },
+              {
+                "text": "さすがに",
+                "reason": "さすがに („wie zu erwarten; doch nicht“) passt nicht zur Bedauern ausdrückenden Einleitung."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "japanese": "計画はいいが、いかんせん予算が足りない。",
+        "romaji": "Keikaku wa ii ga, ikansen yosan ga tarinai.",
+        "german": "Der Plan ist gut, doch leider reicht das Budget nicht."
+      },
+      {
+        "japanese": "この店の料理はおいしいが、いかんせん値段が高すぎる。",
+        "romaji": "Kono mise no ryōri wa oishii ga, ikansen nedan ga takasugiru.",
+        "german": "Das Essen in diesem Restaurant ist lecker, aber leider viel zu teuer."
+      }
+    ],
+    "notes": "Steht meist nach einem が／けれど-Satz, der das Positive nennt. Auch in Kanji: 如何せん. Nicht verwechseln mit ～いかんで／～いかんによらず (N1, „je nach“), die auf dasselbe 如何 zurückgehen.",
+    "related": [
+      "n1-ikan-de-wa",
+      "n1-ikan-ni-yorazu"
+    ]
+  }
+]);

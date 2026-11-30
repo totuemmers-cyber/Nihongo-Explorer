@@ -1,0 +1,464 @@
+{
+  "version": 3,
+  "reviews": [
+    {
+      "id": "vocab-n3:1771",
+      "revisionId": "romaji-2026-11-vocab-n3-1771",
+      "state": "accepted",
+      "predecessorHash": "951775cb7d93f65debc1005e5f88debe6350859c2865565cce8076f05a590e70",
+      "originalHash": "951775cb7d93f65debc1005e5f88debe6350859c2865565cce8076f05a590e70",
+      "predecessorRevisionHash": "2347ebbc1c01a5b596b7c63d84e2f064ddaec0fb0ce678ccb2fa64f2e81d3fc1",
+      "original": {
+        "examples": [
+          {
+            "japanese": "肖像権に注意してください。",
+            "romaji": "Shouzouken ni chuui shite kudasai.",
+            "german": "Bitte achten Sie auf das Recht am eigenen Bild."
+          },
+          {
+            "japanese": "知らない人の顔が写った写真をSNSに載せると、肖像権の侵害になることがあります。",
+            "romaji": "Shiranai hito no kao ga utta shashin o SNS ni noseru to, shouzouken no shingai ni naru koto ga arimasu.",
+            "german": "Wer Fotos mit Gesichtern Fremder in sozialen Medien postet, kann das Recht am eigenen Bild verletzen."
+          },
+          {
+            "japanese": "芸能人の写真には肖像権があるので、勝手に使えません。",
+            "romaji": "Geinoujin no shashin ni wa shouzouken ga aru node, katte ni tsukaemasen.",
+            "german": "Fotos von Prominenten sind geschützt, deshalb darf man sie nicht einfach verwenden."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "肖像権に注意してください。",
+            "romaji": "Shouzouken ni chuui shite kudasai.",
+            "german": "Bitte achten Sie auf das Recht am eigenen Bild."
+          },
+          {
+            "japanese": "知らない人の顔が写った写真をSNSに載せると、肖像権の侵害になることがあります。",
+            "romaji": "Shiranai hito no kao ga utsutta shashin o SNS ni noseru to, shōzōken no shingai ni naru koto ga arimasu.",
+            "german": "Wer Fotos mit Gesichtern Fremder in sozialen Medien postet, kann das Recht am eigenen Bild verletzen."
+          },
+          {
+            "japanese": "芸能人の写真には肖像権があるので、勝手に使えません。",
+            "romaji": "Geinoujin no shashin ni wa shouzouken ga aru node, katte ni tsukaemasen.",
+            "german": "Fotos von Prominenten sind geschützt, deshalb darf man sie nicht einfach verwenden."
+          }
+        ]
+      },
+      "rationale": "Romaji errors in example sentences, November 2026 (romaji-error): The romaji of an example did not match its Japanese: 写った is read うつった (utsutta); the authored romaji dropped the つ. The sentence is now written in Modified Hepburn throughout. Changed: the examples. Every other field is unchanged from 182c-n3-enrichment-vocab-n3-1771; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n3:1771#examples.1 知らない人の顔が写った写真をSNSに載せると、肖像権の侵害になることがあります。",
+          "finding": "Authored romaji \"Shiranai hito no kao ga utta shashin o SNS ni noseru to, shouzouken no shingai ni naru koto ga arimasu.\" writes utta where the Japanese reads utsutta. Found in the Hepburn residual pass (.content-cache/romaji)."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"continue then\" after the romaji consistency item on the to-do list",
+          "finding": "The user asked to continue with the open items, among them the consistency of the romaji spelling."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 肖像権/しょうぞうけん scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E8%82%96%E5%83%8F%E6%A8%A9",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 肖像権/しょうぞうけん scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "romaji-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "romaji-hepburn-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Recht am eigenen Bild. JMdict 1742910 sense 1, noun: right to one's own likeness",
+        "japanese": "肖像権に注意してください。 / 知らない人の顔が写った写真をSNSに載せると、肖像権の侵害になることがあります。 / 芸能人の写真には肖像権があるので、勝手に使えません。",
+        "romanization": "shouzouken; Shouzouken ni chuui shite kudasai. / Shiranai hito no kao ga utsutta shashin o SNS ni noseru to, shōzōken no shingai ni naru koto ga arimasu. / Geinoujin no shashin ni wa shouzouken ga aru node, katte ni tsukaemasen. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Bitte achten Sie auf das Recht am eigenen Bild. / Wer Fotos mit Gesichtern Fremder in sozialen Medien postet, kann das Recht am eigenen Bild verletzen. / Fotos von Prominenten sind geschützt, deshalb darf man sie nicht einfach verwenden.",
+        "contexts": [
+          "Notice at an event",
+          "Same sentence and translation; only the romaji is corrected (utta → utsutta) and written in Modified Hepburn.",
+          "Using celebrity pictures"
+        ],
+        "lexical": "JMdict 1742910 sense 1, noun: right to one's own likeness",
+        "register": "neutral; legal",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from 182c-n3-enrichment-vocab-n3-1771; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "romaji-hepburn-2026-11",
+        "finding": "Read the corrected romaji against the Japanese sentence mora by mora: it now matches, in Modified Hepburn; the Japanese and the German translation are unchanged. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "c23c320749c94e74ed1735e5e15d2e4dd2bc2e064b3dcef9d8d03c0486b33fad",
+        "approvalHash": "688039621f2d29dd005ea9a3ded06dfb5c884399f47578e7b39ce5bf92acba40"
+      }
+    },
+    {
+      "id": "vocab-n4:982",
+      "revisionId": "romaji-2026-11-vocab-n4-982",
+      "state": "accepted",
+      "predecessorHash": "1909c192aa45a5c6191ee36cf5b4e8a898f59f56f1eebc77cb4d4ef395753fb1",
+      "originalHash": "1909c192aa45a5c6191ee36cf5b4e8a898f59f56f1eebc77cb4d4ef395753fb1",
+      "predecessorRevisionHash": "8347d5d43fda05fb4e6d2aa5ad78b8318022917ea7b58c45d2343de89d4ebd93",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 ec6401cbb1】",
+            "romaji": "[removed example e88ec73271]",
+            "german": "[entfernter Beispielsatz 4776759155]"
+          },
+          {
+            "japanese": "秋に運動会があります。",
+            "romaji": "Aki ni undoukai ga arimasu.",
+            "german": "Im Herbst gibt es ein Sportfest."
+          },
+          {
+            "japanese": "運動会で息子がリレーに出ました。",
+            "romaji": "Undoukai de musuko ga rirei ni demashita.",
+            "german": "Beim Sportfest ist mein Sohn im Staffellauf gestartet."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 ec6401cbb1】",
+            "romaji": "[removed example e88ec73271]",
+            "german": "[entfernter Beispielsatz 4776759155]"
+          },
+          {
+            "japanese": "秋に運動会があります。",
+            "romaji": "Aki ni undoukai ga arimasu.",
+            "german": "Im Herbst gibt es ein Sportfest."
+          },
+          {
+            "japanese": "運動会で息子がリレーに出ました。",
+            "romaji": "Undōkai de musuko ga rirē ni demashita.",
+            "german": "Beim Sportfest ist mein Sohn im Staffellauf gestartet."
+          }
+        ]
+      },
+      "rationale": "Romaji errors in example sentences, November 2026 (romaji-error): The romaji of an example did not match its Japanese: リレー ends in a long ē (ー), not \"ei\". The sentence is now written in Modified Hepburn throughout. Changed: the examples. Every other field is unchanged from 170i-n4-enrichment-vocab-n4-982; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:982#examples.2 運動会で息子がリレーに出ました。",
+          "finding": "Authored romaji \"Undoukai de musuko ga rirei ni demashita.\" writes rirei where the Japanese reads rirē. Found in the Hepburn residual pass (.content-cache/romaji)."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"continue then\" after the romaji consistency item on the to-do list",
+          "finding": "The user asked to continue with the open items, among them the consistency of the romaji spelling."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 運動会/うんどうかい scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E9%81%8B%E5%8B%95%E4%BC%9A",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 運動会/うんどうかい scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "romaji-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "romaji-hepburn-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Sportfest. JMdict 1172940 sense 1, noun: athletic meet, sports day (esp. at a school)",
+        "japanese": "【削除された例文 ec6401cbb1】 / 秋に運動会があります。 / 運動会で息子がリレーに出ました。",
+        "romanization": "undoukai; [removed example e88ec73271] / Aki ni undoukai ga arimasu. / Undōkai de musuko ga rirē ni demashita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 4776759155] / Im Herbst gibt es ein Sportfest. / Beim Sportfest ist mein Sohn im Staffellauf gestartet.",
+        "contexts": [
+          "Night before the event",
+          "School calendar",
+          "Same sentence and translation; only the romaji is corrected (rirei → rirē) and written in Modified Hepburn."
+        ],
+        "lexical": "JMdict 1172940 sense 1, noun: athletic meet, sports day (esp. at a school)",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from 170i-n4-enrichment-vocab-n4-982; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "romaji-hepburn-2026-11",
+        "finding": "Read the corrected romaji against the Japanese sentence mora by mora: it now matches, in Modified Hepburn; the Japanese and the German translation are unchanged. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "22e4a3c1c6b2795c0da88380753b4b04ad7861c362efece26d9df5f0343c1a82",
+        "approvalHash": "3edc397085a88a6a10b634294be3dbcfa36ec1b74f2897687298d9e5ea019390"
+      }
+    },
+    {
+      "id": "vocab-n2:615",
+      "revisionId": "romaji-2026-11-vocab-n2-615",
+      "state": "accepted",
+      "predecessorHash": "6b03fa21dcd3edd1204a424493a3a7e1e52d6436742eccb7a3ea44591cca0ff8",
+      "originalHash": "6b03fa21dcd3edd1204a424493a3a7e1e52d6436742eccb7a3ea44591cca0ff8",
+      "predecessorRevisionHash": "575069949764e2fde95abd3d0b12600ce3f1591bf9af9892c67b7c5db91c28f1",
+      "original": {
+        "examples": [
+          {
+            "japanese": "自分の無知を恥じた。",
+            "romaji": "Jibun no muchi wo hajita.",
+            "german": "Ich schämte mich für meine Unwissenheit."
+          },
+          {
+            "japanese": "優勝チームの名に恥じないプレーをしたい。",
+            "romaji": "Yuushou chiimu no na ni hajinai purei o shitai.",
+            "german": "Wir wollen so spielen, wie es eines Meisterteams würdig ist."
+          },
+          {
+            "japanese": "貧しいことは恥じることではない。",
+            "romaji": "Mazushii koto wa hajiru koto de wa nai.",
+            "german": "Arm zu sein ist nichts, wofür man sich schämen muss."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "自分の無知を恥じた。",
+            "romaji": "Jibun no muchi wo hajita.",
+            "german": "Ich schämte mich für meine Unwissenheit."
+          },
+          {
+            "japanese": "優勝チームの名に恥じないプレーをしたい。",
+            "romaji": "Yūshō chīmu no na ni hajinai purē o shitai.",
+            "german": "Wir wollen so spielen, wie es eines Meisterteams würdig ist."
+          },
+          {
+            "japanese": "貧しいことは恥じることではない。",
+            "romaji": "Mazushii koto wa hajiru koto de wa nai.",
+            "german": "Arm zu sein ist nichts, wofür man sich schämen muss."
+          }
+        ]
+      },
+      "rationale": "Romaji errors in example sentences, November 2026 (romaji-error): The romaji of an example did not match its Japanese: プレー ends in a long ē (ー), not \"ei\". The sentence is now written in Modified Hepburn throughout. Changed: the examples. Every other field is unchanged from levels-2026-11-vocab-n2-615; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n2:615#examples.1 優勝チームの名に恥じないプレーをしたい。",
+          "finding": "Authored romaji \"Yuushou chiimu no na ni hajinai purei o shitai.\" writes purei where the Japanese reads purē. Found in the Hepburn residual pass (.content-cache/romaji)."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"continue then\" after the romaji consistency item on the to-do list",
+          "finding": "The user asked to continue with the open items, among them the consistency of the romaji spelling."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [2] via exact UniDic row; stored primary 0 corrected to 2. Exact whole 恥じる/ハジル; lemma 恥じる; 動詞/一般/*/*; 上一段-ザ行; 終止形-一般; aType 2. Rejected for this role: 恥じる/ハジル; lemma 恥じる; 動詞/一般/*/*; 上一段-ザ行; 連体形-一般; aType 2.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@214913617",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exact whole 恥じる/ハジル; lemma 恥じる; 動詞/一般/*/*; 上一段-ザ行; 終止形-一般; aType 2. Rejected for this role: 恥じる/ハジル; lemma 恥じる; 動詞/一般/*/*; 上一段-ザ行; 連体形-一般; aType 2.",
+            "match": {
+              "word": "恥じる",
+              "reading": "はじる",
+              "grammaticalForm": "動詞/一般/*/*; 上一段-ザ行; 終止形-一般",
+              "sense": "Verb 恥じる/はじる \"sich schämen\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "romaji-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "romaji-hepburn-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "sich schämen. JMdict 1421610 sense 1, ichidan verb: to feel ashamed",
+        "japanese": "自分の無知を恥じた。 / 優勝チームの名に恥じないプレーをしたい。 / 貧しいことは恥じることではない。",
+        "romanization": "hajiru; Jibun no muchi wo hajita. / Yūshō chīmu no na ni hajinai purē o shitai. / Mazushii koto wa hajiru koto de wa nai. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Ich schämte mich für meine Unwissenheit. / Wir wollen so spielen, wie es eines Meisterteams würdig ist. / Arm zu sein ist nichts, wofür man sich schämen muss.",
+        "contexts": [
+          "Ashamed of ignorance",
+          "Same sentence and translation; only the romaji is corrected (purei → purē) and written in Modified Hepburn.",
+          "No shame in poverty"
+        ],
+        "lexical": "JMdict 1421610 sense 1, ichidan verb: to feel ashamed",
+        "register": "written / formal",
+        "transitivity": "transitive (X を恥じる); 〜に恥じない 'worthy of'",
+        "conjugation": "ichidan (恥じる → 恥じて, 恥じない)",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N1 (harder)",
+        "carriedOver": "Everything except the examples is copied unchanged from levels-2026-11-vocab-n2-615; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "romaji-hepburn-2026-11",
+        "finding": "Read the corrected romaji against the Japanese sentence mora by mora: it now matches, in Modified Hepburn; the Japanese and the German translation are unchanged. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "647198efc29bc03d829b2e10391bfc49650602ff285284b0fcf2192ec8d964e8",
+        "approvalHash": "342d47962bd1fdf06a546166ba88c37be56219683e0dd0e9623507441d8c23fc"
+      }
+    },
+    {
+      "id": "vocab-n1:3576",
+      "revisionId": "romaji-2026-11-vocab-n1-3576",
+      "state": "accepted",
+      "predecessorHash": "5e29cf87381ddb5c4b28fead137e48fc31f23fbf76e7ae18291f5b4aa168cd7d",
+      "originalHash": "5e29cf87381ddb5c4b28fead137e48fc31f23fbf76e7ae18291f5b4aa168cd7d",
+      "predecessorRevisionHash": "25cb9a31682057d78a7251c33cecacd64a644c6a6628e5a1f5c37d955fd15eb7",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 cf15ced27e】",
+            "romaji": "[removed example e5bb16de1e]",
+            "german": "[entfernter Beispielsatz 12ce48690d]"
+          },
+          {
+            "japanese": "時代劇では、お奉行様が悪人を裁く場面がよく出てくる。",
+            "romaji": "Jidaigeki de wa, obugyou-sama ga akunin o sabaku bamen ga yoku dete kuru.",
+            "german": "In Samurai-Dramen sieht man oft, wie der Magistrat über Schurken richtet."
+          },
+          {
+            "japanese": "鍋料理になると、父はいつも鍋奉行になる。",
+            "romaji": "Nabe ryouri ni naru to, chichi wa itsumo nabebugyou ni naru.",
+            "german": "Sobald es Eintopf gibt, übernimmt mein Vater am Topf das Kommando."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 cf15ced27e】",
+            "romaji": "[removed example b6045b1e9f]",
+            "german": "[entfernter Beispielsatz 12ce48690d]"
+          },
+          {
+            "japanese": "時代劇では、お奉行様が悪人を裁く場面がよく出てくる。",
+            "romaji": "Jidaigeki de wa, obugyou-sama ga akunin o sabaku bamen ga yoku dete kuru.",
+            "german": "In Samurai-Dramen sieht man oft, wie der Magistrat über Schurken richtet."
+          },
+          {
+            "japanese": "鍋料理になると、父はいつも鍋奉行になる。",
+            "romaji": "Nabe ryouri ni naru to, chichi wa itsumo nabebugyou ni naru.",
+            "german": "Sobald es Eintopf gibt, übernimmt mein Vater am Topf das Kommando."
+          }
+        ]
+      },
+      "rationale": "Romaji errors in example sentences, November 2026 (romaji-error): The romaji of an example did not match its Japanese: 大岡 is read おおおか: a long ō plus o (Ōoka); the authored romaji had one o too few. The sentence is now written in Modified Hepburn throughout. Changed: the examples. Every other field is unchanged from 219c-n1-enrichment-vocab-n1-3576; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n1:3576#examples.0 【削除された例文 cf15ced27e】",
+          "finding": "Authored romaji \"[removed example e5bb16de1e]\" writes Ooka where the Japanese reads Ōoka. Found in the Hepburn residual pass (.content-cache/romaji)."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"continue then\" after the romaji consistency item on the to-do list",
+          "finding": "The user asked to continue with the open items, among them the consistency of the romaji spelling."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row; stored primary 0 corrected to 1. Exact whole 奉行/ブギョウ; lemma 奉行; 名詞/普通名詞/サ変可能/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@238529610",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 奉行/ブギョウ; lemma 奉行; 名詞/普通名詞/サ変可能/*; *; *; aType 1.",
+            "match": {
+              "word": "奉行",
+              "reading": "ぶぎょう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "Nomen 奉行/ぶぎょう \"Magistrat\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "romaji-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "romaji-hepburn-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Magistrat. JMdict 1515940 sense 1, noun (historical term): magistrate, shogunate administrator",
+        "japanese": "【削除された例文 cf15ced27e】 / 時代劇では、お奉行様が悪人を裁く場面がよく出てくる。 / 鍋料理になると、父はいつも鍋奉行になる。",
+        "romanization": "bugyou; [removed example b6045b1e9f] / Jidaigeki de wa, obugyou-sama ga akunin o sabaku bamen ga yoku dete kuru. / Nabe ryouri ni naru to, chichi wa itsumo nabebugyou ni naru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 12ce48690d] / In Samurai-Dramen sieht man oft, wie der Magistrat über Schurken richtet. / Sobald es Eintopf gibt, übernimmt mein Vater am Topf das Kommando.",
+        "contexts": [
+          "Same sentence and translation; only the romaji is corrected (Ooka → Ōoka) and written in Modified Hepburn.",
+          "Period drama",
+          "Joking about a family dinner"
+        ],
+        "lexical": "JMdict 1515940 sense 1, noun (historical term): magistrate, shogunate administrator",
+        "register": "historical; jocular in compounds (鍋奉行)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from 219c-n1-enrichment-vocab-n1-3576; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "romaji-hepburn-2026-11",
+        "finding": "Read the corrected romaji against the Japanese sentence mora by mora: it now matches, in Modified Hepburn; the Japanese and the German translation are unchanged. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "cdaf6b687137e4c8ecccc957b8890afd5ec51a19013b9adea2429a5ab106986a",
+        "approvalHash": "f9a7100cb82086b55b80907419c2617a47b13c68d0b54ea408f463c0c3f94a12"
+      }
+    }
+  ],
+  "merges": []
+}

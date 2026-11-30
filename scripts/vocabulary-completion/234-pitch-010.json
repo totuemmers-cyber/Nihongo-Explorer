@@ -1,0 +1,2683 @@
+{
+  "version": 3,
+  "reviews": [
+    {
+      "id": "vocab-n2:2167",
+      "revisionId": "pitch-2026-11-vocab-n2-2167",
+      "state": "accepted",
+      "predecessorHash": "9819ac41a118f2e09f5d9af2f516ae828b658bea1c043933f423c2a1ae197108",
+      "originalHash": "9819ac41a118f2e09f5d9af2f516ae828b658bea1c043933f423c2a1ae197108",
+      "predecessorRevisionHash": "c5c7947676242f26a401139d6562ef2df7cb547b48ede3aeb0409c5aae3f73db",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@75140582",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 憶測/オクソク, lemma 憶測, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "憶測",
+              "reading": "おくそく",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "憶測 as \"Spekulation\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200e-n2-enrichment-vocab-n2-2167; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@75140582",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "憶測/オクソク, lemma 憶測, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@75140582 (憶測/オクソク, lemma 憶測) attests 0 for 憶測 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@75140582",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 憶測/オクソク, lemma 憶測, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "憶測",
+              "reading": "おくそく",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "憶測 as \"Spekulation\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Spekulation. JMdict 1589020 sense 1, noun / suru verb: guess, speculation, supposition",
+        "japanese": "【削除された例文 741dea3bde】 / 憶測で物を言うのはやめてください。 / 社長の突然の辞任は、さまざまな憶測を呼んだ。",
+        "romanization": "okusoku; [removed example 4176294b5b] / Okusoku de mono o iu no wa yamete kudasai. / Shachō no totsuzen no jinin wa, samazama na okusoku o yonda. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 75d1cc44c2] / Bitte hören Sie auf, Dinge auf bloße Vermutungen hin zu behaupten. / Der plötzliche Rücktritt des Präsidenten löste allerlei Spekulationen aus.",
+        "contexts": [
+          "Match-fixing rumours",
+          "Rebuking groundless claims",
+          "Sudden resignation"
+        ],
+        "lexical": "JMdict 1589020 sense 1, noun / suru verb: guess, speculation, supposition",
+        "register": "neutral to written",
+        "transitivity": "transitive (〜を／〜と憶測する)",
+        "conjugation": "suru verb (憶測する → 憶測して, 憶測しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200e-n2-enrichment-vocab-n2-2167; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "d765a38cfd76f9d8c43d63f69b29539cb3f4c6ae00f6c3f5f0772bd4a3aa9d1d",
+        "approvalHash": "c04f8a671902cace1cdc2435e29099ff6f022312871b6c65ca06043fc2aeb9f9"
+      }
+    },
+    {
+      "id": "vocab-n2:2186",
+      "revisionId": "pitch-2026-11-vocab-n2-2186",
+      "state": "accepted",
+      "predecessorHash": "d3a3b57879d5e8c5f1d9ac420f7e58e06d4289c9a489cfc1737f87ea36ad3945",
+      "originalHash": "d3a3b57879d5e8c5f1d9ac420f7e58e06d4289c9a489cfc1737f87ea36ad3945",
+      "predecessorRevisionHash": "42618eb3348046a50086c3b5f32f894da2ba2404f465b55af2a999ff513f50e8",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@187587312",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 塗布/トフ, lemma 塗布, POS 名詞/普通名詞/サ変可能/*, aType 1. Attests 1.",
+            "match": {
+              "word": "塗布",
+              "reading": "とふ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "塗布 as \"auftragen\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200f-n2-enrichment-vocab-n2-2186; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@187587312",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "塗布/トフ, lemma 塗布, POS 名詞/普通名詞/サ変可能/*; *; *, aType 1."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@187587312 (塗布/トフ, lemma 塗布) attests 1 for 塗布 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@187587312",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 塗布/トフ, lemma 塗布, POS 名詞/普通名詞/サ変可能/*, aType 1. Attests 1.",
+            "match": {
+              "word": "塗布",
+              "reading": "とふ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "塗布 as \"auftragen\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "auftragen. JMdict 1444320 senses 1–2, noun / suru verb: application (of ointment etc.), coating",
+        "japanese": "【削除された例文 064924ff73】 / 一日数回、適量を患部に塗布してください。 / 錆を防ぐため、部品の表面に特殊な油を塗布する。",
+        "romanization": "tofu; [removed example 20858294b0] / Ichinichi sūkai, tekiryō o kanbu ni tofu shite kudasai. / Sabi o fusegu tame, buhin no hyōmen ni tokushu na abura o tofu suru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 9d2fb1157b] / Mehrmals täglich eine angemessene Menge auf die betroffene Stelle auftragen. / Zum Rostschutz wird ein spezielles Öl auf die Oberfläche der Teile aufgetragen.",
+        "contexts": [
+          "Drywall work",
+          "Ointment instructions",
+          "Industrial rust protection"
+        ],
+        "lexical": "JMdict 1444320 senses 1–2, noun / suru verb: application (of ointment etc.), coating",
+        "register": "technical / written",
+        "transitivity": "transitive (物を場所に塗布する)",
+        "conjugation": "suru verb (塗布する → 塗布して, 塗布しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200f-n2-enrichment-vocab-n2-2186; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "b13b4ecbe5c3794945b3493b87f27a430bbd1c04d3b5181c3d20ee25c424b4a9",
+        "approvalHash": "610bd42438f3f0c749fd85c9c2a34a972591f0daff9078a5f5c1602aa3e3d731"
+      }
+    },
+    {
+      "id": "vocab-n2:2187",
+      "revisionId": "pitch-2026-11-vocab-n2-2187",
+      "state": "accepted",
+      "predecessorHash": "7cf6ba0a4eaddc69627970d960809f251d5f5b8f463ec7bd762f58c78a9fdd11",
+      "originalHash": "7cf6ba0a4eaddc69627970d960809f251d5f5b8f463ec7bd762f58c78a9fdd11",
+      "predecessorRevisionHash": "145cab15a0a82c11d1fbf81ca508a0d68f6b91e47974c098f6395b682e088948",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@185891679",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 塗装/トソウ, lemma 塗装, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "塗装",
+              "reading": "とそう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "塗装 as \"Anstrich\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200f-n2-enrichment-vocab-n2-2187; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@185891679",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "塗装/トソウ, lemma 塗装, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@185891679 (塗装/トソウ, lemma 塗装) attests 0 for 塗装 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@185891679",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 塗装/トソウ, lemma 塗装, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "塗装",
+              "reading": "とそう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "塗装 as \"Anstrich\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Anstrich. JMdict 1444290 sense 1, noun / suru verb: coating, painting",
+        "japanese": "【削除された例文 dd69a7c95a】 / 車の塗装が、ところどころはげてきた。 / 来月、マンションの外壁を塗装する工事が始まります。",
+        "romanization": "tosou; [removed example 8be13fb7a5] / Kuruma no tosō ga, tokorodokoro hagete kita. / Raigetsu, manshon no gaiheki o tosō suru kōji ga hajimarimasu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 2982c3208a] / Der Lack am Auto blättert an einigen Stellen ab. / Nächsten Monat beginnen die Arbeiten zum Neuanstrich der Außenwände unseres Wohnhauses.",
+        "contexts": [
+          "Apology for being late",
+          "Car paint damage",
+          "Building maintenance notice"
+        ],
+        "lexical": "JMdict 1444290 sense 1, noun / suru verb: coating, painting",
+        "register": "neutral to technical",
+        "transitivity": "transitive (〜を塗装する)",
+        "conjugation": "suru verb (塗装する → 塗装して, 塗装しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200f-n2-enrichment-vocab-n2-2187; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "96a233d9603f4e9a7934c7844f015f4baad90fb5a23dc284283c365e8e0dcadb",
+        "approvalHash": "2ff7f98f92de161f3de9f417923d679123d46134912932c4066d3e41dfd0718b"
+      }
+    },
+    {
+      "id": "vocab-n2:2193",
+      "revisionId": "pitch-2026-11-vocab-n2-2193",
+      "state": "accepted",
+      "predecessorHash": "163f654209379cc04345cd3c111a811d5664c17e1d53e1711ad51b2b79183f7f",
+      "originalHash": "163f654209379cc04345cd3c111a811d5664c17e1d53e1711ad51b2b79183f7f",
+      "predecessorRevisionHash": "475447e9912ef34cefeac101e5a029befba3fe71fc68501f459588a549f114ba",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@73557923",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 殴打/オウダ, lemma 殴打, POS 名詞/普通名詞/サ変可能/*, aType 1. Attests 1.",
+            "match": {
+              "word": "殴打",
+              "reading": "おうだ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "殴打 as \"Schlag\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200f-n2-enrichment-vocab-n2-2193; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@73557923",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "殴打/オウダ, lemma 殴打, POS 名詞/普通名詞/サ変可能/*; *; *, aType 1."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@73557923 (殴打/オウダ, lemma 殴打) attests 1 for 殴打 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@73557923",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 殴打/オウダ, lemma 殴打, POS 名詞/普通名詞/サ変可能/*, aType 1. Attests 1.",
+            "match": {
+              "word": "殴打",
+              "reading": "おうだ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "殴打 as \"Schlag\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Schlag. JMdict 1181410 sense 1, noun / suru verb: hit, strike, blow; beating",
+        "japanese": "【削除された例文 c99183401d】 / 男は、店員を棒で殴打した疑いで逮捕された。 / 被害者の頭部には、強く殴打された跡が残っていた。",
+        "romanization": "ouda; [removed example 8efc495374] / Otoko wa, ten'in o bō de ōda shita utagai de taiho sareta. / Higaisha no tōbu ni wa, tsuyoku ōda sareta ato ga nokotte ita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 91f7700cc9] / Der Mann wurde festgenommen, weil er einen Verkäufer mit einem Stock geschlagen haben soll. / Am Kopf des Opfers waren Spuren heftiger Schläge zu sehen.",
+        "contexts": [
+          "Victim's statement",
+          "Arrest report",
+          "Forensic findings"
+        ],
+        "lexical": "JMdict 1181410 sense 1, noun / suru verb: hit, strike, blow; beating",
+        "register": "formal (news, legal)",
+        "transitivity": "transitive (人を殴打する); passive 殴打される",
+        "conjugation": "suru verb (殴打する → 殴打して, 殴打しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200f-n2-enrichment-vocab-n2-2193; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "b585e3e8e6ebedaef59d72bb21264ff3da261c3048a15013e332b4d7e3d93917",
+        "approvalHash": "22402bd15bba0bd490e5ee20bd965b7dc7048b0c15c00d418c0bfdd640099d8a"
+      }
+    },
+    {
+      "id": "vocab-n2:2206",
+      "revisionId": "pitch-2026-11-vocab-n2-2206",
+      "state": "accepted",
+      "predecessorHash": "13fbc8d76118c87a37cace49a18020aca1c312b1471ef43cffe56909b5e624e0",
+      "originalHash": "13fbc8d76118c87a37cace49a18020aca1c312b1471ef43cffe56909b5e624e0",
+      "predecessorRevisionHash": "a9c050dd4bbb975703f12dcba6a548627ce857653b2e2de63f5a5128ce619be9",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@152295000",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 誓約/セイヤク, lemma 誓約, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "誓約",
+              "reading": "せいやく",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "誓約 as \"Gelöbnis\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200g-n2-enrichment-vocab-n2-2206; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@152295000",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "誓約/セイヤク, lemma 誓約, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@152295000 (誓約/セイヤク, lemma 誓約) attests 0 for 誓約 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@152295000",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 誓約/セイヤク, lemma 誓約, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "誓約",
+              "reading": "せいやく",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "誓約 as \"Gelöbnis\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Gelöbnis. JMdict 1381260 sense 1, noun / suru verb: oath, vow, pledge, covenant",
+        "japanese": "【削除された例文 24b245b68b】 / 入社の際、会社の情報を外部に漏らさないことを誓約しました。 / 選手たちは大会のルールを守ることを誓約した。",
+        "romanization": "seiyaku; [removed example 83ced34dd6] / Nyuusha no sai, kaisha no jouhou o gaibu ni morasanai koto o seiyaku shimashita. / Senshutachi wa taikai no ruuru o mamoru koto o seiyaku shita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 6ec34e2a7d] / Beim Firmeneintritt habe ich mich verpflichtet, keine Firmeninterna nach außen weiterzugeben. / Die Sportler gelobten, die Wettkampfregeln einzuhalten.",
+        "contexts": [
+          "Signing a pledge form",
+          "Confidentiality on joining a company",
+          "Athletes' pledge"
+        ],
+        "lexical": "JMdict 1381260 sense 1, noun / suru verb: oath, vow, pledge, covenant",
+        "register": "formal / legal",
+        "transitivity": "transitive (～を／～ことを誓約する)",
+        "conjugation": "suru verb (誓約する → 誓約して, 誓約しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200g-n2-enrichment-vocab-n2-2206; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "75c21d49d0f4b39643d0a26c954e3dce929d9a7202f901a50eaed62bdee3662b",
+        "approvalHash": "0cca17fa54ea2c342c69c3288afcf86965a79502db095c7987db14d35cd9364d"
+      }
+    },
+    {
+      "id": "vocab-n2:2207",
+      "revisionId": "pitch-2026-11-vocab-n2-2207",
+      "state": "accepted",
+      "predecessorHash": "4b0f521b344f8fd5498394450ad3cd4ad3664b65fe20b88727a9969afe0f63f8",
+      "originalHash": "4b0f521b344f8fd5498394450ad3cd4ad3664b65fe20b88727a9969afe0f63f8",
+      "predecessorRevisionHash": "3dbbd8dd3426fce966a9fb2f1de12e65004c7ea88bdc407469e6e14313b6869b",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@86125500",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 開拓/カイタク, lemma 開拓, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "開拓",
+              "reading": "かいたく",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "開拓 as \"Erschließung\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from levels-2026-11-vocab-n2-2207; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@86125500",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "開拓/カイタク, lemma 開拓, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@86125500 (開拓/カイタク, lemma 開拓) attests 0 for 開拓 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@86125500",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 開拓/カイタク, lemma 開拓, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "開拓",
+              "reading": "かいたく",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "開拓 as \"Erschließung\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Erschließung. JMdict 1202830 senses 1–2, noun / suru verb: reclamation, cultivation; pioneering, opening up (a market)",
+        "japanese": "【削除された例文 a75fc2d783】 / 明治時代、多くの人が北海道の開拓に携わった。 / 営業部は新しい顧客の開拓に力を入れている。",
+        "romanization": "kaitaku; [removed example da6e3ba9dc] / Meiji jidai, ōku no hito ga Hokkaidō no kaitaku ni tazusawatta. / Eigyōbu wa atarashii kokyaku no kaitaku ni chikara o irete iru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 082f0c3a16] / In der Meiji-Zeit wirkten viele Menschen an der Erschließung Hokkaidos mit. / Die Vertriebsabteilung setzt stark auf die Gewinnung neuer Kunden.",
+        "contexts": [
+          "Career change talk",
+          "Settling Hokkaido",
+          "Sales strategy"
+        ],
+        "lexical": "JMdict 1202830 senses 1–2, noun / suru verb: reclamation, cultivation; pioneering, opening up (a market)",
+        "register": "neutral; business / historical",
+        "transitivity": "transitive (X を開拓する)",
+        "conjugation": "noun; suru verb (開拓する → 開拓して, 開拓しない)",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N1 (harder)",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from levels-2026-11-vocab-n2-2207; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "46692064cc364381d5cae7967d310604eb38e77bc51f5b490b217f98d9bce0ee",
+        "approvalHash": "ab7b8ce9d35d2076ea34ad37c7c0d1c02d7339d1d271bbcec922190f99c78a14"
+      }
+    },
+    {
+      "id": "vocab-n2:2220",
+      "revisionId": "pitch-2026-11-vocab-n2-2220",
+      "state": "accepted",
+      "predecessorHash": "0dceab6b622d131f62b6afb0e3736d75d871f1903482ab751d96f883ea5ecca9",
+      "originalHash": "0dceab6b622d131f62b6afb0e3736d75d871f1903482ab751d96f883ea5ecca9",
+      "predecessorRevisionHash": "35f15c66cd8d139c95692abd2217a2abd0cb65c520c39e637312c6342b87151c",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@181534748",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 転覆/テンプク, lemma 転覆, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "転覆",
+              "reading": "てんぷく",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "転覆 as \"Kentern, Umkippen; Umsturz (Regierung)\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200g-n2-enrichment-vocab-n2-2220; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@181534748",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "転覆/テンプク, lemma 転覆, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@181534748 (転覆/テンプク, lemma 転覆) attests 0 for 転覆 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@181534748",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 転覆/テンプク, lemma 転覆, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "転覆",
+              "reading": "てんぷく",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "転覆 as \"Kentern, Umkippen; Umsturz (Regierung)\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Kentern, Umkippen; Umsturz (Regierung). JMdict 1441340 senses 1–2, noun / suru verb: overturning, capsizing; overthrow (of a government)",
+        "japanese": "【削除された例文 0cc4d85485】 / 強風で漁船が転覆し、乗組員三人が救助された。 / 彼らは政府の転覆を計画した疑いで逮捕された。",
+        "romanization": "tenpuku; [removed example 268a9fd8f5] / Kyoufuu de gyosen ga tenpuku shi, norikumiin sannin ga kyuujo sareta. / Karera wa seifu no tenpuku o keikaku shita utagai de taiho sareta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 097fec25e2] / Bei starkem Wind kenterte ein Fischerboot; drei Besatzungsmitglieder wurden gerettet. / Sie wurden unter dem Verdacht festgenommen, den Sturz der Regierung geplant zu haben.",
+        "contexts": [
+          "Canoe accident",
+          "News report on a fishing boat",
+          "Plot against the government"
+        ],
+        "lexical": "JMdict 1441340 senses 1–2, noun / suru verb: overturning, capsizing; overthrow (of a government)",
+        "register": "written / news",
+        "transitivity": "intransitive (船が転覆する); transitive in the 'overthrow' sense (政府を転覆する)",
+        "conjugation": "suru verb (転覆する → 転覆して, 転覆しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200g-n2-enrichment-vocab-n2-2220; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "85fecfa38f8c459f593e17d54eae579416dbd6937f2600dd951812c88d51696c",
+        "approvalHash": "44a67e41b3270b8b2362595b3896ca55b2045d2fb250ec8fe70bedf0d32aa684"
+      }
+    },
+    {
+      "id": "vocab-n2:2235",
+      "revisionId": "pitch-2026-11-vocab-n2-2235",
+      "state": "accepted",
+      "predecessorHash": "c30876b89900c5f4a92175e59e83c3d6b5ea197d3fe7f81cbf2c480c3e75be53",
+      "originalHash": "c30876b89900c5f4a92175e59e83c3d6b5ea197d3fe7f81cbf2c480c3e75be53",
+      "predecessorRevisionHash": "88b93cb72cc8e16eb55345e344dee2d5fd5c83d3fd2284661c186546a4df76f8",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@145618578",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 推奨/スイショウ, lemma 推奨, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "推奨",
+              "reading": "すいしょう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "推奨 as \"Empfehlung\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200h-n2-enrichment-vocab-n2-2235; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@145618578",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "推奨/スイショウ, lemma 推奨, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@145618578 (推奨/スイショウ, lemma 推奨) attests 0 for 推奨 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@145618578",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 推奨/スイショウ, lemma 推奨, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "推奨",
+              "reading": "すいしょう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "推奨 as \"Empfehlung\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Empfehlung. JMdict 1371120 sense 1, noun / suru verb: recommendation, endorsement",
+        "japanese": "【削除された例文 5d49a9d133】 / このソフトの推奨環境は、メモリ8GB以上です。 / 政府は、高齢者にワクチン接種を推奨している。",
+        "romanization": "suishou; [removed example c2a6561c4c] / Kono sofuto no suishou kankyou wa, memori hachi giga ijou desu. / Seifu wa, koureisha ni wakuchin sesshu o suishou shite iru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 4eec41b3b4] / Als Systemanforderung werden für diese Software mindestens 8 GB Arbeitsspeicher empfohlen. / Die Regierung empfiehlt älteren Menschen die Impfung.",
+        "contexts": [
+          "Bakery serving advice",
+          "Software requirements",
+          "Public health recommendation"
+        ],
+        "lexical": "JMdict 1371120 sense 1, noun / suru verb: recommendation, endorsement",
+        "register": "formal / written",
+        "transitivity": "transitive (～を推奨する)",
+        "conjugation": "suru verb (推奨する → 推奨して, 推奨しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200h-n2-enrichment-vocab-n2-2235; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "5acd7e54089786bfc4232b80385d18696cadb9997cd29f645329a244180a174e",
+        "approvalHash": "2e3b5d7cecffac936231b97e7d5c72e975cef36e2c9ef5eebf4268d10703520d"
+      }
+    },
+    {
+      "id": "vocab-n2:2240",
+      "revisionId": "pitch-2026-11-vocab-n2-2240",
+      "state": "accepted",
+      "predecessorHash": "611edf0d36970e5a87023b323a385fbf989b34da5fb9a843950effc7606c5134",
+      "originalHash": "611edf0d36970e5a87023b323a385fbf989b34da5fb9a843950effc7606c5134",
+      "predecessorRevisionHash": "a126f48dc9ceb41b5d64b7979e8e5d58b52d603369cbbbd50c989b13c662b234",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@100726946",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              3
+            ],
+            "finding": "Exact row 勘違い/カンチガイ, lemma 勘違い, POS 名詞/普通名詞/サ変可能/*, aType 3. Attests 3.",
+            "match": {
+              "word": "勘違い",
+              "reading": "かんちがい",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "勘違い as \"Irrtum, falsche Annahme, Verwechslung\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200h-n2-enrichment-vocab-n2-2240; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@100726946",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "勘違い/カンチガイ, lemma 勘違い, POS 名詞/普通名詞/サ変可能/*; *; *, aType 3."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@100726946 (勘違い/カンチガイ, lemma 勘違い) attests 3 for 勘違い in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@100726946",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              3
+            ],
+            "finding": "Exact row 勘違い/カンチガイ, lemma 勘違い, POS 名詞/普通名詞/サ変可能/*, aType 3. Attests 3.",
+            "match": {
+              "word": "勘違い",
+              "reading": "かんちがい",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "勘違い as \"Irrtum, falsche Annahme, Verwechslung\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Irrtum, falsche Annahme, Verwechslung. JMdict 1210620 sense 1, noun / suru verb: misunderstanding, mistaken idea, wrong guess",
+        "japanese": "【削除された例文 4bcb319b6f】 / 会議は明日だと勘違いしていた。 / 彼女が優しくしてくれるのは自分のことが好きだからだと、勘違いしてしまった。",
+        "romanization": "kanchigai; [removed example 7a495578b8] / Kaigi wa ashita da to kanchigai shite ita. / Kanojo ga yasashiku shite kureru no wa jibun no koto ga suki da kara da to, kanchigai shite shimatta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 2a6af43d98] / Ich dachte fälschlicherweise, die Besprechung sei morgen. / Ich habe mir fälschlicherweise eingebildet, sie sei nett zu mir, weil sie mich mag.",
+        "contexts": [
+          "Mistaking a stranger",
+          "Wrong meeting date",
+          "Misreading kindness"
+        ],
+        "lexical": "JMdict 1210620 sense 1, noun / suru verb: misunderstanding, mistaken idea, wrong guess",
+        "register": "neutral",
+        "transitivity": "intransitive per JMdict (～と勘違いする), also used with を (日にちを勘違いする)",
+        "conjugation": "suru verb (勘違いする → 勘違いして, 勘違いしない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200h-n2-enrichment-vocab-n2-2240; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "95e5cd39a71c1179a19988a3945630cf82d22eeb6b08c1a0024d0bbd94381f27",
+        "approvalHash": "fc15f1c889f79d66b141a98746cedfa556ade9da485b971789bd40bd86823aa9"
+      }
+    },
+    {
+      "id": "vocab-n2:2250",
+      "revisionId": "pitch-2026-11-vocab-n2-2250",
+      "state": "accepted",
+      "predecessorHash": "fdcef9be8108f63add2b68baec6d4ab4f688c8791c911c9b96c8deb76cbc7cc2",
+      "originalHash": "fdcef9be8108f63add2b68baec6d4ab4f688c8791c911c9b96c8deb76cbc7cc2",
+      "predecessorRevisionHash": "9b3fa1727e8442208d3403bb48c1b4196d11f67bd48fad62165d206fa8f63321",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@119988027",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 公告/コウコク, lemma 公告, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "公告",
+              "reading": "こうこく",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "公告 as \"Bekanntmachung\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200h-n2-enrichment-vocab-n2-2250; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@119988027",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "公告/コウコク, lemma 公告, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@119988027 (公告/コウコク, lemma 公告) attests 0 for 公告 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@119988027",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 公告/コウコク, lemma 公告, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "公告",
+              "reading": "こうこく",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "公告 as \"Bekanntmachung\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Bekanntmachung. JMdict 1273670 sense 1, noun / suru verb: public announcement, official notice",
+        "japanese": "【削除された例文 8f9d43de28】 / 選挙の日程が官報で公告された。 / 合併について、会社は新聞に公告を出した。",
+        "romanization": "koukoku; [removed example ca2a866284] / Senkyo no nittei ga kanpou de koukoku sareta. / Gappei ni tsuite, kaisha wa shinbun ni koukoku o dashita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 5c06893ea0] / Der Wahltermin wurde im Amtsblatt öffentlich bekanntgemacht. / Zur Fusion veröffentlichte das Unternehmen eine amtliche Bekanntmachung in der Zeitung.",
+        "contexts": [
+          "Company financial statements",
+          "Election announcement",
+          "Merger notice"
+        ],
+        "lexical": "JMdict 1273670 sense 1, noun / suru verb: public announcement, official notice",
+        "register": "formal / legal",
+        "transitivity": "transitive (～を公告する; often passive 公告される)",
+        "conjugation": "suru verb (公告する → 公告して, 公告しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200h-n2-enrichment-vocab-n2-2250; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "0d0dbfe3f1629476917c5b11dd31dd34750af1d1eb1b695a7707a382b194bb38",
+        "approvalHash": "b5ffa376ca433b9664ecb6235828e7d33336b9218e36b5e4fdbcda84576dd32d"
+      }
+    },
+    {
+      "id": "vocab-n2:2251",
+      "revisionId": "pitch-2026-11-vocab-n2-2251",
+      "state": "accepted",
+      "predecessorHash": "5142f3aac841ee9d0cc45042fb0c47fb75918e17a2dc4ca67c6db438706df83b",
+      "originalHash": "5142f3aac841ee9d0cc45042fb0c47fb75918e17a2dc4ca67c6db438706df83b",
+      "predecessorRevisionHash": "e7c0356ffbd2465f06891430e242aa94a988a3d13f34b87c29338a1cc54d2b6e",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@278399200",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 律動/リツドウ, lemma 律動, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "律動",
+              "reading": "りつどう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "律動 as \"Rhythmus\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200h-n2-enrichment-vocab-n2-2251; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@278399200",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "律動/リツドウ, lemma 律動, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@278399200 (律動/リツドウ, lemma 律動) attests 0 for 律動 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@278399200",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 律動/リツドウ, lemma 律動, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "律動",
+              "reading": "りつどう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "律動 as \"Rhythmus\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Rhythmus. JMdict 1551180 sense 1, noun / suru verb: rhythm",
+        "japanese": "【削除された例文 11d375fbad】 / 心臓は一定の律動で血液を送り出している。 / ダンサーたちの律動的な動きに、観客は目を奪われた。",
+        "romanization": "ritsudou; [removed example 2e1a387ef9] / Shinzou wa ittei no ritsudou de ketsueki o okuridashite iru. / Dansaatachi no ritsudouteki na ugoki ni, kankyaku wa me o ubawareta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 1476ad2095] / Das Herz pumpt das Blut in einem gleichmäßigen Rhythmus. / Die Zuschauer waren gebannt von den rhythmischen Bewegungen der Tänzer.",
+        "contexts": [
+          "Commenting on music",
+          "Heartbeat in biology",
+          "Dance performance"
+        ],
+        "lexical": "JMdict 1551180 sense 1, noun / suru verb: rhythm",
+        "register": "written / technical",
+        "transitivity": "intransitive (律動する, rarely used)",
+        "conjugation": "suru verb (律動する), mostly used as noun or 律動的",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200h-n2-enrichment-vocab-n2-2251; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "6158c1920ab0f46d700b815a98435a09c0dfa0ec5c1b02c5f47382924f05cf75",
+        "approvalHash": "36eb7edd8efb3559fe71236ac868e6a288b88935308fd08b09d21c3e4435cf73"
+      }
+    },
+    {
+      "id": "vocab-n2:2267",
+      "revisionId": "pitch-2026-11-vocab-n2-2267",
+      "state": "accepted",
+      "predecessorHash": "c6b606677d8153fc91e4613e651fcacfc3bc9eb08bd455af23667ef05454e424",
+      "originalHash": "c6b606677d8153fc91e4613e651fcacfc3bc9eb08bd455af23667ef05454e424",
+      "predecessorRevisionHash": "e9717d3c2f1825f3a89767f4e582131fd5fb3c2331a31e3671e82def50aecc7d",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@227859204",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 表彰/ヒョウショウ, lemma 表彰, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "表彰",
+              "reading": "ひょうしょう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "表彰 as \"Auszeichnung\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200i-n2-enrichment-vocab-n2-2267; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@227859204",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "表彰/ヒョウショウ, lemma 表彰, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@227859204 (表彰/ヒョウショウ, lemma 表彰) attests 0 for 表彰 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@227859204",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 表彰/ヒョウショウ, lemma 表彰, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "表彰",
+              "reading": "ひょうしょう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "表彰 as \"Auszeichnung\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Auszeichnung. JMdict 1489670 sense 1, noun / suru verb: official commendation, public recognition, honouring",
+        "japanese": "【削除された例文 48219d0693】 / 川でおぼれた子どもを助けた男性が、警察から表彰されました。 / 会社は、十年間一度も休まなかった社員を表彰した。",
+        "romanization": "hyoushou; [removed example 571e6c993e] / Kawa de oboreta kodomo o tasuketa dansei ga, keisatsu kara hyoushou saremashita. / Kaisha wa, juunenkan ichido mo yasumanakatta shain o hyoushou shita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 5379008afe] / Ein Mann, der ein im Fluss ertrinkendes Kind gerettet hatte, wurde von der Polizei geehrt. / Die Firma zeichnete einen Mitarbeiter aus, der in zehn Jahren keinen Tag gefehlt hatte.",
+        "contexts": [
+          "Skipping the award ceremony",
+          "Rescuer honoured by police",
+          "Company recognition"
+        ],
+        "lexical": "JMdict 1489670 sense 1, noun / suru verb: official commendation, public recognition, honouring",
+        "register": "neutral to formal",
+        "transitivity": "transitive (人を表彰する); passive 表彰される is very common",
+        "conjugation": "suru verb (表彰する → 表彰して, 表彰しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200i-n2-enrichment-vocab-n2-2267; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "159951b82d90d70a92bd66bb7c6c3b5a6189ebe7dc30cfc5dea076681f133455",
+        "approvalHash": "a3a0c0d2a2136d737619c2c79bafd2e87933323274e84b666a83fc1506c93dd1"
+      }
+    },
+    {
+      "id": "vocab-n2:2273",
+      "revisionId": "pitch-2026-11-vocab-n2-2273",
+      "state": "accepted",
+      "predecessorHash": "53c75c1b4fb6f4cc62744546465488c08e3f52b0aa27a8485893719a977b9d04",
+      "originalHash": "53c75c1b4fb6f4cc62744546465488c08e3f52b0aa27a8485893719a977b9d04",
+      "predecessorRevisionHash": "9f8491306694199416ca8caa09fd70ac2f10a061140fb19c3bb4b0eb99d322cc",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@227920058",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 漂流/ヒョウリュウ, lemma 漂流, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "漂流",
+              "reading": "ひょうりゅう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "漂流 as \"treiben\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200i-n2-enrichment-vocab-n2-2273; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@227920058",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "漂流/ヒョウリュウ, lemma 漂流, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@227920058 (漂流/ヒョウリュウ, lemma 漂流) attests 0 for 漂流 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@227920058",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 漂流/ヒョウリュウ, lemma 漂流, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "漂流",
+              "reading": "ひょうりゅう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "漂流 as \"treiben\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "treiben. JMdict 1489300 sense 1, noun / suru verb: drifting, being adrift",
+        "japanese": "【削除された例文 2a2bcb7dbc】 / 漁船は三日間太平洋を漂流した後、無事に救助された。 / 議論がまとまらず、計画は漂流したままだ。",
+        "romanization": "hyouryuu; [removed example abfaaa4e82] / Gyosen wa mikkakan Taiheiyou o hyouryuu shita ato, buji ni kyuujo sareta. / Giron ga matomarazu, keikaku wa hyouryuu shita mama da. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 4bf1274743] / Das Fischerboot trieb drei Tage lang auf dem Pazifik, bevor es sicher gerettet wurde. / Die Diskussion kommt zu keinem Ergebnis, und das Projekt treibt weiter ziellos dahin.",
+        "contexts": [
+          "Sailing accident",
+          "Rescue at sea news",
+          "Stalled project"
+        ],
+        "lexical": "JMdict 1489300 sense 1, noun / suru verb: drifting, being adrift",
+        "register": "neutral to written",
+        "transitivity": "intransitive (船が海を漂流する)",
+        "conjugation": "suru verb (漂流する → 漂流して, 漂流しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200i-n2-enrichment-vocab-n2-2273; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "f761886454ee023501c8a82ccb445f985ad64cd451e2259b7fb8dc450bae7c06",
+        "approvalHash": "0304e38545155802812761eebe48164fcc5eb1c186c1156cfac6b4bd50121359"
+      }
+    },
+    {
+      "id": "vocab-n2:2274",
+      "revisionId": "pitch-2026-11-vocab-n2-2274",
+      "state": "accepted",
+      "predecessorHash": "d56fe059b270866b75d09fdeca589569b63ebd0e4be79c7d6935c6e6fe376641",
+      "originalHash": "d56fe059b270866b75d09fdeca589569b63ebd0e4be79c7d6935c6e6fe376641",
+      "predecessorRevisionHash": "a6ffeb5bb4d18342bbe64d93288d0fa35367bcc72858d3cdaaa75b31b3e8f188",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@227892965",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 漂着/ヒョウチャク, lemma 漂着, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "漂着",
+              "reading": "ひょうちゃく",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "漂着 as \"angeschwemmt werden\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200i-n2-enrichment-vocab-n2-2274; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@227892965",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "漂着/ヒョウチャク, lemma 漂着, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@227892965 (漂着/ヒョウチャク, lemma 漂着) attests 0 for 漂着 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@227892965",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 漂着/ヒョウチャク, lemma 漂着, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "漂着",
+              "reading": "ひょうちゃく",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "漂着 as \"angeschwemmt werden\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "angeschwemmt werden. JMdict 1489260 sense 1, noun / suru verb: drifting ashore",
+        "japanese": "【削除された例文 a59397c62c】 / 海岸には、外国から流れてきたごみが大量に漂着している。 / 嵐で流された漁師たちは、一週間後に無人島に漂着した。",
+        "romanization": "hyouchaku; [removed example b13751175f] / Kaigan ni wa, gaikoku kara nagarete kita gomi ga tairyou ni hyouchaku shite iru. / Arashi de nagasareta ryoushitachi wa, isshuukan go ni mujintou ni hyouchaku shita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz e0ff03d714] / An der Küste ist massenhaft Müll aus dem Ausland angeschwemmt worden. / Die vom Sturm abgetriebenen Fischer strandeten eine Woche später auf einer unbewohnten Insel.",
+        "contexts": [
+          "Imagining a stranded whale",
+          "Beach litter problem",
+          "Castaway story"
+        ],
+        "lexical": "JMdict 1489260 sense 1, noun / suru verb: drifting ashore",
+        "register": "written / formal; news",
+        "transitivity": "intransitive (〜に漂着する)",
+        "conjugation": "suru verb (漂着する → 漂着して, 漂着しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200i-n2-enrichment-vocab-n2-2274; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "0901d4bcf13cb5a62d60473b2ea0ab5570eafeebf4e472f4367c277ed22b4f07",
+        "approvalHash": "6933ef641f2b6dabb1945ea565ced000f56e409e2c94a5e0fe3917cbc041005b"
+      }
+    },
+    {
+      "id": "vocab-n2:2275",
+      "revisionId": "pitch-2026-11-vocab-n2-2275",
+      "state": "accepted",
+      "predecessorHash": "cc6d50437b1d350ef225ef1c0111c9e695a464b4948c5c05dc3162b0328da72f",
+      "originalHash": "cc6d50437b1d350ef225ef1c0111c9e695a464b4948c5c05dc3162b0328da72f",
+      "predecessorRevisionHash": "5c20826f0e649335e26d1a54e8fe3fffdd1d32a9c4c4bcc85382e263e0ebec66",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@245738649",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 翻意/ホンイ, lemma 翻意, POS 名詞/普通名詞/サ変可能/*, aType 1. Attests 1.",
+            "match": {
+              "word": "翻意",
+              "reading": "ほんい",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "翻意 as \"Sinneswandel\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200i-n2-enrichment-vocab-n2-2275; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@245738649",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "翻意/ホンイ, lemma 翻意, POS 名詞/普通名詞/サ変可能/*; *; *, aType 1."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@245738649 (翻意/ホンイ, lemma 翻意) attests 1 for 翻意 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@245738649",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 翻意/ホンイ, lemma 翻意, POS 名詞/普通名詞/サ変可能/*, aType 1. Attests 1.",
+            "match": {
+              "word": "翻意",
+              "reading": "ほんい",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "翻意 as \"Sinneswandel\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Sinneswandel. JMdict 1523370 sense 1, noun / suru verb: changing one's mind",
+        "japanese": "社長は、辞めると言っていた部長に翻意を促した。 / 仲間に説得され、彼は翻意して現役を続けることにした。 / 一度決めたら、彼女が翻意することはまずない。",
+        "romanization": "hon'i; Shachou wa, yameru to itte ita buchou ni hon'i o unagashita. / Nakama ni settoku sare, kare wa hon'i shite gen'eki o tsuzukeru koto ni shita. / Ichido kimetara, kanojo ga hon'i suru koto wa mazu nai. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Der Chef drängte den Abteilungsleiter, der kündigen wollte, seine Entscheidung zu überdenken. / Von seinen Teamkollegen überredet, besann er sich anders und entschied, weiter aktiv zu bleiben. / Wenn sie sich einmal entschieden hat, ändert sie ihre Meinung so gut wie nie.",
+        "contexts": [
+          "Talking a manager out of quitting",
+          "Athlete reverses retirement",
+          "Describing a stubborn person"
+        ],
+        "lexical": "JMdict 1523370 sense 1, noun / suru verb: changing one's mind",
+        "register": "written / formal",
+        "transitivity": "intransitive (翻意する); causative 翻意させる, noun phrase 翻意を促す",
+        "conjugation": "suru verb (翻意する → 翻意して, 翻意しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200i-n2-enrichment-vocab-n2-2275; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "278b32b6cca4d125a64295a407219830e634106331f268755370ff90e7c05693",
+        "approvalHash": "b7beebf4a13dbd0597729e2f44fb92ba1b77686a9d0c05b5dd369b2d6115d756"
+      }
+    },
+    {
+      "id": "vocab-n2:2278",
+      "revisionId": "pitch-2026-11-vocab-n2-2278",
+      "state": "accepted",
+      "predecessorHash": "fe0f97aefe082ba11f24a1aad770f6e121a2d8ef3ee91858982e204964641088",
+      "originalHash": "fe0f97aefe082ba11f24a1aad770f6e121a2d8ef3ee91858982e204964641088",
+      "predecessorRevisionHash": "311c5dfbcf945952562f6879e66e4a847b7c96779783f3564989848f5b3aef6d",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@120527747",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 興奮/コウフン, lemma 興奮, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "興奮",
+              "reading": "こうふん",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "興奮 as \"Aufregung\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200i-n2-enrichment-vocab-n2-2278; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@120527747",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "興奮/コウフン, lemma 興奮, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@120527747 (興奮/コウフン, lemma 興奮) attests 0 for 興奮 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@120527747",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 興奮/コウフン, lemma 興奮, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "興奮",
+              "reading": "こうふん",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "興奮 as \"Aufregung\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Aufregung. JMdict 1238380 sense 1, noun / suru verb: excitement, stimulation, agitation, arousal",
+        "japanese": "明日から旅行だと思うと、興奮してなかなか眠れなかった。 / 試合終了直前のゴールに、観客は興奮して立ち上がった。 / 少し興奮しているようですね。まず落ち着いて話してください。",
+        "romanization": "koufun; Ashita kara ryokou da to omou to, koufun shite nakanaka nemurenakatta. / Shiai shuuryou chokuzen no gooru ni, kankyaku wa koufun shite tachiagatta. / Sukoshi koufun shite iru you desu ne. Mazu ochitsuite hanashite kudasai. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Bei dem Gedanken, dass morgen die Reise beginnt, war ich so aufgeregt, dass ich lange nicht einschlafen konnte. / Beim Tor kurz vor Spielende sprangen die Zuschauer begeistert auf. / Sie scheinen etwas aufgewühlt zu sein. Beruhigen Sie sich erst einmal und erzählen Sie dann.",
+        "contexts": [
+          "Night before a trip",
+          "Last-minute goal",
+          "Calming an upset customer"
+        ],
+        "lexical": "JMdict 1238380 sense 1, noun / suru verb: excitement, stimulation, agitation, arousal",
+        "register": "neutral",
+        "transitivity": "intransitive (興奮する); causative 興奮させる",
+        "conjugation": "suru verb (興奮する → 興奮して, 興奮しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200i-n2-enrichment-vocab-n2-2278; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "d45a05813e4aab4d563b59198e4e084d82728b060adf1a00dda4521bb056caac",
+        "approvalHash": "40d7bb00fd9939152849a1c6e21ccfcde0483d9efc18f3bde754d351f409e351"
+      }
+    },
+    {
+      "id": "vocab-n2:2281",
+      "revisionId": "pitch-2026-11-vocab-n2-2281",
+      "state": "accepted",
+      "predecessorHash": "7bc51e6026bdbc8dda34b2eaade35c87d1cadcb8994505ca3da65549a2f214dd",
+      "originalHash": "7bc51e6026bdbc8dda34b2eaade35c87d1cadcb8994505ca3da65549a2f214dd",
+      "predecessorRevisionHash": "5ce332c8a8eb3eb3cd70afd78fdf906fd881aeb2cb759c3d90cff3fa94d6cbce",
+      "original": {
+        "pitch": null,
+        "pitchVariants": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchVariants": [
+          3
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@109352879",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0,
+              3
+            ],
+            "finding": "Exact row 仰天/ギョウテン, lemma 仰天, POS 名詞/普通名詞/サ変可能/*, aType 0,3. Primary 0, also attested 3.",
+            "match": {
+              "word": "仰天",
+              "reading": "ぎょうてん",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "仰天 as \"Verblüffung\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the attested pitch variants, the pitch evidence wording. Every other field is unchanged from 200i-n2-enrichment-vocab-n2-2281; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@109352879",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "仰天/ギョウテン, lemma 仰天, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0,3."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@109352879 (仰天/ギョウテン, lemma 仰天) attests 0,3 for 仰天 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@109352879",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0,
+              3
+            ],
+            "finding": "Exact row 仰天/ギョウテン, lemma 仰天, POS 名詞/普通名詞/サ変可能/*, aType 0,3. Primary 0, also attested 3.",
+            "match": {
+              "word": "仰天",
+              "reading": "ぎょうてん",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "仰天 as \"Verblüffung\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Verblüffung. JMdict 1238940 sense 1, noun / suru verb: being amazed, being taken aback",
+        "japanese": "【削除された例文 5410dbffc2】 / 請求書の金額を見て、仰天した。 / 有名歌手の突然の引退発表に、ファンは仰天した。",
+        "romanization": "gyouten; [removed example 0b201317aa] / Seikyuusho no kingaku o mite, gyouten shita. / Yuumei kashu no totsuzen no intai happyou ni, fan wa gyouten shita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 1f4640d148] / Als ich den Betrag auf der Rechnung sah, fiel ich aus allen Wolken. / Die überraschende Rücktrittsankündigung des berühmten Sängers schockierte die Fans.",
+        "contexts": [
+          "Eating contest surprise",
+          "Shocking bill",
+          "Celebrity news"
+        ],
+        "lexical": "JMdict 1238940 sense 1, noun / suru verb: being amazed, being taken aback",
+        "register": "neutral; びっくり仰天 colloquial",
+        "transitivity": "intransitive (〜に仰天する)",
+        "conjugation": "suru verb (仰天する → 仰天して, 仰天しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the attested pitch variants, the pitch evidence wording is copied unchanged from 200i-n2-enrichment-vocab-n2-2281; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "d48a5aeccbc682f64f8db332b806387a2093f3289a2af79ca1be03be94557290",
+        "approvalHash": "259304476ee8a675ac5c78c4b6513853474f128556816640397e695b282d12fd"
+      }
+    },
+    {
+      "id": "vocab-n2:2289",
+      "revisionId": "pitch-2026-11-vocab-n2-2289",
+      "state": "accepted",
+      "predecessorHash": "eea21ab3b6b4a870a2b7d6f526757a2a48d9b45b6af49f884eaf0ad13ba58347",
+      "originalHash": "eea21ab3b6b4a870a2b7d6f526757a2a48d9b45b6af49f884eaf0ad13ba58347",
+      "predecessorRevisionHash": "9d0e1348fe2361f36ddf7c1f2e0c753f2588fdf080752e9187ed035058f8bab9",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@69516770",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 運搬/ウンパン, lemma 運搬, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "運搬",
+              "reading": "うんぱん",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "運搬 as \"Transport\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from levels-2026-11-vocab-n2-2289; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@69516770",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "運搬/ウンパン, lemma 運搬, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@69516770 (運搬/ウンパン, lemma 運搬) attests 0 for 運搬 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@69516770",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 運搬/ウンパン, lemma 運搬, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "運搬",
+              "reading": "うんぱん",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "運搬 as \"Transport\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Transport. JMdict 1173010 sense 1, noun / suru verb: transport, conveyance, carriage",
+        "japanese": "【削除された例文 d2f19dc61a】 / 工事現場では、クレーンで資材を運搬している。 / ピアノの運搬は、専門の業者に頼んだほうが安全です。",
+        "romanization": "unpan; [removed example 72e18625d9] / Kouji genba de wa, kureen de shizai o unpan shite iru. / Piano no unpan wa, senmon no gyousha ni tanonda hou ga anzen desu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz c515c96654] / Auf der Baustelle werden die Baumaterialien mit einem Kran befördert. / Für den Transport eines Klaviers beauftragt man besser eine Fachfirma.",
+        "contexts": [
+          "Restaurant dumbwaiter",
+          "Construction site",
+          "Moving a piano"
+        ],
+        "lexical": "JMdict 1173010 sense 1, noun / suru verb: transport, conveyance, carriage",
+        "register": "neutral to formal",
+        "transitivity": "transitive (物を運搬する)",
+        "conjugation": "suru verb (運搬する → 運搬して, 運搬しない)",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N1 (harder)",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from levels-2026-11-vocab-n2-2289; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "c753d2afcf244c1bc4a475d2814adf74aa70b74b50539d660f7a0cb05d9d9040",
+        "approvalHash": "84b37da98836411596ba00f647b74978a5528449673273737b95b98e7ffee474"
+      }
+    },
+    {
+      "id": "vocab-n2:2290",
+      "revisionId": "pitch-2026-11-vocab-n2-2290",
+      "state": "accepted",
+      "predecessorHash": "173dbb26a80f2fe8c9b44e8b2fb266b31333c561b291e69236e1a1303ec5b908",
+      "originalHash": "173dbb26a80f2fe8c9b44e8b2fb266b31333c561b291e69236e1a1303ec5b908",
+      "predecessorRevisionHash": "3bffa7a3f2df2ea40d3887a5314c7e6f86ad4fd2f2810e46612e4c59e7e6379f",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@219823812",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 搬送/ハンソウ, lemma 搬送, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "搬送",
+              "reading": "はんそう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "搬送 as \"Beförderung, Transport; Einlieferung (ins Krankenhaus)\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200j-n2-enrichment-vocab-n2-2290; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@219823812",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "搬送/ハンソウ, lemma 搬送, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@219823812 (搬送/ハンソウ, lemma 搬送) attests 0 for 搬送 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@219823812",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 搬送/ハンソウ, lemma 搬送, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "搬送",
+              "reading": "はんそう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "搬送 as \"Beförderung, Transport; Einlieferung (ins Krankenhaus)\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Beförderung, Transport; Einlieferung (ins Krankenhaus). JMdict 1481300 senses 1–2, noun / suru verb: transportation, conveyance; transfer to hospital",
+        "japanese": "【削除された例文 3043d8bade】 / 事故でけがをした三人が、救急車で病院に搬送された。 / 工場では、部品がベルトコンベヤーで次の工程へ搬送される。",
+        "romanization": "hansou; [removed example 6dc97135da] / Jiko de kega o shita sannin ga, kyuukyuusha de byouin ni hansou sareta. / Koujou de wa, buhin ga beruto konbeyaa de tsugi no koutei e hansou sareru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 54cf523881] / Die drei bei dem Unfall Verletzten wurden mit dem Krankenwagen ins Krankenhaus gebracht. / In der Fabrik werden die Teile per Förderband zum nächsten Arbeitsschritt befördert.",
+        "contexts": [
+          "Workplace injury",
+          "Accident news report",
+          "Factory production line"
+        ],
+        "lexical": "JMdict 1481300 senses 1–2, noun / suru verb: transportation, conveyance; transfer to hospital",
+        "register": "written / formal; news and logistics",
+        "transitivity": "transitive (〜を搬送する); passive 病院に搬送される very common",
+        "conjugation": "suru verb (搬送する → 搬送して, 搬送しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200j-n2-enrichment-vocab-n2-2290; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "24f6c500108e546053a6f99c2306291981e9cff9f53674750236254d657a4ece",
+        "approvalHash": "7397c631d3012a2d4fa35e0814ceb47d2efaaa9a86f9229672f79c847b1bdb51"
+      }
+    },
+    {
+      "id": "vocab-n2:2291",
+      "revisionId": "pitch-2026-11-vocab-n2-2291",
+      "state": "accepted",
+      "predecessorHash": "816606fd00154dc1f29d085ab27fc694297983e47226ad83954050a04d8cf7ee",
+      "originalHash": "816606fd00154dc1f29d085ab27fc694297983e47226ad83954050a04d8cf7ee",
+      "predecessorRevisionHash": "7bd60e704ae95be0b652d1b9cb7f8b36ff93a368872553d7cccb5cbda1ba7b7a",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@219774037",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 搬出/ハンシュツ, lemma 搬出, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "搬出",
+              "reading": "はんしゅつ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "搬出 as \"hinausschaffen, heraustragen\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 200j-n2-enrichment-vocab-n2-2291; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@219774037",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "搬出/ハンシュツ, lemma 搬出, POS 名詞/普通名詞/サ変可能/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@219774037 (搬出/ハンシュツ, lemma 搬出) attests 0 for 搬出 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@219774037",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 搬出/ハンシュツ, lemma 搬出, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "搬出",
+              "reading": "はんしゅつ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "搬出 as \"hinausschaffen, heraustragen\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "hinausschaffen, heraustragen. JMdict 1481290 sense 1, noun / suru verb: carrying out (heavy objects, artwork, furniture)",
+        "japanese": "【削除された例文 5f8132d387】 / 引っ越し業者は、午前中に家具を搬出し、午後に新居へ搬入する予定だ。 / 火事の際、美術館の職員は重要な作品から順に搬出した。",
+        "romanization": "hanshutsu; [removed example 2fa5b56a6b] / Hikkoshi gyousha wa, gozenchuu ni kagu o hanshutsu shi, gogo ni shinkyo e hannyuu suru yotei da. / Kaji no sai, bijutsukan no shokuin wa juuyou na sakuhin kara jun ni hanshutsu shita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 29e946cc00] / Die Umzugsfirma will die Möbel vormittags hinaustragen und nachmittags in die neue Wohnung bringen. / Beim Brand brachten die Museumsmitarbeiter die wichtigsten Werke zuerst hinaus.",
+        "contexts": [
+          "End of an exhibition",
+          "Moving day schedule",
+          "Museum fire"
+        ],
+        "lexical": "JMdict 1481290 sense 1, noun / suru verb: carrying out (heavy objects, artwork, furniture)",
+        "register": "written / technical",
+        "transitivity": "transitive (〜を搬出する); opposite 搬入する",
+        "conjugation": "suru verb (搬出する → 搬出して, 搬出しない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 200j-n2-enrichment-vocab-n2-2291; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "0ac2b938e1619ff3063764815afb95e4646e7f64efb8b33c6a6576360462b872",
+        "approvalHash": "d7bf8373f8ea535877938451a506d999450c94328e8af4ccab72bb9cc9ff14a5"
+      }
+    },
+    {
+      "id": "vocab-n2:2356",
+      "revisionId": "pitch-2026-11-vocab-n2-2356",
+      "state": "accepted",
+      "predecessorHash": "974d8cc3b9ceba244020498fb4fcd9e99778640b364d1502bca81949a52f8407",
+      "originalHash": "974d8cc3b9ceba244020498fb4fcd9e99778640b364d1502bca81949a52f8407",
+      "predecessorRevisionHash": "32f4573ee868f56c4247e71407791485b849a51b27a6a0bb33ed5819b7ef0d02",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": []
+      },
+      "replacement": {
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@226721833",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 一通り/ヒトトオリ, lemma 一通り, POS 名詞/普通名詞/一般/*, aType 0. Attests 0.",
+            "match": {
+              "word": "一通り",
+              "reading": "ひととおり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "一通り as \"einmal vollständig; im Großen und Ganzen\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 201b-n2-enrichment-vocab-n2-2356; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@226721833",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "一通り/ヒトトオリ, lemma 一通り, POS 名詞/普通名詞/一般/*; *; *, aType 0."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@226721833 (一通り/ヒトトオリ, lemma 一通り) attests 0 for 一通り in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@226721833",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 一通り/ヒトトオリ, lemma 一通り, POS 名詞/普通名詞/一般/*, aType 0. Attests 0.",
+            "match": {
+              "word": "一通り",
+              "reading": "ひととおり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "一通り as \"einmal vollständig; im Großen und Ganzen\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "einmal vollständig; im Großen und Ganzen. JMdict 1164910 senses 1–2, adverb / noun: generally, roughly, briefly; more or less everything",
+        "japanese": "資料に一通り目を通しました。 / 必要な道具は一通りそろっています。 / 料理は一通りできますが、得意ではありません。",
+        "romanization": "hitotoori; Shiryou ni hitotoori me o tooshimashita. / Hitsuyou na dougu wa hitotoori sorotte imasu. / Ryouri wa hitotoori dekimasu ga, tokui de wa arimasen. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Ich habe die Unterlagen einmal durchgesehen. / Die erforderlichen Werkzeuge sind im Wesentlichen vorhanden. / Kochen kann ich so einigermaßen, aber es ist nicht meine Stärke.",
+        "contexts": [
+          "Skimming documents",
+          "Equipment check",
+          "Describing one's skills"
+        ],
+        "lexical": "JMdict 1164910 senses 1–2, adverb / noun: generally, roughly, briefly; more or less everything",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb (also 一通りの + noun)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 201b-n2-enrichment-vocab-n2-2356; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "504462df68db2fa952332f143c0eea105d31aa11e232bab28231d75cb06d87e1",
+        "approvalHash": "32160cb341a4bd0fac98efec5cbad237970f3b1013f8af15daa11669487f7185"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:maku-sow",
+      "revisionId": "pitch-2026-11-vocab-n2-correction-maku-sow",
+      "state": "accepted",
+      "predecessorHash": "51c382d6817674ba5f7d430fbdf553a218ba57edb68a8c53918c798f531a08a8",
+      "originalHash": "51c382d6817674ba5f7d430fbdf553a218ba57edb68a8c53918c798f531a08a8",
+      "predecessorRevisionHash": "9033ef5320382f4e9748c1959e6bc38fdb5972224fcf70efc60c444c5b41c800",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@248926733",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 蒔く/マク, lemma 撒く, POS 動詞/一般/*/*, aType 1. Attests 1.",
+            "match": {
+              "word": "蒔く",
+              "reading": "まく",
+              "grammaticalForm": "動詞/一般/*/*; 五段-カ行; 終止形-一般",
+              "sense": "蒔く as \"säen\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 037-add-maku-sow; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@248926733",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "蒔く/マク, lemma 撒く, POS 動詞/一般/*/*; 五段-カ行; 終止形-一般, aType 1."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@248926733 (蒔く/マク, lemma 撒く) attests 1 for 蒔く in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@248926733",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 蒔く/マク, lemma 撒く, POS 動詞/一般/*/*, aType 1. Attests 1.",
+            "match": {
+              "word": "蒔く",
+              "reading": "まく",
+              "grammaticalForm": "動詞/一般/*/*; 五段-カ行; 終止形-一般",
+              "sense": "蒔く as \"säen\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "meaning": "\"säen\" matches JMdict 2611890 sense(s) 1,2.",
+        "japanese": "Both example sentences authored for this entry and checked for grammar and natural usage.",
+        "romanization": "Headword romaji from scripts/vocabulary-romaji.cjs (long vowels doubled); example romaji checked word by word.",
+        "translation": "German translations are faithful and idiomatic.",
+        "contexts": [
+          "Planning to sow a field.",
+          "Sowing flower seeds."
+        ],
+        "reviewedDistinctContexts": true,
+        "lexical": "Single lexeme JMdict 2611890; no homophone merged.",
+        "register": "Register explained where relevant in the German note.",
+        "transitivity": "godan; transitivity per JMdict and explained in the note.",
+        "conjugation": "godan verb, conjugation reading まく; nested and top-level metadata agree.",
+        "level": "Publisher references: tanos N2. Editorial N2.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 037-add-maku-sow; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "1e4bda09ddbf392d26f2015e4fee8fee6f9fefb8cdc7b64b8c407f61c29313bf",
+        "approvalHash": "6c39fadcce018330b38ec5e88b1f07694de429701a4735fc8b321bd20102cf12"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:nasu-do",
+      "revisionId": "pitch-2026-11-vocab-n2-correction-nasu-do",
+      "state": "accepted",
+      "predecessorHash": "5de300667b12aa518215eb948fb6b47645eab06c7599266cac291405cb14edd2",
+      "originalHash": "5de300667b12aa518215eb948fb6b47645eab06c7599266cac291405cb14edd2",
+      "predecessorRevisionHash": "dbc62cef46ba2bd988af27707c9dc6d7d78e5be9cc508f5fe03f8ac652c4999e",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@196817786",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 為す/ナス, lemma 成す, POS 動詞/一般/*/*, aType 1. Attests 1.",
+            "match": {
+              "word": "為す",
+              "reading": "なす",
+              "grammaticalForm": "動詞/一般/*/*; 五段-サ行; 終止形-一般",
+              "sense": "為す as \"tun, vollbringen (schriftsprachlich)\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 036-add-nasu-do; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@196817786",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "為す/ナス, lemma 成す, POS 動詞/一般/*/*; 五段-サ行; 終止形-一般, aType 1."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@196817786 (為す/ナス, lemma 成す) attests 1 for 為す in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@196817786",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 為す/ナス, lemma 成す, POS 動詞/一般/*/*, aType 1. Attests 1.",
+            "match": {
+              "word": "為す",
+              "reading": "なす",
+              "grammaticalForm": "動詞/一般/*/*; 五段-サ行; 終止形-一般",
+              "sense": "為す as \"tun, vollbringen (schriftsprachlich)\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "meaning": "\"tun, vollbringen (schriftsprachlich)\" matches JMdict 2861111 sense(s) 1.",
+        "japanese": "Both example sentences authored for this entry and checked for grammar and natural usage.",
+        "romanization": "Headword romaji from scripts/vocabulary-romaji.cjs (long vowels doubled); example romaji checked word by word.",
+        "translation": "German translations are faithful and idiomatic.",
+        "contexts": [
+          "Duty to act.",
+          "Helplessness (為す術もない)."
+        ],
+        "reviewedDistinctContexts": true,
+        "lexical": "Single lexeme JMdict 2861111; no homophone merged.",
+        "register": "Register explained where relevant in the German note.",
+        "transitivity": "godan; transitivity per JMdict and explained in the note.",
+        "conjugation": "godan verb, conjugation reading なす; nested and top-level metadata agree.",
+        "level": "Publisher references: tanos N2, Nihongo Master N2. Editorial N2.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 036-add-nasu-do; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "22c2403f79291bb55be6b76f23f26ca2a0266e2a1e507a9d0aa68fa5f54df022",
+        "approvalHash": "ad5ad96c6eaeccb89ad37fc9d27384f919647b584c673cf993ebd18d65b365d1"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:shou-quotient",
+      "revisionId": "pitch-2026-11-vocab-n2-correction-shou-quotient",
+      "state": "accepted",
+      "predecessorHash": "40e35d4b9cd38b2d3b88ed2223b7982398361e2eee3ef547381597820d6cbfb2",
+      "originalHash": "40e35d4b9cd38b2d3b88ed2223b7982398361e2eee3ef547381597820d6cbfb2",
+      "predecessorRevisionHash": "c1057bcde037103af40b025825e08ed48422515bb6181f5cd259f87052347cc3",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@140585097",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 商/ショウ, lemma 商, POS 名詞/普通名詞/一般/*, aType 1. Attests 1.",
+            "match": {
+              "word": "商",
+              "reading": "しょう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "商 as \"Quotient (Ergebnis einer Division)\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 034-add-shou-quotient; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@140585097",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "商/ショウ, lemma 商, POS 名詞/普通名詞/一般/*; *; *, aType 1."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@140585097 (商/ショウ, lemma 商) attests 1 for 商 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@140585097",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 商/ショウ, lemma 商, POS 名詞/普通名詞/一般/*, aType 1. Attests 1.",
+            "match": {
+              "word": "商",
+              "reading": "しょう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "商 as \"Quotient (Ergebnis einer Division)\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "meaning": "\"Quotient (Ergebnis einer Division)\" matches JMdict 1346570 sense(s) 1.",
+        "japanese": "Both example sentences authored for this entry and checked for grammar and natural usage.",
+        "romanization": "Headword romaji from scripts/vocabulary-romaji.cjs (long vowels doubled); example romaji checked word by word.",
+        "translation": "German translations are faithful and idiomatic.",
+        "contexts": [
+          "Simple division.",
+          "Quotient and remainder."
+        ],
+        "reviewedDistinctContexts": true,
+        "lexical": "Single lexeme JMdict 1346570; no homophone merged.",
+        "register": "Register explained where relevant in the German note.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Publisher references: tanos N1, Nihongo Master N2. Editorial N2.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 034-add-shou-quotient; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "10100a92a5f627fa3aa3d3d418f3e358b13c677def29a23907a16d3a5a193954",
+        "approvalHash": "cc1ae3f130440619fd598632edcbb4774c7dcec6b1f9c1e899d14387ec3a0280"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:utsu-attack",
+      "revisionId": "pitch-2026-11-vocab-n2-correction-utsu-attack",
+      "state": "accepted",
+      "predecessorHash": "5f48c10dfd7b55b8671507f8d65450cf165b99aab0309f160c56f37a7c06a712",
+      "originalHash": "5f48c10dfd7b55b8671507f8d65450cf165b99aab0309f160c56f37a7c06a712",
+      "predecessorRevisionHash": "6a10a0ecbde60b22a122c04e4be36025af9d01e950165e62cf5a60159d41178c",
+      "original": {
+        "pitch": null,
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@65664429",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 討つ/ウツ, lemma 打つ, POS 動詞/一般/*/*, aType 1. Attests 1.",
+            "match": {
+              "word": "討つ",
+              "reading": "うつ",
+              "grammaticalForm": "動詞/一般/*/*; 五段-タ行; 終止形-一般",
+              "sense": "討つ as \"angreifen, schlagen; rächen\"."
+            }
+          }
+        ]
+      },
+      "rationale": "Pitch accents from exact UniDic rows, November 2026 (unidic-pitch): The October enrichment left the pitch unknown although UniDic has an exact row for this word: its word-class check rejected rows of a compatible class (a suru noun row for a card typed Verb, a noun row for a coarse Adjektiv/Adverb type, a pronoun row). The row is the card's own lemma, reading and sense (checked mechanically and in an independent sense review). Changed: the pitch accent, the pitch evidence wording. Every other field is unchanged from 032-add-utsu-attack; its review is carried over verbatim and was not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "現代書き言葉UniDic",
+          "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+          "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@65664429",
+          "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+          "finding": "討つ/ウツ, lemma 打つ, POS 動詞/一般/*/*; 五段-タ行; 終止形-一般, aType 1."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to both decisions for me, get working\" after the staged pitch plan",
+          "finding": "The user approved the staged pitch plan: fill pitch from exact UniDic rows, notes for bound pieces, the base-word accent for する verbs, and an OJAD coverage test."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@65664429 (討つ/ウツ, lemma 打つ) attests 1 for 討つ in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@65664429",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 討つ/ウツ, lemma 打つ, POS 動詞/一般/*/*, aType 1. Attests 1.",
+            "match": {
+              "word": "討つ",
+              "reading": "うつ",
+              "grammaticalForm": "動詞/一般/*/*; 五段-タ行; 終止形-一般",
+              "sense": "討つ as \"angreifen, schlagen; rächen\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "pitch-verification"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "pitch-unidic-2026-11",
+        "meaning": "\"angreifen, schlagen; rächen\" matches JMdict 1478010 sense(s) 1.",
+        "japanese": "Both example sentences authored for this entry and checked for grammar and natural usage.",
+        "romanization": "Headword romaji from scripts/vocabulary-romaji.cjs (long vowels doubled); example romaji checked word by word.",
+        "translation": "German translations are faithful and idiomatic.",
+        "contexts": [
+          "Avenging a father.",
+          "Army sent against rebels."
+        ],
+        "reviewedDistinctContexts": true,
+        "lexical": "Single lexeme JMdict 1478010; no homophone merged.",
+        "register": "Register explained where relevant in the German note.",
+        "transitivity": "godan; transitivity per JMdict and explained in the note.",
+        "conjugation": "godan verb, conjugation reading うつ; nested and top-level metadata agree.",
+        "level": "Publisher references: tanos N2. Editorial N2.",
+        "carriedOver": "Everything except the pitch accent, the pitch evidence wording is copied unchanged from 032-add-utsu-attack; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "pitch-unidic-2026-11",
+        "finding": "Matched the card to an exact UniDic 2025.12 row: same spelling (or UniDic's lemma spelling of the same word), same reading, compatible word class, the card's own lemma, numeric accent, all qualifying rows agreeing; then read the card's German meaning against the row in an independent sense review, which excluded counters, affix senses and homographs. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "0798942cb5ce44a3e5da0bb947ccac36003577dc4862d8b3f326054afa92f8e0",
+        "approvalHash": "422fa5d89fbc9610809edf572bb5952b7e1cd6481ee7b4d6f5b740a453cf2c43"
+      }
+    }
+  ],
+  "merges": []
+}

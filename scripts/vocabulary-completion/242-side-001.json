@@ -1,0 +1,2631 @@
+{
+  "version": 3,
+  "reviews": [
+    {
+      "id": "vocab-n1:3217",
+      "revisionId": "side-2026-11-vocab-n1-3217",
+      "state": "accepted",
+      "predecessorHash": "16c88833174a8705a8dcff718d7793c0b40a9e7c98251c1e6f308d848b316738",
+      "originalHash": "16c88833174a8705a8dcff718d7793c0b40a9e7c98251c1e6f308d848b316738",
+      "predecessorRevisionHash": "af50f63b801ebec32a2b64c4db291b989843d42205afb5317d516131adda839e",
+      "original": {
+        "examples": [
+          {
+            "japanese": "江戸時代の武家の女性には、厳しく貞節が求められた。",
+            "romaji": "Edo jidai no buke no josei ni wa, kibishiku teisetsu ga motomerareta.",
+            "german": "In der Edo-Zeit wurde von Frauen aus Samuraifamilien strenge eheliche Treue verlangt."
+          },
+          {
+            "japanese": "昔の小説には、貞節な妻が理想の女性として描かれることが多い。",
+            "romaji": "Mukashi no shōsetsu ni wa, teisetsu na tsuma ga risō no josei to shite egakareru koto ga ōi.",
+            "german": "In alten Romanen wird die treue Ehefrau oft als Idealbild der Frau dargestellt."
+          },
+          {
+            "japanese": "「貞節」という言葉は、今ではあまり使われなくなった。",
+            "romaji": "'Teisetsu' to iu kotoba wa, ima de wa amari tsukawarenaku natta.",
+            "german": "Das Wort „teisetsu“ wird heute kaum noch verwendet."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "江戸時代の武家の女性には、厳しく貞節が求められた。",
+            "romaji": "Edo jidai no buke no josei ni wa, kibishiku teisetsu ga motomerareta.",
+            "german": "In der Edo-Zeit wurde von Frauen aus Samuraifamilien strenge eheliche Treue verlangt."
+          },
+          {
+            "japanese": "昔の小説には、貞節な妻が理想の女性として描かれることが多い。",
+            "romaji": "Mukashi no shōsetsu ni wa, teisetsu na tsuma ga risō no josei to shite egakareru koto ga ōi.",
+            "german": "In alten Romanen wird die treue Ehefrau oft als Idealbild der Frau dargestellt."
+          },
+          {
+            "japanese": "「貞節」という言葉は、今ではあまり使われなくなった。",
+            "romaji": "\"Teisetsu\" to iu kotoba wa, ima de wa amari tsukawarenaku natta.",
+            "german": "Das Wort „teisetsu“ wird heute kaum noch verwendet."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: typed Adjektiv. The type stays (な-adjective and noun, 貞節な妻, typed Adjektiv by convention), but kept example 2 quotes the word with single quotes in the romaji. Corrected: an example. Changed: the examples. Every other field is unchanged from examples-2026-11-vocab-n1-3217; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3217 as shown in the app before this correction",
+          "finding": "typed Adjektiv Verified against the card by an editor and confirmed by an independent reviewer: The type stays (な-adjective and noun, 貞節な妻, typed Adjektiv by convention), but kept example 2 quotes the word with single quotes in the romaji."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 貞節/テイセツ; lemma 貞節; 名詞/普通名詞/形状詞可能/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@179979770",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 貞節/テイセツ; lemma 貞節; 名詞/普通名詞/形状詞可能/*; *; *; aType 0.",
+            "match": {
+              "word": "貞節",
+              "reading": "ていせつ",
+              "grammaticalForm": "名詞/普通名詞/形状詞可能/*; *; *",
+              "sense": "Adjektiv 貞節/ていせつ \"Keuschheit\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "eheliche Treue, Keuschheit. JMdict 1435280 sense 1, noun / na-adjective: chastity, fidelity, faithfulness, virtue",
+        "japanese": "江戸時代の武家の女性には、厳しく貞節が求められた。 / 昔の小説には、貞節な妻が理想の女性として描かれることが多い。 / 「貞節」という言葉は、今ではあまり使われなくなった。",
+        "romanization": "teisetsu; Edo jidai no buke no josei ni wa, kibishiku teisetsu ga motomerareta. / Mukashi no shōsetsu ni wa, teisetsu na tsuma ga risō no josei to shite egakareru koto ga ōi. / \"Teisetsu\" to iu kotoba wa, ima de wa amari tsukawarenaku natta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "In der Edo-Zeit wurde von Frauen aus Samuraifamilien strenge eheliche Treue verlangt. / In alten Romanen wird die treue Ehefrau oft als Idealbild der Frau dargestellt. / Das Wort „teisetsu“ wird heute kaum noch verwendet.",
+        "contexts": [
+          "Edo-period samurai morals",
+          "Literature analysis",
+          "An outdated word"
+        ],
+        "lexical": "JMdict 1435280 sense 1, noun / na-adjective: chastity, fidelity, faithfulness, virtue",
+        "register": "written / old-fashioned",
+        "transitivity": "Nonverb",
+        "conjugation": "noun; na-adjective (貞節な妻)",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from examples-2026-11-vocab-n1-3217; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "074429108896c504324f17f616f46c5ff8c4734f8e8fa523f04bf0187427ca5a",
+        "approvalHash": "edad8f8e38d52ee3b06a99181f37c376a3c90417d8013d00a5e4da16a61ca28e"
+      }
+    },
+    {
+      "id": "vocab-n1:3236",
+      "revisionId": "side-2026-11-vocab-n1-3236",
+      "state": "accepted",
+      "predecessorHash": "83f9bd4c488bc6e025b56b6698832f811832a3dfe4df0e2cfba8e39f4c3b9be1",
+      "originalHash": "83f9bd4c488bc6e025b56b6698832f811832a3dfe4df0e2cfba8e39f4c3b9be1",
+      "predecessorRevisionHash": "3d1a46400dadd5cde8c1a9c8247e52618d59b1fb094b2adfa74feebb8ae9f8c9",
+      "original": {
+        "examples": [
+          {
+            "japanese": "ほうじ茶は、緑茶の葉を強火で煎って作ります。",
+            "romaji": "Hōjicha wa, ryokucha no ha o tsuyobi de itte tsukurimasu.",
+            "german": "Hōjicha wird hergestellt, indem man grüne Teeblätter bei starker Hitze röstet."
+          },
+          {
+            "japanese": "ごまをフライパンで軽く煎ると、香りがよくなる。",
+            "romaji": "Goma o furaipan de karuku iru to, kaori ga yoku naru.",
+            "german": "Wenn man Sesam kurz in der Pfanne röstet, duftet er besser."
+          },
+          {
+            "japanese": "節分の豆まきには、煎った大豆を使います。",
+            "romaji": "Setsubun no mamemaki ni wa, itta daizu o tsukaimasu.",
+            "german": "Für das Bohnenwerfen an Setsubun nimmt man geröstete Sojabohnen."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "ほうじ茶は、緑茶の葉を強火で煎って作ります。",
+            "romaji": "Hōjicha wa, ryokucha no ha o tsuyobi de itte tsukurimasu.",
+            "german": "Hōjicha wird hergestellt, indem man grüne Teeblätter bei starker Hitze röstet."
+          },
+          {
+            "japanese": "コーヒー豆は、煎ったばかりのものがいちばんおいしい。",
+            "romaji": "Kōhī mame wa, itta bakari no mono ga ichiban oishii.",
+            "german": "Kaffeebohnen schmecken frisch geröstet am besten."
+          },
+          {
+            "japanese": "節分の豆まきには、煎った大豆を使います。",
+            "romaji": "Setsubun no mamemaki ni wa, itta daizu o tsukaimasu.",
+            "german": "Für das Bohnenwerfen an Setsubun nimmt man geröstete Sojabohnen."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: same kept examples as 炒る (sesame, Setsubun beans). Example 1 (sesame) nearly repeats 炒る example 1, and the note says sesame is usually 炒る and coffee 煎る, so it is replaced with coffee beans; the Setsubun sentence stays here and 炒る gets a new one. Corrected: an example. Changed: the examples. Every other field is unchanged from examples-2026-11-vocab-n1-3236; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3236 as shown in the app before this correction",
+          "finding": "same kept examples as 炒る (sesame, Setsubun beans) Verified against the card by an editor and confirmed by an independent reviewer: Example 1 (sesame) nearly repeats 炒る example 1, and the note says sesame is usually 炒る and coffee 煎る, so it is replaced with coffee beans; the Setsubun sentence stays here and 炒る gets a new one."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row. Exact whole 煎る/イル; lemma 炒る; 動詞/一般/*/*; 五段-ラ行; 終止形-一般; aType 1. Rejected for this role: 煎る/イル; lemma 炒る; 動詞/一般/*/*; 五段-ラ行; 連体形-一般; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@58539852",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 煎る/イル; lemma 炒る; 動詞/一般/*/*; 五段-ラ行; 終止形-一般; aType 1. Rejected for this role: 煎る/イル; lemma 炒る; 動詞/一般/*/*; 五段-ラ行; 連体形-一般; aType 1.",
+            "match": {
+              "word": "煎る",
+              "reading": "いる",
+              "grammaticalForm": "動詞/一般/*/*; 五段-ラ行; 終止形-一般",
+              "sense": "Verb 煎る/いる \"rösten\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "rösten. JMdict 1391500 sense 1, godan verb: to roast, to parch, to toast (dry, without oil)",
+        "japanese": "ほうじ茶は、緑茶の葉を強火で煎って作ります。 / コーヒー豆は、煎ったばかりのものがいちばんおいしい。 / 節分の豆まきには、煎った大豆を使います。",
+        "romanization": "iru; Hōjicha wa, ryokucha no ha o tsuyobi de itte tsukurimasu. / Kōhī mame wa, itta bakari no mono ga ichiban oishii. / Setsubun no mamemaki ni wa, itta daizu o tsukaimasu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Hōjicha wird hergestellt, indem man grüne Teeblätter bei starker Hitze röstet. / Kaffeebohnen schmecken frisch geröstet am besten. / Für das Bohnenwerfen an Setsubun nimmt man geröstete Sojabohnen.",
+        "contexts": [
+          "How hojicha is made",
+          "Freshly roasted coffee",
+          "Seasonal custom"
+        ],
+        "lexical": "JMdict 1391500 sense 1, godan verb: to roast, to parch, to toast (dry, without oil)",
+        "register": "neutral",
+        "transitivity": "transitive (豆を煎る)",
+        "conjugation": "godan -ru (煎る → 煎って, 煎らない)",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (easier)",
+        "carriedOver": "Everything except the examples is copied unchanged from examples-2026-11-vocab-n1-3236; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "85c29630dc7bada117f9a398920f2e103bf7120adb5349dd4c66d3581b50a908",
+        "approvalHash": "d09d5063b806d0b06ad7cf57cb4200c6197a80112804e8b2be906b032502cb84"
+      }
+    },
+    {
+      "id": "vocab-n1:3340",
+      "revisionId": "side-2026-11-vocab-n1-3340",
+      "state": "accepted",
+      "predecessorHash": "4bb21ebfed5abb37d9ab7ddd3913a43219bbf3e0f691de5997bffe90d23423a6",
+      "originalHash": "4bb21ebfed5abb37d9ab7ddd3913a43219bbf3e0f691de5997bffe90d23423a6",
+      "predecessorRevisionHash": "2da03f84a80e7405a0d915cf54303f39663bd499dfa89eae1c4f9dba19464341",
+      "original": {
+        "examples": [
+          {
+            "japanese": "言葉が通じなくても、笑顔でうなずけば気持ちは伝わる。",
+            "romaji": "Kotoba ga tsūjinakute mo, egao de unazukeba kimochi wa tsutawaru.",
+            "german": "Auch wenn man sich sprachlich nicht versteht: Mit einem Lächeln und einem Nicken kommt an, was man fühlt."
+          },
+          {
+            "japanese": "先生の説明に、学生たちは大きくうなずいた。",
+            "romaji": "Sensei no setsumei ni, gakuseitachi wa ookiku unazuita.",
+            "german": "Bei der Erklärung des Lehrers nickten die Studenten deutlich."
+          },
+          {
+            "japanese": "「一緒に行く?」と聞くと、娘は黙ってうなずいた。",
+            "romaji": "\"Issho ni iku?\" to kiku to, musume wa damatte unazuita.",
+            "german": "Als ich fragte „Kommst du mit?“, nickte meine Tochter wortlos."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "言葉が通じなくても、笑顔でうなずけば気持ちは伝わる。",
+            "romaji": "Kotoba ga tsūjinakute mo, egao de unazukeba kimochi wa tsutawaru.",
+            "german": "Auch wenn man sich sprachlich nicht versteht: Mit einem Lächeln und einem Nicken kommt an, was man fühlt."
+          },
+          {
+            "japanese": "先生の説明に、学生たちは大きくうなずいた。",
+            "romaji": "Sensei no setsumei ni, gakuseitachi wa ookiku unazuita.",
+            "german": "Bei der Erklärung des Lehrers nickten die Studenten deutlich."
+          },
+          {
+            "japanese": "「一緒に来る？」と聞くと、娘は黙ってうなずいた。",
+            "romaji": "\"Issho ni kuru?\" to kiku to, musume wa damatte unazuita.",
+            "german": "Als ich fragte „Kommst du mit?“, nickte meine Tochter wortlos."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: kept example 2 has a half-width ?. The Japanese uses a half-width question mark inside 「」; full-width ？ is the norm (行く is changed to 来る, which matches „Kommst du mit?“ equally well, only because the check treats a punctuation-only change as a duplicate). Corrected: an example. Changed: the examples. Every other field is unchanged from examples-2026-11-vocab-n1-3340; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3340 as shown in the app before this correction",
+          "finding": "kept example 2 has a half-width ? Verified against the card by an editor and confirmed by an independent reviewer: The Japanese uses a half-width question mark inside 「」; full-width ？ is the norm (行く is changed to 来る, which matches „Kommst du mit?“ equally well, only because the check treats a punctuation-only change as a duplicate)."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [3,0] via exact UniDic row. Exact whole 肯く/ウナズク; lemma 頷く; 動詞/一般/*/*; 五段-カ行; 終止形-一般; aType 3,0. Rejected for this role: 肯く/ウナズク; lemma 頷く; 動詞/一般/*/*; 五段-カ行; 連体形-一般; aType 3,0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@66654520",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              3,
+              0
+            ],
+            "finding": "Exact whole 肯く/ウナズク; lemma 頷く; 動詞/一般/*/*; 五段-カ行; 終止形-一般; aType 3,0. Rejected for this role: 肯く/ウナズク; lemma 頷く; 動詞/一般/*/*; 五段-カ行; 連体形-一般; aType 3,0.",
+            "match": {
+              "word": "肯く",
+              "reading": "うなずく",
+              "grammaticalForm": "動詞/一般/*/*; 五段-カ行; 終止形-一般",
+              "sense": "Verb 肯く/うなずく \"nicken\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "nicken. JMdict 1574310 sense 1, intransitive verb: to nod, to agree",
+        "japanese": "言葉が通じなくても、笑顔でうなずけば気持ちは伝わる。 / 先生の説明に、学生たちは大きくうなずいた。 / 「一緒に来る？」と聞くと、娘は黙ってうなずいた。",
+        "romanization": "unazuku; Kotoba ga tsūjinakute mo, egao de unazukeba kimochi wa tsutawaru. / Sensei no setsumei ni, gakuseitachi wa ookiku unazuita. / \"Issho ni kuru?\" to kiku to, musume wa damatte unazuita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Auch wenn man sich sprachlich nicht versteht: Mit einem Lächeln und einem Nicken kommt an, was man fühlt. / Bei der Erklärung des Lehrers nickten die Studenten deutlich. / Als ich fragte „Kommst du mit?“, nickte meine Tochter wortlos.",
+        "contexts": [
+          "Communicating without words",
+          "Agreeing in class",
+          "A silent answer"
+        ],
+        "lexical": "JMdict 1574310 sense 1, intransitive verb: to nod, to agree",
+        "register": "neutral",
+        "transitivity": "intransitive (X に うなずく)",
+        "conjugation": "godan -ku (肯く → 肯いて, 肯かない)",
+        "level": "Existing frozen level estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from examples-2026-11-vocab-n1-3340; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "9201bc78e79766d31cdde8704c984d676326f3790467ac5b55becddac55edaff",
+        "approvalHash": "2e92174b509d3207b6b53445822beaef5a9c3d70cf1c482d8d511a290a1f4350"
+      }
+    },
+    {
+      "id": "vocab-n1:3343",
+      "revisionId": "side-2026-11-vocab-n1-3343",
+      "state": "accepted",
+      "predecessorHash": "79ac3e85079575fe918f651f79649f176850da646055bf24e4a9e012a234385a",
+      "originalHash": "79ac3e85079575fe918f651f79649f176850da646055bf24e4a9e012a234385a",
+      "predecessorRevisionHash": "7ebf737661ee011806b84045cc2227772b3c9e9d9ed8daecc3bd0cfb9522945f",
+      "original": {
+        "notes": "舗装 bezeichnet das Befestigen einer Straße oder eines Weges mit Asphalt, Beton oder Pflastersteinen, meist mit Asphalt. Als transitives する-Verb (道路を舗装する) steht es sehr oft im Passiv oder attributiv: 舗装された道, 舗装道路; unbefestigte Wege heißen 未舗装の道 oder 砂利道. Nicht verwechseln mit dem gleich klingenden 包装 „Verpackung“ (ほうそう)."
+      },
+      "replacement": {
+        "notes": "舗装 bezeichnet das Befestigen einer Straße oder eines Weges mit Asphalt, Beton oder Pflastersteinen, meist mit Asphalt. Als transitives する-Verb (道路を舗装する) steht es sehr oft im Passiv oder attributiv: 舗装された道, 舗装道路; unbefestigte Wege heißen 未舗装の道 oder 砂利道. Nicht verwechseln mit dem ähnlich klingenden 包装 „Verpackung“ (ほうそう)."
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: note calls 包装 (ほうそう) gleich klingend (舗装 is ほそう). 舗装 is ほそう with a short o, 包装 ほうそう with a long o; the words sound similar, not the same. Corrected: the usage note. Changed: the usage note. Every other field is unchanged from examples-2026-11-vocab-n1-3343; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3343 as shown in the app before this correction",
+          "finding": "note calls 包装 (ほうそう) gleich klingend (舗装 is ほそう) Verified against the card by an editor and confirmed by an independent reviewer: 舗装 is ほそう with a short o, 包装 ほうそう with a long o; the words sound similar, not the same."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@244008967 (舗装/ホソウ, lemma 舗装) attests 0 for 舗装 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@244008967",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact row 舗装/ホソウ, lemma 舗装, POS 名詞/普通名詞/サ変可能/*, aType 0. Attests 0.",
+            "match": {
+              "word": "舗装",
+              "reading": "ほそう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "舗装 as \"Straßenbelag, Pflasterung, asphaltieren\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Straßenbelag, Pflasterung, asphaltieren. JMdict 1514070 sense 1, noun / suru verb (transitive): paving, surfacing (a road), pavement",
+        "japanese": "夏の昼間は舗装された道が熱くなるので、犬の散歩は夕方にする。 / 来月から、駅前の道路を舗装し直す工事が始まる。 / 村を出ると、未舗装の山道が続いていた。",
+        "romanization": "hosou; Natsu no hiruma wa hosō sareta michi ga atsuku naru node, inu no sanpo wa yūgata ni suru. / Raigetsu kara, ekimae no douro o hosou shinaosu kouji ga hajimaru. / Mura o deru to, mihosou no yamamichi ga tsuzuite ita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Im Sommer werden asphaltierte Wege tagsüber heiß, deshalb gehe ich erst abends mit dem Hund spazieren. / Ab nächstem Monat beginnen die Arbeiten, bei denen die Straße vor dem Bahnhof neu asphaltiert wird. / Hinter dem Dorf ging es auf einem unbefestigten Bergweg weiter.",
+        "contexts": [
+          "Walking the dog in summer",
+          "Roadworks notice",
+          "Mountain trip"
+        ],
+        "lexical": "JMdict 1514070 sense 1, noun / suru verb (transitive): paving, surfacing (a road), pavement",
+        "register": "neutral; common in official and news language",
+        "transitivity": "transitive (道路を舗装する); mostly used in the passive 舗装される / 舗装された",
+        "conjugation": "suru verb (舗装する → 舗装して, 舗装しない)",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the usage note is copied unchanged from examples-2026-11-vocab-n1-3343; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "bb2607d426ddb9a7d021828d5e12740256339ab3eb681736dc80e35945ad8319",
+        "approvalHash": "9e9813a2a48a712f4f149e1fd1727725358388a288f49bea4f267955f777a7b1"
+      }
+    },
+    {
+      "id": "vocab-n1:3344",
+      "revisionId": "side-2026-11-vocab-n1-3344",
+      "state": "accepted",
+      "predecessorHash": "6d679e4a6f6a65976a6316cf90cbbfc476eb178ab6d5376f6fc03872534c14fb",
+      "originalHash": "6d679e4a6f6a65976a6316cf90cbbfc476eb178ab6d5376f6fc03872534c14fb",
+      "predecessorRevisionHash": "231d30e99d5c16ec004a149513c5d564c62e1116a8c09efe890690f7615a156a",
+      "original": {
+        "type": "Partikel"
+      },
+      "replacement": {
+        "type": "Nomen"
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: typed Partikel. The headword is 本舗 without 〜 and two kept examples use it as a free noun (創業百年の本舗から, 京都にある本舗で), so it is a plain noun, not an affix card. Corrected: the word type. Changed: the word type. Every other field is unchanged from examples-2026-11-vocab-n1-3344; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3344 as shown in the app before this correction",
+          "finding": "typed Partikel Verified against the card by an editor and confirmed by an independent reviewer: The headword is 本舗 without 〜 and two kept examples use it as a free noun (創業百年の本舗から, 京都にある本舗で), so it is a plain noun, not an affix card."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole rows exist but none of the headword own lemma fits the selected role with a numeric accent (rows of a homographic other lemma are a different word): 本舗/ホンポ; lemma 本舗; 名詞/普通名詞/一般/*; *; *; aType 1. No transfer.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E6%9C%AC%E8%88%97",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole rows exist but none of the headword own lemma fits the selected role with a numeric accent (rows of a homographic other lemma are a different word): 本舗/ホンポ; lemma 本舗; 名詞/普通名詞/一般/*; *; *; aType 1. No transfer."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Stammhaus, Hauptgeschäft. JMdict 1627400 sense 1, noun: head office, main shop (mostly in shop names ○○本舗)",
+        "japanese": "この漬物は、創業百年の本舗から直接取り寄せている。 / 店の看板には「元祖たこ焼き本舗」と大きく書いてある。 / この和菓子は、京都にある本舗でしか買えないそうだ。",
+        "romanization": "honpo; Kono tsukemono wa, sōgyō hyakunen no honpo kara chokusetsu toriyosete iru. / Mise no kanban ni wa \"Ganso takoyaki honpo\" to ookiku kaite aru. / Kono wagashi wa, Kyouto ni aru honpo de shika kaenai sou da. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Diese eingelegten Gemüse bestelle ich direkt beim Stammhaus, das seit hundert Jahren besteht. / Auf dem Ladenschild steht groß „Original Takoyaki-Stammhaus“. / Diese japanische Süßigkeit soll es nur im Stammgeschäft in Kyoto zu kaufen geben.",
+        "contexts": [
+          "Ordering from the original shop",
+          "Reading a shop sign",
+          "Regional speciality"
+        ],
+        "lexical": "JMdict 1627400 sense 1, noun: head office, main shop (mostly in shop names ○○本舗) Reported while batch 241 was written and reviewed: typed Partikel. The headword is 本舗 without 〜 and two kept examples use it as a free noun (創業百年の本舗から, 京都にある本舗で), so it is a plain noun, not an affix card. Corrected: the word type.",
+        "register": "neutral; mainly in business names, traditional flavour",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the word type is copied unchanged from examples-2026-11-vocab-n1-3344; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "347771a10cc1142512f62fe91a38c9bf571bd851736210188f36a1246485e223",
+        "approvalHash": "165bad5bf8a3985f00fc78a9ab7d0f369706f3565e0c7f7293e4816fe5645592"
+      }
+    },
+    {
+      "id": "vocab-n1:3368",
+      "revisionId": "side-2026-11-vocab-n1-3368",
+      "state": "accepted",
+      "predecessorHash": "cfdb4d88f1d7036d19d3afe6847dd71557946b64fa163d366852dfac137c10c1",
+      "originalHash": "cfdb4d88f1d7036d19d3afe6847dd71557946b64fa163d366852dfac137c10c1",
+      "predecessorRevisionHash": "74af1b4f94b73c892f4a1954a4a0dfd5c00dd62a3a71278dfbc5c4ec792f17a5",
+      "original": {
+        "notes": "駿馬 ist ein schnelles, edles Pferd und gehört in literarische, historische oder poetische Sprache; neben しゅんめ ist auch die Lesung しゅんば gebräuchlich. Im Alltag sagt man 速い馬 oder 名馬 „berühmtes, hervorragendes Pferd“. Das Gegenwort ist 駑馬 „lahmer Gaul“. Das Zeichen 駿 steht auch in Vornamen (駿) und im Sinn „herausragend“ in 俊才."
+      },
+      "replacement": {
+        "notes": "駿馬 ist ein schnelles, edles Pferd und gehört in literarische, historische oder poetische Sprache; neben しゅんめ ist auch die Lesung しゅんば gebräuchlich. Im Alltag sagt man 速い馬 oder 名馬 „berühmtes, hervorragendes Pferd“. Das Gegenwort ist 駑馬 „lahmer Gaul“. Das Zeichen 駿 steht auch in Vornamen (駿) und im Sinn „herausragend“ in 駿才, das meist 俊才 geschrieben wird."
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: note says 駿 appears in 俊才 (written with 俊). 俊才 is written with 俊; 駿 appears in the variant spelling 駿才 of the same word (しゅんさい【俊才・駿才】). Corrected: the usage note. Changed: the usage note. Every other field is unchanged from examples-2026-11-vocab-n1-3368; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3368 as shown in the app before this correction",
+          "finding": "note says 駿 appears in 俊才 (written with 俊) Verified against the card by an editor and confirmed by an independent reviewer: 俊才 is written with 俊; 駿 appears in the variant spelling 駿才 of the same word (しゅんさい【俊才・駿才】)."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row; stored primary 0 corrected to 1. Exact whole 駿馬/シュンメ; lemma 駿馬; 名詞/普通名詞/一般/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@140512860",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 駿馬/シュンメ; lemma 駿馬; 名詞/普通名詞/一般/*; *; *; aType 1.",
+            "match": {
+              "word": "駿馬",
+              "reading": "しゅんめ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 駿馬/しゅんめ \"edles Ross\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "edles Ross. JMdict 1580170 sense 1, noun: swift horse, fine steed",
+        "japanese": "彼は、この牧場で育った駿馬に乗って大会に出場した。 / 草原を駆ける駿馬の姿は、本当に美しかった。 / その武将は、一日に千里を走るという駿馬を手に入れた。",
+        "romanization": "shunme; Kare wa, kono bokujō de sodatta shunme ni notte taikai ni shutsujō shita. / Sougen o kakeru shunme no sugata wa, hontou ni utsukushikatta. / Sono bushou wa, ichinichi ni senri o hashiru to iu shunme o te ni ireta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Er trat auf einem edlen Ross, das auf diesem Gestüt aufgewachsen war, beim Turnier an. / Der Anblick des edlen Pferdes, das über die Steppe galoppierte, war wunderschön. / Der Feldherr kam in den Besitz eines Rosses, das angeblich tausend Meilen am Tag lief.",
+        "contexts": [
+          "Ranch-bred steed",
+          "Steppe landscape",
+          "Historical legend"
+        ],
+        "lexical": "JMdict 1580170 sense 1, noun: swift horse, fine steed",
+        "register": "literary",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the usage note is copied unchanged from examples-2026-11-vocab-n1-3368; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "526465ac6c773cbf63bfd5c4673e360d4c51ead47d33de523452c35d234c6e24",
+        "approvalHash": "f4a6e6ba4ed5e6f1794c4d41ff8bbde83e33cc80aef79e6d0ac490b4fa51a677"
+      }
+    },
+    {
+      "id": "vocab-n1:3371",
+      "revisionId": "side-2026-11-vocab-n1-3371",
+      "state": "accepted",
+      "predecessorHash": "3251d3df40f13058b66965755433ebb2f63c9d63d67b2f1407821a0c61d46683",
+      "originalHash": "3251d3df40f13058b66965755433ebb2f63c9d63d67b2f1407821a0c61d46683",
+      "predecessorRevisionHash": "22569b6714581e65597e5c87d08509be26dd6bececd33de7bfb6f88b6c535439",
+      "original": {
+        "notes": "風呂屋 ist die umgangssprachliche, etwas altmodische Bezeichnung für ein öffentliches Badehaus; das neutrale Wort ist 銭湯. Man sagt 風呂屋に行く oder 風呂屋に通う. Von 温泉 (Thermalquelle) und modernen スーパー銭湯 grenzt es sich durch die einfache Nachbarschaftsatmosphäre ab. JMdict kennt auch die Bedeutung „Badehausbetreiber“, die aber kaum noch gebraucht wird."
+      },
+      "replacement": {
+        "notes": "風呂屋 ist die umgangssprachliche, etwas altmodische Bezeichnung für ein öffentliches Badehaus; das neutrale Wort ist 銭湯. Man sagt 風呂屋に行く oder 風呂屋に通う. Von 温泉 (Thermalquelle) und modernen スーパー銭湯 grenzt es sich durch die einfache Nachbarschaftsatmosphäre ab. Die Nebenbedeutung „Badehausbetreiber“ wird kaum noch gebraucht."
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: the learner-facing note cites JMdict. A dictionary's name as source is editorial jargon; the sense „Badehausbetreiber“ itself is attested and stays. Corrected: the usage note. Changed: the usage note. Every other field is unchanged from examples-2026-11-vocab-n1-3371; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3371 as shown in the app before this correction",
+          "finding": "the learner-facing note cites JMdict Verified against the card by an editor and confirmed by an independent reviewer: A dictionary's name as source is editorial jargon; the sense „Badehausbetreiber“ itself is attested and stays."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [2] via exact UniDic row. Exact whole 風呂屋/フロヤ; lemma 風呂屋; 名詞/普通名詞/一般/*; *; *; aType 2.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@238210417",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exact whole 風呂屋/フロヤ; lemma 風呂屋; 名詞/普通名詞/一般/*; *; *; aType 2.",
+            "match": {
+              "word": "風呂屋",
+              "reading": "ふろや",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 風呂屋/ふろや \"Badehaus\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Badehaus. JMdict 1500110 sense 1, noun: public bathhouse",
+        "japanese": "仕事帰りに風呂屋で汗を流すのが、父の楽しみだ。 / 子どもの頃は家に風呂がなかったので、毎晩風呂屋に通っていた。 / 最近は、町の風呂屋がどんどん減っている。",
+        "romanization": "furoya; Shigoto gaeri ni furoya de ase o nagasu no ga, chichi no tanoshimi da. / Kodomo no koro wa ie ni furo ga nakatta node, maiban furoya ni kayotte ita. / Saikin wa, machi no furoya ga dondon hette iru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Nach der Arbeit im Badehaus den Schweiß abzuspülen, ist für meinen Vater ein Vergnügen. / Als Kind hatten wir zu Hause kein Bad, deshalb ging ich jeden Abend ins Badehaus. / In letzter Zeit verschwinden die Badehäuser in der Stadt eins nach dem anderen.",
+        "contexts": [
+          "After-work bath",
+          "Childhood memories",
+          "Disappearing neighbourhood baths"
+        ],
+        "lexical": "JMdict 1500110 sense 1, noun: public bathhouse",
+        "register": "colloquial, slightly old-fashioned",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the usage note is copied unchanged from examples-2026-11-vocab-n1-3371; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "48d7ebef2b5b1c1a36fe35f7ce2aaef11b196c7d3c4e70954da1ebd5375ceb1c",
+        "approvalHash": "4539726589070259e17e833f1645b4638f8e91ade005a617ad3feb22dd82c7da"
+      }
+    },
+    {
+      "id": "vocab-n1:3379",
+      "revisionId": "side-2026-11-vocab-n1-3379",
+      "state": "accepted",
+      "predecessorHash": "a956bce5598a4b710e97b04769a07fffcf55222070487cd8acb3bfc3df7328b1",
+      "originalHash": "a956bce5598a4b710e97b04769a07fffcf55222070487cd8acb3bfc3df7328b1",
+      "predecessorRevisionHash": "910c8ed83b05ef8533c9e734ebcad076e2a8aa58385eaf7d86a0fc9543e9e6d2",
+      "original": {
+        "notes": "卸す heißt vor allem „im Großhandel an Händler verkaufen“: 小売店に商品を卸す; dazu gehören 卸売り, 卸問屋 und 卸値. In der Küche bedeutet おろす auch „reiben“ (大根をおろす) und „einen Fisch zerlegen“ (三枚におろす); dafür schreibt man meist Kana oder 下ろす. Nicht verwechseln mit 下ろす „herunternehmen, Geld abheben“ und 降ろす „aussteigen lassen“."
+      },
+      "replacement": {
+        "notes": "卸す heißt vor allem „im Großhandel an Händler verkaufen“: 小売店に商品を卸す; dazu gehören 卸売り, 卸問屋 und 卸値. In der Küche bedeutet おろす auch „reiben“ (大根をおろす) und „einen Fisch zerlegen“ (三枚におろす); dafür schreibt man meist Kana oder 下ろす, seltener auch 卸す. Nicht verwechseln mit 下ろす „herunternehmen, Geld abheben“ und 降ろす „aussteigen lassen“."
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: kept example writes 魚を三枚に卸す against the note (kana or 下ろす). JMdict lists 'to cut up fish' under 卸す, so the example is correct; the note is adjusted so it no longer contradicts it. Corrected: the usage note. Changed: the usage note. Every other field is unchanged from examples-2026-11-vocab-n1-3379; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3379 as shown in the app before this correction",
+          "finding": "kept example writes 魚を三枚に卸す against the note (kana or 下ろす) Verified against the card by an editor and confirmed by an independent reviewer: JMdict lists 'to cut up fish' under 卸す, so the example is correct; the note is adjusted so it no longer contradicts it."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [2] via exact UniDic row. Exact whole 卸す/オロス; lemma 下ろす; 動詞/一般/*/*; 五段-サ行; 終止形-一般; aType 2. Rejected for this role: 卸す/オロス; lemma 下ろす; 動詞/一般/*/*; 五段-サ行; 連体形-一般; aType 2.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@85060102",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exact whole 卸す/オロス; lemma 下ろす; 動詞/一般/*/*; 五段-サ行; 終止形-一般; aType 2. Rejected for this role: 卸す/オロス; lemma 下ろす; 動詞/一般/*/*; 五段-サ行; 連体形-一般; aType 2.",
+            "match": {
+              "word": "卸す",
+              "reading": "おろす",
+              "grammaticalForm": "動詞/一般/*/*; 五段-サ行; 終止形-一般",
+              "sense": "Verb 卸す/おろす \"im Großhandel verkaufen\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "im Großhandel verkaufen. JMdict 1183050 senses 1, 3, godan verb (transitive): to sell wholesale; to cut up fish",
+        "japanese": "このメーカーは、商品を直接小売店に卸さず、問屋を通している。 / この農家は、地元のスーパーに野菜を卸している。 / 魚を三枚に卸すのは、思ったより難しい。",
+        "romanization": "orosu; Kono mēkā wa, shōhin o chokusetsu kouriten ni orosazu, ton'ya o tōshite iru. / Kono nouka wa, jimoto no suupaa ni yasai o oroshite iru. / Sakana o sanmai ni orosu no wa, omotta yori muzukashii. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Dieser Hersteller verkauft seine Waren nicht direkt an den Einzelhandel, sondern über Großhändler. / Dieser Bauernhof beliefert die örtlichen Supermärkte mit Gemüse. / Einen Fisch in drei Teile zu filetieren ist schwerer, als ich dachte.",
+        "contexts": [
+          "Distribution via wholesalers",
+          "Farm supplying shops",
+          "Filleting fish"
+        ],
+        "lexical": "JMdict 1183050 senses 1, 3, godan verb (transitive): to sell wholesale; to cut up fish",
+        "register": "neutral; business",
+        "transitivity": "transitive (〜に商品を卸す)",
+        "conjugation": "godan -su (卸す → 卸して, 卸さない)",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (easier)",
+        "carriedOver": "Everything except the usage note is copied unchanged from examples-2026-11-vocab-n1-3379; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "a1148ee28947f55ef1839c4be9db17fb6a569b6feeef9ec0bbacf9f63126cc47",
+        "approvalHash": "67312f6acadb5bc64e93165a9c8773cafb37094dd1d7278b5ee90827ca225cd8"
+      }
+    },
+    {
+      "id": "vocab-n1:3412",
+      "revisionId": "side-2026-11-vocab-n1-3412",
+      "state": "accepted",
+      "predecessorHash": "b141960a30689a83dfedd60052d0ff38db3d33f01ddca99be2a6f735bd22271c",
+      "originalHash": "b141960a30689a83dfedd60052d0ff38db3d33f01ddca99be2a6f735bd22271c",
+      "predecessorRevisionHash": "3d0ce2a5140fed28bba724c4ccad275357b97e66f0defa48baf81dba50d6a971",
+      "original": {
+        "notes": "疾風 ist ein heftiger, schneller Wind und gehört zur gehobenen Sprache; in der Meteorologie bezeichnet es Windstärke 5 nach Beaufort („frische Brise“). Häufig ist der Vergleich 疾風のように „wie der Wind, blitzschnell“. Die Literaturepoche „Sturm und Drang“ heißt auf Japanisch 疾風怒濤. Im Alltag sagt man eher 強風 oder 突風 „Windböe“.",
+        "examples": [
+          {
+            "japanese": "少年は自転車に飛び乗ると、疾風のように坂を下っていった。",
+            "romaji": "Shōnen wa jitensha ni tobinoru to, shippū no yō ni saka o kudatte itta.",
+            "german": "Der Junge sprang aufs Fahrrad und sauste wie der Wind den Hang hinunter."
+          },
+          {
+            "japanese": "18世紀のドイツ文学には「疾風怒濤」と呼ばれる時代がある。",
+            "romaji": "Juuhasseiki no Doitsu bungaku ni wa 'shippuu dotou' to yobareru jidai ga aru.",
+            "german": "In der deutschen Literatur des 18. Jahrhunderts gibt es eine Epoche, die „Sturm und Drang“ genannt wird."
+          },
+          {
+            "japanese": "疾風が吹き荒れ、船は大きく揺れた。",
+            "romaji": "Shippuu ga fukiare, fune wa ookiku yureta.",
+            "german": "Ein heftiger Sturmwind tobte, und das Schiff schwankte stark."
+          }
+        ]
+      },
+      "replacement": {
+        "notes": "疾風 ist ein heftiger, schneller Wind und gehört zur gehobenen Sprache; in der Meteorologie bezeichnet es dagegen nur Windstärke 5 nach Beaufort („frische Brise“). Häufig ist der Vergleich 疾風のように „wie der Wind, blitzschnell“. Die Literaturepoche „Sturm und Drang“ heißt auf Japanisch 疾風怒濤. Im Alltag sagt man eher 強風 oder 突風 „Windböe“.",
+        "examples": [
+          {
+            "japanese": "少年は自転車に飛び乗ると、疾風のように坂を下っていった。",
+            "romaji": "Shōnen wa jitensha ni tobinoru to, shippū no yō ni saka o kudatte itta.",
+            "german": "Der Junge sprang aufs Fahrrad und sauste wie der Wind den Hang hinunter."
+          },
+          {
+            "japanese": "18世紀のドイツ文学には「疾風怒濤」と呼ばれる時代がある。",
+            "romaji": "Jūhasseiki no Doitsu bungaku ni wa \"shippū dotō\" to yobareru jidai ga aru.",
+            "german": "In der deutschen Literatur des 18. Jahrhunderts gibt es eine Epoche, die „Sturm und Drang“ genannt wird."
+          },
+          {
+            "japanese": "疾風が吹き荒れ、船は大きく揺れた。",
+            "romaji": "Shippuu ga fukiare, fune wa ookiku yureta.",
+            "german": "Ein heftiger Sturmwind tobte, und das Schiff schwankte stark."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: the note's Windstärke 5 / frische Brise sits oddly with the meaning Sturmwind. Verified: in the Japanese Beaufort names 疾風 is force 5 (fresh breeze), a much weaker technical sense than the literary strong wind; the note now marks the contrast, and kept example 1 used single quotes in the romaji. Corrected: the usage note, an example. Changed: the usage note, the examples. Every other field is unchanged from examples-2026-11-vocab-n1-3412; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3412 as shown in the app before this correction",
+          "finding": "the note's Windstärke 5 / frische Brise sits oddly with the meaning Sturmwind Verified against the card by an editor and confirmed by an independent reviewer: Verified: in the Japanese Beaufort names 疾風 is force 5 (fresh breeze), a much weaker technical sense than the literary strong wind; the note now marks the contrast, and kept example 1 used single quotes in the romaji."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0,3] via exact UniDic row. Exact whole 疾風/シップウ; lemma 疾風; 名詞/普通名詞/一般/*; *; *; aType 0,3.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@136301257",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0,
+              3
+            ],
+            "finding": "Exact whole 疾風/シップウ; lemma 疾風; 名詞/普通名詞/一般/*; *; *; aType 0,3.",
+            "match": {
+              "word": "疾風",
+              "reading": "しっぷう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 疾風/しっぷう \"Sturmwind\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Sturmwind. JMdict 1320610 sense 1, noun: gale, strong swift wind; fresh breeze (Beaufort 5)",
+        "japanese": "少年は自転車に飛び乗ると、疾風のように坂を下っていった。 / 18世紀のドイツ文学には「疾風怒濤」と呼ばれる時代がある。 / 疾風が吹き荒れ、船は大きく揺れた。",
+        "romanization": "shippuu; Shōnen wa jitensha ni tobinoru to, shippū no yō ni saka o kudatte itta. / Jūhasseiki no Doitsu bungaku ni wa \"shippū dotō\" to yobareru jidai ga aru. / Shippuu ga fukiare, fune wa ookiku yureta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Der Junge sprang aufs Fahrrad und sauste wie der Wind den Hang hinunter. / In der deutschen Literatur des 18. Jahrhunderts gibt es eine Epoche, die „Sturm und Drang“ genannt wird. / Ein heftiger Sturmwind tobte, und das Schiff schwankte stark.",
+        "contexts": [
+          "Racing downhill on a bike",
+          "German literary history",
+          "Storm at sea"
+        ],
+        "lexical": "JMdict 1320610 sense 1, noun: gale, strong swift wind; fresh breeze (Beaufort 5)",
+        "register": "written / literary",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the usage note, the examples is copied unchanged from examples-2026-11-vocab-n1-3412; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "9e9ff301c4595537702ee1e66bdd0c94e3c1831dea3cde989c35fd266dcc90aa",
+        "approvalHash": "f17f49295da1ea78d4b792b2976e562bd301f57da3734d369ad2398e81c4d36c"
+      }
+    },
+    {
+      "id": "vocab-n1:3427",
+      "revisionId": "side-2026-11-vocab-n1-3427",
+      "state": "accepted",
+      "predecessorHash": "0a06908b9497bfd27019d10c79c069f11da25278660b756d9014ff5b6617214f",
+      "originalHash": "0a06908b9497bfd27019d10c79c069f11da25278660b756d9014ff5b6617214f",
+      "predecessorRevisionHash": "936871c13fd1e6b53ac23e77318d048ec99f149e739159974e9d717c08766c0c",
+      "original": {
+        "notes": "童謡 sind Kinderlieder, besonders die seit der Taishō-Zeit für Kinder komponierten Lieder wie 「赤とんぼ」 oder 「ふるさと」: 童謡を歌う, 童謡を習う. Überlieferte Spiellieder ohne bekannten Komponisten heißen わらべうた, Schlaflieder 子守歌. Für Lieder im Kindergarten sagt man im Alltag auch einfach 子どもの歌.",
+        "examples": [
+          {
+            "japanese": "懐かしい童謡を聞くと、子どもの頃を思い出す。",
+            "romaji": "Natsukashii dōyō o kiku to, kodomo no koro o omoidasu.",
+            "german": "Wenn ich die alten Kinderlieder höre, muss ich an meine Kindheit denken."
+          },
+          {
+            "japanese": "「赤とんぼ」は日本を代表する童謡の一つです。",
+            "romaji": "'Akatonbo' wa Nihon o daihyou suru douyou no hitotsu desu.",
+            "german": "„Akatonbo“ ist eines der bekanntesten japanischen Kinderlieder."
+          },
+          {
+            "japanese": "母は寝る前によく童謡を歌ってくれた。",
+            "romaji": "Haha wa neru mae ni yoku douyou o utatte kureta.",
+            "german": "Meine Mutter hat mir vor dem Schlafengehen oft Kinderlieder vorgesungen."
+          }
+        ]
+      },
+      "replacement": {
+        "notes": "童謡 sind Kinderlieder, besonders die seit der Taishō-Zeit für Kinder komponierten Lieder wie 「赤とんぼ」 oder 「七つの子」: 童謡を歌う, 童謡を習う. Überlieferte Spiellieder ohne bekannten Komponisten heißen わらべうた, Schlaflieder 子守歌. Für Lieder im Kindergarten sagt man im Alltag auch einfach 子どもの歌.",
+        "examples": [
+          {
+            "japanese": "懐かしい童謡を聞くと、子どもの頃を思い出す。",
+            "romaji": "Natsukashii dōyō o kiku to, kodomo no koro o omoidasu.",
+            "german": "Wenn ich die alten Kinderlieder höre, muss ich an meine Kindheit denken."
+          },
+          {
+            "japanese": "「赤とんぼ」は日本を代表する童謡の一つです。",
+            "romaji": "\"Akatonbo\" wa Nihon o daihyō suru dōyō no hitotsu desu.",
+            "german": "„Akatonbo“ ist eines der bekanntesten japanischen Kinderlieder."
+          },
+          {
+            "japanese": "母は寝る前によく童謡を歌ってくれた。",
+            "romaji": "Haha wa neru mae ni yoku douyou o utatte kureta.",
+            "german": "Meine Mutter hat mir vor dem Schlafengehen oft Kinderlieder vorgesungen."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: note lists 「ふるさと」 as a 童謡 (strictly a 文部省唱歌). 「ふるさと」 (1914) is a school song of the 尋常小学唱歌 series, not a Taishō-era 童謡; 「七つの子」 (1921, Noguchi Ujō / Motoori Nagayo) is a true 童謡. Corrected: the usage note, an example. Changed: the usage note, the examples. Every other field is unchanged from examples-2026-11-vocab-n1-3427; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3427 as shown in the app before this correction",
+          "finding": "note lists 「ふるさと」 as a 童謡 (strictly a 文部省唱歌) Verified against the card by an editor and confirmed by an independent reviewer: 「ふるさと」 (1914) is a school song of the 尋常小学唱歌 series, not a Taishō-era 童謡; 「七つの子」 (1921, Noguchi Ujō / Motoori Nagayo) is a true 童謡."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 童謡/ドウヨウ; lemma 童謡; 名詞/普通名詞/一般/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@192521550",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 童謡/ドウヨウ; lemma 童謡; 名詞/普通名詞/一般/*; *; *; aType 0.",
+            "match": {
+              "word": "童謡",
+              "reading": "どうよう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 童謡/どうよう \"Kinderlied\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Kinderlied. JMdict 1453990 sense 1, noun: children's song, nursery rhyme",
+        "japanese": "懐かしい童謡を聞くと、子どもの頃を思い出す。 / 「赤とんぼ」は日本を代表する童謡の一つです。 / 母は寝る前によく童謡を歌ってくれた。",
+        "romanization": "douyou; Natsukashii dōyō o kiku to, kodomo no koro o omoidasu. / \"Akatonbo\" wa Nihon o daihyō suru dōyō no hitotsu desu. / Haha wa neru mae ni yoku douyou o utatte kureta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Wenn ich die alten Kinderlieder höre, muss ich an meine Kindheit denken. / „Akatonbo“ ist eines der bekanntesten japanischen Kinderlieder. / Meine Mutter hat mir vor dem Schlafengehen oft Kinderlieder vorgesungen.",
+        "contexts": [
+          "Nostalgic songs",
+          "A famous children's song",
+          "Bedtime memories"
+        ],
+        "lexical": "JMdict 1453990 sense 1, noun: children's song, nursery rhyme",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the usage note, the examples is copied unchanged from examples-2026-11-vocab-n1-3427; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "dca51b24e4c18bbf48a88db1bbb78d44dbdc7b149875bc0c13fab7eb6cc89c31",
+        "approvalHash": "3678ca2cf30d6b55a3f2c3ea80072b6a5621f164f8a998945d7cdf45a425219b"
+      }
+    },
+    {
+      "id": "vocab-n1:3452",
+      "revisionId": "side-2026-11-vocab-n1-3452",
+      "state": "accepted",
+      "predecessorHash": "6a0d318853bf7370000320e4b90076a8bce384ae3e49d17281fb5d6b16c9e79a",
+      "originalHash": "6a0d318853bf7370000320e4b90076a8bce384ae3e49d17281fb5d6b16c9e79a",
+      "predecessorRevisionHash": "1784474b358041d4c351ea8d27ad45cad670d7579c74ed35d80e547955d1c9be",
+      "original": {
+        "meaning": "Karmesinrot"
+      },
+      "replacement": {
+        "meaning": "Krapprot, tiefes Rot"
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: meaning Karmesinrot doubtful (madder red; kept example says Krapprot). 茜色 is named after the madder plant (Krapp); Karmesin is the kermes/cochineal red, a different dye. Corrected: the meaning. Changed: the meaning. Every other field is unchanged from examples-2026-11-vocab-n1-3452; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3452 as shown in the app before this correction",
+          "finding": "meaning Karmesinrot doubtful (madder red; kept example says Krapprot) Verified against the card by an editor and confirmed by an independent reviewer: 茜色 is named after the madder plant (Krapp); Karmesin is the kermes/cochineal red, a different dye."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 茜色/アカネイロ; lemma 茜色; 名詞/普通名詞/一般/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@40841107",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 茜色/アカネイロ; lemma 茜色; 名詞/普通名詞/一般/*; *; *; aType 0.",
+            "match": {
+              "word": "茜色",
+              "reading": "あかねいろ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 茜色/あかねいろ \"Karmesinrot\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Krapprot, tiefes Rot. The card's note derives 茜色 from the dye plant 茜 \"madder\" (Krapp) and kept example 1 already translates it as Krapprot; Karmesin is the red of the kermes insect dye.",
+        "japanese": "山のもみじが茜色に色づき始めた。 / 彼女は茜色の着物を着ていた。 / この布は茜の根で茜色に染めたものです。",
+        "romanization": "akaneiro; Yama no momiji ga akaneiro ni irozukihajimeta. / Kanojo wa akaneiro no kimono o kite ita. / Kono nuno wa akane no ne de akaneiro ni someta mono desu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Die Ahornbäume in den Bergen beginnen sich tiefrot zu färben. / Sie trug einen Kimono in tiefem Krapprot. / Dieser Stoff wurde mit Krappwurzel rot gefärbt.",
+        "contexts": [
+          "Autumn maples",
+          "Describing clothing",
+          "Traditional dyeing"
+        ],
+        "lexical": "JMdict 1151220 sense 1, noun: madder red, dark red, crimson",
+        "register": "literary / poetic",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the meaning is copied unchanged from examples-2026-11-vocab-n1-3452; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "1c027960c85d995a6c04b47cd470f44bde413bfd78922784f7b6ca604c559d69",
+        "approvalHash": "f33a1567cdc09dc0eb4410ca0c3ac944ddf526fd2a5d8b8d03174ae87ce3913b"
+      }
+    },
+    {
+      "id": "vocab-n1:3609",
+      "revisionId": "side-2026-11-vocab-n1-3609",
+      "state": "accepted",
+      "predecessorHash": "c0dc4ead9afd9b5d451aa4cf5704809ebc6a1cb75a0123617a12b64d32a5947d",
+      "originalHash": "c0dc4ead9afd9b5d451aa4cf5704809ebc6a1cb75a0123617a12b64d32a5947d",
+      "predecessorRevisionHash": "799546c87fb0470a1b4036f16db05d2ed3ee920d408e9bf52287ca43f7367ce2",
+      "original": {
+        "examples": [
+          {
+            "japanese": "食べ物の栄養は主に小腸で、残った水分は大腸で吸収される。",
+            "romaji": "Tabemono no eiyō wa omo ni shōchō de, nokotta suibun wa daichō de kyūshū sareru.",
+            "german": "Die Nährstoffe der Nahrung werden hauptsächlich im Dünndarm aufgenommen, das restliche Wasser im Dickdarm."
+          },
+          {
+            "japanese": "井戸水から大腸菌が検出された。",
+            "romaji": "Idomizu kara daichoukin ga kenshutsu sareta.",
+            "german": "Im Brunnenwasser wurden Kolibakterien nachgewiesen."
+          },
+          {
+            "japanese": "来週、大腸の内視鏡検査を受ける予定だ。",
+            "romaji": "Raishuu, daichou no naishikyou kensa o ukeru yotei da.",
+            "german": "Nächste Woche habe ich eine Darmspiegelung."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "食べ物の栄養は主に小腸で、残った水分は大腸で吸収される。",
+            "romaji": "Tabemono no eiyō wa omo ni shōchō de, nokotta suibun wa daichō de kyūshū sareru.",
+            "german": "Die Nährstoffe der Nahrung werden hauptsächlich im Dünndarm aufgenommen, das restliche Wasser im Dickdarm."
+          },
+          {
+            "japanese": "便秘が続くのは、大腸の働きが弱っているせいかもしれない。",
+            "romaji": "Benpi ga tsuzuku no wa, daichō no hataraki ga yowatte iru sei ka mo shirenai.",
+            "german": "Dass die Verstopfung anhält, liegt vielleicht daran, dass der Dickdarm nicht mehr richtig arbeitet."
+          },
+          {
+            "japanese": "来週、大腸の内視鏡検査を受ける予定だ。",
+            "romaji": "Raishuu, daichou no naishikyou kensa o ukeru yotei da.",
+            "german": "Nächste Woche habe ich eine Darmspiegelung."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: 大腸 and 大腸菌 keep the same example (井戸水から大腸菌が検出された). The well-water sentence is about E. coli and fits 大腸菌 best; 大腸 gets a sentence of its own that uses 大腸 alone. Corrected: an example. Changed: the examples. Every other field is unchanged from examples-2026-11-vocab-n1-3609; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3609 as shown in the app before this correction",
+          "finding": "大腸 and 大腸菌 keep the same example (井戸水から大腸菌が検出された) Verified against the card by an editor and confirmed by an independent reviewer: The well-water sentence is about E. coli and fits 大腸菌 best; 大腸 gets a sentence of its own that uses 大腸 alone."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row; stored primary 0 corrected to 1. Exact whole 大腸/ダイチョウ; lemma 大腸; 名詞/普通名詞/一般/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@166856797",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 大腸/ダイチョウ; lemma 大腸; 名詞/普通名詞/一般/*; *; *; aType 1.",
+            "match": {
+              "word": "大腸",
+              "reading": "だいちょう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 大腸/だいちょう \"Dickdarm\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Dickdarm. JMdict 1414560 sense 1, noun: large intestine, colon",
+        "japanese": "食べ物の栄養は主に小腸で、残った水分は大腸で吸収される。 / 便秘が続くのは、大腸の働きが弱っているせいかもしれない。 / 来週、大腸の内視鏡検査を受ける予定だ。",
+        "romanization": "daichou; Tabemono no eiyō wa omo ni shōchō de, nokotta suibun wa daichō de kyūshū sareru. / Benpi ga tsuzuku no wa, daichō no hataraki ga yowatte iru sei ka mo shirenai. / Raishuu, daichou no naishikyou kensa o ukeru yotei da. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Die Nährstoffe der Nahrung werden hauptsächlich im Dünndarm aufgenommen, das restliche Wasser im Dickdarm. / Dass die Verstopfung anhält, liegt vielleicht daran, dass der Dickdarm nicht mehr richtig arbeitet. / Nächste Woche habe ich eine Darmspiegelung.",
+        "contexts": [
+          "How digestion works",
+          "Persistent constipation",
+          "Medical check-up"
+        ],
+        "lexical": "JMdict 1414560 sense 1, noun: large intestine, colon",
+        "register": "neutral / medical",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from examples-2026-11-vocab-n1-3609; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "eaa7965e9bc7447f9473a22232d3c55103a589b6b9164b1a3b548de6b7f3a0cd",
+        "approvalHash": "1395111f4f8faaba55f0b6f3d0fe46e591da36d2dcf0d862a206f2cc47aa712f"
+      }
+    },
+    {
+      "id": "vocab-n1:3660",
+      "revisionId": "side-2026-11-vocab-n1-3660",
+      "state": "accepted",
+      "predecessorHash": "1874dcd3042d38b3bacfd4a08532fdeeeada664f85de7c51cb629cbaa98a4fb3",
+      "originalHash": "1874dcd3042d38b3bacfd4a08532fdeeeada664f85de7c51cb629cbaa98a4fb3",
+      "predecessorRevisionHash": "c46fae3e91b5952a18669cebdeab63551a80f46aaea2b60b1d87e4e6deacd69e",
+      "original": {
+        "examples": [
+          {
+            "japanese": "国内の絹糸の生産量は、年々減少している。",
+            "romaji": "Kokunai no kenshi no seisanryō wa, nennen genshō shite iru.",
+            "german": "Die inländische Produktion von Seidengarn geht von Jahr zu Jahr zurück."
+          },
+          {
+            "japanese": "絹糸は光沢があり、着物の刺繍によく使われる。",
+            "romaji": "Kenshi wa koutaku ga ari, kimono no shishuu ni yoku tsukawareru.",
+            "german": "Seidengarn glänzt schön und wird oft für Kimono-Stickereien verwendet."
+          },
+          {
+            "japanese": "この地域はかつて絹糸の輸出で栄えた。",
+            "romaji": "Kono chiiki wa katsute kenshi no yushutsu de sakaeta.",
+            "german": "Diese Region kam früher durch den Export von Seidengarn zu Wohlstand."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "国内の絹糸の生産量は、年々減少している。",
+            "romaji": "Kokunai no kenshi no seisanryō wa, nennen genshō shite iru.",
+            "german": "Die inländische Produktion von Seidengarn geht von Jahr zu Jahr zurück."
+          },
+          {
+            "japanese": "外科手術の縫合には、昔から絹糸が使われてきた。",
+            "romaji": "Geka shujutsu no hōgō ni wa, mukashi kara kenshi ga tsukawarete kita.",
+            "german": "Zum Vernähen bei chirurgischen Eingriffen wird seit Langem Seidenfaden verwendet."
+          },
+          {
+            "japanese": "この地域はかつて絹糸の輸出で栄えた。",
+            "romaji": "Kono chiiki wa katsute kenshi no yushutsu de sakaeta.",
+            "german": "Diese Region kam früher durch den Export von Seidengarn zu Wohlstand."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: kept example 1 (kimono embroidery) would more naturally be read きぬいと. The note itself says everyday use reads きぬいと and technical use けんし; embroidery thread is an everyday context, so the example is replaced by a technical (medical) one where けんし is the natural reading. Corrected: an example. Changed: the examples. Every other field is unchanged from examples-2026-11-vocab-n1-3660; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3660 as shown in the app before this correction",
+          "finding": "kept example 1 (kimono embroidery) would more naturally be read きぬいと Verified against the card by an editor and confirmed by an independent reviewer: The note itself says everyday use reads きぬいと and technical use けんし; embroidery thread is an everyday context, so the example is replaced by a technical (medical) one where けんし is the natural reading."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row; stored primary 0 corrected to 1. Exact whole 絹糸/ケンシ; lemma 絹糸; 名詞/普通名詞/一般/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@118761566",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 絹糸/ケンシ; lemma 絹糸; 名詞/普通名詞/一般/*; *; *; aType 1.",
+            "match": {
+              "word": "絹糸",
+              "reading": "けんし",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 絹糸/けんし \"Seidenfaden\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Seidenfaden. JMdict 1592710 sense 1, noun: silk thread, silk yarn",
+        "japanese": "国内の絹糸の生産量は、年々減少している。 / 外科手術の縫合には、昔から絹糸が使われてきた。 / この地域はかつて絹糸の輸出で栄えた。",
+        "romanization": "kenshi; Kokunai no kenshi no seisanryō wa, nennen genshō shite iru. / Geka shujutsu no hōgō ni wa, mukashi kara kenshi ga tsukawarete kita. / Kono chiiki wa katsute kenshi no yushutsu de sakaeta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Die inländische Produktion von Seidengarn geht von Jahr zu Jahr zurück. / Zum Vernähen bei chirurgischen Eingriffen wird seit Langem Seidenfaden verwendet. / Diese Region kam früher durch den Export von Seidengarn zu Wohlstand.",
+        "contexts": [
+          "Silk industry decline",
+          "Surgical sutures",
+          "Regional economic history"
+        ],
+        "lexical": "JMdict 1592710 sense 1, noun: silk thread, silk yarn",
+        "register": "neutral; けんし reading technical",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from examples-2026-11-vocab-n1-3660; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "1fd29072dc4ffbfb3dfdc8857fdc182b4f98baf9de8480275320152b8c553062",
+        "approvalHash": "5924050b099299bfab25e6bbc22189822e71e6d349cb304d1c0453b56ec631bd"
+      }
+    },
+    {
+      "id": "vocab-n1:3716",
+      "revisionId": "side-2026-11-vocab-n1-3716",
+      "state": "accepted",
+      "predecessorHash": "b5ab139e9e1ef61f3f5d8fb3af886dbee2caa8a6390dc6cc6e00a0ae8d86ac74",
+      "originalHash": "b5ab139e9e1ef61f3f5d8fb3af886dbee2caa8a6390dc6cc6e00a0ae8d86ac74",
+      "predecessorRevisionHash": "5daae80d153644957ce743679b324142212916a35876e48adca2a226c2429d15",
+      "original": {
+        "examples": [
+          {
+            "japanese": "この地域では、古くから綿の紡織が盛んに行われてきた。",
+            "romaji": "Kono chiiki de wa, furuku kara wata no bōshoku ga sakan ni okonawarete kita.",
+            "german": "In dieser Gegend wird seit alters her Baumwolle gesponnen und gewebt."
+          },
+          {
+            "japanese": "祖母は若いころ、紡織工場で働いていたそうだ。",
+            "romaji": "Sobo wa wakai koro, boushoku koujou de hataraite ita sou da.",
+            "german": "Meine Großmutter soll in jungen Jahren in einer Spinnerei und Weberei gearbeitet haben."
+          },
+          {
+            "japanese": "明治時代、紡織業は日本の近代化を支えた。",
+            "romaji": "Meiji jidai, boushokugyou wa Nihon no kindaika o sasaeta.",
+            "german": "In der Meiji-Zeit trug die Textilindustrie den Modernisierungsprozess Japans."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "この地域では、古くから綿の紡織が盛んに行われてきた。",
+            "romaji": "Kono chiiki de wa, furuku kara wata no bōshoku ga sakan ni okonawarete kita.",
+            "german": "In dieser Gegend wird seit alters her Baumwolle gesponnen und gewebt."
+          },
+          {
+            "japanese": "繊維産業の衰退とともに、町の紡織工場は次々と閉鎖された。",
+            "romaji": "Sen'i sangyō no suitai to tomo ni, machi no bōshoku kōjō wa tsugitsugi to heisa sareta.",
+            "german": "Mit dem Niedergang der Textilindustrie wurden die Spinnereien und Webereien der Stadt eine nach der anderen geschlossen."
+          },
+          {
+            "japanese": "弥生時代の遺跡から、紡織に使われたとみられる道具が出土した。",
+            "romaji": "Yayoi jidai no iseki kara, bōshoku ni tsukawareta to mirareru dōgu ga shutsudo shita.",
+            "german": "In einer Fundstätte aus der Yayoi-Zeit wurden Geräte ausgegraben, die vermutlich zum Spinnen und Weben dienten."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: 紡織 and 紡績 keep nearly the same examples (grandmother in a mill; Meiji industry). Examples 1 and 2 repeat 紡績 examples 2 and 1 almost word for word; 紡績工場 and 紡績業 are the more usual terms, so both stay on 紡績 and 紡織 gets two sentences of its own. Corrected: 2 examples. Changed: the examples. Every other field is unchanged from examples-2026-11-vocab-n1-3716; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n1:3716 as shown in the app before this correction",
+          "finding": "紡織 and 紡績 keep nearly the same examples (grandmother in a mill; Meiji industry) Verified against the card by an editor and confirmed by an independent reviewer: Examples 1 and 2 repeat 紡績 examples 2 and 1 almost word for word; 紡績工場 and 紡績業 are the more usual terms, so both stay on 紡績 and 紡織 gets two sentences of its own."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 紡織/ボウショク; lemma 紡織; 名詞/普通名詞/一般/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@245979971",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 紡織/ボウショク; lemma 紡織; 名詞/普通名詞/一般/*; *; *; aType 0.",
+            "match": {
+              "word": "紡織",
+              "reading": "ぼうしょく",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 紡織/ぼうしょく \"Spinnen und Weben\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Spinnen und Weben. JMdict 1519910 sense 1, noun: spinning and weaving",
+        "japanese": "この地域では、古くから綿の紡織が盛んに行われてきた。 / 繊維産業の衰退とともに、町の紡織工場は次々と閉鎖された。 / 弥生時代の遺跡から、紡織に使われたとみられる道具が出土した。",
+        "romanization": "boushoku; Kono chiiki de wa, furuku kara wata no bōshoku ga sakan ni okonawarete kita. / Sen'i sangyō no suitai to tomo ni, machi no bōshoku kōjō wa tsugitsugi to heisa sareta. / Yayoi jidai no iseki kara, bōshoku ni tsukawareta to mirareru dōgu ga shutsudo shita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "In dieser Gegend wird seit alters her Baumwolle gesponnen und gewebt. / Mit dem Niedergang der Textilindustrie wurden die Spinnereien und Webereien der Stadt eine nach der anderen geschlossen. / In einer Fundstätte aus der Yayoi-Zeit wurden Geräte ausgegraben, die vermutlich zum Spinnen und Weben dienten.",
+        "contexts": [
+          "Regional textile tradition",
+          "Textile mills closing down",
+          "An archaeological find"
+        ],
+        "lexical": "JMdict 1519910 sense 1, noun: spinning and weaving",
+        "register": "written / technical",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N1 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from examples-2026-11-vocab-n1-3716; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "fdb4b610d9082ac6ed050e7865d7964d76c18d01a87b8970becfe346fd0ca2af",
+        "approvalHash": "7647d43f57c743794f9a1d6b233465eafb66afdaeee65a93c20a6df6606a92d0"
+      }
+    },
+    {
+      "id": "vocab-n2:1381",
+      "revisionId": "side-2026-11-vocab-n2-1381",
+      "state": "accepted",
+      "predecessorHash": "a2afc363ee239d79cd5b3b86527596e9b1134ee66cff69ce47d0f19f5d9642ed",
+      "originalHash": "a2afc363ee239d79cd5b3b86527596e9b1134ee66cff69ce47d0f19f5d9642ed",
+      "predecessorRevisionHash": "ba041b43adbd1cc764ab3c61d81cf131c9bd6b04004606ed44f6449805909fd6",
+      "original": {
+        "meaning": "Spende"
+      },
+      "replacement": {
+        "meaning": "Geldspende (v. a. an Parteien, Politiker oder Kirchen)"
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: \"Spende\" is broad (mainly political or church donations). 献金 is a donation of money (Daijisen: 金銭を献上すること), and the card's note and all three examples show parties, politicians and churches; plain „Spende“ invites using it for charity, where 寄付 is said. Corrected: the meaning. Changed: the meaning. Every other field is unchanged from examples-2026-11-vocab-n2-1381; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n2:1381 as shown in the app before this correction",
+          "finding": "\"Spende\" is broad (mainly political or church donations) Verified against the card by an editor and confirmed by an independent reviewer: 献金 is a donation of money (Daijisen: 金銭を献上すること), and the card's note and all three examples show parties, politicians and churches; plain „Spende“ invites using it for charity, where 寄付 is said."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 献金/ケンキン; lemma 献金; 名詞/普通名詞/サ変可能/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@118713761",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 献金/ケンキン; lemma 献金; 名詞/普通名詞/サ変可能/*; *; *; aType 0.",
+            "match": {
+              "word": "献金",
+              "reading": "けんきん",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "Nomen 献金/けんきん \"Spende\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Geldspende (v. a. an Parteien, Politiker oder Kirchen). The card's own note and examples restrict 献金 to money given to political parties, politicians or churches, with 寄付 for general charity donations.",
+        "japanese": "企業から政党への献金には、法律で上限が決められている。 / その議員は企業から違法な献金を受け取っていた。 / 彼は毎月、教会に献金している。",
+        "romanization": "kenkin; Kigyō kara seitō e no kenkin ni wa, hōritsu de jōgen ga kimerarete iru. / Sono giin wa kigyou kara ihou na kenkin o uketotte ita. / Kare wa maitsuki, kyoukai ni kenkin shite iru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Für Spenden von Unternehmen an politische Parteien ist gesetzlich eine Obergrenze festgelegt. / Der Abgeordnete hatte illegale Spenden von Unternehmen angenommen. / Er spendet jeden Monat Geld an die Kirche.",
+        "contexts": [
+          "Limits on political donations",
+          "Political donation scandal",
+          "Regular church offering"
+        ],
+        "lexical": "JMdict 1258420 sense 1, noun / suru verb: donation, contribution, offering (of money)",
+        "register": "neutral to formal (politics, religion)",
+        "transitivity": "as 献金する: 〜に献金する (intransitive use) or 金を献金する (transitive)",
+        "conjugation": "noun; suru verb (献金する → 献金して)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the meaning is copied unchanged from examples-2026-11-vocab-n2-1381; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "7d74f5eca4c46f540b2826c24741b62637c25b2f9e60166dc6463717161f0599",
+        "approvalHash": "a38a1b4c3454516ae25dbe2abe96c9a88fb0e6d612105ce76ae51549539ddf57"
+      }
+    },
+    {
+      "id": "vocab-n2:1384",
+      "revisionId": "side-2026-11-vocab-n2-1384",
+      "state": "accepted",
+      "predecessorHash": "d2e15dc8242c9975be35c322e9bafc73ecc249674386d23b193c6aba084eb608",
+      "originalHash": "d2e15dc8242c9975be35c322e9bafc73ecc249674386d23b193c6aba084eb608",
+      "predecessorRevisionHash": "fb499b7a93250bcd0ab8f0797409a36e606f9ace8a2199a37eaa25e6533786c2",
+      "original": {
+        "examples": [
+          {
+            "japanese": "維新の後、多くの武士が仕事を失った。",
+            "romaji": "Ishin no ato, ōku no bushi ga shigoto o ushinatta.",
+            "german": "Nach der Restauration verloren viele Samurai ihre Arbeit."
+          },
+          {
+            "japanese": "明治維新によって、日本は近代国家への道を歩み始めた。",
+            "romaji": "Meiji ishin ni yotte, Nihon wa kindai kokka e no michi o ayumihajimeta.",
+            "german": "Mit der Meiji-Restauration begann Japans Weg zum modernen Staat."
+          },
+          {
+            "japanese": "選挙で維新の候補者が当選した。",
+            "romaji": "Senkyo de Ishin no kouhosha ga tousen shita.",
+            "german": "Bei der Wahl hat der Kandidat der Ishin-Partei gewonnen."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "維新の後、多くの武士が仕事を失った。",
+            "romaji": "Ishin no ato, ōku no bushi ga shigoto o ushinatta.",
+            "german": "Nach der Restauration verloren viele Samurai ihre Arbeit."
+          },
+          {
+            "japanese": "維新から十年ほどで、町の様子はすっかり変わった。",
+            "romaji": "Ishin kara jūnen hodo de, machi no yōsu wa sukkari kawatta.",
+            "german": "Etwa zehn Jahre nach der Restauration hatte sich das Stadtbild völlig verändert."
+          },
+          {
+            "japanese": "選挙で維新の候補者が当選した。",
+            "romaji": "Senkyo de Ishin no kouhosha ga tousen shita.",
+            "german": "Bei der Wahl hat der Kandidat der Ishin-Partei gewonnen."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: same kept example as 明治維新 (明治維新によって…); second example refers to a real political party. The shared sentence uses the full 明治維新 and fits that card best, so this card gets a sentence with 維新 alone; the party example is left because the note covers that use and the sentence states nothing doubtful. Corrected: an example. Changed: the examples. Every other field is unchanged from examples-2026-11-vocab-n2-1384; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n2:1384 as shown in the app before this correction",
+          "finding": "same kept example as 明治維新 (明治維新によって…); second example refers to a real political party Verified against the card by an editor and confirmed by an independent reviewer: The shared sentence uses the full 明治維新 and fits that card best, so this card gets a sentence with 維新 alone; the party example is left because the note covers that use and the sentence states nothing doubtful."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row; stored primary 0 corrected to 1. Exact whole 維新/イシン; lemma 維新; 名詞/普通名詞/一般/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@54680614",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 維新/イシン; lemma 維新; 名詞/普通名詞/一般/*; *; *; aType 1.",
+            "match": {
+              "word": "維新",
+              "reading": "いしん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 維新/いしん \"Restauration\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Restauration. JMdict 1158470 senses 1–3, noun: reformation, renewal; Meiji Restoration; (abbr.) Japan Innovation Party",
+        "japanese": "維新の後、多くの武士が仕事を失った。 / 維新から十年ほどで、町の様子はすっかり変わった。 / 選挙で維新の候補者が当選した。",
+        "romanization": "ishin; Ishin no ato, ōku no bushi ga shigoto o ushinatta. / Ishin kara jūnen hodo de, machi no yōsu wa sukkari kawatta. / Senkyo de Ishin no kouhosha ga tousen shita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Nach der Restauration verloren viele Samurai ihre Arbeit. / Etwa zehn Jahre nach der Restauration hatte sich das Stadtbild völlig verändert. / Bei der Wahl hat der Kandidat der Ishin-Partei gewonnen.",
+        "contexts": [
+          "Samurai after 1868",
+          "Towns after the Restoration",
+          "Election results"
+        ],
+        "lexical": "JMdict 1158470 senses 1–3, noun: reformation, renewal; Meiji Restoration; (abbr.) Japan Innovation Party",
+        "register": "neutral to formal (history, politics)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from examples-2026-11-vocab-n2-1384; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "1224d5ccc3923b3548e8b86821a4b05bd3220aa83df3872838ffb2af6f94812b",
+        "approvalHash": "aa41206ef1560ad019bb57207346c697c30d34b245e5212558e341ca676a8e51"
+      }
+    },
+    {
+      "id": "vocab-n2:1515",
+      "revisionId": "side-2026-11-vocab-n2-1515",
+      "state": "accepted",
+      "predecessorHash": "258dcbfc46116b7f0b07b55df7dc9e2bd40e376e33604f8b5d98a83e835511ff",
+      "originalHash": "258dcbfc46116b7f0b07b55df7dc9e2bd40e376e33604f8b5d98a83e835511ff",
+      "predecessorRevisionHash": "31b5cf690e2f4b6c7185392dc4427a39caa9965c8654a81dcaee8907e77982d1",
+      "original": {
+        "meaning": "Scheibe, Diskus, fliegende Untertasse"
+      },
+      "replacement": {
+        "meaning": "Scheibe, Diskus, fliegende Untertasse; (Fan-Jargon) DVD, Blu-ray"
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: new first example shows the fan-slang sense (note covers it, meaning line does not). JMdict has the sense 'disc media (CD, DVD, etc.)' and the card's note and example 0 use it, but the meaning line omitted it. Corrected: the meaning. Changed: the meaning. Every other field is unchanged from examples-2026-11-vocab-n2-1515; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n2:1515 as shown in the app before this correction",
+          "finding": "new first example shows the fan-slang sense (note covers it, meaning line does not) Verified against the card by an editor and confirmed by an independent reviewer: JMdict has the sense 'disc media (CD, DVD, etc.)' and the card's note and example 0 use it, but the meaning line omitted it."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 円盤/エンバン; lemma 円盤; 名詞/普通名詞/一般/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@72092454",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 円盤/エンバン; lemma 円盤; 名詞/普通名詞/一般/*; *; *; aType 0.",
+            "match": {
+              "word": "円盤",
+              "reading": "えんばん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 円盤/えんばん \"Scheibe\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Scheibe, Diskus, fliegende Untertasse; (Fan-Jargon) DVD, Blu-ray. JMdict sense 3 'disc media (CD, DVD, etc.)', shown by the card's note (アニメの円盤が売れる) and example 0.",
+        "japanese": "このアニメは人気があって、円盤もよく売れている。 / 陸上部で円盤投げをしています。 / 夜空に、光る円盤のようなものが見えた。",
+        "romanization": "enban; Kono anime wa ninki ga atte, enban mo yoku urete iru. / Rikujōbu de enbannage o shite imasu. / Yozora ni, hikaru enban no yō na mono ga mieta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Dieser Anime ist beliebt, und auch die DVDs und Blu-rays verkaufen sich gut. / Ich mache im Leichtathletikclub Diskuswurf. / Am Nachthimmel war so etwas wie eine leuchtende Scheibe zu sehen.",
+        "contexts": [
+          "Anime disc sales",
+          "Track and field club",
+          "Strange light in the sky"
+        ],
+        "lexical": "JMdict 1176120 senses 1–3, noun: disk, discus; flying saucer; disc media (slang)",
+        "register": "neutral; disc-media sense is fan slang",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the meaning is copied unchanged from examples-2026-11-vocab-n2-1515; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "fa2a26b11f6c3035fea9e6d49baeae153aab1d440843cb959b129bcd34c500b2",
+        "approvalHash": "dfb791c60d8ab78643912ec90ec8b6c53368112c5c4d1bef520b9a7314765bb3"
+      }
+    },
+    {
+      "id": "vocab-n2:1539",
+      "revisionId": "side-2026-11-vocab-n2-1539",
+      "state": "accepted",
+      "predecessorHash": "4a040fade6a10676446c85177fa6a482f422a8ca1ac8b66e0a261e19c4a62fed",
+      "originalHash": "4a040fade6a10676446c85177fa6a482f422a8ca1ac8b66e0a261e19c4a62fed",
+      "predecessorRevisionHash": "f41cbe1f9895547015084334d8d939e30fb0aca20b7dae999613a446a742ae5f",
+      "original": {
+        "examples": [
+          {
+            "japanese": "ぎんなんをフライパンで炒って、塩をふって食べた。",
+            "romaji": "Ginnan o furaipan de itte, shio o futte tabeta.",
+            "german": "Ich habe Ginkgonüsse in der Pfanne geröstet, mit Salz bestreut und gegessen."
+          },
+          {
+            "japanese": "ごまを軽く炒ると、香りがよくなります。",
+            "romaji": "Goma o karuku iru to, kaori ga yoku narimasu.",
+            "german": "Wenn man den Sesam kurz anröstet, duftet er besser."
+          },
+          {
+            "japanese": "節分の豆まきには、炒った大豆を使います。",
+            "romaji": "Setsubun no mamemaki ni wa, itta daizu o tsukaimasu.",
+            "german": "Für das Bohnenwerfen an Setsubun nimmt man geröstete Sojabohnen."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "ぎんなんをフライパンで炒って、塩をふって食べた。",
+            "romaji": "Ginnan o furaipan de itte, shio o futte tabeta.",
+            "german": "Ich habe Ginkgonüsse in der Pfanne geröstet, mit Salz bestreut und gegessen."
+          },
+          {
+            "japanese": "ごまを軽く炒ると、香りがよくなります。",
+            "romaji": "Goma o karuku iru to, kaori ga yoku narimasu.",
+            "german": "Wenn man den Sesam kurz anröstet, duftet er besser."
+          },
+          {
+            "japanese": "炒ったくるみをサラダに入れると、香ばしくておいしい。",
+            "romaji": "Itta kurumi o sarada ni ireru to, kōbashikute oishii.",
+            "german": "Gibt man geröstete Walnüsse in den Salat, wird er schön aromatisch und lecker."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: same kept examples as 煎る (sesame, Setsubun beans). The Setsubun sentence is identical on 煎る (vocab-n1:3236); it stays there and this card gets a new pan-roasting situation, keeping the sesame sentence the note's spelling advice fits. Corrected: an example. Changed: the examples. Every other field is unchanged from examples-2026-11-vocab-n2-1539; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n2:1539 as shown in the app before this correction",
+          "finding": "same kept examples as 煎る (sesame, Setsubun beans) Verified against the card by an editor and confirmed by an independent reviewer: The Setsubun sentence is identical on 煎る (vocab-n1:3236); it stays there and this card gets a new pan-roasting situation, keeping the sesame sentence the note's spelling advice fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row; stored primary 0 corrected to 1. Exact whole 炒る/イル; lemma 炒る; 動詞/一般/*/*; 五段-ラ行; 終止形-一般; aType 1. Rejected for this role: 炒る/イル; lemma 炒る; 動詞/一般/*/*; 五段-ラ行; 連体形-一般; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@58539685",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 炒る/イル; lemma 炒る; 動詞/一般/*/*; 五段-ラ行; 終止形-一般; aType 1. Rejected for this role: 炒る/イル; lemma 炒る; 動詞/一般/*/*; 五段-ラ行; 連体形-一般; aType 1.",
+            "match": {
+              "word": "炒る",
+              "reading": "いる",
+              "grammaticalForm": "動詞/一般/*/*; 五段-ラ行; 終止形-一般",
+              "sense": "Verb 炒る/いる \"rösten\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "rösten. JMdict 1391500 sense 1, godan verb (transitive): to roast, to parch, to toast",
+        "japanese": "ぎんなんをフライパンで炒って、塩をふって食べた。 / ごまを軽く炒ると、香りがよくなります。 / 炒ったくるみをサラダに入れると、香ばしくておいしい。",
+        "romanization": "iru; Ginnan o furaipan de itte, shio o futte tabeta. / Goma o karuku iru to, kaori ga yoku narimasu. / Itta kurumi o sarada ni ireru to, kōbashikute oishii. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Ich habe Ginkgonüsse in der Pfanne geröstet, mit Salz bestreut und gegessen. / Wenn man den Sesam kurz anröstet, duftet er besser. / Gibt man geröstete Walnüsse in den Salat, wird er schön aromatisch und lecker.",
+        "contexts": [
+          "Roasting ginkgo nuts",
+          "Sesame tip",
+          "Walnuts in a salad"
+        ],
+        "lexical": "JMdict 1391500 sense 1, godan verb (transitive): to roast, to parch, to toast",
+        "register": "neutral (cooking)",
+        "transitivity": "transitive (豆を炒る); no intransitive partner",
+        "conjugation": "godan -ru (炒る → 炒って, 炒らない)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from examples-2026-11-vocab-n2-1539; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "0295d219087edf809fd7808b94f11d38f045f2ab51d927bb5bef4cd66207d777",
+        "approvalHash": "8ddb7663ecf41012231ac68413c4d7b132182ecb6b70a86dbbd42a12cba154c1"
+      }
+    },
+    {
+      "id": "vocab-n2:1586",
+      "revisionId": "side-2026-11-vocab-n2-1586",
+      "state": "accepted",
+      "predecessorHash": "88244ccaa5bb5d2411145ba9d481cfc8549763fa70ef475303ea862b51b963ea",
+      "originalHash": "88244ccaa5bb5d2411145ba9d481cfc8549763fa70ef475303ea862b51b963ea",
+      "predecessorRevisionHash": "f65c6bf11f84093317980c9dd7bb46327c3e1d55d115007cec772b07c4121804",
+      "original": {
+        "notes": "御覧になる ist die respektvolle Form (尊敬語) von 見る und wird für das Sehen anderer, höher gestellter Personen gebraucht; heute schreibt man meist ご覧になる. Für das eigene Sehen nimmt man die bescheidene Form 拝見する. Sehr häufig ist die Aufforderung ご覧ください „bitte sehen Sie“. 御覧になられる ist ein doppeltes Honorific und gilt als falsch. Locker gegenüber Kindern oder Jüngeren: 〜てごらん „versuch mal“."
+      },
+      "replacement": {
+        "notes": "御覧になる ist die respektvolle Form (尊敬語) von 見る und wird für das Sehen anderer, höher gestellter Personen gebraucht; heute schreibt man meist ご覧になる. Für das eigene Sehen nimmt man die bescheidene Form 拝見する. Sehr häufig ist die Aufforderung ご覧ください „bitte sehen Sie“. 御覧になられる ist doppeltes Keigo (二重敬語) und gilt als falsch. Locker gegenüber Kindern oder Jüngeren: 〜てごらん „versuch mal“."
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: duplicate of vocab-n3:230 ご覧になる; note has the English word 'Honorific' in German. The duplicate card is a merge question outside the fix fields (left, see vocab-n3:230); the German note used the English word 'Honorific', replaced by the German teaching term with 二重敬語. Corrected: the usage note. Changed: the usage note. Every other field is unchanged from examples-2026-11-vocab-n2-1586; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n2:1586 as shown in the app before this correction",
+          "finding": "duplicate of vocab-n3:230 ご覧になる; note has the English word 'Honorific' in German Verified against the card by an editor and confirmed by an independent reviewer: The duplicate card is a merge question outside the fix fields (left, see vocab-n3:230); the German note used the English word 'Honorific', replaced by the German teaching term with 二重敬語."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 御覧になる/ごらんになる scan has zero matching rows; no constituent pattern inference. Query returned 1 rows (御覧); none is the exact head 御覧になる/ごらんになる with a dictionary-form contour. No related-word pitch transferred.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%BE%A1%E8%A6%A7%E3%81%AB%E3%81%AA%E3%82%8B",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 御覧になる/ごらんになる scan has zero matching rows; no constituent pattern inference."
+          },
+          {
+            "source": "OJAD complete query investigation",
+            "version": "Retrieved 2026-10-08; page SHA256 7476e8da6d1a1991c024630d83b75980493f42966f8067c2ed3a22f15549f5a6",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E5%BE%A1%E8%A6%A7%E3%81%AB%E3%81%AA%E3%82%8B",
+            "attribution": "University of Tokyo Minematsu/Saito Laboratory",
+            "finding": "Query returned 1 rows (御覧); none is the exact head 御覧になる/ごらんになる with a dictionary-form contour. No related-word pitch transferred."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "ansehen. JMdict 2217040 sense 1, expression / godan verb: to see, to look, to watch (honorific)",
+        "japanese": "先生がご覧になる前に、教室をきれいにしましょう。 / 社長は昨日の試合をテレビでご覧になったそうです。 / 先生、この写真をご覧になったことがありますか。",
+        "romanization": "goranninaru; Sensei ga goran ni naru mae ni, kyōshitsu o kirei ni shimashō. / Shachou wa kinou no shiai o terebi de goran ni natta sou desu. / Sensei, kono shashin o goran ni natta koto ga arimasu ka. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Lasst uns das Klassenzimmer aufräumen, bevor die Lehrerin es sich ansieht. / Der Chef soll sich das gestrige Spiel im Fernsehen angesehen haben. / Herr Professor, haben Sie dieses Foto schon einmal gesehen?",
+        "contexts": [
+          "Tidying before inspection",
+          "Boss watched the game",
+          "Asking a professor"
+        ],
+        "lexical": "JMdict 2217040 sense 1, expression / godan verb: to see, to look, to watch (honorific)",
+        "register": "honorific (sonkeigo)",
+        "transitivity": "transitive (〜を御覧になる)",
+        "conjugation": "godan -ru (御覧になる → 御覧になって, 御覧にならない)",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N4 (easier)",
+        "carriedOver": "Everything except the usage note is copied unchanged from examples-2026-11-vocab-n2-1586; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "934b19ec4dbdc59ee709e9cb128398e67aed1d05ac1394d16d8426a0b89b4315",
+        "approvalHash": "e8b30cbb17d3db4d557c5e9d7738e008033a70f36be6247d4d0ae546885c5812"
+      }
+    },
+    {
+      "id": "vocab-n2:1636",
+      "revisionId": "side-2026-11-vocab-n2-1636",
+      "state": "accepted",
+      "predecessorHash": "b3059371d1af6a33f70954dbcb44975094ea9ce7e06214e1fa9872f8447f2fc7",
+      "originalHash": "b3059371d1af6a33f70954dbcb44975094ea9ce7e06214e1fa9872f8447f2fc7",
+      "predecessorRevisionHash": "19fde809e1ba45086c51ce589e02036a69ea00cbbdb8edd4aec015bb36de258d",
+      "original": {
+        "examples": [
+          {
+            "japanese": "合唱団では、今度の演奏会に向けて週二回練習している。",
+            "romaji": "Gasshōdan de wa, kondo no ensōkai ni mukete shū nikai renshū shite iru.",
+            "german": "Der Chor probt zweimal pro Woche für das bevorstehende Konzert."
+          },
+          {
+            "japanese": "娘は地元の少年少女合唱団に入っている。",
+            "romaji": "Musume wa jimoto no shōnen shōjo gasshōdan ni haitte iru.",
+            "german": "Meine Tochter singt in einem Kinderchor hier aus der Gegend."
+          },
+          {
+            "japanese": "ウィーン少年合唱団が日本で公演を行う。",
+            "romaji": "Wīn shōnen gasshōdan ga Nihon de kōen o okonau.",
+            "german": "Die Wiener Sängerknaben geben Konzerte in Japan."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "合唱団では、今度の演奏会に向けて週二回練習している。",
+            "romaji": "Gasshōdan de wa, kondo no ensōkai ni mukete shū nikai renshū shite iru.",
+            "german": "Der Chor probt zweimal pro Woche für das bevorstehende Konzert."
+          },
+          {
+            "japanese": "娘は地元の少年少女合唱団に入っている。",
+            "romaji": "Musume wa jimoto no shōnen shōjo gasshōdan ni haitte iru.",
+            "german": "Meine Tochter singt in einem Kinderchor hier aus der Gegend."
+          },
+          {
+            "japanese": "ウィーン少年合唱団が日本で公演を行う。",
+            "romaji": "Wīn Shōnen Gasshōdan ga Nihon de kōen o okonau.",
+            "german": "Die Wiener Sängerknaben geben Konzerte in Japan."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: kept example names a real organisation (ウィーン少年合唱団). The well-known choir may stay, but its proper name was written in lower case in the romaji. Corrected: an example. Changed: the examples. Every other field is unchanged from examples-2026-11-vocab-n2-1636; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n2:1636 as shown in the app before this correction",
+          "finding": "kept example names a real organisation (ウィーン少年合唱団) Verified against the card by an editor and confirmed by an independent reviewer: The well-known choir may stay, but its proper name was written in lower case in the romaji."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 合唱団/がっしょうだん scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%90%88%E5%94%B1%E5%9B%A3",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 合唱団/がっしょうだん scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Chor. JMdict 1284910 sense 1, noun: chorus group, choir",
+        "japanese": "合唱団では、今度の演奏会に向けて週二回練習している。 / 娘は地元の少年少女合唱団に入っている。 / ウィーン少年合唱団が日本で公演を行う。",
+        "romanization": "gasshoudan; Gasshōdan de wa, kondo no ensōkai ni mukete shū nikai renshū shite iru. / Musume wa jimoto no shōnen shōjo gasshōdan ni haitte iru. / Wīn Shōnen Gasshōdan ga Nihon de kōen o okonau. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Der Chor probt zweimal pro Woche für das bevorstehende Konzert. / Meine Tochter singt in einem Kinderchor hier aus der Gegend. / Die Wiener Sängerknaben geben Konzerte in Japan.",
+        "contexts": [
+          "Choir rehearsals",
+          "Daughter's hobby",
+          "A touring boys' choir"
+        ],
+        "lexical": "JMdict 1284910 sense 1, noun: chorus group, choir",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "compound: a compound is never easier than its hardest multi-character part; components 合唱 N1 + 団 N2",
+        "carriedOver": "Everything except the examples is copied unchanged from examples-2026-11-vocab-n2-1636; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "c8c487af8313c77e6c8936ae1c4935542a723173cbf9f71646ea2074a21d16ed",
+        "approvalHash": "79e928950e5a060378cbc0e600731229dd164569be8336fb49a3970f29c12f2a"
+      }
+    },
+    {
+      "id": "vocab-n2:1637",
+      "revisionId": "side-2026-11-vocab-n2-1637",
+      "state": "accepted",
+      "predecessorHash": "f69f2578776374394189bca71a32af5682ddcbcd91df8c784729b14a2214832c",
+      "originalHash": "f69f2578776374394189bca71a32af5682ddcbcd91df8c784729b14a2214832c",
+      "predecessorRevisionHash": "a924bd2e565dbb508fbb1b921cbf7b5021f4b37cd5ab3db0ac6cfbe59253185b",
+      "original": {
+        "examples": [
+          {
+            "japanese": "お母さんのために毎日料理を作るなんて、孝行な娘さんですね。",
+            "romaji": "Okāsan no tame ni mainichi ryōri o tsukuru nante, kōkō na musume-san desu ne.",
+            "german": "Sie kocht jeden Tag für ihre Mutter? Was für eine liebevolle Tochter!"
+          },
+          {
+            "japanese": "初めての給料で両親を温泉旅行に連れて行って、親孝行をした。",
+            "romaji": "Hajimete no kyūryō de ryōshin o onsen ryokō ni tsurete itte, oyakōkō o shita.",
+            "german": "Von meinem ersten Gehalt habe ich meine Eltern auf eine Onsen-Reise eingeladen, um ihnen etwas zurückzugeben."
+          },
+          {
+            "japanese": "「孝行のしたい時分に親はなし」ということわざがある。",
+            "romaji": "\"Kōkō no shitai jibun ni oya wa nashi\" to iu kotowaza ga aru.",
+            "german": "Ein Sprichwort sagt: Wenn man den Eltern endlich etwas zurückgeben möchte, sind sie nicht mehr da."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "お母さんのために毎日料理を作るなんて、孝行な娘さんですね。",
+            "romaji": "Okāsan no tame ni mainichi ryōri o tsukuru nante, kōkō na musume-san desu ne.",
+            "german": "Sie kocht jeden Tag für ihre Mutter? Was für eine liebevolle Tochter!"
+          },
+          {
+            "japanese": "離れて暮らす親に孝行しようと、毎週電話をかけている。",
+            "romaji": "Hanarete kurasu oya ni kōkō shiyō to, maishū denwa o kakete iru.",
+            "german": "Um meinen Eltern, die weit weg wohnen, etwas Gutes zu tun, rufe ich sie jede Woche an."
+          },
+          {
+            "japanese": "「孝行のしたい時分に親はなし」ということわざがある。",
+            "romaji": "\"Kōkō no shitai jibun ni oya wa nashi\" to iu kotowaza ga aru.",
+            "german": "Ein Sprichwort sagt: Wenn man den Eltern endlich etwas zurückgeben möchte, sind sie nicht mehr da."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: near-identical kept example with 親孝行 (first salary, onsen trip). Example 1 duplicated 親孝行's example 1 and showed 親孝行 rather than 孝行; the new sentence shows 親に孝行する, the する-verb use the note names. Corrected: an example. Changed: the examples. Every other field is unchanged from examples-2026-11-vocab-n2-1637; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n2:1637 as shown in the app before this correction",
+          "finding": "near-identical kept example with 親孝行 (first salary, onsen trip) Verified against the card by an editor and confirmed by an independent reviewer: Example 1 duplicated 親孝行's example 1 and showed 親孝行 rather than 孝行; the new sentence shows 親に孝行する, the する-verb use the note names."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@119979283 (孝行/コウコウ, lemma 孝行) attests 1 for 孝行 in the card's sense; homographs and bound uses were excluded.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@119979283",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact row 孝行/コウコウ, lemma 孝行, POS 名詞/普通名詞/サ変形状詞可能/*, aType 1. Attests 1.",
+            "match": {
+              "word": "孝行",
+              "reading": "こうこう",
+              "grammaticalForm": "名詞/普通名詞/サ変形状詞可能/*; *; *",
+              "sense": "孝行 as \"kindliche Pietät, Liebe und Fürsorge für die Eltern\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "kindliche Pietät, Liebe und Fürsorge für die Eltern. JMdict 1277880 senses 1–2, noun / suru verb / na-adjective: filial piety; showing devotion",
+        "japanese": "お母さんのために毎日料理を作るなんて、孝行な娘さんですね。 / 離れて暮らす親に孝行しようと、毎週電話をかけている。 / 「孝行のしたい時分に親はなし」ということわざがある。",
+        "romanization": "koukou; Okāsan no tame ni mainichi ryōri o tsukuru nante, kōkō na musume-san desu ne. / Hanarete kurasu oya ni kōkō shiyō to, maishū denwa o kakete iru. / \"Kōkō no shitai jibun ni oya wa nashi\" to iu kotowaza ga aru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Sie kocht jeden Tag für ihre Mutter? Was für eine liebevolle Tochter! / Um meinen Eltern, die weit weg wohnen, etwas Gutes zu tun, rufe ich sie jede Woche an. / Ein Sprichwort sagt: Wenn man den Eltern endlich etwas zurückgeben möchte, sind sie nicht mehr da.",
+        "contexts": [
+          "Praising a devoted daughter",
+          "Weekly calls to parents",
+          "Proverb about filial piety"
+        ],
+        "lexical": "JMdict 1277880 senses 1–2, noun / suru verb / na-adjective: filial piety; showing devotion",
+        "register": "neutral; mostly in compound 親孝行",
+        "transitivity": "intransitive as 孝行する; person with に (親に孝行する)",
+        "conjugation": "noun; suru verb (孝行する); na-adjective (孝行な)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from examples-2026-11-vocab-n2-1637; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "28759104f6cb8b81a297e7e8acf94cb0a9e43b0d663892d1727611861b9b50bc",
+        "approvalHash": "b775bcfb8187b9f05b6bfda5c97ff852ee3cfba64040978b62cac663d2e0239b"
+      }
+    },
+    {
+      "id": "vocab-n2:1638",
+      "revisionId": "side-2026-11-vocab-n2-1638",
+      "state": "accepted",
+      "predecessorHash": "9a82fe3348de994dfbc0979eb27efba45f7940a65fff22dfdeb23c5acd057f76",
+      "originalHash": "9a82fe3348de994dfbc0979eb27efba45f7940a65fff22dfdeb23c5acd057f76",
+      "predecessorRevisionHash": "eff39a7efcce906944b35725eb4f775147e35df22c60475f7fdd59b46182f048",
+      "original": {
+        "examples": [
+          {
+            "japanese": "若いころは心配ばかりかけて、親不孝な息子だった。",
+            "romaji": "Wakai koro wa shinpai bakari kakete, oyafukō na musuko datta.",
+            "german": "In jungen Jahren habe ich meinen Eltern ständig Sorgen gemacht und war ein undankbarer Sohn."
+          },
+          {
+            "japanese": "親より先に死ぬことは、最大の不孝だと言われる。",
+            "romaji": "Oya yori saki ni shinu koto wa, saidai no fukō da to iwareru.",
+            "german": "Es heißt, vor den eigenen Eltern zu sterben sei das Schlimmste, was man ihnen antun kann."
+          },
+          {
+            "japanese": "長い間帰省もせず、両親には不孝ばかりしてきた。",
+            "romaji": "Nagai aida kisei mo sezu, ryōshin ni wa fukō bakari shite kita.",
+            "german": "Ich bin lange nicht nach Hause gefahren und habe meine Eltern ziemlich vernachlässigt."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "若いころは心配ばかりかけて、親不孝な息子だった。",
+            "romaji": "Wakai koro wa shinpai bakari kakete, oyafukō na musuko datta.",
+            "german": "In jungen Jahren habe ich meinen Eltern ständig Sorgen gemacht und war ein undankbarer Sohn."
+          },
+          {
+            "japanese": "結婚式で、新婦はこれまでの不孝を両親にわびた。",
+            "romaji": "Kekkonshiki de, shinpu wa kore made no fukō o ryōshin ni wabita.",
+            "german": "Auf der Hochzeit bat die Braut ihre Eltern um Verzeihung für all den Kummer, den sie ihnen bisher bereitet hatte."
+          },
+          {
+            "japanese": "長い間帰省もせず、両親には不孝ばかりしてきた。",
+            "romaji": "Nagai aida kisei mo sezu, ryōshin ni wa fukō bakari shite kita.",
+            "german": "Ich bin lange nicht nach Hause gefahren und habe meine Eltern ziemlich vernachlässigt."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: near-identical kept example with 親不孝 (dying before one's parents). Example 1 nearly duplicated 親不孝's example 1, which stays there because 親不孝's note refers to it; the new sentence uses 不孝 alone in the written register the note describes. Corrected: an example. Changed: the examples. Every other field is unchanged from examples-2026-11-vocab-n2-1638; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n2:1638 as shown in the app before this correction",
+          "finding": "near-identical kept example with 親不孝 (dying before one's parents) Verified against the card by an editor and confirmed by an independent reviewer: Example 1 nearly duplicated 親不孝's example 1, which stays there because 親不孝's note refers to it; the new sentence uses 不孝 alone in the written register the note describes."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [2] via exact UniDic row; stored primary 0 corrected to 2. Exact whole 不孝/フコウ; lemma 不孝; 名詞/普通名詞/形状詞可能/*; *; *; aType 2.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@233283462",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exact whole 不孝/フコウ; lemma 不孝; 名詞/普通名詞/形状詞可能/*; *; *; aType 2.",
+            "match": {
+              "word": "不孝",
+              "reading": "ふこう",
+              "grammaticalForm": "名詞/普通名詞/形状詞可能/*; *; *",
+              "sense": "Adjektiv 不孝/ふこう \"Respektlosigkeit\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Pietätlosigkeit gegenüber den Eltern, Undankbarkeit. JMdict 1492340 sense 1, noun / na-adjective: undutifulness to one's parents, lack of filial piety",
+        "japanese": "若いころは心配ばかりかけて、親不孝な息子だった。 / 結婚式で、新婦はこれまでの不孝を両親にわびた。 / 長い間帰省もせず、両親には不孝ばかりしてきた。",
+        "romanization": "fukou; Wakai koro wa shinpai bakari kakete, oyafukō na musuko datta. / Kekkonshiki de, shinpu wa kore made no fukō o ryōshin ni wabita. / Nagai aida kisei mo sezu, ryōshin ni wa fukō bakari shite kita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "In jungen Jahren habe ich meinen Eltern ständig Sorgen gemacht und war ein undankbarer Sohn. / Auf der Hochzeit bat die Braut ihre Eltern um Verzeihung für all den Kummer, den sie ihnen bisher bereitet hatte. / Ich bin lange nicht nach Hause gefahren und habe meine Eltern ziemlich vernachlässigt.",
+        "contexts": [
+          "Looking back on youth",
+          "Bride's apology at wedding",
+          "Regret over not visiting home"
+        ],
+        "lexical": "JMdict 1492340 sense 1, noun / na-adjective: undutifulness to one's parents, lack of filial piety",
+        "register": "written / formal alone; everyday as 親不孝",
+        "transitivity": "Nonverb",
+        "conjugation": "noun; na-adjective (不孝な); used with する (不孝をする)",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from examples-2026-11-vocab-n2-1638; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "fbdd1477075d30d96204ee5f2f284d687d3c1605192bcf32101fbdfe00df0f80",
+        "approvalHash": "52c56155b2f1c27788e83fbceb11cec0cbab0c6985fa3da81e61a23b54ff75de"
+      }
+    },
+    {
+      "id": "vocab-n2:1667",
+      "revisionId": "side-2026-11-vocab-n2-1667",
+      "state": "accepted",
+      "predecessorHash": "26282b7577bff65f79c996169c48d846512232de536cd7037e163b0744dd85a5",
+      "originalHash": "26282b7577bff65f79c996169c48d846512232de536cd7037e163b0744dd85a5",
+      "predecessorRevisionHash": "3b9498f577ba3e34a56d4c2908a89a31991d3b7b059a3fd6440211c202760a5c",
+      "original": {
+        "notes": "頻度 ist die „Häufigkeit“, mit der etwas vorkommt. Man verbindet es mit 高い/低い statt mit 多い/少ない: 頻度が高い „häufig“, 使用頻度, 高頻度. Mit で gibt es die Rate an: 週に一回の頻度で „einmal pro Woche“. Im Gespräch fragt man meist einfach どのくらい or 何回; 頻度 klingt sachlicher. Verwandt sind 頻繁 „häufig“ (な-Adjektiv) und 回数 „Anzahl der Male“."
+      },
+      "replacement": {
+        "notes": "頻度 ist die „Häufigkeit“, mit der etwas vorkommt. Man verbindet es mit 高い/低い statt mit 多い/少ない: 頻度が高い „häufig“, 使用頻度, 高頻度. Mit で gibt es die Rate an: 週に一回の頻度で „einmal pro Woche“. Im Gespräch fragt man meist einfach どのくらい oder 何回; 頻度 klingt sachlicher. Verwandt sind 頻繁 „häufig“ (な-Adjektiv) und 回数 „Anzahl der Male“."
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: note has English \"or\" in German text (どのくらい or 何回). The German note contains the English word \"or\"; the English note already reads correctly. Corrected: the usage note. Changed: the usage note. Every other field is unchanged from examples-2026-11-vocab-n2-1667; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n2:1667 as shown in the app before this correction",
+          "finding": "note has English \"or\" in German text (どのくらい or 何回) Verified against the card by an editor and confirmed by an independent reviewer: The German note contains the English word \"or\"; the English note already reads correctly."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row. Exact whole 頻度/ヒンド; lemma 頻度; 名詞/普通名詞/一般/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@229137588",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 頻度/ヒンド; lemma 頻度; 名詞/普通名詞/一般/*; *; *; aType 1.",
+            "match": {
+              "word": "頻度",
+              "reading": "ひんど",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 頻度/ひんど \"Häufigkeit\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Häufigkeit. JMdict 1491030 sense 1, noun: frequency (of occurrence)",
+        "japanese": "このバスは、三十分に一本の頻度で運行しています。 / この単語は使用頻度が高いので、必ず覚えておきましょう。 / 最近、地震の頻度が増えているような気がする。",
+        "romanization": "hindo; Kono basu wa, sanjuppun ni ippon no hindo de unkō shite imasu. / Kono tango wa shiyō hindo ga takai node, kanarazu oboete okimashō. / Saikin, jishin no hindo ga fuete iru yō na ki ga suru. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Dieser Bus verkehrt im Halbstundentakt. / Dieses Wort wird sehr häufig verwendet, also sollten Sie es unbedingt lernen. / Ich habe das Gefühl, dass Erdbeben in letzter Zeit häufiger vorkommen.",
+        "contexts": [
+          "Bus timetable",
+          "Vocabulary study tip",
+          "Noticing more earthquakes"
+        ],
+        "lexical": "JMdict 1491030 sense 1, noun: frequency (of occurrence)",
+        "register": "neutral; slightly formal",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N2 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the usage note is copied unchanged from examples-2026-11-vocab-n2-1667; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "baf7c7fe66f6e16c50be5734b8d793eb2e65dbfa349943f667d36b7e7984b35e",
+        "approvalHash": "538768df96812293da6b24bdd8310b9ed278a34277d445281089dd2217cfea9f"
+      }
+    },
+    {
+      "id": "vocab-n2:1720",
+      "revisionId": "side-2026-11-vocab-n2-1720",
+      "state": "accepted",
+      "predecessorHash": "eca511b1dcef58f20f3d177f1e4c9110b6cadc21cf7041d3025e497ea30682bb",
+      "originalHash": "eca511b1dcef58f20f3d177f1e4c9110b6cadc21cf7041d3025e497ea30682bb",
+      "predecessorRevisionHash": "74a51758ba343b49f9f98ac2e73fdab9e39ec6a2ecce4bfc76a8a80113f686d8",
+      "original": {
+        "notes": "拠る wird hier よる gelesen und bedeutet auf etwas beruhen oder durch etwas verursacht sein. Die Grundlage oder Ursache steht vor に; によって nennt sie häufig in einem vollständigen Satz. Meist wird よる in Hiragana geschrieben. Für einen Ursprung oder eine Ursache begegnet auch die seltenere Schreibung 因る. よって ist die て-Form des Godanverbs; die gleich gelesenen Wörter 寄る und 夜 haben andere Bedeutungen."
+      },
+      "replacement": {
+        "notes": "拠る wird hier よる gelesen und bedeutet auf etwas beruhen oder durch etwas verursacht sein. Die Grundlage oder Ursache steht vor に; によって nennt sie häufig in einem vollständigen Satz. 〜によると heißt „laut“ und nennt die Quelle einer Information. Meist wird よる in Hiragana geschrieben. Für einen Ursprung oder eine Ursache begegnet auch die seltenere Schreibung 因る. よって ist die て-Form des Godanverbs; die gleich gelesenen Wörter 寄る und 夜 haben andere Bedeutungen."
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: the note never explains によると (meaning and first example have it). Example 0 and the meaning line use 〜によると 'according to', which the note did not mention; one sentence added. Corrected: the usage note. Changed: the usage note. Every other field is unchanged from examples-2026-11-vocab-n2-1720; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n2:1720 as shown in the app before this correction",
+          "finding": "the note never explains によると (meaning and first example have it) Verified against the card by an editor and confirmed by an independent reviewer: Example 0 and the meaning line use 〜によると 'according to', which the note did not mention; one sentence added."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Actual1168660 same-reading拠る/因る lexical entry senses1 caused-by and3 based-on/come-from explicitly taught, allfourspellings rK anduk tags inspected. Scope notes esp依る/拠る1, esp因る/由る3 are preferences, no hardstagk restriction; selectedorigins taught withrare因る spelling, no headquarters4 claim. Direct276699410 exact拠る/ヨル terminal0 corrects legacy1; actual276699240因る0 corroborates alias independently. Godanru yotte/yoru correct. All clauses of long retained gratitude/bacon sentence reviewed, polite German andHepburnseikō/bēkon/sasete fixed.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@276699410",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Actually inspected original whole surface row 拠る/ヨル; lemma 因る; 動詞/一般/*/*; 五段-ラ行; 終止形-一般; aType 0. Actual1168660 same-reading拠る/因る lexical entry senses1 caused-by and3 based-on/come-from explicitly taught, allfourspellings rK anduk tags inspected. Scope notes esp依る/拠る1, esp因る/由る3 are preferences, no hardstagk restriction; selectedorigins taught withrare因る spelling, no headquarters4 claim. Direct276699410 exact拠る/ヨル terminal0 corrects legacy1; actual276699240因る0 corroborates alias independently. Godanru yotte/yoru correct. All clauses of long retained gratitude/bacon sentence reviewed, polite German andHepburnseikō/bēkon/sasete fixed. Restated for the headword よる (Kana-first headwords, November 2026): same word and reading, spelled in kana.",
+            "match": {
+              "word": "よる",
+              "reading": "よる",
+              "grammaticalForm": "動詞/一般/*/*; 五段-ラ行; 終止形-一般; whole standalone lexical form",
+              "sense": "Actual1168660 same-reading拠る/因る lexical entry senses1 caused-by and3 based-on/come-from explicitly taught, allfourspellings rK anduk tags inspected. Scope notes esp依る/拠る1, esp因る/由る3 are preferences, no hardstagk restriction; selectedorigins taught withrare因る spelling, no headquarters4 claim. Direct276699410 exact拠る/ヨル terminal0 corrects legacy1; actual276699240因る0 corroborates alias independently. Godanru yotte/yoru correct. All clauses of long retained gratitude/bacon sentence reviewed, polite German andHepburnseikō/bēkon/sasete fixed."
+            }
+          },
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@276703878",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Actually inspected original whole surface row 拠る/ヨル; lemma 因る; 動詞/一般/*/*; 五段-ラ行; 連体形-一般; aType 0. Actual1168660 same-reading拠る/因る lexical entry senses1 caused-by and3 based-on/come-from explicitly taught, allfourspellings rK anduk tags inspected. Scope notes esp依る/拠る1, esp因る/由る3 are preferences, no hardstagk restriction; selectedorigins taught withrare因る spelling, no headquarters4 claim. Direct276699410 exact拠る/ヨル terminal0 corrects legacy1; actual276699240因る0 corroborates alias independently. Godanru yotte/yoru correct. All clauses of long retained gratitude/bacon sentence reviewed, polite German andHepburnseikō/bēkon/sasete fixed. Restated for the headword よる (Kana-first headwords, November 2026): same word and reading, spelled in kana.",
+            "match": {
+              "word": "よる",
+              "reading": "よる",
+              "grammaticalForm": "動詞/一般/*/*; 五段-ラ行; 連体形-一般; whole standalone lexical form",
+              "sense": "Actual1168660 same-reading拠る/因る lexical entry senses1 caused-by and3 based-on/come-from explicitly taught, allfourspellings rK anduk tags inspected. Scope notes esp依る/拠る1, esp因る/由る3 are preferences, no hardstagk restriction; selectedorigins taught withrare因る spelling, no headquarters4 claim. Direct276699410 exact拠る/ヨル terminal0 corrects legacy1; actual276699240因る0 corroborates alias independently. Godanru yotte/yoru correct. All clauses of long retained gratitude/bacon sentence reviewed, polite German andHepburnseikō/bēkon/sasete fixed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "beruhen auf; verursacht sein durch; abhängen von (〜による); laut (〜によると). JMdict 1168660, senses 1, 2, 3: 1 to be due to, to be caused by; 2 to depend on, to turn on; 3 to be based on, to come from. Extended in batch 238 from „beruhen auf; verursacht sein durch“ (author and independent reviewer); the card's examples and note were read against the new meaning.",
+        "japanese": "天気予報によると、明日は午後から雪になるそうです。 / 道路の通行止めは、昨夜の大雨によるものです。 / この考えは、昔の経験によるものです。",
+        "romanization": "yoru; Tenki yohō ni yoru to, ashita wa gogo kara yuki ni naru sō desu. / Dōro no tsūkōdome wa, sakuya no ōame ni yoru mono desu. / Kono kangae wa, mukashi no keiken ni yoru mono desu.. Actual Modified Hepburn inspection.",
+        "translation": "Laut Wetterbericht soll es morgen ab Mittag schneien. / Die Straßensperre ist durch den starken Regen von vergangener Nacht verursacht. / Diese Vorstellung geht auf eine frühere Erfahrung zurück.",
+        "contexts": [
+          "Snow forecast",
+          "Starken Regen als Ursache einer Straßensperre erklären.",
+          "Die Herkunft einer Vorstellung aus einer früheren Erfahrung beschreiben."
+        ],
+        "lexical": "Actual1168660 same-reading拠る/因る lexical entry senses1 caused-by and3 based-on/come-from explicitly taught, allfourspellings rK anduk tags inspected. Scope notes esp依る/拠る1, esp因る/由る3 are preferences, no hardstagk restriction; selectedorigins taught withrare因る spelling, no headquarters4 claim. Direct276699410 exact拠る/ヨル terminal0 corrects legacy1; actual276699240因る0 corroborates alias independently. Godanru yotte/yoru correct. All clauses of long retained gratitude/bacon sentence reviewed, polite German andHepburnseikō/bēkon/sasete fixed. よる 'to be due to, to be based on' is usually written in hiragana; the other よる cards (夜, 寄る) are different words, so this is a homonym swap.",
+        "register": "拠る wird hier よる gelesen und bedeutet auf etwas beruhen oder durch etwas verursacht sein. Die Grundlage oder Ursache steht vor に; によって nennt sie häufig in einem vollständigen Satz. 〜によると heißt „laut“ und nennt die Quelle einer Information. Meist wird よる in Hiragana geschrieben. Für einen Ursprung oder eine Ursache begegnet auch die seltenere Schreibung 因る. よって ist die て-Form des Godanverbs; die gleich gelesenen Wörter 寄る und 夜 haben andere Bedeutungen.",
+        "transitivity": "Actual1168660 same-reading拠る/因る lexical entry senses1 caused-by and3 based-on/come-from explicitly taught, allfourspellings rK anduk tags inspected. Scope notes esp依る/拠る1, esp因る/由る3 are preferences, no hardstagk restriction; selectedorigins taught withrare因る spelling, no headquarters4 claim. Direct276699410 exact拠る/ヨル terminal0 corrects legacy1; actual276699240因る0 corroborates alias independently. Godanru yotte/yoru correct. All clauses of long retained gratitude/bacon sentence reviewed, polite German andHepburnseikō/bēkon/sasete fixed.",
+        "conjugation": "Actual1168660 same-reading拠る/因る lexical entry senses1 caused-by and3 based-on/come-from explicitly taught, allfourspellings rK anduk tags inspected. Scope notes esp依る/拠る1, esp因る/由る3 are preferences, no hardstagk restriction; selectedorigins taught withrare因る spelling, no headquarters4 claim. Direct276699410 exact拠る/ヨル terminal0 corrects legacy1; actual276699240因る0 corroborates alias independently. Godanru yotte/yoru correct. All clauses of long retained gratitude/bacon sentence reviewed, polite German andHepburnseikō/bēkon/sasete fixed.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (easier)",
+        "carriedOver": "Everything except the usage note is copied unchanged from examples-2026-11-vocab-n2-1720; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "ea98e6c8b87983b9da96b87a3ce47ab842b1b4bb7ad905b7eebd05d7ce029494",
+        "approvalHash": "66b0c3c81f55e5c7b1fdea6abb76ed21a49450a86a477d555a1d1fede0fcee7d"
+      }
+    },
+    {
+      "id": "vocab-n2:1759",
+      "revisionId": "side-2026-11-vocab-n2-1759",
+      "state": "accepted",
+      "predecessorHash": "761b15d819bddfc075003875ed9bc61a6125885326aefae216d0f52f38357654",
+      "originalHash": "761b15d819bddfc075003875ed9bc61a6125885326aefae216d0f52f38357654",
+      "predecessorRevisionHash": "cf171b7fac85e0a982a1812f2b009f0e052f6aae4715991a50990631f304a95e",
+      "original": {
+        "examples": [
+          {
+            "japanese": "嘘だと思うなら、田中さんに聞いてみてください。",
+            "romaji": "Uso da to omou nara, Tanaka-san ni kiite mite kudasai.",
+            "german": "Wenn du denkst, dass das gelogen ist, frag doch Herrn Tanaka."
+          },
+          {
+            "japanese": "子どもに嘘をついてはいけません。",
+            "romaji": "Kodomo ni uso o tsuite wa ikemasen.",
+            "german": "Man darf Kinder nicht anlügen."
+          },
+          {
+            "japanese": "彼は嘘ばかり言うので、もう信じられません。",
+            "romaji": "Kare wa uso bakari iu node, mō shinjiraremasen.",
+            "german": "Weil er ständig lügt, kann ich ihm nicht mehr glauben."
+          }
+        ]
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "嘘だと思うなら、田中さんに聞いてみてください。",
+            "romaji": "Uso da to omou nara, Tanaka-san ni kiite mite kudasai.",
+            "german": "Wenn du denkst, dass das gelogen ist, frag doch Herrn Tanaka."
+          },
+          {
+            "japanese": "子どもに嘘をついてはいけません。",
+            "romaji": "Kodomo ni uso o tsuite wa ikemasen.",
+            "german": "Man darf Kinder nicht anlügen."
+          },
+          {
+            "japanese": "「来月、結婚するんだ。」「うそ！本当？」",
+            "romaji": "\"Raigetsu, kekkon suru n da.\" \"Uso! Hontō?\"",
+            "german": "„Nächsten Monat heirate ich.“ – „Nein! Echt jetzt?“"
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: no example shows the exclamation うそ！. The meaning line and note teach the exclamation うそ！ 'no way', but no example showed it; example 2 (another 'lie' sentence) now shows it. Corrected: an example. Changed: the examples. Every other field is unchanged from examples-2026-11-vocab-n2-1759; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n2:1759 as shown in the app before this correction",
+          "finding": "no example shows the exclamation うそ！ Verified against the card by an editor and confirmed by an independent reviewer: The meaning line and note teach the exclamation うそ！ 'no way', but no example showed it; example 2 (another 'lie' sentence) now shows it."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row. Exact whole 嘘/ウソ; lemma 嘘; 名詞/普通名詞/一般/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@62623649",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 嘘/ウソ; lemma 嘘; 名詞/普通名詞/一般/*; *; *; aType 1.",
+            "match": {
+              "word": "嘘",
+              "reading": "うそ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 嘘/うそ \"Lüge\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Lüge; (Ausruf) echt?, das gibt’s doch nicht!. JMdict 1172400, senses 1, 4: 1 lie, fib, falsehood; 4 no way!, unbelievable!, really?!. Extended in batch 238 from „Lüge“ (author and independent reviewer); the card's examples and note were read against the new meaning.",
+        "japanese": "嘘だと思うなら、田中さんに聞いてみてください。 / 子どもに嘘をついてはいけません。 / 「来月、結婚するんだ。」「うそ！本当？」",
+        "romanization": "uso; Uso da to omou nara, Tanaka-san ni kiite mite kudasai. / Kodomo ni uso o tsuite wa ikemasen. / \"Raigetsu, kekkon suru n da.\" \"Uso! Hontō?\" Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Wenn du denkst, dass das gelogen ist, frag doch Herrn Tanaka. / Man darf Kinder nicht anlügen. / „Nächsten Monat heirate ich.“ – „Nein! Echt jetzt?“",
+        "contexts": [
+          "Offering proof",
+          "Parenting rule",
+          "Surprising wedding news"
+        ],
+        "lexical": "JMdict 1172400 senses 1 and 4, noun: lie, falsehood; interjection: no way!, really?! Added reviewed spelling alias(es) うそ for the same reading and sense (form of the same JMdict entry or its usual kana writing).",
+        "register": "neutral; interjection うそ！ colloquial",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the examples is copied unchanged from examples-2026-11-vocab-n2-1759; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "ca6fc7b6ae4c2e0aceec9f6f94233e7679f49add2583ae424b4231b538de6b6a",
+        "approvalHash": "7f5e9b447e135ae87d17decb93e74ab91f4559570ac60cf75cee0edd02b29356"
+      }
+    }
+  ],
+  "merges": []
+}

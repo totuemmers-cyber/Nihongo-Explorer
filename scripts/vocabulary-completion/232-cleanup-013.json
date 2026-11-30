@@ -1,0 +1,2382 @@
+{
+  "version": 3,
+  "reviews": [
+    {
+      "id": "vocab-n4:1260",
+      "revisionId": "cleanup-2026-11-vocab-n4-1260",
+      "state": "accepted",
+      "predecessorHash": "419cbeba5cc1daf1e91518f9867b3b18e12de54fae9ef7d2c08667f9a8c32158",
+      "originalHash": "419cbeba5cc1daf1e91518f9867b3b18e12de54fae9ef7d2c08667f9a8c32158",
+      "predecessorRevisionHash": "542940951c7ae817e4f57b4d3f0300ef4eef112515f645629eaadd7d0dbd0cfb",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Joining a team or troupe is a formal Sino-Japanese term. Changed: level. Every other field is unchanged from 171i-n4-enrichment-vocab-n4-1260; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N2), no source places this word: Joining a team or troupe is a formal Sino-Japanese term.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1260 入団/にゅうだん (N4, level basis estimate)",
+          "finding": "Joining a team or troupe is a formal Sino-Japanese term."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1260",
+          "finding": "Joining a team or troupe is a formal Sino-Japanese term."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole rows exist but none of the headword own lemma fits the selected role with a numeric accent (rows of a homographic other lemma are a different word): 入団/ニュウダン; lemma 入団; 名詞/普通名詞/サ変可能/*; *; *; aType 0. No transfer. Query returned 0 rows (); none is the exact head 入団/にゅうだん with a dictionary-form contour. No related-word pitch transferred.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%85%A5%E5%9B%A3",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole rows exist but none of the headword own lemma fits the selected role with a numeric accent (rows of a homographic other lemma are a different word): 入団/ニュウダン; lemma 入団; 名詞/普通名詞/サ変可能/*; *; *; aType 0. No transfer."
+          },
+          {
+            "source": "OJAD complete query investigation",
+            "version": "Retrieved 2026-10-05; page SHA256 b85d2f13268eb71c5e49953ef9f0514d4628a38183a34f8fcc399a36694453ff",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E5%85%A5%E5%9B%A3",
+            "attribution": "University of Tokyo Minematsu/Saito Laboratory",
+            "finding": "Query returned 0 rows (); none is the exact head 入団/にゅうだん with a dictionary-form contour. No related-word pitch transferred."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Beitritt. JMdict 1466530 sense 1, noun / suru verb: joining (a group, team, etc.), enrollment",
+        "japanese": "【削除された例文 e518f32433】 / サッカーチームに入団しました。 / 妹は去年、地元の劇団に入団しました。",
+        "romanization": "nyuudan; [removed example 20c368742c] / Sakkaa chiimu ni nyuudan shimashita. / Imouto wa kyonen, jimoto no gekidan ni nyuudan shimashita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz d8b542647c] / Ich bin dem Fußballteam beigetreten. / Meine jüngere Schwester ist letztes Jahr dem örtlichen Theaterensemble beigetreten.",
+        "contexts": [
+          "Team tryouts",
+          "Joining a football team",
+          "Local theatre group"
+        ],
+        "lexical": "JMdict 1466530 sense 1, noun / suru verb: joining (a group, team, etc.), enrollment",
+        "register": "neutral",
+        "transitivity": "intransitive as 入団する (Xに入団する)",
+        "conjugation": "noun; suru verb (入団する)",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 171i-n4-enrichment-vocab-n4-1260; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "c144712a9c60920311ac0d2e1f9817870325a4a5543ff9f4a5585c1188b20865",
+        "approvalHash": "e1ae0dbd81db4cc65bc4f8d3f98d9075693035665ca3e67c5798b8cc08b5d32c"
+      }
+    },
+    {
+      "id": "vocab-n4:1262",
+      "revisionId": "cleanup-2026-11-vocab-n4-1262",
+      "state": "accepted",
+      "predecessorHash": "14b9c0372004d37c281b1584ab58cabe6f2912ab7f361795a6e60a8f0d4766c6",
+      "originalHash": "14b9c0372004d37c281b1584ab58cabe6f2912ab7f361795a6e60a8f0d4766c6",
+      "predecessorRevisionHash": "1fcbdf5fbfcb2976bfd423bcb0b0b19334f4ccf93fcc19714795932a0118f50b",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Suspicion (of a crime) is news vocabulary, upper-intermediate. Changed: level. Every other field is unchanged from 171i-n4-enrichment-vocab-n4-1262; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N2), no source places this word: Suspicion (of a crime) is news vocabulary, upper-intermediate.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1262 容疑/ようぎ (N4, level basis estimate)",
+          "finding": "Suspicion (of a crime) is news vocabulary, upper-intermediate."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1262",
+          "finding": "Suspicion (of a crime) is news vocabulary, upper-intermediate."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1,3] via exact UniDic row. Exact whole 容疑/ヨウギ; lemma 容疑; 名詞/普通名詞/一般/*; *; *; aType 1,3.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@272936088",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1,
+              3
+            ],
+            "finding": "Exact whole 容疑/ヨウギ; lemma 容疑; 名詞/普通名詞/一般/*; *; *; aType 1,3.",
+            "match": {
+              "word": "容疑",
+              "reading": "ようぎ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 容疑/ようぎ \"Verdacht\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Tatverdacht, Verdacht. JMdict 1545380 sense 1, noun: suspicion (of a crime), charge",
+        "japanese": "【削除された例文 30c4286ccb】 / 容疑者が逮捕されました。 / その男は容疑を認めているそうです。",
+        "romanization": "yougi; [removed example 79297fc05e] / Yougisha ga taiho saremashita. / Sono otoko wa yougi o mitomete iru sou desu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 00cfc5780f] / Der Verdächtige wurde verhaftet. / Der Mann soll die Vorwürfe eingeräumt haben.",
+        "contexts": [
+          "Rumour about a suspect",
+          "Arrest in the news",
+          "Confession report"
+        ],
+        "lexical": "JMdict 1545380 sense 1, noun: suspicion (of a crime), charge",
+        "register": "written / formal (news, legal)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 171i-n4-enrichment-vocab-n4-1262; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "98726569d3639b8136c6df22688e1a409e358e03b7d7d2f0f4f2340a76d0e049",
+        "approvalHash": "20fdcbb245bb9e19a81b8044515087e80ed8fb101cf1b2b947c39527190ad643"
+      }
+    },
+    {
+      "id": "vocab-n4:1267",
+      "revisionId": "cleanup-2026-11-vocab-n4-1267",
+      "state": "accepted",
+      "predecessorHash": "065cb2e7147f1c909f2ddeb06098db81e0a14a951f58acacd7862c994592e7cf",
+      "originalHash": "065cb2e7147f1c909f2ddeb06098db81e0a14a951f58acacd7862c994592e7cf",
+      "predecessorRevisionHash": "dfd7241f104407e4aa36a62c292fbcfaf9f967c5e22f565ca44a88ed83648abe",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N1"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Believer or adherent is formal religious vocabulary; advanced. Changed: level. Every other field is unchanged from 171i-n4-enrichment-vocab-n4-1267; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N1), no source places this word: Believer or adherent is formal religious vocabulary; advanced.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1267 信徒/しんと (N4, level basis estimate)",
+          "finding": "Believer or adherent is formal religious vocabulary; advanced."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1267",
+          "finding": "Believer or adherent is formal religious vocabulary; advanced."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row. Exact whole 信徒/シント; lemma 信徒; 名詞/普通名詞/一般/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@142962002",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 信徒/シント; lemma 信徒; 名詞/普通名詞/一般/*; *; *; aType 1.",
+            "match": {
+              "word": "信徒",
+              "reading": "しんと",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 信徒/しんと \"Gläubiger\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Gläubiger. JMdict 1359470 sense 1, noun: believer, adherent, follower, layman",
+        "japanese": "【削除された例文 57c4e1fed9】 / 【削除された例文 10613d11ed】 / お寺の信徒が集まって、お祭りの準備をしました。",
+        "romanization": "shinto; [removed example 5abf942273] / [removed example 5a5a8950af] / Otera no shinto ga atsumatte, omatsuri no junbi o shimashita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 09db87ab42] / [entfernter Beispielsatz 115ff933d1] / Die Gläubigen des Tempels kamen zusammen und bereiteten das Fest vor.",
+        "contexts": [
+          "Worldwide religion",
+          "Church congregation",
+          "Temple festival preparations"
+        ],
+        "lexical": "JMdict 1359470 sense 1, noun: believer, adherent, follower, layman",
+        "register": "formal",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 171i-n4-enrichment-vocab-n4-1267; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "8458976d233e5456693c43710e55f6f26c7c03839db0dce0692123e968f596c1",
+        "approvalHash": "f2631b7d908d7421da82027757e1a40d9cba65da9b67a1ad1bad53b084cf0390"
+      }
+    },
+    {
+      "id": "vocab-n4:1274",
+      "revisionId": "cleanup-2026-11-vocab-n4-1274",
+      "state": "accepted",
+      "predecessorHash": "2825151cb6d9e20a6da175a093033d7d3c8edbcc007e74612acf98f503567dab",
+      "originalHash": "2825151cb6d9e20a6da175a093033d7d3c8edbcc007e74612acf98f503567dab",
+      "predecessorRevisionHash": "32a3db7086baa04405f3990fab7f1c4d37d75d88cc27d244dba3cead26823f6c",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Running out of control is news and colloquial vocabulary beyond beginner level. Changed: level. Every other field is unchanged from 171i-n4-enrichment-vocab-n4-1274; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N2), no source places this word: Running out of control is news and colloquial vocabulary beyond beginner level.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1274 暴走/ぼうそう (N4, level basis estimate)",
+          "finding": "Running out of control is news and colloquial vocabulary beyond beginner level."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1274",
+          "finding": "Running out of control is news and colloquial vocabulary beyond beginner level."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole rows exist but none of the headword own lemma fits the selected role with a numeric accent (rows of a homographic other lemma are a different word): 暴走/ボウソウ; lemma 暴走; 名詞/普通名詞/サ変可能/*; *; *; aType 0. No transfer. Query returned 0 rows (); none is the exact head 暴走/ぼうそう with a dictionary-form contour. No related-word pitch transferred.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E6%9A%B4%E8%B5%B0",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole rows exist but none of the headword own lemma fits the selected role with a numeric accent (rows of a homographic other lemma are a different word): 暴走/ボウソウ; lemma 暴走; 名詞/普通名詞/サ変可能/*; *; *; aType 0. No transfer."
+          },
+          {
+            "source": "OJAD complete query investigation",
+            "version": "Retrieved 2026-10-05; page SHA256 2dde7162a3209c14bd9f851f54b3bfaa034290c4c46dac293fc2d26b7ff79e80",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E6%9A%B4%E8%B5%B0",
+            "attribution": "University of Tokyo Minematsu/Saito Laboratory",
+            "finding": "Query returned 0 rows (); none is the exact head 暴走/ぼうそう with a dictionary-form contour. No related-word pitch transferred."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "außer Kontrolle geraten, rasen, durchdrehen. JMdict 1519480 senses 1-2, noun / suru verb: running wild, behaving recklessly; runaway (vehicle, process)",
+        "japanese": "【削除された例文 db46d785d5】 / 車が暴走しました。 / 夜中に暴走族のバイクの音がうるさかったです。",
+        "romanization": "bousou; [removed example b457c9fe69] / Kuruma ga bousou shimashita. / Yonaka ni bousouzoku no baiku no oto ga urusakatta desu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 9a6635ab3e] / Das Auto ist außer Kontrolle geraten. / Mitten in der Nacht war der Lärm der Raser-Motorräder furchtbar laut.",
+        "contexts": [
+          "Friend going overboard",
+          "Runaway car",
+          "Noisy biker gang"
+        ],
+        "lexical": "JMdict 1519480 senses 1-2, noun / suru verb: running wild, behaving recklessly; runaway (vehicle, process)",
+        "register": "neutral",
+        "transitivity": "intransitive (Xが暴走する)",
+        "conjugation": "noun; suru verb (暴走する)",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 171i-n4-enrichment-vocab-n4-1274; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "e7bcca3fd9d7647d418fd71244d4241f4e95ef0b37d5282f3d735af1fc99a59c",
+        "approvalHash": "39db3bcf2227b8a9231a262e4fbd7306e3101d7ba914c869eaea7a97ed0de00e"
+      }
+    },
+    {
+      "id": "vocab-n4:1280",
+      "revisionId": "cleanup-2026-11-vocab-n4-1280",
+      "state": "accepted",
+      "predecessorHash": "1c63289ff19973247dd55ce9342a8155f839ff0dbdb3556ceaba115e81a3d5e8",
+      "originalHash": "1c63289ff19973247dd55ce9342a8155f839ff0dbdb3556ceaba115e81a3d5e8",
+      "predecessorRevisionHash": "d3fa03861fb4877aecc3716915915d0986c7e79dcef332ccba87b33b0a5033f5",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Song lyrics is a common word at intermediate level. Changed: level. Every other field is unchanged from 171i-n4-enrichment-vocab-n4-1280; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N3), no source places this word: Song lyrics is a common word at intermediate level.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1280 歌詞/かし (N4, level basis estimate)",
+          "finding": "Song lyrics is a common word at intermediate level."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1280",
+          "finding": "Song lyrics is a common word at intermediate level."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row. Exact whole 歌詞/カシ; lemma 歌詞; 名詞/普通名詞/一般/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@93027275",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 歌詞/カシ; lemma 歌詞; 名詞/普通名詞/一般/*; *; *; aType 1.",
+            "match": {
+              "word": "歌詞",
+              "reading": "かし",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 歌詞/かし \"Liedtext\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Liedtext. JMdict 1193280 sense 1, noun: song lyrics, words of a song",
+        "japanese": "【削除された例文 e89dbdf337】 / この歌の歌詞が素敵です。 / 歌詞を見ながら歌ってもいいですか。",
+        "romanization": "kashi; [removed example c522d54645] / Kono uta no kashi ga suteki desu. / Kashi o minagara utatte mo ii desu ka. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz bce62d100b] / Der Text dieses Liedes ist wunderschön. / Darf ich beim Singen auf den Text schauen?",
+        "contexts": [
+          "Forgetting the words",
+          "Praising a song",
+          "Karaoke request"
+        ],
+        "lexical": "JMdict 1193280 sense 1, noun: song lyrics, words of a song",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 171i-n4-enrichment-vocab-n4-1280; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "6b10b4ab464d073d94c28f976f160165dadb81bed4779e90d3e95f6e2c3cb369",
+        "approvalHash": "a592d9e9e12f77d56ee51648d842af6fbf2e39c57de746ff0b9cb5ced6a17d7c"
+      }
+    },
+    {
+      "id": "vocab-n4:1288",
+      "revisionId": "cleanup-2026-11-vocab-n4-1288",
+      "state": "accepted",
+      "predecessorHash": "732d93e43a9e885714708b839009c6184258a8afbd938ab42645c845f162d6ff",
+      "originalHash": "732d93e43a9e885714708b839009c6184258a8afbd938ab42645c845f162d6ff",
+      "predecessorRevisionHash": "326951a840de0537eb947c15e5364574793d98ff2c1d824bce2c3b501e404600",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Ranking or placing is intermediate vocabulary. Changed: level. Every other field is unchanged from 171j-n4-enrichment-vocab-n4-1288; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N3), no source places this word: Ranking or placing is intermediate vocabulary.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1288 順位/じゅんい (N4, level basis estimate)",
+          "finding": "Ranking or placing is intermediate vocabulary."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1288",
+          "finding": "Ranking or placing is intermediate vocabulary."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row. Exact whole 順位/ジュンイ; lemma 順位; 名詞/普通名詞/一般/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@144591624",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 順位/ジュンイ; lemma 順位; 名詞/普通名詞/一般/*; *; *; aType 1.",
+            "match": {
+              "word": "順位",
+              "reading": "じゅんい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 順位/じゅんい \"Rangfolge\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Platzierung, Rang, Rangfolge. JMdict 1342260 sense 1, noun: order, rank, position (e.g. in a race), precedence",
+        "japanese": "【削除された例文 2b4e50ecda】 / テストの順位が発表されました。 / リーグでのチームの順位が三位に上がりました。",
+        "romanization": "jun'i; [removed example 044482569f] / Tesuto no jun'i ga happyou saremashita. / Riigu de no chiimu no jun'i ga san'i ni agarimashita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz f1ad7b2656] / Die Platzierungen im Test wurden bekannt gegeben. / Unser Team ist in der Liga auf Platz drei geklettert.",
+        "contexts": [
+          "Questioning competitiveness",
+          "Exam rankings",
+          "League table"
+        ],
+        "lexical": "JMdict 1342260 sense 1, noun: order, rank, position (e.g. in a race), precedence",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 171j-n4-enrichment-vocab-n4-1288; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "a5b9af9013493d08dcd40377e9041cb11401fe3aaf0764a59e38c1feb7e95567",
+        "approvalHash": "8e66c2c76fc2c4250cd66822409976c06ace05487a3b42e0474c33c5571aee36"
+      }
+    },
+    {
+      "id": "vocab-n4:1295",
+      "revisionId": "cleanup-2026-11-vocab-n4-1295",
+      "state": "accepted",
+      "predecessorHash": "a8b91117e598ea6b60b3d37ec3608ce77a4de99f79e4781ab8736537e82c02e5",
+      "originalHash": "a8b91117e598ea6b60b3d37ec3608ce77a4de99f79e4781ab8736537e82c02e5",
+      "predecessorRevisionHash": "dbbcf3a4a0781ada77bc08a8ceb23ba62e663da4abf7656b9429f18d49c3e15d",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Formal compound for police station; beginners use 交番 and 警察, so N3 fits. Changed: level. Every other field is unchanged from 171j-n4-enrichment-vocab-n4-1295; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N3), no source places this word: Formal compound for police station; beginners use 交番 and 警察, so N3 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1295 警察署/けいさつしょ (N4, level basis estimate)",
+          "finding": "Formal compound for police station; beginners use 交番 and 警察, so N3 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1295",
+          "finding": "Formal compound for police station; beginners use 交番 and 警察, so N3 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 警察署/けいさつしょ scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E8%AD%A6%E5%AF%9F%E7%BD%B2",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 警察署/けいさつしょ scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Polizeiwache. JMdict 1252410 sense 1, noun: police station",
+        "japanese": "【削除された例文 ccc7e9a0b1】 / 財布を拾ったので、警察署に届けました。 / 事故のことで、警察署で話を聞かれました。",
+        "romanization": "keisatsusho; [removed example b8f5511bad] / Saifu o hirotta node, keisatsusho ni todokemashita. / Jiko no koto de, keisatsusho de hanashi o kikaremashita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 8a1fb64db0] / Ich habe ein Portemonnaie gefunden und es bei der Polizeiwache abgegeben. / Wegen des Unfalls wurde ich auf der Polizeiwache befragt.",
+        "contexts": [
+          "Asking for directions",
+          "Handing in a found wallet",
+          "Questioned after an accident"
+        ],
+        "lexical": "JMdict 1252410 sense 1, noun: police station",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 171j-n4-enrichment-vocab-n4-1295; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "13168a3f0b934d3a4de5ab9db1f41c351578676369a118f75db4f2203f35ad45",
+        "approvalHash": "62758619747d17cc0d3c1219816847d70bf67ea2ea9a9b57605d71eaa117bb49"
+      }
+    },
+    {
+      "id": "vocab-n4:1308",
+      "revisionId": "cleanup-2026-11-vocab-n4-1308",
+      "state": "accepted",
+      "predecessorHash": "d7a9f67a743dfb5af7671ce1a0329d512bf18c592930ca11c15e127e335a6f8c",
+      "originalHash": "d7a9f67a743dfb5af7671ce1a0329d512bf18c592930ca11c15e127e335a6f8c",
+      "predecessorRevisionHash": "3ebd5a5a37fc71c9dba75741053b19e463859aff2bb35053c2fe043560b16df0",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Formal Sino-Japanese word used in signs and news, not beginner vocabulary. Changed: level. Every other field is unchanged from 171j-n4-enrichment-vocab-n4-1308; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N2), no source places this word: Formal Sino-Japanese word used in signs and news, not beginner vocabulary.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1308 飲酒/いんしゅ (N4, level basis estimate)",
+          "finding": "Formal Sino-Japanese word used in signs and news, not beginner vocabulary."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1308",
+          "finding": "Formal Sino-Japanese word used in signs and news, not beginner vocabulary."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 飲酒/インシュ; lemma 飲酒; 名詞/普通名詞/サ変可能/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@59304014",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 飲酒/インシュ; lemma 飲酒; 名詞/普通名詞/サ変可能/*; *; *; aType 0.",
+            "match": {
+              "word": "飲酒",
+              "reading": "いんしゅ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "Nomen 飲酒/いんしゅ \"Alkoholkonsum\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Alkoholkonsum. JMdict 1169900 sense 1, noun / suru verb: drinking alcohol",
+        "japanese": "【削除された例文 9740f596a0】 / 飲酒運転は絶対にダメです。 / 二十歳になるまで、飲酒は法律で禁止されています。",
+        "romanization": "inshu; [removed example 5ba2e6dca0] / Inshu unten wa zettai ni dame desu. / Hatachi ni naru made, inshu wa houritsu de kinshi sarete imasu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 399317dfd7] / Alkohol am Steuer ist absolut verboten. / Bis man 20 ist, ist Alkoholtrinken gesetzlich verboten.",
+        "contexts": [
+          "Health interview",
+          "Drink-driving warning",
+          "Legal drinking age"
+        ],
+        "lexical": "JMdict 1169900 sense 1, noun / suru verb: drinking alcohol",
+        "register": "written / formal",
+        "transitivity": "Nonverb (also intransitive as 飲酒する)",
+        "conjugation": "noun; suru verb (飲酒する)",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 171j-n4-enrichment-vocab-n4-1308; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "cad9aaf5f5aaff226e07fa6fee9cd660c3016cae1e970fc2797f9e223e6ad467",
+        "approvalHash": "d90f37f2c36c8d19e23fe6cded9995ce8ffa803fc59259ff4fed1141d13a6d0a"
+      }
+    },
+    {
+      "id": "vocab-n4:1323",
+      "revisionId": "cleanup-2026-11-vocab-n4-1323",
+      "state": "accepted",
+      "predecessorHash": "d92d7f0be9ac0e0b5e7471cebf34d8053a85fc8eda0640f2e42859404cac8872",
+      "originalHash": "d92d7f0be9ac0e0b5e7471cebf34d8053a85fc8eda0640f2e42859404cac8872",
+      "predecessorRevisionHash": "689c4f0c97a811441105eb646cbd95f459ac5741de9cc00f0364bd4087852850",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Useful but intermediate compound (private room) beyond the N4 core. Changed: level. Every other field is unchanged from 142e-n4-enrichment-1323; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N3), no source places this word: Useful but intermediate compound (private room) beyond the N4 core.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1323 個室/こしつ (N4, level basis estimate)",
+          "finding": "Useful but intermediate compound (private room) beyond the N4 core."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1323",
+          "finding": "Useful but intermediate compound (private room) beyond the N4 core."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Individually inspected exact whole 個室/コシツ; lemma 個室; 名詞/普通名詞/一般/*; *; *; aType 0. JMdict1264750privateroom1/diningroom2 selected, toiletstall3excluded. Ambiguousoriginal個室のレストラン reservationclarified to actual room withのscope; distincthospitalcontext appended;1222761540.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@122276154",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Individually inspected exact whole 個室/コシツ; lemma 個室; 名詞/普通名詞/一般/*; *; *; aType 0. JMdict1264750privateroom1/diningroom2 selected, toiletstall3excluded. Ambiguousoriginal個室のレストラン reservationclarified to actual room withのscope; distincthospitalcontext appended;1222761540.",
+            "match": {
+              "word": "個室",
+              "reading": "こしつ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "JMdict1264750privateroom1/diningroom2 selected, toiletstall3excluded. Ambiguousoriginal個室のレストラン reservationclarified to actual room withのscope; distincthospitalcontext appended;1222761540."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Einzelzimmer; Separee, Privatraum. JMdict1264750privateroom1/diningroom2 selected, toiletstall3excluded. Ambiguousoriginal個室のレストラン reservationclarified to actual room withのscope; distincthospitalcontext appended;1222761540.",
+        "japanese": "【削除された例文 762bbba685】 / レストランの個室を予約しました。 / 入院中は個室を希望しています。",
+        "romanization": "koshitsu; [removed example eb07cea683] / Resutoran no koshitsu o yoyaku shimashita. / Nyūin-chū wa koshitsu o kibō shite imasu.. Individually read Modified Hepburn, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 37c034f9fb] / Ich habe einen privaten Essraum in einem Restaurant reserviert. / Während des Krankenhausaufenthalts wünsche ich mir ein Einzelzimmer.",
+        "contexts": [
+          "Mit Freunden einen abgetrennten Caféraum nutzen.",
+          "Einen privaten Raum statt eines ganzen Restaurants reservieren.",
+          "Für einen Krankenhausaufenthalt ein Einzelzimmer wünschen."
+        ],
+        "lexical": "JMdict1264750privateroom1/diningroom2 selected, toiletstall3excluded. Ambiguousoriginal個室のレストラン reservationclarified to actual room withのscope; distincthospitalcontext appended;1222761540.",
+        "register": "個室 ist ein eigener oder abgetrennter Raum. Im Restaurant ist damit ein separates Esszimmer oder Separee gemeint; in einem Krankenhaus kann es ein Einzelzimmer sein. 個室を予約する heißt, einen solchen Raum zu reservieren. Die beiden Gastronomiebeispiele beschreiben keine Reservierung des gesamten Restaurants.",
+        "transitivity": "JMdict1264750privateroom1/diningroom2 selected, toiletstall3excluded. Ambiguousoriginal個室のレストラン reservationclarified to actual room withのscope; distincthospitalcontext appended;1222761540.",
+        "conjugation": "Nonverb; JMdict1264750privateroom1/diningroom2 selected, toiletstall3excluded. Ambiguousoriginal個室のレストラン reservationclarified to actual room withのscope; distincthospitalcontext appended;1222761540.",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 142e-n4-enrichment-1323; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "1dc2cb93a089e005984c7ac3f6b3e192603328bcc3801644295ad5665816e4cb",
+        "approvalHash": "6c040f1473671349ce50a8af67a64b62869c3f2cc8cc925aab5065b2570a19d0"
+      }
+    },
+    {
+      "id": "vocab-n4:1326",
+      "revisionId": "cleanup-2026-11-vocab-n4-1326",
+      "state": "accepted",
+      "predecessorHash": "1fd15a73f6655c93de2fa0bd024569fabc7ffcd388d8e6522d907fd098fee3f0",
+      "originalHash": "1fd15a73f6655c93de2fa0bd024569fabc7ffcd388d8e6522d907fd098fee3f0",
+      "predecessorRevisionHash": "180a98c11253615e8687b875fc09463401b4188e5f56d6d85e91f23faf719f85",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Abstract formal word (real existence) typical of N2 reading. Changed: level. Every other field is unchanged from 172a-n4-enrichment-vocab-n4-1326; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N2), no source places this word: Abstract formal word (real existence) typical of N2 reading.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1326 実在/じつざい (N4, level basis estimate)",
+          "finding": "Abstract formal word (real existence) typical of N2 reading."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1326",
+          "finding": "Abstract formal word (real existence) typical of N2 reading."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole rows exist but none of the headword own lemma fits the selected role with a numeric accent (rows of a homographic other lemma are a different word): 実在/ジツザイ; lemma 実在; 名詞/普通名詞/サ変可能/*; *; *; aType 0. No transfer. Query returned 0 rows (); none is the exact head 実在/じつざい with a dictionary-form contour. No related-word pitch transferred.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%AE%9F%E5%9C%A8",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole rows exist but none of the headword own lemma fits the selected role with a numeric accent (rows of a homographic other lemma are a different word): 実在/ジツザイ; lemma 実在; 名詞/普通名詞/サ変可能/*; *; *; aType 0. No transfer."
+          },
+          {
+            "source": "OJAD complete query investigation",
+            "version": "Retrieved 2026-10-05; page SHA256 0264ad523e30695f4d42a94b5c3ea4bbed9cdfbfdfb7d8f9cb5858b490511393",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E5%AE%9F%E5%9C%A8",
+            "attribution": "University of Tokyo Minematsu/Saito Laboratory",
+            "finding": "Query returned 0 rows (); none is the exact head 実在/じつざい with a dictionary-form contour. No related-word pitch transferred."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "reale Existenz, wirklich existieren. JMdict 1321130 sense 1, noun / suru verb / no-adjective: actual existence, existing in real life",
+        "japanese": "【削除された例文 13291c08da】 / この映画の主人公は、実在した人物です。 / この物語はフィクションで、実在の人物とは関係ありません。",
+        "romanization": "jitsuzai; [removed example 30097c1948] / Kono eiga no shujinkou wa, jitsuzai shita jinbutsu desu. / Kono monogatari wa fikushon de, jitsuzai no jinbutsu to wa kankei arimasen. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 63c85b7cfb] / Die Hauptfigur dieses Films hat wirklich gelebt. / Diese Geschichte ist frei erfunden und hat nichts mit realen Personen zu tun.",
+        "contexts": [
+          "Surprised at a real animal",
+          "Film based on a real person",
+          "Fiction disclaimer"
+        ],
+        "lexical": "JMdict 1321130 sense 1, noun / suru verb / no-adjective: actual existence, existing in real life",
+        "register": "neutral to slightly formal",
+        "transitivity": "intransitive as 実在する (Xが実在する)",
+        "conjugation": "noun; suru verb (実在する)",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 172a-n4-enrichment-vocab-n4-1326; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "f878cc089e311952f1e7fc57c1de6131ea5b00f1e3586dc392a1f9f1f0c08878",
+        "approvalHash": "db78e9f177785b58fe6af41b584f9ebe9808d8b660f8b90b4c770139917b5738"
+      }
+    },
+    {
+      "id": "vocab-n4:1328",
+      "revisionId": "cleanup-2026-11-vocab-n4-1328",
+      "state": "accepted",
+      "predecessorHash": "562f7498dc68c4df8ee69b1de72b52d78ac6750815d5ef90ebb4c14eece9a606",
+      "originalHash": "562f7498dc68c4df8ee69b1de72b52d78ac6750815d5ef90ebb4c14eece9a606",
+      "predecessorRevisionHash": "90bf6a92ebc7f645fbc22593d3d921c2e2a689a4b3af658879b85c19ae9e711a",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Literary compound for nightmare; N2 level rather than beginner. Changed: level. Every other field is unchanged from 142e-n4-enrichment-1328; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N2), no source places this word: Literary compound for nightmare; N2 level rather than beginner.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1328 悪夢/あくむ (N4, level basis estimate)",
+          "finding": "Literary compound for nightmare; N2 level rather than beginner."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1328",
+          "finding": "Literary compound for nightmare; N2 level rather than beginner."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Individually inspected exact whole 悪夢/アクム; lemma 悪夢; 名詞/普通名詞/一般/*; *; *; aType 1. JMdict1152530nightmare1;418561221 retained. Metaphoricalsimile from literalnoun appended distinct from two sleepingcontexts.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@41856122",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Individually inspected exact whole 悪夢/アクム; lemma 悪夢; 名詞/普通名詞/一般/*; *; *; aType 1. JMdict1152530nightmare1;418561221 retained. Metaphoricalsimile from literalnoun appended distinct from two sleepingcontexts.",
+            "match": {
+              "word": "悪夢",
+              "reading": "あくむ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "JMdict1152530nightmare1;418561221 retained. Metaphoricalsimile from literalnoun appended distinct from two sleepingcontexts."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Albtraum. JMdict1152530nightmare1;418561221 retained. Metaphoricalsimile from literalnoun appended distinct from two sleepingcontexts.",
+        "japanese": "【削除された例文 3000fb9d9e】 / 昨夜悪夢を見ました。 / あの一日は悪夢のようでした。",
+        "romanization": "akumu; [removed example e136d75c14] / Sakuya akumu o mimashita. / Ano ichinichi wa akumu no yō deshita.. Individually read Modified Hepburn, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 55af549c9b] / Letzte Nacht hatte ich einen Albtraum. / Dieser Tag war wie ein Albtraum.",
+        "contexts": [
+          "Durch einen Albtraum nachts aufwachen.",
+          "Einen nächtlichen Albtraum berichten.",
+          "Einen sehr unangenehmen Tag mit einem Albtraum vergleichen."
+        ],
+        "lexical": "JMdict1152530nightmare1;418561221 retained. Metaphoricalsimile from literalnoun appended distinct from two sleepingcontexts.",
+        "register": "悪夢 ist ein Albtraum. 悪夢を見る heißt, einen Albtraum zu haben; 悪夢で目が覚める, davon aufzuwachen. Das Nomen steht auch in 悪夢のような für einen bildlichen Vergleich mit einem sehr unangenehmen Erlebnis.",
+        "transitivity": "JMdict1152530nightmare1;418561221 retained. Metaphoricalsimile from literalnoun appended distinct from two sleepingcontexts.",
+        "conjugation": "Nonverb; JMdict1152530nightmare1;418561221 retained. Metaphoricalsimile from literalnoun appended distinct from two sleepingcontexts.",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 142e-n4-enrichment-1328; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "3943a7ca399dd07f7df280b52caefb66846f010e5b6c8acabc65e4d64f330f9c",
+        "approvalHash": "7ffeaa1f2be8779e18314ac16053a7037143eb701688037d56105337b058c607"
+      }
+    },
+    {
+      "id": "vocab-n4:1330",
+      "revisionId": "cleanup-2026-11-vocab-n4-1330",
+      "state": "accepted",
+      "predecessorHash": "2f3e742cd163e0528d350d46c8f96166766b3a58219051e63f3d522049787028",
+      "originalHash": "2f3e742cd163e0528d350d46c8f96166766b3a58219051e63f3d522049787028",
+      "predecessorRevisionHash": "166088fb90a7a9a5f384898b63ff1e6e28e8a5ccbe2f5ece11b5f741aab08859",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N1"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Formal compound (wife and children) found in written language; N1. Changed: level. Every other field is unchanged from 172a-n4-enrichment-vocab-n4-1330; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N1), no source places this word: Formal compound (wife and children) found in written language; N1.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1330 妻子/さいし (N4, level basis estimate)",
+          "finding": "Formal compound (wife and children) found in written language; N1."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1330",
+          "finding": "Formal compound (wife and children) found in written language; N1."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row. Exact whole 妻子/サイシ; lemma 妻子; 名詞/普通名詞/一般/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@126989434",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 妻子/サイシ; lemma 妻子; 名詞/普通名詞/一般/*; *; *; aType 1.",
+            "match": {
+              "word": "妻子",
+              "reading": "さいし",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 妻子/さいし \"Frau und Kinder\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Frau und Kinder. JMdict 1294340 sense 1, noun: wife and children",
+        "japanese": "【削除された例文 6425721ff7】 / 彼は妻子を養っています。 / 彼は妻子を国に残して、一人で日本に働きに来ました。",
+        "romanization": "saishi; [removed example 822dfaa6d6] / Kare wa saishi o yashinatte imasu. / Kare wa saishi o kuni ni nokoshite, hitori de Nihon ni hataraki ni kimashita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 0ca8928fc2] / Er ernährt Frau und Kinder. / Er hat Frau und Kinder in der Heimat zurückgelassen und ist allein zum Arbeiten nach Japan gekommen.",
+        "contexts": [
+          "Gossip about a married man",
+          "Breadwinner",
+          "Working abroad alone"
+        ],
+        "lexical": "JMdict 1294340 sense 1, noun: wife and children",
+        "register": "slightly formal / written",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 172a-n4-enrichment-vocab-n4-1330; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "7495ee379babea6f595daaba506792ba41a54b834e3be258c31385d216499d42",
+        "approvalHash": "e1fb54c5f097721c9ef474561dbb8c1b394d59fb793cbf425a47ea1c23490b48"
+      }
+    },
+    {
+      "id": "vocab-n4:1333",
+      "revisionId": "cleanup-2026-11-vocab-n4-1333",
+      "state": "accepted",
+      "predecessorHash": "0b0b1aa33fc3ba63ae06c7f068f84bbadaca6b4750573e3412f0defc081f794c",
+      "originalHash": "0b0b1aa33fc3ba63ae06c7f068f84bbadaca6b4750573e3412f0defc081f794c",
+      "predecessorRevisionHash": "e41ded9af0395769e7ccc1a42fff1733d37ce720e81cbc052e150f4d6fc16c1f",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N1"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Legal or formal term for suspicion; advanced vocabulary. Changed: level. Every other field is unchanged from 172a-n4-enrichment-vocab-n4-1333; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N1), no source places this word: Legal or formal term for suspicion; advanced vocabulary.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1333 嫌疑/けんぎ (N4, level basis estimate)",
+          "finding": "Legal or formal term for suspicion; advanced vocabulary."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1333",
+          "finding": "Legal or formal term for suspicion; advanced vocabulary."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1,3] via exact UniDic row. Exact whole 嫌疑/ケンギ; lemma 嫌疑; 名詞/普通名詞/一般/*; *; *; aType 1,3.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@118714322",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1,
+              3
+            ],
+            "finding": "Exact whole 嫌疑/ケンギ; lemma 嫌疑; 名詞/普通名詞/一般/*; *; *; aType 1,3.",
+            "match": {
+              "word": "嫌疑",
+              "reading": "けんぎ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 嫌疑/けんぎ \"Verdacht\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Verdacht. JMdict 1257320 sense 1, noun: suspicion (of having committed a crime, wrongdoing)",
+        "japanese": "その男は盗みの嫌疑で警察に呼ばれました。 / 彼に嫌疑がかかっています。 / 調べた結果、彼の嫌疑は晴れました。",
+        "romanization": "kengi; Sono otoko wa nusumi no kengi de keisatsu ni yobaremashita. / Kare ni kengi ga kakatte imasu. / Shirabeta kekka, kare no kengi wa haremashita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Der Mann wurde wegen Diebstahlsverdachts zur Polizei bestellt. / Er steht unter Verdacht. / Nach den Ermittlungen war er vom Verdacht befreit.",
+        "contexts": [
+          "Summoned by the police",
+          "Under suspicion",
+          "Cleared after investigation"
+        ],
+        "lexical": "JMdict 1257320 sense 1, noun: suspicion (of having committed a crime, wrongdoing)",
+        "register": "formal / legal",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 172a-n4-enrichment-vocab-n4-1333; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "78e74d6e16f89bafc7ba5cf35c615cc237b6b6e83946afae936d4965b44417d2",
+        "approvalHash": "8dda69db19476d89ad14b2426e09f0ff0be29d38191e16998c777f852f8837a4"
+      }
+    },
+    {
+      "id": "vocab-n4:1335",
+      "revisionId": "cleanup-2026-11-vocab-n4-1335",
+      "state": "accepted",
+      "predecessorHash": "2a2769471c26f4046572235490c2b2953d2375f4ef637a1428eeaa21f7dcb478",
+      "originalHash": "2a2769471c26f4046572235490c2b2953d2375f4ef637a1428eeaa21f7dcb478",
+      "predecessorRevisionHash": "a153bd1aa0e691d640990c1d4a1db6a2f41729a0f8e03103c65169c64965af72",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Formal compound (harmless) used in technical and written contexts. Changed: level. Every other field is unchanged from 172a-n4-enrichment-vocab-n4-1335; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N2), no source places this word: Formal compound (harmless) used in technical and written contexts.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1335 無害/むがい (N4, level basis estimate)",
+          "finding": "Formal compound (harmless) used in technical and written contexts."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1335",
+          "finding": "Formal compound (harmless) used in technical and written contexts."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1] via exact UniDic row. Exact whole 無害/ムガイ; lemma 無害; 名詞/普通名詞/形状詞可能/*; *; *; aType 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@258058952",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exact whole 無害/ムガイ; lemma 無害; 名詞/普通名詞/形状詞可能/*; *; *; aType 1.",
+            "match": {
+              "word": "無害",
+              "reading": "むがい",
+              "grammaticalForm": "名詞/普通名詞/形状詞可能/*; *; *",
+              "sense": "Adjektiv 無害/むがい \"harmlos\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "harmlos. JMdict 1611870 sense 1, na-adjective / no-adjective / noun: harmless",
+        "japanese": "【削除された例文 dab1824b5f】 / この虫は無害です。 / 彼は無害そうに見えますが、怒るととても怖いです。",
+        "romanization": "mugai; [removed example 668c027222] / Kono mushi wa mugai desu. / Kare wa mugai sou ni miemasu ga, okoru to totemo kowai desu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz eb766bd346] / Dieses Insekt ist harmlos. / Er wirkt harmlos, aber wenn er wütend wird, ist er richtig furchteinflößend.",
+        "contexts": [
+          "Doubts about food additives",
+          "Reassuring about an insect",
+          "Deceptively harmless person"
+        ],
+        "lexical": "JMdict 1611870 sense 1, na-adjective / no-adjective / noun: harmless",
+        "register": "neutral to technical",
+        "transitivity": "Nonverb",
+        "conjugation": "na-adjective (無害な, 無害だ, 無害そう)",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 172a-n4-enrichment-vocab-n4-1335; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "91d2f75d075cb9de19fee87e379d935293d75770b74f53705f948359c389e591",
+        "approvalHash": "e7b0d80409ffadac0599adfffc321e5551eaea690dff265eec4f9a2cd2df3a09"
+      }
+    },
+    {
+      "id": "vocab-n4:1337",
+      "revisionId": "cleanup-2026-11-vocab-n4-1337",
+      "state": "accepted",
+      "predecessorHash": "ef20c82636afb3bf1b0defef8ce181b9e622d62c571816bcd3dc2d2e402da30e",
+      "originalHash": "ef20c82636afb3bf1b0defef8ce181b9e622d62c571816bcd3dc2d2e402da30e",
+      "predecessorRevisionHash": "06b806eb7c6603d62e63edabc41f3871cae7f076e1a1de3b434ca613b0bca4fb",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Specialised word (bow and arrow) not expected of beginners. Changed: level. Every other field is unchanged from 172a-n4-enrichment-vocab-n4-1337; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N2), no source places this word: Specialised word (bow and arrow) not expected of beginners.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1337 弓矢/ゆみや (N4, level basis estimate)",
+          "finding": "Specialised word (bow and arrow) not expected of beginners."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1337",
+          "finding": "Specialised word (bow and arrow) not expected of beginners."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [2] via exact UniDic row; stored primary 1 corrected to 2. Exact whole 弓矢/ユミヤ; lemma 弓矢; 名詞/普通名詞/一般/*; *; *; aType 2.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@271922864",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exact whole 弓矢/ユミヤ; lemma 弓矢; 名詞/普通名詞/一般/*; *; *; aType 2.",
+            "match": {
+              "word": "弓矢",
+              "reading": "ゆみや",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 弓矢/ゆみや \"Pfeil und Bogen\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Pfeil und Bogen. JMdict 1228550 sense 1, noun: bow and arrow",
+        "japanese": "【削除された例文 f62a4b67f5】 / 弓矢を使って狩りをしました。 / 博物館で昔の弓矢を見ました。",
+        "romanization": "yumiya; [removed example 5cb5f5c61f] / Yumiya o tsukatte kari o shimashita. / Hakubutsukan de mukashi no yumiya o mimashita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz f2183f30d5] / Ich habe mit Pfeil und Bogen gejagt. / Im Museum habe ich alte Bögen und Pfeile gesehen.",
+        "contexts": [
+          "Traditional Ainu dance",
+          "Hunting",
+          "Museum visit"
+        ],
+        "lexical": "JMdict 1228550 sense 1, noun: bow and arrow",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 172a-n4-enrichment-vocab-n4-1337; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "7ff643fcbf6b347fb12207d20e427c00c6792fe39767b06a49541b560c21729a",
+        "approvalHash": "554daeb31dacf4434245903e708878c243636f1c1396180b50e0a295374a7965"
+      }
+    },
+    {
+      "id": "vocab-n4:1338",
+      "revisionId": "cleanup-2026-11-vocab-n4-1338",
+      "state": "accepted",
+      "predecessorHash": "87577663f2c9b91c8cf44c7efd7d65e94971cb71a15196c3b81cfa9e27bf5f22",
+      "originalHash": "87577663f2c9b91c8cf44c7efd7d65e94971cb71a15196c3b81cfa9e27bf5f22",
+      "predecessorRevisionHash": "af559c21d9b5c5eab8f8035b65f2677456739239436a7b3b5c1908f7a97d6a3b",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N1"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Literary word for calamity; advanced vocabulary. Changed: level. Every other field is unchanged from 172a-n4-enrichment-vocab-n4-1338; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N1), no source places this word: Literary word for calamity; advanced vocabulary.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1338 災い/わざわい (N4, level basis estimate)",
+          "finding": "Literary word for calamity; advanced vocabulary."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1338",
+          "finding": "Literary word for calamity; advanced vocabulary."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 災い/ワザワイ; lemma 災い; 名詞/普通名詞/サ変可能/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@282136634",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 災い/ワザワイ; lemma 災い; 名詞/普通名詞/サ変可能/*; *; *; aType 0.",
+            "match": {
+              "word": "災い",
+              "reading": "わざわい",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "Nomen 災い/わざわい \"Unheil\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Unheil. JMdict 1295080 sense 1, noun: disaster, calamity, misfortune, trouble",
+        "japanese": "【削除された例文 a079efaac3】 / 余計なことを言うな。口は災いのもとだよ。 / 電車に遅れたおかげで事故にあわなかった。災い転じて福となす、だね。",
+        "romanization": "wazawai; [removed example 75184844c4] / Yokei na koto o iu na. Kuchi wa wazawai no moto da yo. / Densha ni okureta okage de jiko ni awanakatta. Wazawai tenjite fuku to nasu, da ne. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz dbf67f138c] / Sag nichts Unnötiges. Wer zu viel redet, handelt sich nur Ärger ein. / Weil ich den Zug verpasst habe, bin ich nicht in den Unfall geraten. Glück im Unglück, was?",
+        "contexts": [
+          "Giving a protective charm",
+          "Proverb about loose talk",
+          "Blessing in disguise"
+        ],
+        "lexical": "JMdict 1295080 sense 1, noun: disaster, calamity, misfortune, trouble",
+        "register": "slightly literary; common in proverbs",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 172a-n4-enrichment-vocab-n4-1338; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "7d5e4d7a7eadf21e2cfb2d6fdabb28478c3a2dee4fcd22230eb5d5b299b21751",
+        "approvalHash": "cae762cd55ceba176779b51741b61fd7d91248bfbbfba40fa53f6064863dbb3a"
+      }
+    },
+    {
+      "id": "vocab-n4:1341",
+      "revisionId": "cleanup-2026-11-vocab-n4-1341",
+      "state": "accepted",
+      "predecessorHash": "d66d947e59fb415654c95902a9dbf80f1fb78b51a2d961f70379bceda40d971e",
+      "originalHash": "d66d947e59fb415654c95902a9dbf80f1fb78b51a2d961f70379bceda40d971e",
+      "predecessorRevisionHash": "d944f4fff5e4c4433a95c82c84710755cbf153384167656778fec42cd1d9f154",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): News vocabulary (earthquake disaster) at N2 level. Changed: level. Every other field is unchanged from 172a-n4-enrichment-vocab-n4-1341; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N2), no source places this word: News vocabulary (earthquake disaster) at N2 level.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1341 震災/しんさい (N4, level basis estimate)",
+          "finding": "News vocabulary (earthquake disaster) at N2 level."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1341",
+          "finding": "News vocabulary (earthquake disaster) at N2 level."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row. Exact whole 震災/シンサイ; lemma 震災; 名詞/普通名詞/一般/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@142702843",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 震災/シンサイ; lemma 震災; 名詞/普通名詞/一般/*; *; *; aType 0.",
+            "match": {
+              "word": "震災",
+              "reading": "しんさい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 震災/しんさい \"Erdbebenkatastrophe\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Erdbebenkatastrophe. JMdict 1366360 sense 1, noun: earthquake disaster",
+        "japanese": "【削除された例文 0d8d53adf2】 / 震災から十年が経ちました。 / 震災に備えて、家に水と食べ物を用意しています。",
+        "romanization": "shinsai; [removed example 1c64afd053] / Shinsai kara juunen ga tachimashita. / Shinsai ni sonaete, ie ni mizu to tabemono o youi shite imasu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz ebd36813d4] / Seit der Erdbebenkatastrophe sind zehn Jahre vergangen. / Für den Fall eines Erdbebens habe ich zu Hause Wasser und Lebensmittel vorrätig.",
+        "contexts": [
+          "Lasting trauma",
+          "Anniversary of the disaster",
+          "Emergency supplies"
+        ],
+        "lexical": "JMdict 1366360 sense 1, noun: earthquake disaster",
+        "register": "neutral to formal",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 172a-n4-enrichment-vocab-n4-1341; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "bb8de5ce3b11e6b3f3080fd955102250392770a1c957fa8ae6efc8cc21ad830b",
+        "approvalHash": "28fb05cbf4b47c590cfb74735c5bf7d29ee0e46abc7fb38d80327b719d25f668"
+      }
+    },
+    {
+      "id": "vocab-n4:1343",
+      "revisionId": "cleanup-2026-11-vocab-n4-1343",
+      "state": "accepted",
+      "predecessorHash": "be476d38c8b25c6529d5c479447cec7c4b4f07061aeb319cb1663db2aa68f1c4",
+      "originalHash": "be476d38c8b25c6529d5c479447cec7c4b4f07061aeb319cb1663db2aa68f1c4",
+      "predecessorRevisionHash": "432137a41611fc761d9c354296dfd9a3bdd99465f972f063d6a9140c509b1f92",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N1"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Legal and crime term (accomplice), advanced vocabulary. Changed: level. Every other field is unchanged from 172a-n4-enrichment-vocab-n4-1343; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N1), no source places this word: Legal and crime term (accomplice), advanced vocabulary.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1343 共犯者/きょうはんしゃ (N4, level basis estimate)",
+          "finding": "Legal and crime term (accomplice), advanced vocabulary."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1343",
+          "finding": "Legal and crime term (accomplice), advanced vocabulary."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 共犯者/きょうはんしゃ scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%85%B1%E7%8A%AF%E8%80%85",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 共犯者/きょうはんしゃ scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Mittäter. JMdict 1235120 sense 1, noun: accomplice, co-conspirator",
+        "japanese": "【削除された例文 d34a401e55】 / 共犯者が逮捕されました。 / ケーキを食べたのは私だけじゃないよ。妹も共犯者だよ。",
+        "romanization": "kyouhansha; [removed example 85bbf49915] / Kyouhansha ga taiho saremashita. / Keeki o tabeta no wa watashi dake ja nai yo. Imouto mo kyouhansha da yo. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 5c4db2beea] / Der Mittäter wurde verhaftet. / Ich hab den Kuchen nicht allein gegessen – meine Schwester ist Mittäterin!",
+        "contexts": [
+          "Police investigation report",
+          "Arrest news",
+          "Joking about eaten cake"
+        ],
+        "lexical": "JMdict 1235120 sense 1, noun: accomplice, co-conspirator",
+        "register": "neutral; legal / news, also jokingly colloquial",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 172a-n4-enrichment-vocab-n4-1343; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "9cdd67dbdda7d8afb01fb7cb7b43fe3cdc3fd4fa2d68a227e0808aa65d3ff4e3",
+        "approvalHash": "b0c2aa42ebc34beea34a62138521b00e8caf75c1f980056fa4d2b1a8c961e018"
+      }
+    },
+    {
+      "id": "vocab-n4:1346",
+      "revisionId": "cleanup-2026-11-vocab-n4-1346",
+      "state": "accepted",
+      "predecessorHash": "e6ee9db401047cae242e200c5ae5349947799c4ed79203190cb1098bdb4673f3",
+      "originalHash": "e6ee9db401047cae242e200c5ae5349947799c4ed79203190cb1098bdb4673f3",
+      "predecessorRevisionHash": "e77323a1b5d4749b37727beb87b22be0837695d244afffa488f4f76c56b1a964",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Colloquial but non-basic word (hidden gem spot) at N2. Changed: level. Every other field is unchanged from 172b-n4-enrichment-vocab-n4-1346; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N2), no source places this word: Colloquial but non-basic word (hidden gem spot) at N2.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1346 穴場/あなば (N4, level basis estimate)",
+          "finding": "Colloquial but non-basic word (hidden gem spot) at N2."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1346",
+          "finding": "Colloquial but non-basic word (hidden gem spot) at N2."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row; stored primary 3 corrected to 0. Exact whole 穴場/アナバ; lemma 穴場; 名詞/普通名詞/一般/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@45159741",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 穴場/アナバ; lemma 穴場; 名詞/普通名詞/一般/*; *; *; aType 0.",
+            "match": {
+              "word": "穴場",
+              "reading": "あなば",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 穴場/あなば \"Geheimtipp\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Geheimtipp. JMdict 1254570 sense 1, noun: little-known good spot, hidden gem",
+        "japanese": "【削除された例文 32ee5d7905】 / 花火を見るなら、この公園が穴場ですよ。 / 週末でも空いている、穴場のスキー場を探しています。",
+        "romanization": "anaba; [removed example 8d24a0b336] / Hanabi o miru nara, kono kouen ga anaba desu yo. / Shuumatsu demo suite iru, anaba no sukiijou o sagashite imasu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 7dce0f2995] / Wenn ihr das Feuerwerk sehen wollt, ist dieser Park ein Geheimtipp. / Ich suche ein Skigebiet als Geheimtipp, das auch am Wochenende nicht überlaufen ist.",
+        "contexts": [
+          "Recommending a restaurant",
+          "Best fireworks viewing spot",
+          "Planning a ski trip"
+        ],
+        "lexical": "JMdict 1254570 sense 1, noun: little-known good spot, hidden gem",
+        "register": "colloquial / neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 172b-n4-enrichment-vocab-n4-1346; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "da0b0c1144563c57bd1d6f3341fa4ab146223ce510dfbbeb6fdc00b297131ed8",
+        "approvalHash": "c26a73d2776e1712efadd79fcca893f130f5cecf4bd88fe8625aa70b9288ea7f"
+      }
+    },
+    {
+      "id": "vocab-n4:1347",
+      "revisionId": "cleanup-2026-11-vocab-n4-1347",
+      "state": "accepted",
+      "predecessorHash": "eba9d1acf9f97ff7460af8e737d7e8d3d319b8a9a88d88cb5b1f11ae788e5979",
+      "originalHash": "eba9d1acf9f97ff7460af8e737d7e8d3d319b8a9a88d88cb5b1f11ae788e5979",
+      "predecessorRevisionHash": "a6ece74e714cbbab78d3f6cc5c34ba9b8c0006d751f11f0e247b755479b7bae3",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Lexicalised everyday word for nostril, but 穴 itself is N3, so N3 fits. Changed: level. Every other field is unchanged from 172b-n4-enrichment-vocab-n4-1347; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N3), no source places this word: Lexicalised everyday word for nostril, but 穴 itself is N3, so N3 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1347 鼻の穴/はなのあな (N4, level basis estimate)",
+          "finding": "Lexicalised everyday word for nostril, but 穴 itself is N3, so N3 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1347",
+          "finding": "Lexicalised everyday word for nostril, but 穴 itself is N3, so N3 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 鼻の穴/はなのあな scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E9%BC%BB%E3%81%AE%E7%A9%B4",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 鼻の穴/はなのあな scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Nasenloch. JMdict 2523870 sense 1, expression / noun: nostril",
+        "japanese": "鼻血が出たので、鼻の穴にティッシュを詰めました。 / 弟は鼻の穴をふくらませて、得意そうに話しました。 / お医者さんが、ライトで鼻の穴の中を見ました。",
+        "romanization": "hananoana; Hanaji ga deta node, hana no ana ni tisshu o tsumemashita. / Otouto wa hana no ana o fukuramasete, tokui sou ni hanashimashita. / Oishasan ga, raito de hana no ana no naka o mimashita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Weil ich Nasenbluten hatte, habe ich mir ein Taschentuch ins Nasenloch gestopft. / Mein kleiner Bruder erzählte mit geblähten Nasenflügeln ganz stolz davon. / Der Arzt hat mir mit einer Lampe in die Nasenlöcher geleuchtet.",
+        "contexts": [
+          "Nosebleed",
+          "Proud little brother",
+          "At the doctor's"
+        ],
+        "lexical": "JMdict 2523870 sense 1, expression / noun: nostril",
+        "register": "neutral / colloquial",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 172b-n4-enrichment-vocab-n4-1347; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "eddadbb91ba9bbf0f83a75ab661f21abd8b04b69be0fc61294aa45315f5c3a23",
+        "approvalHash": "926aa1d81c3a41ff5cbbb5e242da643c37216ba88f40f7766229f6d9f47aa540"
+      }
+    },
+    {
+      "id": "vocab-n4:1350",
+      "revisionId": "cleanup-2026-11-vocab-n4-1350",
+      "state": "accepted",
+      "predecessorHash": "afb99b5c73fb11221d8a2d0bba9068d00857f253fa1af011281d9ee525798e1c",
+      "originalHash": "afb99b5c73fb11221d8a2d0bba9068d00857f253fa1af011281d9ee525798e1c",
+      "predecessorRevisionHash": "fd0df34db7034c18baf2d5c82d48a486265bed4b0a44a3159ce2f96f5108858a",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Formal adjective (wealthy) beyond beginner level. Changed: level. Every other field is unchanged from 172b-n4-enrichment-vocab-n4-1350; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N2), no source places this word: Formal adjective (wealthy) beyond beginner level.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1350 裕福/ゆうふく (N4, level basis estimate)",
+          "finding": "Formal adjective (wealthy) beyond beginner level."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1350",
+          "finding": "Formal adjective (wealthy) beyond beginner level."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [1,0] via exact UniDic row. Exact whole 裕福/ユウフク; lemma 裕福; 形状詞/一般/*/*; *; *; aType 1,0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@270766595",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1,
+              0
+            ],
+            "finding": "Exact whole 裕福/ユウフク; lemma 裕福; 形状詞/一般/*/*; *; *; aType 1,0.",
+            "match": {
+              "word": "裕福",
+              "reading": "ゆうふく",
+              "grammaticalForm": "形状詞/一般/*/*; *; *",
+              "sense": "Adjektiv 裕福/ゆうふく \"wohlhabend\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "wohlhabend. JMdict 1541830 sense 1, na-adjective / noun: wealthy, rich, affluent",
+        "japanese": "【削除された例文 1b3496c1e9】 / あの町には、裕福な人がたくさん住んでいます。 / 昔は裕福ではありませんでしたが、毎日楽しかったです。",
+        "romanization": "yuufuku; [removed example 00ee9634f1] / Ano machi ni wa, yuufuku na hito ga takusan sunde imasu. / Mukashi wa yuufuku de wa arimasen deshita ga, mainichi tanoshikatta desu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 7fd6020e85] / In dieser Stadt wohnen viele wohlhabende Leute. / Früher waren wir nicht wohlhabend, aber jeder Tag war schön.",
+        "contexts": [
+          "Envying a rich upbringing",
+          "Affluent neighbourhood",
+          "Looking back on childhood"
+        ],
+        "lexical": "JMdict 1541830 sense 1, na-adjective / noun: wealthy, rich, affluent",
+        "register": "neutral to slightly formal",
+        "transitivity": "Nonverb",
+        "conjugation": "na-adjective (裕福な, 裕福ではない)",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 172b-n4-enrichment-vocab-n4-1350; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "49fc459dcbaf6bd09132043135c4eed732caee7e3d9b0c226590a531b82ad7f2",
+        "approvalHash": "dcd4c9c7ee5f161f1b2bbfdfa0d77724a2a884d509030287b86359d3d9fc16b2"
+      }
+    },
+    {
+      "id": "vocab-n4:1360",
+      "revisionId": "cleanup-2026-11-vocab-n4-1360",
+      "state": "accepted",
+      "predecessorHash": "910d26beeaa998d018f611b1106f4901ff609cdd9598ddf9a645dde9cf881522",
+      "originalHash": "910d26beeaa998d018f611b1106f4901ff609cdd9598ddf9a645dde9cf881522",
+      "predecessorRevisionHash": "59dd272ae8e7f731c40de3e6bbc0f67084e1e19db944104cd1ac5a4572c95746",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N1"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Rare literary adverb (quietly, gracefully), clearly advanced. Changed: level. Every other field is unchanged from kana-2026-11-vocab-n4-1360; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N1), no source places this word: Rare literary adverb (quietly, gracefully), clearly advanced.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1360 しずしず/しずしず (N4, level basis estimate)",
+          "finding": "Rare literary adverb (quietly, gracefully), clearly advanced."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1360",
+          "finding": "Rare literary adverb (quietly, gracefully), clearly advanced."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Individually inspected exact whole 静々/シズシズ; lemma 静々; 副詞/*/*/*; *; *; aType 1. JMdict1750940quietly/slowly/gracefullyadverb/to1, exact1353748581. Movementmanner not static adjectivequiet.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@135374858",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Individually inspected exact whole 静々/シズシズ; lemma 静々; 副詞/*/*/*; *; *; aType 1. JMdict1750940quietly/slowly/gracefullyadverb/to1, exact1353748581. Movementmanner not static adjectivequiet. Restated for the headword しずしず (Kana-first headwords, November 2026): same word and reading, spelled in kana.",
+            "match": {
+              "word": "しずしず",
+              "reading": "しずしず",
+              "grammaticalForm": "副詞/*/*/*; *; *",
+              "sense": "JMdict1750940quietly/slowly/gracefullyadverb/to1, exact1353748581. Movementmanner not static adjectivequiet."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "ruhig und langsam, würdevoll. JMdict1750940quietly/slowly/gracefullyadverb/to1, exact1353748581. Movementmanner not static adjectivequiet.",
+        "japanese": "【削除された例文 898dddc166】 / しずしずと部屋を出ました。",
+        "romanization": "shizushizu; [removed example 8e1e2b3c1a] / Shizushizu to heya o demashita.. Individually read Modified Hepburn, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz f0f2237c3b] / Ich verließ still den Raum.",
+        "contexts": [
+          "Die ruhige Bewegung eines Bachs als Teil einer Reiseerzählung beschreiben.",
+          "Das eigene ruhige Verlassen eines Raums berichten."
+        ],
+        "lexical": "JMdict1750940quietly/slowly/gracefullyadverb/to1, exact1353748581. Movementmanner not static adjectivequiet. しずしず is usually written in kana; no kana card exists.",
+        "register": "静々 wird meist しずしず geschrieben und beschreibt eine ruhige, langsame oder würdevolle Bewegung. Es steht häufig mit と vor dem Verb: しずしずと部屋を出る. Der Ausdruck wirkt erzählerisch; er bezeichnet die Art der Bewegung und nicht bloß das Fehlen von Geräuschen.",
+        "transitivity": "JMdict1750940quietly/slowly/gracefullyadverb/to1, exact1353748581. Movementmanner not static adjectivequiet.",
+        "conjugation": "Nonverb; JMdict1750940quietly/slowly/gracefullyadverb/to1, exact1353748581. Movementmanner not static adjectivequiet.",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from kana-2026-11-vocab-n4-1360; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "a100604f884c1f153f52166bb941975b1ded4f2e0a3fc49b03bb2bda94527da8",
+        "approvalHash": "ef612bd2393ce4dd918cd80cc247321fb84ccc3e1e504dd3b333c0b6a0371f48"
+      }
+    },
+    {
+      "id": "vocab-n4:1362",
+      "revisionId": "cleanup-2026-11-vocab-n4-1362",
+      "state": "accepted",
+      "predecessorHash": "4a0b4c2e98157b89ef48daf6fa9f2009821654f07fc0eb7455d4e7ad0742da48",
+      "originalHash": "4a0b4c2e98157b89ef48daf6fa9f2009821654f07fc0eb7455d4e7ad0742da48",
+      "predecessorRevisionHash": "faaa5db7f95cd6c889dd2165fcca2acb070ae868736890cc5a8a87934987c38c",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Technical compound (electronic devices) used in formal notices. Changed: level. Every other field is unchanged from 172b-n4-enrichment-vocab-n4-1362; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N2), no source places this word: Technical compound (electronic devices) used in formal notices.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1362 電子機器/でんしきき (N4, level basis estimate)",
+          "finding": "Technical compound (electronic devices) used in formal notices."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1362",
+          "finding": "Technical compound (electronic devices) used in formal notices."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 電子機器/でんしきき scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E9%9B%BB%E5%AD%90%E6%A9%9F%E5%99%A8",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 電子機器/でんしきき scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Elektronikgerät. JMdict 2008520 sense 1, noun: electronic device, electronic equipment",
+        "japanese": "【削除された例文 0c5552445a】 / 飛行機内では電子機器の使用を控えてください。 / 電子機器は水に弱いので、気をつけてください。",
+        "romanization": "denshikiki; [removed example a847f019ec] / Hikouki nai de wa denshi kiki no shiyou o hikaete kudasai. / Denshi kiki wa mizu ni yowai node, ki o tsukete kudasai. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 873af27b79] / Bitte verzichten Sie im Flugzeug auf die Nutzung elektronischer Geräte. / Elektronische Geräte vertragen kein Wasser, seien Sie also vorsichtig.",
+        "contexts": [
+          "Exam room rule",
+          "In-flight announcement",
+          "Care instructions"
+        ],
+        "lexical": "JMdict 2008520 sense 1, noun: electronic device, electronic equipment",
+        "register": "formal / technical",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 172b-n4-enrichment-vocab-n4-1362; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "65a042888fab6274af90e40b165bd3c808594070ffc24cb656e362ae16f69b81",
+        "approvalHash": "dc3aadf7cb0264599eb75af0e633f505407baac22c89227835453e67adb3e9dc"
+      }
+    },
+    {
+      "id": "vocab-n4:1366",
+      "revisionId": "cleanup-2026-11-vocab-n4-1366",
+      "state": "accepted",
+      "predecessorHash": "3ae6eb9a0842ec00de1c7f7323edfcec248e1df7e0261228dfc405a24d5a52cf",
+      "originalHash": "3ae6eb9a0842ec00de1c7f7323edfcec248e1df7e0261228dfc405a24d5a52cf",
+      "predecessorRevisionHash": "440aeb78ea902345da942b1f21bb629ce1f4500fe18918d783ef71f33c876e77",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Administrative term (residence, as in 在留カード) beyond beginner level. Changed: level. Every other field is unchanged from 172b-n4-enrichment-vocab-n4-1366; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N4 → N2), no source places this word: Administrative term (residence, as in 在留カード) beyond beginner level.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1366 在留/ざいりゅう (N4, level basis estimate)",
+          "finding": "Administrative term (residence, as in 在留カード) beyond beginner level."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n4:1366",
+          "finding": "Administrative term (residence, as in 在留カード) beyond beginner level."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole rows exist but none of the headword own lemma fits the selected role with a numeric accent (rows of a homographic other lemma are a different word): 在留/ザイリュウ; lemma 在留; 名詞/普通名詞/サ変可能/*; *; *; aType 0. No transfer. Query returned 0 rows (); none is the exact head 在留/ざいりゅう with a dictionary-form contour. No related-word pitch transferred.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E5%9C%A8%E7%95%99",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole rows exist but none of the headword own lemma fits the selected role with a numeric accent (rows of a homographic other lemma are a different word): 在留/ザイリュウ; lemma 在留; 名詞/普通名詞/サ変可能/*; *; *; aType 0. No transfer."
+          },
+          {
+            "source": "OJAD complete query investigation",
+            "version": "Retrieved 2026-10-05; page SHA256 87b6b9a20b18d6450556f9212883efdff8f0614f5eb9684b27d8af63d83477e9",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E5%9C%A8%E7%95%99",
+            "attribution": "University of Tokyo Minematsu/Saito Laboratory",
+            "finding": "Query returned 0 rows (); none is the exact head 在留/ざいりゅう with a dictionary-form contour. No related-word pitch transferred."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Aufenthalt, sich aufhalten. JMdict 1296620 sense 1, noun / suru verb: residing (esp. abroad), staying",
+        "japanese": "【削除された例文 88ea32ebf4】 / 在留カードを更新しました。 / 在留期間が切れる前に、入管で手続きをしてください。",
+        "romanization": "zairyuu; [removed example 720ba70844] / Zairyuu kaado o koushin shimashita. / Zairyuu kikan ga kireru mae ni, nyuukan de tetsuzuki o shite kudasai. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz f5ff3b5988] / Ich habe meine Aufenthaltskarte erneuert. / Bitte erledigen Sie die Formalitäten bei der Einwanderungsbehörde, bevor Ihre Aufenthaltsdauer abläuft.",
+        "contexts": [
+          "New friend from abroad",
+          "Renewing a residence card",
+          "Visa expiry reminder"
+        ],
+        "lexical": "JMdict 1296620 sense 1, noun / suru verb: residing (esp. abroad), staying",
+        "register": "formal / official",
+        "transitivity": "intransitive as 在留する (Xに在留する)",
+        "conjugation": "noun; suru verb (在留する)",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except level is copied unchanged from 172b-n4-enrichment-vocab-n4-1366; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "a7b69efdd5e0e226cc08b59db5465a84a1f4d77679c773267e34b76e4d4b25e6",
+        "approvalHash": "fd134e38c207f7f62bcb18672aba7b8c53a86efd186f82cc9d46050681fd3aff"
+      }
+    },
+    {
+      "id": "vocab-n4:1371",
+      "revisionId": "cleanup-2026-11-vocab-n4-1371",
+      "state": "accepted",
+      "predecessorHash": "e4bdd70eb15879a610b207863d2f9a1a567c8292cd42495489f870035d597e99",
+      "originalHash": "e4bdd70eb15879a610b207863d2f9a1a567c8292cd42495489f870035d597e99",
+      "predecessorRevisionHash": "3137d24c55d2b9985d57153a66da355dd826ddf5796343a99f5c7b1b7f562022",
+      "original": {
+        "word": "喉飴",
+        "aliases": null,
+        "examples": [
+          {
+            "japanese": "【削除された例文 a45dcb1a2f】",
+            "romaji": "[removed example d8a351b54b]",
+            "german": "[entfernter Beispielsatz 4549881009]"
+          },
+          {
+            "japanese": "喉が痛いので喉飴を舐めます。",
+            "romaji": "Nodo ga itai node nodoame o namemasu.",
+            "german": "Mein Hals tut weh, also lutsche ich ein Halsbonbon."
+          },
+          {
+            "japanese": "このハーブの喉飴は、すっきりした味がします。",
+            "romaji": "Kono haabu no nodoame wa, sukkiri shita aji ga shimasu.",
+            "german": "Diese Kräuter-Halsbonbons schmecken schön frisch."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@208289778",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exact whole 喉飴/ノドアメ; lemma 喉飴; 名詞/普通名詞/一般/*; *; *; aType 2.",
+            "match": {
+              "word": "喉飴",
+              "reading": "のどあめ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 喉飴/のどあめ \"Halsbonbon\""
+            }
+          }
+        ]
+      },
+      "replacement": {
+        "word": "のど飴",
+        "aliases": [
+          "喉飴"
+        ],
+        "examples": [
+          {
+            "japanese": "【削除された例文 3b4edb3206】",
+            "romaji": "[removed example d8a351b54b]",
+            "german": "[entfernter Beispielsatz 4549881009]"
+          },
+          {
+            "japanese": "喉が痛いのでのど飴を舐めます。",
+            "romaji": "Nodo ga itai node nodoame o namemasu.",
+            "german": "Mein Hals tut weh, also lutsche ich ein Halsbonbon."
+          },
+          {
+            "japanese": "このハーブののど飴は、すっきりした味がします。",
+            "romaji": "Kono haabu no nodoame wa, sukkiri shita aji ga shimasu.",
+            "german": "Diese Kräuter-Halsbonbons schmecken schön frisch."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@208289778",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exact whole 喉飴/ノドアメ; lemma 喉飴; 名詞/普通名詞/一般/*; *; *; aType 2. Restated for the headword のど飴 (Vocabulary level and card cleanup, November 2026): same word and reading, spelled in kana.",
+            "match": {
+              "word": "のど飴",
+              "reading": "のどあめ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 喉飴/のどあめ \"Halsbonbon\""
+            }
+          }
+        ]
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (headword-fix): Everyday item fine at N4, but it is normally written のど飴. Changed: the headword, the spellings, the examples, the pitch evidence wording. Every other field is unchanged from 172b-n4-enrichment-vocab-n4-1371; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n4:1371 喉飴/のどあめ (N4, level basis estimate)",
+          "finding": "Everyday item fine at N4, but it is normally written のど飴."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [2] via exact UniDic row; stored primary 0 corrected to 2. Exact whole 喉飴/ノドアメ; lemma 喉飴; 名詞/普通名詞/一般/*; *; *; aType 2.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@208289778",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exact whole 喉飴/ノドアメ; lemma 喉飴; 名詞/普通名詞/一般/*; *; *; aType 2. Restated for the headword のど飴 (Vocabulary level and card cleanup, November 2026): same word and reading, spelled in kana.",
+            "match": {
+              "word": "のど飴",
+              "reading": "のどあめ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Nomen 喉飴/のどあめ \"Halsbonbon\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "headword-correction",
+          "spelling-alias"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Halsbonbon. JMdict 2109220 sense 1, noun: throat lozenge, cough drop",
+        "japanese": "【削除された例文 3b4edb3206】 / 喉が痛いのでのど飴を舐めます。 / このハーブののど飴は、すっきりした味がします。",
+        "romanization": "nodoame; [removed example d8a351b54b] / Nodo ga itai node nodoame o namemasu. / Kono haabu no nodoame wa, sukkiri shita aji ga shimasu. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 4549881009] / Mein Hals tut weh, also lutsche ich ein Halsbonbon. / Diese Kräuter-Halsbonbons schmecken schön frisch.",
+        "contexts": [
+          "Asking a friend",
+          "Sore throat",
+          "Product taste"
+        ],
+        "lexical": "JMdict 2109220 sense 1, noun: throat lozenge, cough drop Everyday item fine at N4, but it is normally written のど飴.",
+        "register": "neutral",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "Existing frozen N4 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the headword, the spellings, the examples, the pitch evidence wording is copied unchanged from 172b-n4-enrichment-vocab-n4-1371; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Compared the card before and after: only the spelling of the headword changed (the old spelling is kept as an alias) and rewritten examples change only that spelling. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "8b4dbf4083902d178c3ef8fa5a8b2f65885c3beb2061ba5cf09e5d8af780fe52",
+        "approvalHash": "5235bcb3ad7b4f11e1953808594d076f105ec6a9ae9f3e5e1086cd4a7ed58bc3"
+      }
+    }
+  ],
+  "merges": []
+}

@@ -1,0 +1,3328 @@
+{
+  "version": 3,
+  "reviews": [],
+  "additions": [
+    {
+      "id": "vocab-n3:correction:shinshouhin",
+      "revisionId": "239-addition-shinshouhin",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "新商品",
+        "reading": "しんしょうひん",
+        "romaji": "shinshōhin",
+        "meaning": "neues Produkt, Neuheit",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N3",
+        "notes": "Gängig in Werbung und Wirtschaftsnachrichten: 新商品を発売する (ein neues Produkt auf den Markt bringen), 新商品の開発. Bedeutungsgleich mit 新製品; 新商品 meint eher Ware im Verkauf (auch Lebensmittel und Getränke).",
+        "examples": [
+          {
+            "japanese": "コンビニで新商品のお菓子を見つけた。",
+            "romaji": "Konbini de shinshōhin no okashi o mitsuketa.",
+            "german": "Im Konbini habe ich eine neue Süßigkeit entdeckt."
+          },
+          {
+            "japanese": "来月、この会社は新商品を三つ発売する予定だ。",
+            "romaji": "Raigetsu, kono kaisha wa shinshōhin o mittsu hatsubai suru yotei da.",
+            "german": "Nächsten Monat will diese Firma drei neue Produkte auf den Markt bringen."
+          }
+        ],
+        "pitch": null
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 2840724 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N3: everyday word from shops and advertising, built from 新 and the familiar 商品.",
+      "rationale": "Add 新商品【しんしょうひん】 (N3) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=2840724; spelling=新商品; reading=しんしょうひん; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 2840724 新商品/しんしょうひん sense(s) 1 support \"neues Produkt, Neuheit\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "2840724",
+            "spelling": "新商品",
+            "reading": "しんしょうひん",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "new product"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row with an accent for 新商品 / しんしょうひん in the card's sense; pitch left unknown (null).",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py); exact written-form/kana lookup 新商品 / しんしょうひん",
+            "finding": "No exact-form row with an accent; no accent inferred from components."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "コンビニで新商品のお菓子を見つけた。 / 来月、この会社は新商品を三つ発売する予定だ。",
+        "romanization": "shinshōhin; Konbini de shinshōhin no okashi o mitsuketa. / Raigetsu, kono kaisha wa shinshōhin o mittsu hatsubai suru yotei da. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Im Konbini habe ich eine neue Süßigkeit entdeckt. / Nächsten Monat will diese Firma drei neue Produkte auf den Markt bringen.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N3: everyday word from shops and advertising, built from 新 and the familiar 商品.",
+        "meaning": "neues Produkt, Neuheit — JMdict 2840724 sense(s) 1.",
+        "contexts": [
+          "Convenience store",
+          "Company plans"
+        ],
+        "lexical": "JMdict 2840724; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 新商品【しんしょうひん】 (N3, Nomen, Handel) \"neues Produkt, Neuheit\" matches JMdict 2840724 senses 1; note, two examples in distinct contexts (Convenience store; Company plans), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch unknown.",
+        "contentHash": "081feafb025241adfb02cac12d693c295e200efe12fc79116223ee9a841f2f71",
+        "approvalHash": "6eb6f05d3dc7882168926f09f3437eb73c66742ed8ea17346ce20451e3a2683e"
+      }
+    },
+    {
+      "id": "vocab-n3:correction:utagoe",
+      "revisionId": "239-addition-utagoe",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "歌声",
+        "reading": "うたごえ",
+        "romaji": "utagoe",
+        "meaning": "Singstimme; Gesang",
+        "type": "Nomen",
+        "category": "Musik",
+        "level": "N3",
+        "notes": "Der Klang, wenn jemand singt, nicht die Stimme allgemein (声). Typisch: 美しい歌声, 歌声が聞こえる, 歌声に聞き入る (dem Gesang gebannt lauschen).",
+        "examples": [
+          {
+            "japanese": "隣の部屋から子どもの歌声が聞こえてきた。",
+            "romaji": "Tonari no heya kara kodomo no utagoe ga kikoete kita.",
+            "german": "Aus dem Nebenzimmer war Kindergesang zu hören."
+          },
+          {
+            "japanese": "彼女の優しい歌声が大好きです。",
+            "romaji": "Kanojo no yasashii utagoe ga daisuki desu.",
+            "german": "Ich liebe ihre sanfte Singstimme."
+          }
+        ],
+        "pitch": 0,
+        "pitchVariants": [
+          3
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@63141882",
+            "patterns": [
+              0,
+              3
+            ],
+            "finding": "歌声 / ウタゴエ; 名詞/普通名詞/一般/*; *; *; lemma 歌声; aType 0,3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "歌声",
+              "reading": "うたごえ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "歌声 as \"Singstimme; Gesang\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1607440 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N3: common in music and media, built from 歌 and 声.",
+      "rationale": "Add 歌声【うたごえ】 (N3) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1607440; spelling=歌声; reading=うたごえ; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1607440 歌声/うたごえ sense(s) 1 support \"Singstimme; Gesang\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1607440",
+            "spelling": "歌声",
+            "reading": "うたごえ",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "singing voice",
+                  "(sound of) singing"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@63141882 attest 0,3; primary 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@63141882",
+            "patterns": [
+              0,
+              3
+            ],
+            "finding": "歌声 / ウタゴエ; 名詞/普通名詞/一般/*; *; *; lemma 歌声; aType 0,3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "歌声",
+              "reading": "うたごえ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "歌声 as \"Singstimme; Gesang\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "隣の部屋から子どもの歌声が聞こえてきた。 / 彼女の優しい歌声が大好きです。",
+        "romanization": "utagoe; Tonari no heya kara kodomo no utagoe ga kikoete kita. / Kanojo no yasashii utagoe ga daisuki desu. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Aus dem Nebenzimmer war Kindergesang zu hören. / Ich liebe ihre sanfte Singstimme.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N3: common in music and media, built from 歌 and 声.",
+        "meaning": "Singstimme; Gesang — JMdict 1607440 sense(s) 1.",
+        "contexts": [
+          "At home",
+          "Favourite singer"
+        ],
+        "lexical": "JMdict 1607440; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 歌声【うたごえ】 (N3, Nomen, Musik) \"Singstimme; Gesang\" matches JMdict 1607440 senses 1; note, two examples in distinct contexts (At home; Favourite singer), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "423d0d201ec164c5500604b0dbf2e5dc95a240cd75ac0afaebf44d47b9bb9752",
+        "approvalHash": "a0d90e7a711143b9bfe5d162816f14b3c38adddd44041050c43c52ffdb9c5165"
+      }
+    },
+    {
+      "id": "vocab-n3:correction:zassou",
+      "revisionId": "239-addition-zassou",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "雑草",
+        "reading": "ざっそう",
+        "romaji": "zassō",
+        "meaning": "Unkraut",
+        "type": "Nomen",
+        "category": "Natur",
+        "level": "N3",
+        "notes": "Typisch: 雑草を抜く (Unkraut jäten), 雑草が生える. Übertragen für zähe, unscheinbare Menschen: 雑草のように強い.",
+        "examples": [
+          {
+            "japanese": "週末に庭の雑草を抜いた。",
+            "romaji": "Shūmatsu ni niwa no zassō o nuita.",
+            "german": "Am Wochenende habe ich im Garten Unkraut gejätet."
+          },
+          {
+            "japanese": "空き地は雑草だらけになっている。",
+            "romaji": "Akichi wa zassō darake ni natte iru.",
+            "german": "Das leere Grundstück ist voller Unkraut."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@133488810",
+            "patterns": [
+              0
+            ],
+            "finding": "雑草 / ザッソウ; 名詞/普通名詞/一般/*; *; *; lemma 雑草; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "雑草",
+              "reading": "ざっそう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "雑草 as \"Unkraut\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1299460 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N3: everyday word for gardens and fields.",
+      "rationale": "Add 雑草【ざっそう】 (N3) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1299460; spelling=雑草; reading=ざっそう; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1299460 雑草/ざっそう sense(s) 1 support \"Unkraut\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1299460",
+            "spelling": "雑草",
+            "reading": "ざっそう",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "nouns which may take the genitive case particle 'no'"
+                ],
+                "misc": [],
+                "gloss": [
+                  "weed"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@133488810 attest 0; primary 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@133488810",
+            "patterns": [
+              0
+            ],
+            "finding": "雑草 / ザッソウ; 名詞/普通名詞/一般/*; *; *; lemma 雑草; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "雑草",
+              "reading": "ざっそう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "雑草 as \"Unkraut\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "週末に庭の雑草を抜いた。 / 空き地は雑草だらけになっている。",
+        "romanization": "zassō; Shūmatsu ni niwa no zassō o nuita. / Akichi wa zassō darake ni natte iru. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Am Wochenende habe ich im Garten Unkraut gejätet. / Das leere Grundstück ist voller Unkraut.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N3: everyday word for gardens and fields.",
+        "meaning": "Unkraut — JMdict 1299460 sense(s) 1.",
+        "contexts": [
+          "Gardening",
+          "Empty lot"
+        ],
+        "lexical": "JMdict 1299460; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 雑草【ざっそう】 (N3, Nomen, Natur) \"Unkraut\" matches JMdict 1299460 senses 1; note, two examples in distinct contexts (Gardening; Empty lot), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "97167a69b2b6b601174a4681bc6e3efa0f7bcd1cb2b7737022e95aa358439b6c",
+        "approvalHash": "0468da88c7f4c81dce027de71239956d7acd38fdeacce853fe91a578accbad4c"
+      }
+    },
+    {
+      "id": "vocab-n3:correction:nyuujouryou",
+      "revisionId": "239-addition-nyuujouryou",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "入場料",
+        "reading": "にゅうじょうりょう",
+        "romaji": "nyūjōryō",
+        "meaning": "Eintritt, Eintrittsgeld",
+        "type": "Nomen",
+        "category": "Freizeit",
+        "level": "N3",
+        "notes": "Gebühr für den Eintritt in Museen, Parks, Konzerte usw.: 入場料を払う, 入場料無料 (Eintritt frei). Für Fahrpreise sagt man 運賃, für Gebühren allgemein 料金.",
+        "examples": [
+          {
+            "japanese": "この美術館の入場料は八百円です。",
+            "romaji": "Kono bijutsukan no nyūjōryō wa happyakuen desu.",
+            "german": "Der Eintritt in dieses Kunstmuseum kostet 800 Yen."
+          },
+          {
+            "japanese": "祭りは入場料がいらないので、たくさんの人が来た。",
+            "romaji": "Matsuri wa nyūjōryō ga iranai node, takusan no hito ga kita.",
+            "german": "Weil das Fest keinen Eintritt kostete, kamen viele Leute."
+          }
+        ],
+        "pitch": null
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1466430 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N3: everyday word at museums and events, built from 入場 and 料.",
+      "rationale": "Add 入場料【にゅうじょうりょう】 (N3) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1466430; spelling=入場料; reading=にゅうじょうりょう; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1466430 入場料/にゅうじょうりょう sense(s) 1 support \"Eintritt, Eintrittsgeld\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1466430",
+            "spelling": "入場料",
+            "reading": "にゅうじょうりょう",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "entrance fee",
+                  "admission fee",
+                  "admission",
+                  "entrance charge",
+                  "admission charge"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row with an accent for 入場料 / にゅうじょうりょう in the card's sense; pitch left unknown (null).",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py); exact written-form/kana lookup 入場料 / にゅうじょうりょう",
+            "finding": "No exact-form row with an accent; no accent inferred from components."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "この美術館の入場料は八百円です。 / 祭りは入場料がいらないので、たくさんの人が来た。",
+        "romanization": "nyūjōryō; Kono bijutsukan no nyūjōryō wa happyakuen desu. / Matsuri wa nyūjōryō ga iranai node, takusan no hito ga kita. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Der Eintritt in dieses Kunstmuseum kostet 800 Yen. / Weil das Fest keinen Eintritt kostete, kamen viele Leute.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N3: everyday word at museums and events, built from 入場 and 料.",
+        "meaning": "Eintritt, Eintrittsgeld — JMdict 1466430 sense(s) 1.",
+        "contexts": [
+          "Museum visit",
+          "Festival"
+        ],
+        "lexical": "JMdict 1466430; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 入場料【にゅうじょうりょう】 (N3, Nomen, Freizeit) \"Eintritt, Eintrittsgeld\" matches JMdict 1466430 senses 1; note, two examples in distinct contexts (Museum visit; Festival), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch unknown.",
+        "contentHash": "dc47439800bf1e6e5c4ef10635e406c6937876c5b621bb918e1206f6e426ab59",
+        "approvalHash": "8d4a65c0489a4dbd6ade9f853a0debc6c4265ff470938b56d2cf75f4ca5d5974"
+      }
+    },
+    {
+      "id": "vocab-n3:correction:kafein",
+      "revisionId": "239-addition-kafein",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "カフェイン",
+        "reading": "カフェイン",
+        "romaji": "kafein",
+        "meaning": "Koffein",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Typisch: カフェインが多い/少ない, カフェインレス (koffeinfrei). Steckt in Kaffee, grünem Tee und Energydrinks.",
+        "examples": [
+          {
+            "japanese": "コーヒーを飲みすぎると、カフェインで眠れなくなる。",
+            "romaji": "Kōhī o nomisugiru to, kafein de nemurenaku naru.",
+            "german": "Wenn man zu viel Kaffee trinkt, kann man wegen des Koffeins nicht schlafen."
+          },
+          {
+            "japanese": "妊娠中はカフェインを控えるように言われた。",
+            "romaji": "Ninshinchū wa kafein o hikaeru yō ni iwareta.",
+            "german": "Mir wurde geraten, in der Schwangerschaft wenig Koffein zu mir zu nehmen."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@96523326",
+            "patterns": [
+              2
+            ],
+            "finding": "カフェイン / カフェイン; 名詞/普通名詞/一般/*; *; *; lemma カフェイン-Kaffein; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "カフェイン",
+              "reading": "カフェイン",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "カフェイン as \"Koffein\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1038070 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N3: common in health and food contexts, a familiar international word.",
+      "rationale": "Add カフェイン【カフェイン】 (N3) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1038070; spelling=カフェイン; reading=カフェイン; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1038070 カフェイン/カフェイン sense(s) 1 support \"Koffein\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1038070",
+            "spelling": "カフェイン",
+            "reading": "カフェイン",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "caffeine"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@96523326 attest 2; primary 2.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@96523326",
+            "patterns": [
+              2
+            ],
+            "finding": "カフェイン / カフェイン; 名詞/普通名詞/一般/*; *; *; lemma カフェイン-Kaffein; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "カフェイン",
+              "reading": "カフェイン",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "カフェイン as \"Koffein\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "コーヒーを飲みすぎると、カフェインで眠れなくなる。 / 妊娠中はカフェインを控えるように言われた。",
+        "romanization": "kafein; Kōhī o nomisugiru to, kafein de nemurenaku naru. / Ninshinchū wa kafein o hikaeru yō ni iwareta. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Wenn man zu viel Kaffee trinkt, kann man wegen des Koffeins nicht schlafen. / Mir wurde geraten, in der Schwangerschaft wenig Koffein zu mir zu nehmen.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N3: common in health and food contexts, a familiar international word.",
+        "meaning": "Koffein — JMdict 1038070 sense(s) 1.",
+        "contexts": [
+          "Sleep problems",
+          "Doctor's advice"
+        ],
+        "lexical": "JMdict 1038070; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: カフェイン【カフェイン】 (N3, Nomen, Essen) \"Koffein\" matches JMdict 1038070 senses 1; note, two examples in distinct contexts (Sleep problems; Doctor's advice), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "4ff94fa7400a13222bc0c74ef99750b1a80e288e3c760f0df002acbd40e385e7",
+        "approvalHash": "e1100166349bdaeed6487ef7636ec7c86668e210012af7442feff5cddfc60cfb"
+      }
+    },
+    {
+      "id": "vocab-n1:correction:kyuumu",
+      "revisionId": "239-addition-kyuumu",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "急務",
+        "reading": "きゅうむ",
+        "romaji": "kyūmu",
+        "meaning": "dringende Aufgabe, dringendes Erfordernis",
+        "type": "Nomen",
+        "category": "Politik",
+        "level": "N1",
+        "notes": "Förmlich, in Nachrichten und Berichten: 〜が急務だ, 〜が急務となっている (… ist dringend geboten). Meist mit Maßnahmen oder Sicherung von etwas: 対策が急務, 人材確保が急務.",
+        "examples": [
+          {
+            "japanese": "高齢化が進む町では、医師の確保が急務だ。",
+            "romaji": "Kōreika ga susumu machi de wa, ishi no kakuho ga kyūmu da.",
+            "german": "In Städten mit alternder Bevölkerung ist es dringend nötig, Ärzte zu gewinnen."
+          },
+          {
+            "japanese": "地震の後、道路の復旧が急務となった。",
+            "romaji": "Jishin no ato, dōro no fukkyū ga kyūmu to natta.",
+            "german": "Nach dem Erdbeben wurde die Wiederherstellung der Straßen zur dringenden Aufgabe."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@105985809",
+            "patterns": [
+              1
+            ],
+            "finding": "急務 / キュウム; 名詞/普通名詞/一般/*; *; *; lemma 急務; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "急務",
+              "reading": "きゅうむ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "急務 as \"dringende Aufgabe, dringendes Erfordernis\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1228980 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N1: formal word of news and reports.",
+      "rationale": "Add 急務【きゅうむ】 (N1) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1228980; spelling=急務; reading=きゅうむ; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1228980 急務/きゅうむ sense(s) 1 support \"dringende Aufgabe, dringendes Erfordernis\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1228980",
+            "spelling": "急務",
+            "reading": "きゅうむ",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "urgent business",
+                  "pressing need",
+                  "imperative"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@105985809 attest 1; primary 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@105985809",
+            "patterns": [
+              1
+            ],
+            "finding": "急務 / キュウム; 名詞/普通名詞/一般/*; *; *; lemma 急務; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "急務",
+              "reading": "きゅうむ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "急務 as \"dringende Aufgabe, dringendes Erfordernis\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "高齢化が進む町では、医師の確保が急務だ。 / 地震の後、道路の復旧が急務となった。",
+        "romanization": "kyūmu; Kōreika ga susumu machi de wa, ishi no kakuho ga kyūmu da. / Jishin no ato, dōro no fukkyū ga kyūmu to natta. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "In Städten mit alternder Bevölkerung ist es dringend nötig, Ärzte zu gewinnen. / Nach dem Erdbeben wurde die Wiederherstellung der Straßen zur dringenden Aufgabe.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N1: formal word of news and reports.",
+        "meaning": "dringende Aufgabe, dringendes Erfordernis — JMdict 1228980 sense(s) 1.",
+        "contexts": [
+          "Regional policy",
+          "After an earthquake"
+        ],
+        "lexical": "JMdict 1228980; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 急務【きゅうむ】 (N1, Nomen, Politik) \"dringende Aufgabe, dringendes Erfordernis\" matches JMdict 1228980 senses 1; note, two examples in distinct contexts (Regional policy; After an earthquake), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "97a85ed4ffdfdfd071ce5958a2c35226cea1be06d5622eced9e45605db97288b",
+        "approvalHash": "3612ec1026008d10a5eb355f4d2b5be40446a73b8c4b545e0ef336825651d96c"
+      }
+    },
+    {
+      "id": "vocab-n3:correction:riree",
+      "revisionId": "239-addition-riree",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "リレー",
+        "reading": "リレー",
+        "romaji": "rirē",
+        "meaning": "Staffel, Staffellauf; Weitergabe in Etappen",
+        "type": "Nomen",
+        "category": "Sport",
+        "level": "N3",
+        "notes": "Vor allem der Staffellauf beim Sportfest (運動会): リレーに出る, リレーのアンカー (Schlussläufer). Auch für Weitergabe in Etappen: 聖火リレー (Fackellauf). Als する-Verb seltener: リレーする (weiterreichen).",
+        "examples": [
+          {
+            "japanese": "運動会のリレーで、うちのクラスが一位になった。",
+            "romaji": "Undōkai no rirē de, uchi no kurasu ga ichii ni natta.",
+            "german": "Beim Staffellauf am Sportfest wurde unsere Klasse Erste."
+          },
+          {
+            "japanese": "オリンピックの聖火リレーがこの町を通る。",
+            "romaji": "Orinpikku no seika rirē ga kono machi o tōru.",
+            "german": "Der olympische Fackellauf führt durch diese Stadt."
+          }
+        ],
+        "pitch": 0,
+        "pitchVariants": [
+          1
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@279160011",
+            "patterns": [
+              0,
+              1
+            ],
+            "finding": "リレー / リレー; 名詞/普通名詞/サ変可能/*; *; *; lemma リレー-relay; aType 0,1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "リレー",
+              "reading": "リレー",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "リレー as \"Staffel, Staffellauf; Weitergabe in Etappen\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1143320 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N3: familiar from school sports days and sports news.",
+      "rationale": "Add リレー【リレー】 (N3) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1143320; spelling=リレー; reading=リレー; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1143320 リレー/リレー sense(s) 1 support \"Staffel, Staffellauf; Weitergabe in Etappen\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1143320",
+            "spelling": "リレー",
+            "reading": "リレー",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "noun or participle which takes the aux. verb suru",
+                  "transitive verb"
+                ],
+                "misc": [],
+                "gloss": [
+                  "relay"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@279160011 attest 0,1; primary 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@279160011",
+            "patterns": [
+              0,
+              1
+            ],
+            "finding": "リレー / リレー; 名詞/普通名詞/サ変可能/*; *; *; lemma リレー-relay; aType 0,1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "リレー",
+              "reading": "リレー",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "リレー as \"Staffel, Staffellauf; Weitergabe in Etappen\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "運動会のリレーで、うちのクラスが一位になった。 / オリンピックの聖火リレーがこの町を通る。",
+        "romanization": "rirē; Undōkai no rirē de, uchi no kurasu ga ichii ni natta. / Orinpikku no seika rirē ga kono machi o tōru. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Beim Staffellauf am Sportfest wurde unsere Klasse Erste. / Der olympische Fackellauf führt durch diese Stadt.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N3: familiar from school sports days and sports news.",
+        "meaning": "Staffel, Staffellauf; Weitergabe in Etappen — JMdict 1143320 sense(s) 1.",
+        "contexts": [
+          "School sports day",
+          "Olympic torch"
+        ],
+        "lexical": "JMdict 1143320; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: リレー【リレー】 (N3, Nomen, Sport) \"Staffel, Staffellauf; Weitergabe in Etappen\" matches JMdict 1143320 senses 1; note, two examples in distinct contexts (School sports day; Olympic torch), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "03fd485c56927e4bdf55bfb4006233e7296d033161dd2fffe87a62c6fb1c57cd",
+        "approvalHash": "15911b3d369c9c8430d7ba54c746b9cfc78a9f2b41db8b3da83f8b25ba4d5123"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:kannai",
+      "revisionId": "239-addition-kannai",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "館内",
+        "reading": "かんない",
+        "romaji": "kannai",
+        "meaning": "im Gebäude (Museum, Bibliothek, Kino, Hotel usw.), auf dem Gelände",
+        "type": "Nomen",
+        "category": "Ort",
+        "level": "N2",
+        "notes": "Förmlich, oft auf Schildern und in Durchsagen: 館内禁煙, 館内放送, 館内では静かに. Für Gebäude mit 館 (美術館, 図書館, 旅館) oder große Einrichtungen; in Geschäften sagt man 店内.",
+        "examples": [
+          {
+            "japanese": "館内は禁煙となっております。",
+            "romaji": "Kannai wa kin'en to natte orimasu.",
+            "german": "Im gesamten Gebäude ist das Rauchen untersagt."
+          },
+          {
+            "japanese": "図書館の館内マップを見て、本を探した。",
+            "romaji": "Toshokan no kannai mappu o mite, hon o sagashita.",
+            "german": "Ich habe auf dem Gebäudeplan der Bibliothek nachgesehen und das Buch gesucht."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@100810618",
+            "patterns": [
+              1
+            ],
+            "finding": "館内 / カンナイ; 名詞/普通名詞/一般/*; *; *; lemma 館内; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "館内",
+              "reading": "かんない",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "館内 as \"im Gebäude (Museum, Bibliothek, Kino, Hotel usw.), auf dem Gelände\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1614320 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N2: formal word from signs and announcements in public buildings.",
+      "rationale": "Add 館内【かんない】 (N2) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1614320; spelling=館内; reading=かんない; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1614320 館内/かんない sense(s) 1 support \"im Gebäude (Museum, Bibliothek, Kino, Hotel usw.), auf dem Gelände\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1614320",
+            "spelling": "館内",
+            "reading": "かんない",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "nouns which may take the genitive case particle 'no'"
+                ],
+                "misc": [],
+                "gloss": [
+                  "inside a library, museum, cinema, etc.",
+                  "on the premises"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@100810618 attest 1; primary 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@100810618",
+            "patterns": [
+              1
+            ],
+            "finding": "館内 / カンナイ; 名詞/普通名詞/一般/*; *; *; lemma 館内; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "館内",
+              "reading": "かんない",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "館内 as \"im Gebäude (Museum, Bibliothek, Kino, Hotel usw.), auf dem Gelände\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "館内は禁煙となっております。 / 図書館の館内マップを見て、本を探した。",
+        "romanization": "kannai; Kannai wa kin'en to natte orimasu. / Toshokan no kannai mappu o mite, hon o sagashita. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Im gesamten Gebäude ist das Rauchen untersagt. / Ich habe auf dem Gebäudeplan der Bibliothek nachgesehen und das Buch gesucht.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N2: formal word from signs and announcements in public buildings.",
+        "meaning": "im Gebäude (Museum, Bibliothek, Kino, Hotel usw.), auf dem Gelände — JMdict 1614320 sense(s) 1.",
+        "contexts": [
+          "Hotel sign",
+          "Library"
+        ],
+        "lexical": "JMdict 1614320; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 館内【かんない】 (N2, Nomen, Ort) \"im Gebäude (Museum, Bibliothek, Kino, Hotel usw.), auf dem Gelände\" matches JMdict 1614320 senses 1; note, two examples in distinct contexts (Hotel sign; Library), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "906dbd053cf2d8801c40bb8b7cf3f08d7854fe9f29d317f734680a5d242cbaff",
+        "approvalHash": "7534ac0a9894a9eac84764deb033b12be78e85d06e430084cb9de06a94161941"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:kakeibo",
+      "revisionId": "239-addition-kakeibo",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "家計簿",
+        "reading": "かけいぼ",
+        "romaji": "kakeibo",
+        "meaning": "Haushaltsbuch",
+        "type": "Nomen",
+        "category": "Finanzen",
+        "level": "N2",
+        "notes": "Fast immer mit つける: 家計簿をつける (ein Haushaltsbuch führen). Heute oft als App: 家計簿アプリ. 家計 allein ist die Haushaltskasse.",
+        "examples": [
+          {
+            "japanese": "毎月、家計簿をつけて食費を確認している。",
+            "romaji": "Maitsuki, kakeibo o tsukete shokuhi o kakunin shite iru.",
+            "german": "Ich führe ein Haushaltsbuch und überprüfe jeden Monat meine Ausgaben für Essen."
+          },
+          {
+            "japanese": "スマホの家計簿アプリは便利だ。",
+            "romaji": "Sumaho no kakeibo apuri wa benri da.",
+            "german": "Haushaltsbuch-Apps auf dem Smartphone sind praktisch."
+          }
+        ],
+        "pitch": null
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1191920 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N2: everyday household word, built from 家計 and 簿.",
+      "rationale": "Add 家計簿【かけいぼ】 (N2) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1191920; spelling=家計簿; reading=かけいぼ; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1191920 家計簿/かけいぼ sense(s) 1 support \"Haushaltsbuch\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1191920",
+            "spelling": "家計簿",
+            "reading": "かけいぼ",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "household account book"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row with an accent for 家計簿 / かけいぼ in the card's sense; pitch left unknown (null).",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py); exact written-form/kana lookup 家計簿 / かけいぼ",
+            "finding": "No exact-form row with an accent; no accent inferred from components."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "毎月、家計簿をつけて食費を確認している。 / スマホの家計簿アプリは便利だ。",
+        "romanization": "kakeibo; Maitsuki, kakeibo o tsukete shokuhi o kakunin shite iru. / Sumaho no kakeibo apuri wa benri da. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Ich führe ein Haushaltsbuch und überprüfe jeden Monat meine Ausgaben für Essen. / Haushaltsbuch-Apps auf dem Smartphone sind praktisch.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N2: everyday household word, built from 家計 and 簿.",
+        "meaning": "Haushaltsbuch — JMdict 1191920 sense(s) 1.",
+        "contexts": [
+          "Monthly budget",
+          "Smartphone app"
+        ],
+        "lexical": "JMdict 1191920; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 家計簿【かけいぼ】 (N2, Nomen, Finanzen) \"Haushaltsbuch\" matches JMdict 1191920 senses 1; note, two examples in distinct contexts (Monthly budget; Smartphone app), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch unknown.",
+        "contentHash": "4a23103a1914653bd84521210bb1f441d2c619b61ccd6a5c29ef3b970a67ac11",
+        "approvalHash": "6d89b14157efaeffe410ae5b59b57e3c4b772036079816df490f78caffc85e1f"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:daizai",
+      "revisionId": "239-addition-daizai",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "題材",
+        "reading": "だいざい",
+        "romaji": "daizai",
+        "meaning": "Stoff, Thema (eines Werks)",
+        "type": "Nomen",
+        "category": "Kunst",
+        "level": "N2",
+        "notes": "Der Stoff, aus dem ein Roman, Film, Bild usw. gemacht ist: 〜を題材にした映画, 〜が題材になる. テーマ ist eher die Aussage oder das Leitmotiv, 題材 der Gegenstand oder die Vorlage.",
+        "examples": [
+          {
+            "japanese": "この小説は、作者の子どもの頃の体験を題材にしている。",
+            "romaji": "Kono shōsetsu wa, sakusha no kodomo no koro no taiken o daizai ni shite iru.",
+            "german": "Dieser Roman verarbeitet Kindheitserlebnisse des Autors."
+          },
+          {
+            "japanese": "夏休みの作文の題材が、なかなか決まらない。",
+            "romaji": "Natsuyasumi no sakubun no daizai ga, nakanaka kimaranai.",
+            "german": "Ich kann mich einfach nicht für ein Thema für den Ferienaufsatz entscheiden."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@166786562",
+            "patterns": [
+              0
+            ],
+            "finding": "題材 / ダイザイ; 名詞/普通名詞/一般/*; *; *; lemma 題材; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "題材",
+              "reading": "だいざい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "題材 as \"Stoff, Thema (eines Werks)\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1415480 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N2: general word for art, literature and school writing.",
+      "rationale": "Add 題材【だいざい】 (N2) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1415480; spelling=題材; reading=だいざい; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1415480 題材/だいざい sense(s) 1 support \"Stoff, Thema (eines Werks)\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1415480",
+            "spelling": "題材",
+            "reading": "だいざい",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "subject",
+                  "theme"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@166786562 attest 0; primary 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@166786562",
+            "patterns": [
+              0
+            ],
+            "finding": "題材 / ダイザイ; 名詞/普通名詞/一般/*; *; *; lemma 題材; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "題材",
+              "reading": "だいざい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "題材 as \"Stoff, Thema (eines Werks)\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "この小説は、作者の子どもの頃の体験を題材にしている。 / 夏休みの作文の題材が、なかなか決まらない。",
+        "romanization": "daizai; Kono shōsetsu wa, sakusha no kodomo no koro no taiken o daizai ni shite iru. / Natsuyasumi no sakubun no daizai ga, nakanaka kimaranai. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Dieser Roman verarbeitet Kindheitserlebnisse des Autors. / Ich kann mich einfach nicht für ein Thema für den Ferienaufsatz entscheiden.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N2: general word for art, literature and school writing.",
+        "meaning": "Stoff, Thema (eines Werks) — JMdict 1415480 sense(s) 1.",
+        "contexts": [
+          "Novel",
+          "School essay"
+        ],
+        "lexical": "JMdict 1415480; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 題材【だいざい】 (N2, Nomen, Kunst) \"Stoff, Thema (eines Werks)\" matches JMdict 1415480 senses 1; note, two examples in distinct contexts (Novel; School essay), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "3a05c29d641e8028cbaf886a8bae30cfbb9ce70187160ef16915c50cfa00ddde",
+        "approvalHash": "5685293973e52a0f89159886e6e1552d59f0292aebe1504af49855585d17d8e2"
+      }
+    },
+    {
+      "id": "vocab-n3:correction:torofii",
+      "revisionId": "239-addition-torofii",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "トロフィー",
+        "reading": "トロフィー",
+        "romaji": "torofī",
+        "meaning": "Pokal, Trophäe",
+        "type": "Nomen",
+        "category": "Sport",
+        "level": "N3",
+        "notes": "Typisch: トロフィーをもらう, 優勝トロフィー (Siegerpokal). Bei Videospielen auch für digitale Auszeichnungen.",
+        "examples": [
+          {
+            "japanese": "弟はテニスの大会でトロフィーをもらった。",
+            "romaji": "Otōto wa tenisu no taikai de torofī o moratta.",
+            "german": "Mein jüngerer Bruder hat beim Tennisturnier einen Pokal bekommen."
+          },
+          {
+            "japanese": "部屋の棚にトロフィーがたくさん並んでいる。",
+            "romaji": "Heya no tana ni torofī ga takusan narande iru.",
+            "german": "Auf dem Regal im Zimmer stehen viele Pokale."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@192100968",
+            "patterns": [
+              1
+            ],
+            "finding": "トロフィー / トロフィー; 名詞/普通名詞/一般/*; *; *; lemma トロフィー-trophy; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "トロフィー",
+              "reading": "トロフィー",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "トロフィー as \"Pokal, Trophäe\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1087510 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N3: common in sports, built from a familiar English word.",
+      "rationale": "Add トロフィー【トロフィー】 (N3) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1087510; spelling=トロフィー; reading=トロフィー; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1087510 トロフィー/トロフィー sense(s) 1 support \"Pokal, Trophäe\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1087510",
+            "spelling": "トロフィー",
+            "reading": "トロフィー",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "trophy"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@192100968 attest 1; primary 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@192100968",
+            "patterns": [
+              1
+            ],
+            "finding": "トロフィー / トロフィー; 名詞/普通名詞/一般/*; *; *; lemma トロフィー-trophy; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "トロフィー",
+              "reading": "トロフィー",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "トロフィー as \"Pokal, Trophäe\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "弟はテニスの大会でトロフィーをもらった。 / 部屋の棚にトロフィーがたくさん並んでいる。",
+        "romanization": "torofī; Otōto wa tenisu no taikai de torofī o moratta. / Heya no tana ni torofī ga takusan narande iru. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Mein jüngerer Bruder hat beim Tennisturnier einen Pokal bekommen. / Auf dem Regal im Zimmer stehen viele Pokale.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N3: common in sports, built from a familiar English word.",
+        "meaning": "Pokal, Trophäe — JMdict 1087510 sense(s) 1.",
+        "contexts": [
+          "Tennis tournament",
+          "Bedroom shelf"
+        ],
+        "lexical": "JMdict 1087510; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: トロフィー【トロフィー】 (N3, Nomen, Sport) \"Pokal, Trophäe\" matches JMdict 1087510 senses 1; note, two examples in distinct contexts (Tennis tournament; Bedroom shelf), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "925e14b94a17a50d47276eb529a40b3b80b883016827b027c28436961235f287",
+        "approvalHash": "8a036ccba8b079e6df12cca90e42999fb204049efbc470d2953d15fd1e6dbe86"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:boin",
+      "revisionId": "239-addition-boin",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "母音",
+        "reading": "ぼいん",
+        "romaji": "boin",
+        "meaning": "Vokal, Selbstlaut",
+        "type": "Nomen",
+        "category": "Sprache",
+        "level": "N2",
+        "notes": "Begriff der Sprachlehre: Das Japanische hat fünf 母音 (あいうえお). Gegenstück: 子音 (Konsonant).",
+        "examples": [
+          {
+            "japanese": "日本語の母音は五つしかない。",
+            "romaji": "Nihongo no boin wa itsutsu shika nai.",
+            "german": "Das Japanische hat nur fünf Vokale."
+          },
+          {
+            "japanese": "ドイツ語には日本語にない母音がある。",
+            "romaji": "Doitsugo ni wa Nihongo ni nai boin ga aru.",
+            "german": "Das Deutsche hat Vokale, die es im Japanischen nicht gibt."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@245926057",
+            "patterns": [
+              0
+            ],
+            "finding": "母音 / ボイン; 名詞/普通名詞/一般/*; *; *; lemma 母音; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "母音",
+              "reading": "ぼいん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "母音 as \"Vokal, Selbstlaut\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1515020 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N2: basic term in language learning and linguistics.",
+      "rationale": "Add 母音【ぼいん】 (N2) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1515020; spelling=母音; reading=ぼいん; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1515020 母音/ぼいん sense(s) 1 support \"Vokal, Selbstlaut\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1515020",
+            "spelling": "母音",
+            "reading": "ぼいん",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "vowel"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@245926057 attest 0; primary 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@245926057",
+            "patterns": [
+              0
+            ],
+            "finding": "母音 / ボイン; 名詞/普通名詞/一般/*; *; *; lemma 母音; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "母音",
+              "reading": "ぼいん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "母音 as \"Vokal, Selbstlaut\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "日本語の母音は五つしかない。 / ドイツ語には日本語にない母音がある。",
+        "romanization": "boin; Nihongo no boin wa itsutsu shika nai. / Doitsugo ni wa Nihongo ni nai boin ga aru. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Das Japanische hat nur fünf Vokale. / Das Deutsche hat Vokale, die es im Japanischen nicht gibt.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N2: basic term in language learning and linguistics.",
+        "meaning": "Vokal, Selbstlaut — JMdict 1515020 sense(s) 1.",
+        "contexts": [
+          "Japanese sounds",
+          "Learning German"
+        ],
+        "lexical": "JMdict 1515020; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 母音【ぼいん】 (N2, Nomen, Sprache) \"Vokal, Selbstlaut\" matches JMdict 1515020 senses 1; note, two examples in distinct contexts (Japanese sounds; Learning German), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "3903cd444cd98fe6cd1744e08b254047c63ed4f58f2edb551bacd2648e0b126e",
+        "approvalHash": "ce77d9aa8895436717260cc1cdbedb4804831488703896c1b3e5db47510fd6a2"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:nihonkaigawa",
+      "revisionId": "239-addition-nihonkaigawa",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "日本海側",
+        "reading": "にほんかいがわ",
+        "romaji": "nihonkaigawa",
+        "meaning": "Seite am Japanischen Meer (Japans Westküste)",
+        "type": "Nomen",
+        "category": "Geographie",
+        "level": "N2",
+        "notes": "Die dem Japanischen Meer zugewandte Seite Japans (etwa Niigata, Toyama, Akita), im Winter bekannt für viel Schnee. Häufig im Wetterbericht; Gegenstück: 太平洋側.",
+        "examples": [
+          {
+            "japanese": "明日は日本海側を中心に雪が降るでしょう。",
+            "romaji": "Ashita wa Nihonkaigawa o chūshin ni yuki ga furu deshō.",
+            "german": "Morgen schneit es vor allem auf der Seite am Japanischen Meer."
+          },
+          {
+            "japanese": "日本海側の町は、冬になると雪がたくさん積もる。",
+            "romaji": "Nihonkaigawa no machi wa, fuyu ni naru to yuki ga takusan tsumoru.",
+            "german": "In den Städten am Japanischen Meer liegt im Winter viel Schnee."
+          }
+        ],
+        "pitch": null
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 2861335 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N2: frequent in weather reports and geography.",
+      "rationale": "Add 日本海側【にほんかいがわ】 (N2) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=2861335; spelling=日本海側; reading=にほんかいがわ; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 2861335 日本海側/にほんかいがわ sense(s) 1 support \"Seite am Japanischen Meer (Japans Westküste)\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "2861335",
+            "spelling": "日本海側",
+            "reading": "にほんかいがわ",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "Sea of Japan seaboard"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row with an accent for 日本海側 / にほんかいがわ in the card's sense; pitch left unknown (null).",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py); exact written-form/kana lookup 日本海側 / にほんかいがわ",
+            "finding": "No exact-form row with an accent; no accent inferred from components."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "明日は日本海側を中心に雪が降るでしょう。 / 日本海側の町は、冬になると雪がたくさん積もる。",
+        "romanization": "nihonkaigawa; Ashita wa Nihonkaigawa o chūshin ni yuki ga furu deshō. / Nihonkaigawa no machi wa, fuyu ni naru to yuki ga takusan tsumoru. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Morgen schneit es vor allem auf der Seite am Japanischen Meer. / In den Städten am Japanischen Meer liegt im Winter viel Schnee.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N2: frequent in weather reports and geography.",
+        "meaning": "Seite am Japanischen Meer (Japans Westküste) — JMdict 2861335 sense(s) 1.",
+        "contexts": [
+          "Weather forecast",
+          "Winter"
+        ],
+        "lexical": "JMdict 2861335; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 日本海側【にほんかいがわ】 (N2, Nomen, Geographie) \"Seite am Japanischen Meer (Japans Westküste)\" matches JMdict 2861335 senses 1; note, two examples in distinct contexts (Weather forecast; Winter), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch unknown.",
+        "contentHash": "6a46248d6b323c5f3afc5092d1881e3656c8930fbdee7a990e80995a8ce295e3",
+        "approvalHash": "63b426f690fafaecdbb3809731b841504071364c857c4b23d7e0e834ed756d98"
+      }
+    },
+    {
+      "id": "vocab-n3:correction:dansaa",
+      "revisionId": "239-addition-dansaa",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "ダンサー",
+        "reading": "ダンサー",
+        "romaji": "dansā",
+        "meaning": "Tänzer, Tänzerin",
+        "type": "Nomen",
+        "category": "Kunst",
+        "level": "N3",
+        "notes": "Vor allem für Tänzer in Shows, Musikvideos, Ballett usw.; für das Tanzen allgemein ダンス oder 踊る. バックダンサー = Tänzer im Hintergrund eines Sängers.",
+        "examples": [
+          {
+            "japanese": "姉はプロのダンサーとして働いている。",
+            "romaji": "Ane wa puro no dansā to shite hataraite iru.",
+            "german": "Meine ältere Schwester arbeitet als professionelle Tänzerin."
+          },
+          {
+            "japanese": "歌手の後ろで、ダンサーたちが楽しそうに踊っていた。",
+            "romaji": "Kashu no ushiro de, dansātachi ga tanoshisō ni odotte ita.",
+            "german": "Hinter dem Sänger tanzten die Tänzer fröhlich."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@168084083",
+            "patterns": [
+              1
+            ],
+            "finding": "ダンサー / ダンサー; 名詞/普通名詞/一般/*; *; *; lemma ダンサー-dancer; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ダンサー",
+              "reading": "ダンサー",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ダンサー as \"Tänzer, Tänzerin\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1077230 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N3: common in media, built from a familiar English word.",
+      "rationale": "Add ダンサー【ダンサー】 (N3) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1077230; spelling=ダンサー; reading=ダンサー; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1077230 ダンサー/ダンサー sense(s) 1 support \"Tänzer, Tänzerin\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1077230",
+            "spelling": "ダンサー",
+            "reading": "ダンサー",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "dancer"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@168084083 attest 1; primary 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@168084083",
+            "patterns": [
+              1
+            ],
+            "finding": "ダンサー / ダンサー; 名詞/普通名詞/一般/*; *; *; lemma ダンサー-dancer; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ダンサー",
+              "reading": "ダンサー",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ダンサー as \"Tänzer, Tänzerin\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "姉はプロのダンサーとして働いている。 / 歌手の後ろで、ダンサーたちが楽しそうに踊っていた。",
+        "romanization": "dansā; Ane wa puro no dansā to shite hataraite iru. / Kashu no ushiro de, dansātachi ga tanoshisō ni odotte ita. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Meine ältere Schwester arbeitet als professionelle Tänzerin. / Hinter dem Sänger tanzten die Tänzer fröhlich.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N3: common in media, built from a familiar English word.",
+        "meaning": "Tänzer, Tänzerin — JMdict 1077230 sense(s) 1.",
+        "contexts": [
+          "Career",
+          "Concert"
+        ],
+        "lexical": "JMdict 1077230; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: ダンサー【ダンサー】 (N3, Nomen, Kunst) \"Tänzer, Tänzerin\" matches JMdict 1077230 senses 1; note, two examples in distinct contexts (Career; Concert), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "ca8175377495794d8ac0d8e7aba54587cefa317252e65dea3b5754a729586ff9",
+        "approvalHash": "80edf3a18725fa7dd83b81b0cd84c59c11eac019de966f34e2c514761b1f13d8"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:kado-excessive",
+      "revisionId": "239-addition-kado-excessive",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "過度",
+        "reading": "かど",
+        "romaji": "kado",
+        "meaning": "übermäßig, zu stark",
+        "type": "Adjektiv",
+        "category": "Eigenschaften",
+        "level": "N2",
+        "notes": "Förmlich; vor Nomen als 過度な oder 過度の: 過度な期待, 過度の飲酒, 過度なダイエット. Im Alltag eher 〜すぎる. Nicht verwechseln mit 角 (かど, Ecke).",
+        "examples": [
+          {
+            "japanese": "過度な運動は、かえって体に悪い。",
+            "romaji": "Kado na undō wa, kaette karada ni warui.",
+            "german": "Übermäßiger Sport schadet dem Körper eher."
+          },
+          {
+            "japanese": "子どもに過度の期待をかけないほうがいい。",
+            "romaji": "Kodomo ni kado no kitai o kakenai hō ga ii.",
+            "german": "Man sollte an Kinder keine übermäßigen Erwartungen stellen."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@95835443",
+            "patterns": [
+              1
+            ],
+            "finding": "過度 / カド; 形状詞/一般/*/*; *; *; lemma 過度; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "過度",
+              "reading": "かど",
+              "grammaticalForm": "形状詞/一般/*/*; *; *",
+              "sense": "過度 as \"übermäßig, zu stark\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1196310 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N2: formal written word, common in health and news texts.",
+      "rationale": "Add 過度【かど】 (N2) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1196310; spelling=過度; reading=かど; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1196310 過度/かど sense(s) 1 support \"übermäßig, zu stark\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1196310",
+            "spelling": "過度",
+            "reading": "かど",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "adjectival nouns or quasi-adjectives (keiyodoshi)",
+                  "nouns which may take the genitive case particle 'no'",
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "excessive",
+                  "immoderate"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@95835443 attest 1; primary 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@95835443",
+            "patterns": [
+              1
+            ],
+            "finding": "過度 / カド; 形状詞/一般/*/*; *; *; lemma 過度; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "過度",
+              "reading": "かど",
+              "grammaticalForm": "形状詞/一般/*/*; *; *",
+              "sense": "過度 as \"übermäßig, zu stark\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "過度な運動は、かえって体に悪い。 / 子どもに過度の期待をかけないほうがいい。",
+        "romanization": "kado; Kado na undō wa, kaette karada ni warui. / Kodomo ni kado no kitai o kakenai hō ga ii. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Übermäßiger Sport schadet dem Körper eher. / Man sollte an Kinder keine übermäßigen Erwartungen stellen.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N2: formal written word, common in health and news texts.",
+        "meaning": "übermäßig, zu stark — JMdict 1196310 sense(s) 1.",
+        "contexts": [
+          "Health advice",
+          "Parenting"
+        ],
+        "lexical": "JMdict 1196310; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Adjective; inflects as stated in the note; no verb conjugation metadata."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 過度【かど】 (N2, Adjektiv, Eigenschaften) \"übermäßig, zu stark\" matches JMdict 1196310 senses 1; note, two examples in distinct contexts (Health advice; Parenting), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "90bb186f4b1006d9322a1be5aa9eaf60121ad7caa8f03c7f5ffd9c36cc7fdfae",
+        "approvalHash": "29d2b68d1fb372ec8c1474cfbadf77d225ebae127ce62faad7fdf68034692db6"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:konki-term",
+      "revisionId": "239-addition-konki-term",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "今期",
+        "reading": "こんき",
+        "romaji": "konki",
+        "meaning": "laufende Periode, laufendes Geschäftsjahr; diese Saison",
+        "type": "Nomen",
+        "category": "Wirtschaft",
+        "level": "N2",
+        "notes": "In Wirtschaftsnachrichten meist das laufende Geschäftsjahr oder Quartal: 今期の決算, 今期の売り上げ. Auch für Amtsperioden und Fernsehsaisons (今期のドラマ). Gegenstücke: 前期, 来期. Nicht verwechseln mit 根気 (Ausdauer).",
+        "examples": [
+          {
+            "japanese": "今期の売り上げは、去年より十パーセント増えた。",
+            "romaji": "Konki no uriage wa, kyonen yori juppāsento fueta.",
+            "german": "Der Umsatz im laufenden Geschäftsjahr ist gegenüber dem Vorjahr um zehn Prozent gestiegen."
+          },
+          {
+            "japanese": "今期のアニメでは、どれが一番面白い？",
+            "romaji": "Konki no anime de wa, dore ga ichiban omoshiroi?",
+            "german": "Welcher Anime dieser Saison ist am spannendsten?"
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@125834682",
+            "patterns": [
+              1
+            ],
+            "finding": "今期 / コンキ; 名詞/普通名詞/一般/*; *; *; lemma 今期; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "今期",
+              "reading": "こんき",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "今期 as \"laufende Periode, laufendes Geschäftsjahr; diese Saison\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1289080 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N2: frequent in business news, also used for TV seasons.",
+      "rationale": "Add 今期【こんき】 (N2) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1289080; spelling=今期; reading=こんき; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1289080 今期/こんき sense(s) 1 support \"laufende Periode, laufendes Geschäftsjahr; diese Saison\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1289080",
+            "spelling": "今期",
+            "reading": "こんき",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "adverb (fukushi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "the present term",
+                  "the present session"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@125834682 attest 1; primary 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@125834682",
+            "patterns": [
+              1
+            ],
+            "finding": "今期 / コンキ; 名詞/普通名詞/一般/*; *; *; lemma 今期; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "今期",
+              "reading": "こんき",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "今期 as \"laufende Periode, laufendes Geschäftsjahr; diese Saison\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "今期の売り上げは、去年より十パーセント増えた。 / 今期のアニメでは、どれが一番面白い？",
+        "romanization": "konki; Konki no uriage wa, kyonen yori juppāsento fueta. / Konki no anime de wa, dore ga ichiban omoshiroi? Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Der Umsatz im laufenden Geschäftsjahr ist gegenüber dem Vorjahr um zehn Prozent gestiegen. / Welcher Anime dieser Saison ist am spannendsten?",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N2: frequent in business news, also used for TV seasons.",
+        "meaning": "laufende Periode, laufendes Geschäftsjahr; diese Saison — JMdict 1289080 sense(s) 1.",
+        "contexts": [
+          "Business results",
+          "TV season"
+        ],
+        "lexical": "JMdict 1289080; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 今期【こんき】 (N2, Nomen, Wirtschaft) \"laufende Periode, laufendes Geschäftsjahr; diese Saison\" matches JMdict 1289080 senses 1; note, two examples in distinct contexts (Business results; TV season), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "31422c6404a8b8d6514c791809e1cd91feffe163e8600540077d293dd98eb868",
+        "approvalHash": "809e971ae17dcb4bd2ebca2af881b7548d2252bfa99857f5dca9b0d200f94de1"
+      }
+    },
+    {
+      "id": "vocab-n1:correction:teiso",
+      "revisionId": "239-addition-teiso",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "提訴",
+        "reading": "ていそ",
+        "romaji": "teiso",
+        "meaning": "Klageerhebung, Klage",
+        "type": "Nomen",
+        "category": "Recht",
+        "level": "N1",
+        "notes": "Rechtssprache und Nachrichten: 提訴する (Klage erheben), 〜を相手に提訴する, 国を提訴する. Allgemeinsprachlich: 訴える. Auch für Beschwerden vor internationalen Gremien (WTOに提訴する).",
+        "examples": [
+          {
+            "japanese": "住民は会社を相手に損害賠償を求めて提訴した。",
+            "romaji": "Jūmin wa kaisha o aite ni songai baishō o motomete teiso shita.",
+            "german": "Die Anwohner verklagten die Firma auf Schadenersatz."
+          },
+          {
+            "japanese": "提訴から判決まで三年かかった。",
+            "romaji": "Teiso kara hanketsu made sannen kakatta.",
+            "german": "Von der Klageerhebung bis zum Urteil dauerte es drei Jahre."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@179982490",
+            "patterns": [
+              1
+            ],
+            "finding": "提訴 / テイソ; 名詞/普通名詞/サ変可能/*; *; *; lemma 提訴; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "提訴",
+              "reading": "ていそ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "提訴 as \"Klageerhebung, Klage\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1436440 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N1: legal term common in news.",
+      "rationale": "Add 提訴【ていそ】 (N1) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1436440; spelling=提訴; reading=ていそ; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1436440 提訴/ていそ sense(s) 1 support \"Klageerhebung, Klage\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1436440",
+            "spelling": "提訴",
+            "reading": "ていそ",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "noun or participle which takes the aux. verb suru",
+                  "transitive verb"
+                ],
+                "misc": [],
+                "gloss": [
+                  "presenting a case",
+                  "suing"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@179982490 attest 1; primary 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@179982490",
+            "patterns": [
+              1
+            ],
+            "finding": "提訴 / テイソ; 名詞/普通名詞/サ変可能/*; *; *; lemma 提訴; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "提訴",
+              "reading": "ていそ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "提訴 as \"Klageerhebung, Klage\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "住民は会社を相手に損害賠償を求めて提訴した。 / 提訴から判決まで三年かかった。",
+        "romanization": "teiso; Jūmin wa kaisha o aite ni songai baishō o motomete teiso shita. / Teiso kara hanketsu made sannen kakatta. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Die Anwohner verklagten die Firma auf Schadenersatz. / Von der Klageerhebung bis zum Urteil dauerte es drei Jahre.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N1: legal term common in news.",
+        "meaning": "Klageerhebung, Klage — JMdict 1436440 sense(s) 1.",
+        "contexts": [
+          "Damages lawsuit",
+          "Court timeline"
+        ],
+        "lexical": "JMdict 1436440; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 提訴【ていそ】 (N1, Nomen, Recht) \"Klageerhebung, Klage\" matches JMdict 1436440 senses 1; note, two examples in distinct contexts (Damages lawsuit; Court timeline), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "a31680f9ac44b63902c2902b2b2386906d430d1312dc5befc28a212951351d69",
+        "approvalHash": "e2cbbb3b18c5252f30722765fd54243a3281c18d4cf558a1cda573d432767595"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:raikyaku",
+      "revisionId": "239-addition-raikyaku",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "来客",
+        "reading": "らいきゃく",
+        "romaji": "raikyaku",
+        "meaning": "Besuch, Besucher, Gast",
+        "type": "Nomen",
+        "category": "Menschen",
+        "level": "N2",
+        "notes": "Etwas förmlich: Besuch, der ins Haus oder Büro kommt: 来客がある, 来客中 (gerade mit Besuch beschäftigt). Im Gespräch eher お客さん.",
+        "examples": [
+          {
+            "japanese": "午後は来客があるので、会議室を使います。",
+            "romaji": "Gogo wa raikyaku ga aru node, kaigishitsu o tsukaimasu.",
+            "german": "Am Nachmittag kommt Besuch, deshalb benutze ich den Besprechungsraum."
+          },
+          {
+            "japanese": "部長はただいま来客中です。",
+            "romaji": "Buchō wa tadaima raikyakuchū desu.",
+            "german": "Der Abteilungsleiter hat gerade Besuch."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@277356685",
+            "patterns": [
+              0
+            ],
+            "finding": "来客 / ライキャク; 名詞/普通名詞/一般/*; *; *; lemma 来客; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "来客",
+              "reading": "らいきゃく",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "来客 as \"Besuch, Besucher, Gast\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1585030 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N2: somewhat formal word of office and household language.",
+      "rationale": "Add 来客【らいきゃく】 (N2) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1585030; spelling=来客; reading=らいきゃく; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1585030 来客/らいきゃく sense(s) 1 support \"Besuch, Besucher, Gast\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1585030",
+            "spelling": "来客",
+            "reading": "らいきゃく",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "visitor",
+                  "caller"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@277356685 attest 0; primary 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@277356685",
+            "patterns": [
+              0
+            ],
+            "finding": "来客 / ライキャク; 名詞/普通名詞/一般/*; *; *; lemma 来客; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "来客",
+              "reading": "らいきゃく",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "来客 as \"Besuch, Besucher, Gast\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "午後は来客があるので、会議室を使います。 / 部長はただいま来客中です。",
+        "romanization": "raikyaku; Gogo wa raikyaku ga aru node, kaigishitsu o tsukaimasu. / Buchō wa tadaima raikyakuchū desu. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Am Nachmittag kommt Besuch, deshalb benutze ich den Besprechungsraum. / Der Abteilungsleiter hat gerade Besuch.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N2: somewhat formal word of office and household language.",
+        "meaning": "Besuch, Besucher, Gast — JMdict 1585030 sense(s) 1.",
+        "contexts": [
+          "Office schedule",
+          "Phone call"
+        ],
+        "lexical": "JMdict 1585030; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 来客【らいきゃく】 (N2, Nomen, Menschen) \"Besuch, Besucher, Gast\" matches JMdict 1585030 senses 1; note, two examples in distinct contexts (Office schedule; Phone call), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "c3177e2021ea4045e94a42517d8d85e98bae9e753a17bd90524604414baf5b2a",
+        "approvalHash": "b76fa5326d2f275a3ff0ef4db7041799f97ea6b7793553cf6b0bc91bb84105ac"
+      }
+    },
+    {
+      "id": "vocab-n3:correction:nairu",
+      "revisionId": "239-addition-nairu",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "ナイル",
+        "reading": "ナイル",
+        "romaji": "nairu",
+        "meaning": "Nil",
+        "type": "Nomen",
+        "category": "Geographie",
+        "level": "N3",
+        "notes": "Fast immer als ナイル川 (der Nil). Auch andere große Flüsse in Katakana mit 川: アマゾン川, ミシシッピ川.",
+        "examples": [
+          {
+            "japanese": "ナイル川は世界で一番長い川の一つだ。",
+            "romaji": "Nairugawa wa sekai de ichiban nagai kawa no hitotsu da.",
+            "german": "Der Nil ist einer der längsten Flüsse der Welt."
+          },
+          {
+            "japanese": "エジプトでナイル川のクルーズを楽しんだ。",
+            "romaji": "Ejiputo de Nairugawa no kurūzu o tanoshinda.",
+            "german": "In Ägypten habe ich eine Nilkreuzfahrt genossen."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@193675180",
+            "patterns": [
+              1
+            ],
+            "finding": "ナイル / ナイル; 名詞/固有名詞/地名/一般; *; *; lemma ナイル-Nile; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ナイル",
+              "reading": "ナイル",
+              "grammaticalForm": "名詞/固有名詞/地名/一般; *; *",
+              "sense": "ナイル as \"Nil\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1089910 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N3: well-known world river, common in geography and history lessons.",
+      "rationale": "Add ナイル【ナイル】 (N3) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1089910; spelling=ナイル; reading=ナイル; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1089910 ナイル/ナイル sense(s) 1 support \"Nil\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1089910",
+            "spelling": "ナイル",
+            "reading": "ナイル",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [
+                  "word usually written using kana alone"
+                ],
+                "gloss": [
+                  "Nile (river)"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@193675180 attest 1; primary 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@193675180",
+            "patterns": [
+              1
+            ],
+            "finding": "ナイル / ナイル; 名詞/固有名詞/地名/一般; *; *; lemma ナイル-Nile; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ナイル",
+              "reading": "ナイル",
+              "grammaticalForm": "名詞/固有名詞/地名/一般; *; *",
+              "sense": "ナイル as \"Nil\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "ナイル川は世界で一番長い川の一つだ。 / エジプトでナイル川のクルーズを楽しんだ。",
+        "romanization": "nairu; Nairugawa wa sekai de ichiban nagai kawa no hitotsu da. / Ejiputo de Nairugawa no kurūzu o tanoshinda. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Der Nil ist einer der längsten Flüsse der Welt. / In Ägypten habe ich eine Nilkreuzfahrt genossen.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N3: well-known world river, common in geography and history lessons.",
+        "meaning": "Nil — JMdict 1089910 sense(s) 1.",
+        "contexts": [
+          "Geography",
+          "Trip to Egypt"
+        ],
+        "lexical": "JMdict 1089910; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: ナイル【ナイル】 (N3, Nomen, Geographie) \"Nil\" matches JMdict 1089910 senses 1; note, two examples in distinct contexts (Geography; Trip to Egypt), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "2847f779f0b70d14c0acc06290132580acf6e4abd93f5b2b881de3482bdc9405",
+        "approvalHash": "a4ce210285e30d84aac9ff2955e9861b5d5c307e318019342b681db71aa84fee"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:heike",
+      "revisionId": "239-addition-heike",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "平家",
+        "reading": "へいけ",
+        "romaji": "heike",
+        "meaning": "die Heike, die Taira-Sippe; Kurzform für 平家物語",
+        "type": "Nomen",
+        "category": "Geschichte",
+        "level": "N2",
+        "notes": "Kriegeradel der späten Heian-Zeit, 1185 im Krieg gegen die Genji (源氏) untergegangen; 源平 = Genji und Heike. Kurz auch für das Epos 平家物語. Als ひらや gelesen (auch 平屋 geschrieben) bedeutet 平家 dagegen „einstöckiges Haus“.",
+        "examples": [
+          {
+            "japanese": "歴史の授業で平家と源氏の戦いについて習った。",
+            "romaji": "Rekishi no jugyō de Heike to Genji no tatakai ni tsuite naratta.",
+            "german": "Im Geschichtsunterricht haben wir über den Krieg zwischen den Heike und den Genji gelernt."
+          },
+          {
+            "japanese": "この海は、平家が最後に戦った場所です。",
+            "romaji": "Kono umi wa, Heike ga saigo ni tatakatta basho desu.",
+            "german": "An diesem Meer haben die Heike ihre letzte Schlacht geschlagen."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@240821220",
+            "patterns": [
+              1
+            ],
+            "finding": "平家 / ヘイケ; 名詞/固有名詞/人名/一般; *; *; lemma ヘイケ; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "平家",
+              "reading": "へいけ",
+              "grammaticalForm": "名詞/固有名詞/人名/一般; *; *",
+              "sense": "平家 as \"die Heike, die Taira-Sippe; Kurzform für 平家物語\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1507120 senses 1,2.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N2: well-known historical term from school history and literature.",
+      "rationale": "Add 平家【へいけ】 (N2) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1507120; spelling=平家; reading=へいけ; senses=1,2; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1507120 平家/へいけ sense(s) 1,2 support \"die Heike, die Taira-Sippe; Kurzform für 平家物語\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1507120",
+            "spelling": "平家",
+            "reading": "へいけ",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [
+                  "historical term"
+                ],
+                "gloss": [
+                  "Heike family",
+                  "Taira family"
+                ],
+                "notes": []
+              },
+              {
+                "sense": 2,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [
+                  "abbreviation"
+                ],
+                "gloss": [
+                  "The Tale of the Heike"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@240821220 attest 1; primary 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@240821220",
+            "patterns": [
+              1
+            ],
+            "finding": "平家 / ヘイケ; 名詞/固有名詞/人名/一般; *; *; lemma ヘイケ; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "平家",
+              "reading": "へいけ",
+              "grammaticalForm": "名詞/固有名詞/人名/一般; *; *",
+              "sense": "平家 as \"die Heike, die Taira-Sippe; Kurzform für 平家物語\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "歴史の授業で平家と源氏の戦いについて習った。 / この海は、平家が最後に戦った場所です。",
+        "romanization": "heike; Rekishi no jugyō de Heike to Genji no tatakai ni tsuite naratta. / Kono umi wa, Heike ga saigo ni tatakatta basho desu. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Im Geschichtsunterricht haben wir über den Krieg zwischen den Heike und den Genji gelernt. / An diesem Meer haben die Heike ihre letzte Schlacht geschlagen.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N2: well-known historical term from school history and literature.",
+        "meaning": "die Heike, die Taira-Sippe; Kurzform für 平家物語 — JMdict 1507120 sense(s) 1,2.",
+        "contexts": [
+          "History class",
+          "Sightseeing"
+        ],
+        "lexical": "JMdict 1507120; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 平家【へいけ】 (N2, Nomen, Geschichte) \"die Heike, die Taira-Sippe; Kurzform für 平家物語\" matches JMdict 1507120 senses 1,2; note, two examples in distinct contexts (History class; Sightseeing), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "6a20aa6d88ac3fe29f8d7a5240cff75e39650d0ddc9de8e3f0fb6f005f1f094f",
+        "approvalHash": "72f354ffdbebb15d9b45d3ade53ba21371b53bded0770127e2e4262b915698da"
+      }
+    },
+    {
+      "id": "vocab-n1:correction:sekkaigan",
+      "revisionId": "239-addition-sekkaigan",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "石灰岩",
+        "reading": "せっかいがん",
+        "romaji": "sekkaigan",
+        "meaning": "Kalkstein",
+        "type": "Nomen",
+        "category": "Wissenschaft",
+        "level": "N1",
+        "notes": "Sedimentgestein aus Kalk (Korallen, Muscheln). Rohstoff für Zement; bildet Tropfsteinhöhlen (鍾乳洞) und Karstlandschaften. 石灰 allein ist Kalk.",
+        "examples": [
+          {
+            "japanese": "この山は石灰岩でできていて、セメントの原料が採れる。",
+            "romaji": "Kono yama wa sekkaigan de dekite ite, semento no genryō ga toreru.",
+            "german": "Dieser Berg besteht aus Kalkstein; hier wird Rohstoff für Zement abgebaut."
+          },
+          {
+            "japanese": "鍾乳洞は、雨水が石灰岩を溶かしてできる。",
+            "romaji": "Shōnyūdō wa, amamizu ga sekkaigan o tokashite dekiru.",
+            "german": "Tropfsteinhöhlen entstehen, wenn Regenwasser Kalkstein löst."
+          }
+        ],
+        "pitch": null
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1703040 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N1: specialised term from geology and science lessons.",
+      "rationale": "Add 石灰岩【せっかいがん】 (N1) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1703040; spelling=石灰岩; reading=せっかいがん; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1703040 石灰岩/せっかいがん sense(s) 1 support \"Kalkstein\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1703040",
+            "spelling": "石灰岩",
+            "reading": "せっかいがん",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "limestone"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row with an accent for 石灰岩 / せっかいがん in the card's sense; pitch left unknown (null).",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py); exact written-form/kana lookup 石灰岩 / せっかいがん",
+            "finding": "No exact-form row with an accent; no accent inferred from components."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "この山は石灰岩でできていて、セメントの原料が採れる。 / 鍾乳洞は、雨水が石灰岩を溶かしてできる。",
+        "romanization": "sekkaigan; Kono yama wa sekkaigan de dekite ite, semento no genryō ga toreru. / Shōnyūdō wa, amamizu ga sekkaigan o tokashite dekiru. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Dieser Berg besteht aus Kalkstein; hier wird Rohstoff für Zement abgebaut. / Tropfsteinhöhlen entstehen, wenn Regenwasser Kalkstein löst.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N1: specialised term from geology and science lessons.",
+        "meaning": "Kalkstein — JMdict 1703040 sense(s) 1.",
+        "contexts": [
+          "Mining",
+          "Cave formation"
+        ],
+        "lexical": "JMdict 1703040; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 石灰岩【せっかいがん】 (N1, Nomen, Wissenschaft) \"Kalkstein\" matches JMdict 1703040 senses 1; note, two examples in distinct contexts (Mining; Cave formation), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch unknown.",
+        "contentHash": "8d628cf6d1ca110ac1a864a3ec1430198ff62c0bf77df6ec7cbeb95c974e0438",
+        "approvalHash": "bb9247a42b19ec8846907a3f88aa466a075e4c055ac08d0e32547cc1e90f34ec"
+      }
+    },
+    {
+      "id": "vocab-n1:correction:naikaku-fushinninan",
+      "revisionId": "239-addition-naikaku-fushinninan",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "内閣不信任案",
+        "reading": "ないかくふしんにんあん",
+        "romaji": "naikakufushinnin'an",
+        "meaning": "Misstrauensantrag gegen das Kabinett",
+        "type": "Nomen",
+        "category": "Politik",
+        "level": "N1",
+        "notes": "Politiksprache: wird von der Opposition im Unterhaus (衆議院) eingebracht: 内閣不信任案を提出する, 〜が可決/否決される. Wird er angenommen, muss das Kabinett zurücktreten oder das Unterhaus auflösen. Kurz: 不信任案.",
+        "examples": [
+          {
+            "japanese": "野党は国会に内閣不信任案を提出した。",
+            "romaji": "Yatō wa kokkai ni naikaku fushinnin'an o teishutsu shita.",
+            "german": "Die Opposition brachte im Parlament einen Misstrauensantrag gegen das Kabinett ein."
+          },
+          {
+            "japanese": "内閣不信任案が可決されれば、首相は解散か総辞職を選ばなければならない。",
+            "romaji": "Naikaku fushinnin'an ga kaketsu sarereba, shushō wa kaisan ka sōjishoku o erabanakereba naranai.",
+            "german": "Wird der Misstrauensantrag angenommen, muss der Premierminister zwischen Parlamentsauflösung und Rücktritt des Kabinetts wählen."
+          }
+        ],
+        "pitch": null
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 2133660 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N1: political term from news.",
+      "rationale": "Add 内閣不信任案【ないかくふしんにんあん】 (N1) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=2133660; spelling=内閣不信任案; reading=ないかくふしんにんあん; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 2133660 内閣不信任案/ないかくふしんにんあん sense(s) 1 support \"Misstrauensantrag gegen das Kabinett\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "2133660",
+            "spelling": "内閣不信任案",
+            "reading": "ないかくふしんにんあん",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "parliamentary motion of non-confidence against the cabinet"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row with an accent for 内閣不信任案 / ないかくふしんにんあん in the card's sense; pitch left unknown (null).",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py); exact written-form/kana lookup 内閣不信任案 / ないかくふしんにんあん",
+            "finding": "No exact-form row with an accent; no accent inferred from components."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "野党は国会に内閣不信任案を提出した。 / 内閣不信任案が可決されれば、首相は解散か総辞職を選ばなければならない。",
+        "romanization": "naikakufushinnin'an; Yatō wa kokkai ni naikaku fushinnin'an o teishutsu shita. / Naikaku fushinnin'an ga kaketsu sarereba, shushō wa kaisan ka sōjishoku o erabanakereba naranai. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Die Opposition brachte im Parlament einen Misstrauensantrag gegen das Kabinett ein. / Wird der Misstrauensantrag angenommen, muss der Premierminister zwischen Parlamentsauflösung und Rücktritt des Kabinetts wählen.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N1: political term from news.",
+        "meaning": "Misstrauensantrag gegen das Kabinett — JMdict 2133660 sense(s) 1.",
+        "contexts": [
+          "Opposition move",
+          "Political explainer"
+        ],
+        "lexical": "JMdict 2133660; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 内閣不信任案【ないかくふしんにんあん】 (N1, Nomen, Politik) \"Misstrauensantrag gegen das Kabinett\" matches JMdict 2133660 senses 1; note, two examples in distinct contexts (Opposition move; Political explainer), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch unknown.",
+        "contentHash": "1041b8d65647def2b70cba007689503ca85c30777294aed7cbc024a10de1ad9c",
+        "approvalHash": "4c4ea7e7b33b2673eb0fe149c62c137142af9d4ccbd8931b56d8b872eca4c4a5"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:sekaiyuusuu",
+      "revisionId": "239-addition-sekaiyuusuu",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "世界有数",
+        "reading": "せかいゆうすう",
+        "romaji": "sekaiyūsū",
+        "meaning": "einer der führenden der Welt, weltweit herausragend",
+        "type": "Nomen",
+        "category": "Abstrakt",
+        "level": "N2",
+        "notes": "Meist als 世界有数の + Nomen: 世界有数の観光地 (eines der wichtigsten Reiseziele der Welt). Bedeutet „unter den wenigen Spitzenreitern“, nicht unbedingt Platz eins (dafür 世界一).",
+        "examples": [
+          {
+            "japanese": "東京は世界有数の大都市だ。",
+            "romaji": "Tōkyō wa sekai yūsū no daitoshi da.",
+            "german": "Tokio ist eine der größten Metropolen der Welt."
+          },
+          {
+            "japanese": "この島の海は、世界有数の美しさで知られている。",
+            "romaji": "Kono shima no umi wa, sekai yūsū no utsukushisa de shirarete iru.",
+            "german": "Das Meer dieser Insel gilt als eines der schönsten der Welt."
+          }
+        ],
+        "pitch": null
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 2134320 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N2: frequent in news, travel and textbook descriptions.",
+      "rationale": "Add 世界有数【せかいゆうすう】 (N2) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=2134320; spelling=世界有数; reading=せかいゆうすう; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 2134320 世界有数/せかいゆうすう sense(s) 1 support \"einer der führenden der Welt, weltweit herausragend\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "2134320",
+            "spelling": "世界有数",
+            "reading": "せかいゆうすう",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "nouns which may take the genitive case particle 'no'"
+                ],
+                "misc": [],
+                "gloss": [
+                  "world-leading"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row with an accent for 世界有数 / せかいゆうすう in the card's sense; pitch left unknown (null).",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py); exact written-form/kana lookup 世界有数 / せかいゆうすう",
+            "finding": "No exact-form row with an accent; no accent inferred from components."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "東京は世界有数の大都市だ。 / この島の海は、世界有数の美しさで知られている。",
+        "romanization": "sekaiyūsū; Tōkyō wa sekai yūsū no daitoshi da. / Kono shima no umi wa, sekai yūsū no utsukushisa de shirarete iru. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Tokio ist eine der größten Metropolen der Welt. / Das Meer dieser Insel gilt als eines der schönsten der Welt.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N2: frequent in news, travel and textbook descriptions.",
+        "meaning": "einer der führenden der Welt, weltweit herausragend — JMdict 2134320 sense(s) 1.",
+        "contexts": [
+          "City facts",
+          "Island tourism"
+        ],
+        "lexical": "JMdict 2134320; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 世界有数【せかいゆうすう】 (N2, Nomen, Abstrakt) \"einer der führenden der Welt, weltweit herausragend\" matches JMdict 2134320 senses 1; note, two examples in distinct contexts (City facts; Island tourism), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch unknown.",
+        "contentHash": "4c9a9e4873c9d0f668590e3165bd92f28e4b59d7a4ba8e5dc1c0ce26bf44ba2b",
+        "approvalHash": "f02e2d90cf1f14b4c4562b13c6cfd33320a73c1e0e5a2a9cc11c2bd89a3fe347"
+      }
+    },
+    {
+      "id": "vocab-n4:correction:sangurasu",
+      "revisionId": "239-addition-sangurasu",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "サングラス",
+        "reading": "サングラス",
+        "romaji": "sangurasu",
+        "meaning": "Sonnenbrille",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N4",
+        "notes": "Wie 眼鏡 mit かける: サングラスをかける (aufsetzen), サングラスを外す (abnehmen).",
+        "examples": [
+          {
+            "japanese": "夏の運転には、サングラスが欠かせない。",
+            "romaji": "Natsu no unten ni wa, sangurasu ga kakasenai.",
+            "german": "Beim Autofahren im Sommer ist eine Sonnenbrille unverzichtbar."
+          },
+          {
+            "japanese": "海でサングラスをなくしてしまった。",
+            "romaji": "Umi de sangurasu o nakushite shimatta.",
+            "german": "Ich habe am Meer meine Sonnenbrille verloren."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@132992356",
+            "patterns": [
+              3
+            ],
+            "finding": "サングラス / サングラス; 名詞/普通名詞/一般/*; *; *; lemma サングラス-sunglasses; aType 3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "サングラス",
+              "reading": "サングラス",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "サングラス as \"Sonnenbrille\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1058300 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N4: everyday item, a familiar English loanword.",
+      "rationale": "Add サングラス【サングラス】 (N4) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1058300; spelling=サングラス; reading=サングラス; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1058300 サングラス/サングラス sense(s) 1 support \"Sonnenbrille\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1058300",
+            "spelling": "サングラス",
+            "reading": "サングラス",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "sunglasses"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@132992356 attest 3; primary 3.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@132992356",
+            "patterns": [
+              3
+            ],
+            "finding": "サングラス / サングラス; 名詞/普通名詞/一般/*; *; *; lemma サングラス-sunglasses; aType 3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "サングラス",
+              "reading": "サングラス",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "サングラス as \"Sonnenbrille\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "夏の運転には、サングラスが欠かせない。 / 海でサングラスをなくしてしまった。",
+        "romanization": "sangurasu; Natsu no unten ni wa, sangurasu ga kakasenai. / Umi de sangurasu o nakushite shimatta. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Beim Autofahren im Sommer ist eine Sonnenbrille unverzichtbar. / Ich habe am Meer meine Sonnenbrille verloren.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N4: everyday item, a familiar English loanword.",
+        "meaning": "Sonnenbrille — JMdict 1058300 sense(s) 1.",
+        "contexts": [
+          "Summer driving",
+          "At the beach"
+        ],
+        "lexical": "JMdict 1058300; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: サングラス【サングラス】 (N4, Nomen, Alltag) \"Sonnenbrille\" matches JMdict 1058300 senses 1; note, two examples in distinct contexts (Summer driving; At the beach), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "e073973468629790d31beaffeaef3ea029d07d47f33cc4fd6ede52347101908a",
+        "approvalHash": "dc52e0dc1cab0e958bad0b12a2e31f142d2fd37a2d2753476c814ac80d4c1afb"
+      }
+    },
+    {
+      "id": "vocab-n1:correction:kushi-use",
+      "revisionId": "239-addition-kushi-use",
+      "state": "accepted",
+      "predecessorHash": null,
+      "predecessorRevisionHash": null,
+      "entry": {
+        "word": "駆使",
+        "reading": "くし",
+        "romaji": "kushi",
+        "meaning": "souveräner Einsatz, volle Ausnutzung (von Mitteln, Wissen, Technik)",
+        "type": "Nomen",
+        "category": "Handlung",
+        "level": "N1",
+        "notes": "Förmlich, fast immer 〜を駆使する / 〜を駆使した: 最新技術を駆使する, 英語を駆使して交渉する. Betont geschickten, vollen Einsatz. Nicht verwechseln mit 櫛 (くし, Kamm).",
+        "examples": [
+          {
+            "japanese": "彼は三つの言語を駆使して、国際会議の司会をした。",
+            "romaji": "Kare wa mittsu no gengo o kushi shite, kokusai kaigi no shikai o shita.",
+            "german": "Er moderierte die internationale Konferenz und setzte dabei souverän drei Sprachen ein."
+          },
+          {
+            "japanese": "この映画は最新のCG技術を駆使して作られた。",
+            "romaji": "Kono eiga wa saishin no shījī gijutsu o kushi shite tsukurareta.",
+            "german": "Dieser Film wurde unter vollem Einsatz neuester CG-Technik gemacht."
+          }
+        ],
+        "pitch": 1,
+        "pitchVariants": [
+          2
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@111065550",
+            "patterns": [
+              1,
+              2
+            ],
+            "finding": "駆使 / クシ; 名詞/普通名詞/サ変可能/*; *; *; lemma 駆使; aType 1,2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "駆使",
+              "reading": "くし",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "駆使 as \"souveräner Einsatz, volle Ausnutzung (von Mitteln, Wissen, Technik)\"."
+            }
+          }
+        ]
+      },
+      "reason": "Added in batch 239 (30 November 2026): a word that at least two of the app's own example sentences or reading passages use and that the sentence lookup marked unknown. Verified absent from the runtime under all spellings, readings, aliases, other spellings and inflected forms. JMdict 1244850 senses 1.",
+      "levelBasis": "No JLPT list or textbook includes this word. Editorial estimate N1: formal written word.",
+      "rationale": "Add 駆使【くし】 (N1) with German meaning, usage note and two examples in distinct contexts.",
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5 (JMdict created 2026-09-05)",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1244850; spelling=駆使; reading=くし; senses=1; scripts/vocabulary-completion/maintenance-239/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py)",
+          "finding": "JMdict 1244850 駆使/くし sense(s) 1 support \"souveräner Einsatz, volle Ausnutzung (von Mitteln, Wissen, Technik)\"; absence from the runtime was checked under word, reading, aliases, other spellings and inflected forms (japanese-lookup.js).",
+          "selected": {
+            "sequence": "1244850",
+            "spelling": "駆使",
+            "reading": "くし",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "noun or participle which takes the aux. verb suru",
+                  "transitive verb"
+                ],
+                "misc": [],
+                "gloss": [
+                  "using freely",
+                  "making full use of",
+                  "having a good command of"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row(s) sys.dic@111065550 attest 1,2; primary 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@111065550",
+            "patterns": [
+              1,
+              2
+            ],
+            "finding": "駆使 / クシ; 名詞/普通名詞/サ変可能/*; *; *; lemma 駆使; aType 1,2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "駆使",
+              "reading": "くし",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "駆使 as \"souveräner Einsatz, volle Ausnutzung (von Mitteln, Wissen, Technik)\"."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "addition",
+          "usage-note",
+          "distinct-context-enrichment"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-additions-author-239",
+        "reviewedDistinctContexts": true,
+        "japanese": "彼は三つの言語を駆使して、国際会議の司会をした。 / この映画は最新のCG技術を駆使して作られた。",
+        "romanization": "kushi; Kare wa mittsu no gengo o kushi shite, kokusai kaigi no shikai o shita. / Kono eiga wa saishin no shījī gijutsu o kushi shite tsukurareta. Modified Hepburn read word by word, including particles, geminates and long vowels.",
+        "translation": "Er moderierte die internationale Konferenz und setzte dabei souverän drei Sprachen ein. / Dieser Film wurde unter vollem Einsatz neuester CG-Technik gemacht.",
+        "level": "No JLPT list or textbook includes this word. Editorial estimate N1: formal written word.",
+        "meaning": "souveräner Einsatz, volle Ausnutzung (von Mitteln, Wissen, Technik) — JMdict 1244850 sense(s) 1.",
+        "contexts": [
+          "International conference",
+          "Film production"
+        ],
+        "lexical": "JMdict 1244850; one lexeme.",
+        "register": "Register stated in the note where it matters.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Noun; does not inflect."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-additions-author-239",
+        "finding": "Author first pass of the assembled final content: 駆使【くし】 (N1, Nomen, Handlung) \"souveräner Einsatz, volle Ausnutzung (von Mitteln, Wissen, Technik)\" matches JMdict 1244850 senses 1; note, two examples in distinct contexts (International conference; Film production), Hepburn romaji and German translations checked after the independent chunk review; absence re-checked by author.cjs lint; pitch verified.",
+        "contentHash": "1a075c90515e65573326930dc1c49ebd82e4dc1db44992265bfa6fd4c1f820c4",
+        "approvalHash": "26c7f6c49c65362e525910b435ef78ba56bf2d87c342231f2a8bf1fab7045572"
+      }
+    }
+  ],
+  "decisions": []
+}

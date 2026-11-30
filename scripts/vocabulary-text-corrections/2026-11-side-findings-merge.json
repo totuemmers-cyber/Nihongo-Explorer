@@ -1,0 +1,63 @@
+{
+ "version": 1,
+ "id": "2026-11-side-findings-merge",
+ "title": "Duplicate card ご覧になる／御覧になる merged, November 2026 (batch 242)",
+ "reviewer": "side-findings-242",
+ "revisionPrefix": "side-merge-2026-11-",
+ "batchPrefix": "scripts/vocabulary-completion/242-side-merge-",
+ "decision": {
+  "source": "User decision",
+  "version": "2026-11-30",
+  "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+  "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards to be fixed; one of them is a word that has two cards."
+ },
+ "reasons": {
+  "duplicate-survivor": [
+   "spelling-alias",
+   "duplicate-consolidation"
+  ],
+  "duplicate-spelling": [
+   "retirement",
+   "duplicate-consolidation"
+  ]
+ },
+ "renewalNote": "only the spellings of the target card changed: it now lists the kanji spelling of a duplicate card that is retired into it",
+ "checks": {
+  "duplicate-survivor": "Checked that the added spelling belongs to the same word and reading as this card (JMdict 2217040: ご覧になる, 御覧になる; ごらんになる) and that the duplicate card with that spelling is retired into it in the next phase. Content carried over from the predecessor was not re-reviewed.",
+  "duplicate-spelling": "Checked against the survivor: same word, same reading and meaning; the survivor lists this spelling, so search, bookmarks and links lose nothing."
+ },
+ "corrections": [
+  {
+   "id": "vocab-n3:230",
+   "word": "ご覧になる",
+   "kind": "duplicate-survivor",
+   "rationale": "The honorific verb ごらんになる had two cards, ご覧になる and 御覧になる, with the same reading and meaning. This card, headed by the usual spelling, stays and lists 御覧になる as a spelling.",
+   "evidence": [
+    {
+     "source": "Authors and reviewers of batch 241 (side findings)",
+     "version": "30 November 2026",
+     "locator": "vocab-n3:230 ご覧になる and vocab-n2:1586 御覧になる as shown in the app",
+     "finding": "Both cards teach the honorific of 見る, read ごらんになる, with the meanings „sehen, betrachten (respektvoll)“ and „ansehen“; the examples of both write ご覧になる. An author and an editor reported them as one word on two cards."
+    }
+   ],
+   "addAliases": [
+    "御覧になる"
+   ]
+  },
+  {
+   "id": "vocab-n2:1586",
+   "word": "御覧になる",
+   "kind": "duplicate-spelling",
+   "rationale": "The card duplicates ご覧になる (same word, reading and meaning) under the kanji spelling of the prefix, which the examples of both cards do not use.",
+   "evidence": [
+    {
+     "source": "Authors and reviewers of batch 241 (side findings)",
+     "version": "30 November 2026",
+     "locator": "vocab-n2:1586 御覧になる and vocab-n3:230 ご覧になる as shown in the app",
+     "finding": "Same reading ごらんになる and the same sense (honorific of 見る); every example of this card writes ご覧になる, the headword of the other card."
+    }
+   ],
+   "retireInto": "vocab-n3:230"
+  }
+ ]
+}

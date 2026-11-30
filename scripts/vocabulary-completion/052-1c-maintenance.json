@@ -1,0 +1,3751 @@
+{
+  "version": 3,
+  "reviews": [
+    {
+      "id": "vocab-n4:1050",
+      "revisionId": "052-vocab-n4-1050",
+      "state": "accepted",
+      "predecessorHash": "2c6187e1b032e4fc2b8c88849e47147e8d5f8200fc146dfe28d34f50797ed8ca",
+      "predecessorRevisionHash": null,
+      "originalHash": "2c6187e1b032e4fc2b8c88849e47147e8d5f8200fc146dfe28d34f50797ed8ca",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. かぶってる dropped the っ (\"kabu teru\") → kabutteru; わぁ → wā.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 eb8fe1bea8】",
+            "romaji": "[removed example 767bc2b8d0]",
+            "german": "[entfernter Beispielsatz f8f0f5e76a]"
+          },
+          {
+            "japanese": "仮面をつけて踊りました。",
+            "romaji": "Kamen o tsukete odorimashita.",
+            "german": "Ich habe mit einer Maske getanzt."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 eb8fe1bea8】",
+            "romaji": "[removed example 10658b47b4]",
+            "german": "[entfernter Beispielsatz f8f0f5e76a]"
+          },
+          {
+            "japanese": "仮面をつけて踊りました。",
+            "romaji": "Kamen o tsukete odorimashita.",
+            "german": "Ich habe mit einer Maske getanzt."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@97699456",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "仮面 / カメン; 名詞/普通名詞/一般/*; *; *; lemma 仮面; aType 0. Existing 1 unattested by the exact row; corrected to 0.",
+            "match": {
+              "word": "仮面",
+              "reading": "かめん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "仮面 as \"Maske\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1188220; spelling=仮面; reading=かめん",
+          "finding": "JMdict 1188220 仮面/かめん confirms the reading used for the romaji of \"Maske\".",
+          "selected": {
+            "sequence": "1188220",
+            "spelling": "仮面",
+            "reading": "かめん",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "mask"
+                ],
+                "notes": []
+              },
+              {
+                "sense": 2,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "disguise",
+                  "guise",
+                  "mask"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "かぶってる dropped the っ (\"kabu teru\") → kabutteru; わぁ → wā."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Maske\" checked against the headword and JMdict 1188220; no issue found.",
+        "japanese": "【削除された例文 eb8fe1bea8】 / 仮面をつけて踊りました。 — read in context; examples use the headword.",
+        "romanization": "Headword \"kamen\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz f8f0f5e76a]",
+          "Ich habe mit einer Maske getanzt."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@97699456 attests 0. Existing 1 unattested by the exact row; corrected to 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@97699456",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "仮面 / カメン; 名詞/普通名詞/一般/*; *; *; lemma 仮面; aType 0. Existing 1 unattested by the exact row; corrected to 0.",
+            "match": {
+              "word": "仮面",
+              "reading": "かめん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "仮面 as \"Maske\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. かぶってる dropped the っ (\"kabu teru\") → kabutteru; わぁ → wā. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "bca4e21a1d025a346ceffea7bd802e0bae10e61ca16a9abb235e1b61a1d48336",
+        "approvalHash": "9bc2fca74dd3b6dbd72914117576cddce5adce74ea0f46d8e434705bead018a8"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "Wā, kabutteru correct; pitch 1 -> 0 per exact row 仮面 aType 0.",
+        "contentHash": "bca4e21a1d025a346ceffea7bd802e0bae10e61ca16a9abb235e1b61a1d48336",
+        "approvalHash": "9bc2fca74dd3b6dbd72914117576cddce5adce74ea0f46d8e434705bead018a8"
+      }
+    },
+    {
+      "id": "vocab-n4:1099",
+      "revisionId": "052-vocab-n4-1099",
+      "state": "accepted",
+      "predecessorHash": "d6de279770ca3d6c284056ac624fe5c6a48c80cb151a95855fc6da82e5e3d05b",
+      "predecessorRevisionHash": null,
+      "originalHash": "d6de279770ca3d6c284056ac624fe5c6a48c80cb151a95855fc6da82e5e3d05b",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. ディナー → dinā.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 e69ba53348】",
+            "romaji": "[removed example 6194e65830]",
+            "german": "[entfernter Beispielsatz 8285684466]"
+          },
+          {
+            "japanese": "結婚記念日にレストランに行きます。",
+            "romaji": "Kekkon kinenbi ni resutoran ni ikimasu.",
+            "german": "Am Hochzeitstag gehen wir ins Restaurant."
+          }
+        ],
+        "pitch": 2
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 e69ba53348】",
+            "romaji": "[removed example 1ca4ae045a]",
+            "german": "[entfernter Beispielsatz 8285684466]"
+          },
+          {
+            "japanese": "結婚記念日にレストランに行きます。",
+            "romaji": "Kekkon kinenbi ni resutoran ni ikimasu.",
+            "german": "Am Hochzeitstag gehen wir ins Restaurant."
+          }
+        ],
+        "pitch": null
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1223380; spelling=記念日; reading=きねんび",
+          "finding": "JMdict 1223380 記念日/きねんび confirms the reading used for the romaji of \"Jahrestag\".",
+          "selected": {
+            "sequence": "1223380",
+            "spelling": "記念日",
+            "reading": "きねんび",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "memorial day",
+                  "commemoration day",
+                  "anniversary"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "ディナー → dinā."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Jahrestag\" checked against the headword and JMdict 1223380; no issue found.",
+        "japanese": "【削除された例文 e69ba53348】 / 結婚記念日にレストランに行きます。 — read in context; examples use the headword.",
+        "romanization": "Headword \"kinenbi\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz 8285684466]",
+          "Am Hochzeitstag gehen wir ins Restaurant."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row for 記念日 / きねんび; previous 2 is unattested and not inferred from parts.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "research packet for vocab-n4:1099; exact written-form/kana lookup 記念日 / きねんび",
+            "finding": "No exact-form row; pitch set to unknown (null)."
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. ディナー → dinā. Final content, JMdict evidence and pitch disposition (unknown) inspected.",
+        "contentHash": "d34d34dccae42b29a0772897779ba36402b756aaf6043479432e1bc596f69a66",
+        "approvalHash": "a771f8cefd5fe51f69c2c2aa22a1f4c14e67ce69f423e6ad8ab1463c49b2b9c4"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "dinā, Kekkon kinenbi correct; no exact row for 記念日, pitch null.",
+        "contentHash": "d34d34dccae42b29a0772897779ba36402b756aaf6043479432e1bc596f69a66",
+        "approvalHash": "a771f8cefd5fe51f69c2c2aa22a1f4c14e67ce69f423e6ad8ab1463c49b2b9c4"
+      }
+    },
+    {
+      "id": "vocab-n4:1109",
+      "revisionId": "052-vocab-n4-1109",
+      "state": "accepted",
+      "predecessorHash": "76caa3a334a18badd1943ca760483d7d6e637fb9d00ad052f89d5b69e9bbe16c",
+      "predecessorRevisionHash": null,
+      "originalHash": "76caa3a334a18badd1943ca760483d7d6e637fb9d00ad052f89d5b69e9bbe16c",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. ティラノサウルス → Tiranosaurusu.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 1911764021】",
+            "romaji": "[removed example e211d62a8c]",
+            "german": "[entfernter Beispielsatz 67b3c2a514]"
+          },
+          {
+            "japanese": "この遺跡は紀元前三千年のものです。",
+            "romaji": "Kono iseki wa kigenzen sanzennen no mono desu.",
+            "german": "Diese Ruine stammt aus dem Jahr 3000 v. Chr."
+          }
+        ],
+        "pitch": 0
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 1911764021】",
+            "romaji": "[removed example 08c7aa9690]",
+            "german": "[entfernter Beispielsatz 67b3c2a514]"
+          },
+          {
+            "japanese": "この遺跡は紀元前三千年のものです。",
+            "romaji": "Kono iseki wa kigenzen sanzen-nen no mono desu.",
+            "german": "Diese Ruine stammt aus dem Jahr 3000 v. Chr."
+          }
+        ],
+        "pitch": null
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1222930; spelling=紀元前; reading=きげんぜん",
+          "finding": "JMdict 1222930 紀元前/きげんぜん confirms the reading used for the romaji of \"vor Christus\".",
+          "selected": {
+            "sequence": "1222930",
+            "spelling": "紀元前",
+            "reading": "きげんぜん",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "adverb (fukushi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "pre-era",
+                  "BC",
+                  "BCE"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "ティラノサウルス → Tiranosaurusu."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"vor Christus\" checked against the headword and JMdict 1222930; no issue found.",
+        "japanese": "【削除された例文 1911764021】 / この遺跡は紀元前三千年のものです。 — read in context; examples use the headword.",
+        "romanization": "Headword \"kigenzen\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz 67b3c2a514]",
+          "Diese Ruine stammt aus dem Jahr 3000 v. Chr."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row for 紀元前 / きげんぜん; previous 0 is unattested and not inferred from parts.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "research packet for vocab-n4:1109; exact written-form/kana lookup 紀元前 / きげんぜん",
+            "finding": "No exact-form row; pitch set to unknown (null)."
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. ティラノサウルス → Tiranosaurusu. Final content, JMdict evidence and pitch disposition (unknown) inspected.",
+        "contentHash": "b15ebee3d64bd4481efb4326fda95f1b7f05d1297f41b838868bb85baa1b147f",
+        "approvalHash": "9d9c1b6a516edf4a6a1a689db801ba118014822472b19904002b1eddf40c8804"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "Tiranosaurusu, nannen goro, sanzen-nen correct; no exact row, pitch null.",
+        "contentHash": "b15ebee3d64bd4481efb4326fda95f1b7f05d1297f41b838868bb85baa1b147f",
+        "approvalHash": "9d9c1b6a516edf4a6a1a689db801ba118014822472b19904002b1eddf40c8804"
+      }
+    },
+    {
+      "id": "vocab-n4:1161",
+      "revisionId": "052-vocab-n4-1161",
+      "state": "accepted",
+      "predecessorHash": "d3da63dcc8de7212de3b06d1f66de9034ada47e15d4b04179dadca21275d7e22",
+      "predecessorRevisionHash": null,
+      "originalHash": "d3da63dcc8de7212de3b06d1f66de9034ada47e15d4b04179dadca21275d7e22",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. ティッシュ → tisshu; ありえない joined.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 59f25de993】",
+            "romaji": "[removed example 5425e2debd]",
+            "german": "[entfernter Beispielsatz c8fdbeab71]"
+          },
+          {
+            "japanese": "鼻くそをほじらないで。",
+            "romaji": "Hanakuso o hojiranaide.",
+            "german": "Popel nicht in der Nase."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 59f25de993】",
+            "romaji": "[removed example 3da229fecb]",
+            "german": "[entfernter Beispielsatz c8fdbeab71]"
+          },
+          {
+            "japanese": "鼻くそをほじらないで。",
+            "romaji": "Hanakuso o hojiranaide.",
+            "german": "Popel nicht in der Nase."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@216071969",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "鼻くそ / ハナクソ; 名詞/普通名詞/一般/*; *; *; lemma 鼻糞; aType 0. Existing 3 unattested by the exact row; corrected to 0.",
+            "match": {
+              "word": "鼻くそ",
+              "reading": "はなくそ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "鼻くそ as \"Nasenpopel\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1600880; spelling=鼻くそ; reading=はなくそ",
+          "finding": "JMdict 1600880 鼻くそ/はなくそ confirms the reading used for the romaji of \"Nasenpopel\".",
+          "selected": {
+            "sequence": "1600880",
+            "spelling": "鼻くそ",
+            "reading": "はなくそ",
+            "readingRestrictions": [
+              "鼻くそ",
+              "鼻糞",
+              "鼻屎"
+            ],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "nasal discharge",
+                  "nasal mucus",
+                  "snot",
+                  "booger",
+                  "bogey"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "ティッシュ → tisshu; ありえない joined."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Nasenpopel\" checked against the headword and JMdict 1600880; no issue found.",
+        "japanese": "【削除された例文 59f25de993】 / 鼻くそをほじらないで。 — read in context; examples use the headword.",
+        "romanization": "Headword \"hanakuso\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz c8fdbeab71]",
+          "Popel nicht in der Nase."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@216071969 attests 0. Existing 3 unattested by the exact row; corrected to 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@216071969",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "鼻くそ / ハナクソ; 名詞/普通名詞/一般/*; *; *; lemma 鼻糞; aType 0. Existing 3 unattested by the exact row; corrected to 0.",
+            "match": {
+              "word": "鼻くそ",
+              "reading": "はなくそ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "鼻くそ as \"Nasenpopel\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. ティッシュ → tisshu; ありえない joined. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "5479f588ee25162552c3901f83330ac9f8114b77901bfcd5244f8f4e30b4037a",
+        "approvalHash": "bb7b3868b995bb803af9b61dc77e63226a58e8ee33538fb0ee5029c9d0d80667"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "arienai, Tisshu correct; pitch 3 -> 0 per exact row 鼻くそ (lemma 鼻糞) aType 0.",
+        "contentHash": "5479f588ee25162552c3901f83330ac9f8114b77901bfcd5244f8f4e30b4037a",
+        "approvalHash": "bb7b3868b995bb803af9b61dc77e63226a58e8ee33538fb0ee5029c9d0d80667"
+      }
+    },
+    {
+      "id": "vocab-n4:1183",
+      "revisionId": "052-vocab-n4-1183",
+      "state": "accepted",
+      "predecessorHash": "655298c465298f258592b5848ba8ea1bd470643058aac846a9ccbf8a65635005",
+      "predecessorRevisionHash": null,
+      "originalHash": "655298c465298f258592b5848ba8ea1bd470643058aac846a9ccbf8a65635005",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. 金運 misread \"Kimu un\" → kin'un; sō macronized.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 a5a41dbfb3】",
+            "romaji": "[removed example 65fb192996]",
+            "german": "[entfernter Beispielsatz febda6e5f9]"
+          },
+          {
+            "japanese": "西側に窓があります。",
+            "romaji": "Nishigawa ni mado ga arimasu.",
+            "german": "Auf der Westseite gibt es ein Fenster."
+          }
+        ],
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 a5a41dbfb3】",
+            "romaji": "[removed example 38280400b2]",
+            "german": "[entfernter Beispielsatz febda6e5f9]"
+          },
+          {
+            "japanese": "西側に窓があります。",
+            "romaji": "Nishigawa ni mado ga arimasu.",
+            "german": "Auf der Westseite gibt es ein Fenster."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@201623054",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "西側 / ニシガワ; 名詞/普通名詞/一般/*; *; *; lemma 西側; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "西側",
+              "reading": "にしがわ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "西側 as \"Westseite\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1380980; spelling=西側; reading=にしがわ",
+          "finding": "JMdict 1380980 西側/にしがわ confirms the reading used for the romaji of \"Westseite\".",
+          "selected": {
+            "sequence": "1380980",
+            "spelling": "西側",
+            "reading": "にしがわ",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "nouns which may take the genitive case particle 'no'"
+                ],
+                "misc": [],
+                "gloss": [
+                  "west side",
+                  "west bank"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "金運 misread \"Kimu un\" → kin'un; sō macronized."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Westseite\" checked against the headword and JMdict 1380980; no issue found.",
+        "japanese": "【削除された例文 a5a41dbfb3】 / 西側に窓があります。 — read in context; examples use the headword.",
+        "romanization": "Headword \"nishigawa\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz febda6e5f9]",
+          "Auf der Westseite gibt es ein Fenster."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@201623054 attests 0. Existing pitch 0 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@201623054",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "西側 / ニシガワ; 名詞/普通名詞/一般/*; *; *; lemma 西側; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "西側",
+              "reading": "にしがわ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "西側 as \"Westseite\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. 金運 misread \"Kimu un\" → kin'un; sō macronized. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "e03e9e3746ff177477e94b0ec73aacced430fc7b3fab094af383d86bc0326146",
+        "approvalHash": "57babc54fd97c7c434df06e0168a9b619d190b459c7fe263307a0f9cf25fc753"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "金運 = kin'un (not \"Kimu un\"), sō desu correct; pitch 0 = exact row 西側 aType 0.",
+        "contentHash": "e03e9e3746ff177477e94b0ec73aacced430fc7b3fab094af383d86bc0326146",
+        "approvalHash": "57babc54fd97c7c434df06e0168a9b619d190b459c7fe263307a0f9cf25fc753"
+      }
+    },
+    {
+      "id": "vocab-n4:1188",
+      "revisionId": "052-vocab-n4-1188",
+      "state": "accepted",
+      "predecessorHash": "db015e885025a018a440b3bcd7774efb984b24bd667d00208a5b7066cf212986",
+      "predecessorRevisionHash": null,
+      "originalHash": "db015e885025a018a440b3bcd7774efb984b24bd667d00208a5b7066cf212986",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. 後 misread \"nochi\" → ato.",
+      "original": {
+        "romaji": "getsuyoubi",
+        "examples": [
+          {
+            "japanese": "【削除された例文 e9be7388b6】",
+            "romaji": "[removed example 0729f9ed36]",
+            "german": "[entfernter Beispielsatz c0c9d482c7]"
+          },
+          {
+            "japanese": "月曜日から仕事が始まります。",
+            "romaji": "Getsuyoubi kara shigoto ga hajimarimasu.",
+            "german": "Ab Montag beginnt die Arbeit."
+          }
+        ],
+        "pitch": 2
+      },
+      "replacement": {
+        "romaji": "getsuyōbi",
+        "examples": [
+          {
+            "japanese": "【削除された例文 e9be7388b6】",
+            "romaji": "[removed example d58149c9db]",
+            "german": "[entfernter Beispielsatz c0c9d482c7]"
+          },
+          {
+            "japanese": "月曜日から仕事が始まります。",
+            "romaji": "Getsuyōbi kara shigoto ga hajimarimasu.",
+            "german": "Ab Montag beginnt die Arbeit."
+          }
+        ],
+        "pitch": null
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1255890; spelling=月曜日; reading=げつようび",
+          "finding": "JMdict 1255890 月曜日/げつようび confirms the reading used for the romaji of \"Montag\".",
+          "selected": {
+            "sequence": "1255890",
+            "spelling": "月曜日",
+            "reading": "げつようび",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "adverb (fukushi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "Monday"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "後 misread \"nochi\" → ato."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Montag\" checked against the headword and JMdict 1255890; no issue found.",
+        "japanese": "【削除された例文 e9be7388b6】 / 月曜日から仕事が始まります。 — read in context; examples use the headword.",
+        "romanization": "Headword \"getsuyōbi\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz c0c9d482c7]",
+          "Ab Montag beginnt die Arbeit."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N5 retained."
+      },
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row for 月曜日 / げつようび; previous 2 is unattested and not inferred from parts.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "research packet for vocab-n4:1188; exact written-form/kana lookup 月曜日 / げつようび",
+            "finding": "No exact-form row; pitch set to unknown (null)."
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. 後 misread \"nochi\" → ato. Final content, JMdict evidence and pitch disposition (unknown) inspected.",
+        "contentHash": "562cb48caca238f7b0892d19cc9251d8ae8f991eed195a1239df6ea8554f94e0",
+        "approvalHash": "f5b6385787d7acb7ea67d2cb4f8ce722a8d9eee282ec8b7dd9fdb204b2452390"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "仕事の後 = ato (not nochi), getsuyōbi correct; no exact row for 月曜日, pitch null.",
+        "contentHash": "562cb48caca238f7b0892d19cc9251d8ae8f991eed195a1239df6ea8554f94e0",
+        "approvalHash": "f5b6385787d7acb7ea67d2cb4f8ce722a8d9eee282ec8b7dd9fdb204b2452390"
+      }
+    },
+    {
+      "id": "vocab-n4:1193",
+      "revisionId": "052-vocab-n4-1193",
+      "state": "accepted",
+      "predecessorHash": "49b9110b2cc01e733d0eb2e171b72def5f80d1f9e2c2726ef332065b6fff09b1",
+      "predecessorRevisionHash": null,
+      "originalHash": "49b9110b2cc01e733d0eb2e171b72def5f80d1f9e2c2726ef332065b6fff09b1",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. ディナー → dinā; Kentakkī macronized.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 100bc8072b】",
+            "romaji": "[removed example cb3fc233a2]",
+            "german": "[entfernter Beispielsatz 8f62cee13e]"
+          },
+          {
+            "japanese": "笑いは健康にいいです。",
+            "romaji": "Warai wa kenkou ni ii desu.",
+            "german": "Lachen ist gut für die Gesundheit."
+          }
+        ],
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 100bc8072b】",
+            "romaji": "[removed example b0b3df3ac6]",
+            "german": "[entfernter Beispielsatz 8f62cee13e]"
+          },
+          {
+            "japanese": "笑いは健康にいいです。",
+            "romaji": "Warai wa kenkō ni ii desu.",
+            "german": "Lachen ist gut für die Gesundheit."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@282841488",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "笑い / ワライ; 名詞/普通名詞/一般/*; *; *; lemma 笑い; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "笑い",
+              "reading": "わらい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "笑い as \"Lachen\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1351280; spelling=笑い; reading=わらい",
+          "finding": "JMdict 1351280 笑い/わらい confirms the reading used for the romaji of \"Lachen\".",
+          "selected": {
+            "sequence": "1351280",
+            "spelling": "笑い",
+            "reading": "わらい",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "laugh",
+                  "laughter"
+                ],
+                "notes": []
+              },
+              {
+                "sense": 2,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "smile"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "ディナー → dinā; Kentakkī macronized."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Lachen\" checked against the headword and JMdict 1351280; no issue found.",
+        "japanese": "【削除された例文 100bc8072b】 / 笑いは健康にいいです。 — read in context; examples use the headword.",
+        "romanization": "Headword \"warai\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz 8f62cee13e]",
+          "Lachen ist gut für die Gesundheit."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@282841488 attests 0. Existing pitch 0 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@282841488",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "笑い / ワライ; 名詞/普通名詞/一般/*; *; *; lemma 笑い; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "笑い",
+              "reading": "わらい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "笑い as \"Lachen\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. ディナー → dinā; Kentakkī macronized. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "9faa9056a9de19ff16ddb093c3ba714d863e8bb4918dcd358e6ebf43aec79207",
+        "approvalHash": "b993532ac6ffb00ffe05d6955f9defa2b28f5b86f94398698587ccd158ca9606"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "dinā, Kentakkī, kenkō correct; pitch 0 = exact row 笑い aType 0.",
+        "contentHash": "9faa9056a9de19ff16ddb093c3ba714d863e8bb4918dcd358e6ebf43aec79207",
+        "approvalHash": "b993532ac6ffb00ffe05d6955f9defa2b28f5b86f94398698587ccd158ca9606"
+      }
+    },
+    {
+      "id": "vocab-n4:1197",
+      "revisionId": "052-vocab-n4-1197",
+      "state": "accepted",
+      "predecessorHash": "7c6847c9e1573a9d4e01236b49ef45af3de2cc1cdf32b73fe319d439b9527734",
+      "predecessorRevisionHash": null,
+      "originalHash": "7c6847c9e1573a9d4e01236b49ef45af3de2cc1cdf32b73fe319d439b9527734",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. 仏僧 misread \"Futsu sou\" → bussō; 方 is honorific kata here, not hō; kakareta joined.",
+      "original": {
+        "romaji": "bussou",
+        "examples": [
+          {
+            "japanese": "【削除された例文 1f3ccfb21b】",
+            "romaji": "[removed example a4897ab5ca]",
+            "german": "[entfernter Beispielsatz d54715a89c]"
+          },
+          {
+            "japanese": "仏僧が修行をしています。",
+            "romaji": "Bussou ga shugyou o shite imasu.",
+            "german": "Die buddhistischen Mönche meditieren."
+          }
+        ],
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "romaji": "bussō",
+        "examples": [
+          {
+            "japanese": "【削除された例文 1f3ccfb21b】",
+            "romaji": "[removed example 95d4168e63]",
+            "german": "[entfernter Beispielsatz d54715a89c]"
+          },
+          {
+            "japanese": "仏僧が修行をしています。",
+            "romaji": "Bussō ga shugyō o shite imasu.",
+            "german": "Die buddhistischen Mönche meditieren."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@239170724",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "仏僧 / ブッソウ; 名詞/普通名詞/一般/*; *; *; lemma 仏僧; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "仏僧",
+              "reading": "ぶっそう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "仏僧 as \"buddhistischer Mönch\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1502170; spelling=仏僧; reading=ぶっそう",
+          "finding": "JMdict 1502170 仏僧/ぶっそう confirms the reading used for the romaji of \"buddhistischer Mönch\".",
+          "selected": {
+            "sequence": "1502170",
+            "spelling": "仏僧",
+            "reading": "ぶっそう",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "Buddhist priest"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "仏僧 misread \"Futsu sou\" → bussō; 方 is honorific kata here, not hō; kakareta joined."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"buddhistischer Mönch\" checked against the headword and JMdict 1502170; open issue noted: German ex2 \"meditieren\" loosely renders 修行 (ascetic training).",
+        "japanese": "【削除された例文 1f3ccfb21b】 / 仏僧が修行をしています。 — read in context; examples use the headword.",
+        "romanization": "Headword \"bussō\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz d54715a89c]",
+          "Die buddhistischen Mönche meditieren."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@239170724 attests 0. Existing pitch 0 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@239170724",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "仏僧 / ブッソウ; 名詞/普通名詞/一般/*; *; *; lemma 仏僧; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "仏僧",
+              "reading": "ぶっそう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "仏僧 as \"buddhistischer Mönch\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. 仏僧 misread \"Futsu sou\" → bussō; 方 is honorific kata here, not hō; kakareta joined. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "0c305c8da0004b7ab9f153d2398021a97e582081f41a089cebbcf4ba4c2c6453",
+        "approvalHash": "291afb69bfe605e4df99698e5f4bff8624d0d36dc3278dbca7565c7b41653d99"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "元仏僧の方 = moto bussō no kata (not \"Futsu sou no hou\"), kakareta correct; pitch 0 = exact row 仏僧 aType 0.",
+        "contentHash": "0c305c8da0004b7ab9f153d2398021a97e582081f41a089cebbcf4ba4c2c6453",
+        "approvalHash": "291afb69bfe605e4df99698e5f4bff8624d0d36dc3278dbca7565c7b41653d99"
+      }
+    },
+    {
+      "id": "vocab-n4:1199",
+      "revisionId": "052-vocab-n4-1199",
+      "state": "accepted",
+      "predecessorHash": "3e0a96be9f53c5c8a38bc0067fa8a7c5f1f3376b2dd1beec57e53e14e0c620c3",
+      "predecessorRevisionHash": null,
+      "originalHash": "3e0a96be9f53c5c8a38bc0067fa8a7c5f1f3376b2dd1beec57e53e14e0c620c3",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. トーフグ → Tōfugu; 生と死 is sei to shi, not \"nama to shi\".",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 e3c8d3b24c】",
+            "romaji": "[removed example 903683959c]",
+            "german": "[entfernter Beispielsatz edb8d12564]"
+          },
+          {
+            "japanese": "この数は三で可分です。",
+            "romaji": "Kono kazu wa san de kabun desu.",
+            "german": "Diese Zahl ist durch drei teilbar."
+          }
+        ],
+        "pitch": 0
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 e3c8d3b24c】",
+            "romaji": "[removed example 9a176207e7]",
+            "german": "[entfernter Beispielsatz edb8d12564]"
+          },
+          {
+            "japanese": "この数は三で可分です。",
+            "romaji": "Kono kazu wa san de kabun desu.",
+            "german": "Diese Zahl ist durch drei teilbar."
+          }
+        ],
+        "pitch": null
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1191140; spelling=可分; reading=かぶん",
+          "finding": "JMdict 1191140 可分/かぶん confirms the reading used for the romaji of \"teilbar\".",
+          "selected": {
+            "sequence": "1191140",
+            "spelling": "可分",
+            "reading": "かぶん",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "divisible",
+                  "separable"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "トーフグ → Tōfugu; 生と死 is sei to shi, not \"nama to shi\"."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"teilbar\" checked against the headword and JMdict 1191140; open issue noted: Example 1 uses 不可分性, not 可分 itself; example 2 \"三で可分\" is unnatural (usually 三で割り切れる). 可分 at N4 is implausible.",
+        "japanese": "【削除された例文 e3c8d3b24c】 / この数は三で可分です。 — read in context; examples use the headword.",
+        "romanization": "Headword \"kabun\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz edb8d12564]",
+          "Diese Zahl ist durch drei teilbar."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row for 可分 / かぶん; previous 0 is unattested and not inferred from parts.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "research packet for vocab-n4:1199; exact written-form/kana lookup 可分 / かぶん",
+            "finding": "No exact-form row; pitch set to unknown (null)."
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. トーフグ → Tōfugu; 生と死 is sei to shi, not \"nama to shi\". Final content, JMdict evidence and pitch disposition (unknown) inspected.",
+        "contentHash": "ae594b80c7937a7abefbe291fd2b9a1f68db90af4d51f991863fbabadb7f267f",
+        "approvalHash": "2d5fd8b071e6102b0c8926afcc844222399c5bb06408ebbf3889e5ce12b62e20"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "Tōfugu poddokyasuto, 生と死 = sei to shi, fukabunsei correct; no exact row for 可分, pitch null.",
+        "contentHash": "ae594b80c7937a7abefbe291fd2b9a1f68db90af4d51f991863fbabadb7f267f",
+        "approvalHash": "2d5fd8b071e6102b0c8926afcc844222399c5bb06408ebbf3889e5ce12b62e20"
+      }
+    },
+    {
+      "id": "vocab-n4:1292",
+      "revisionId": "052-vocab-n4-1292",
+      "state": "accepted",
+      "predecessorHash": "853de5eec62e57cf82c3a75190a91389f46e6d8c4c265d3db63bbb70f7e2283a",
+      "predecessorRevisionHash": null,
+      "originalHash": "853de5eec62e57cf82c3a75190a91389f46e6d8c4c265d3db63bbb70f7e2283a",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. アーティスト/ディスプレイ → ātisuto/disupurei; passive joined (sarete).",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 ebefd8b712】",
+            "romaji": "[removed example 8a6a559158]",
+            "german": "[entfernter Beispielsatz 33a26f5abe]"
+          },
+          {
+            "japanese": "写真を年代順に並べました。",
+            "romaji": "Shashin o nendaijun ni narabemashita.",
+            "german": "Ich habe die Fotos chronologisch geordnet."
+          }
+        ],
+        "pitch": 0
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 ebefd8b712】",
+            "romaji": "[removed example 8251091325]",
+            "german": "[entfernter Beispielsatz 33a26f5abe]"
+          },
+          {
+            "japanese": "写真を年代順に並べました。",
+            "romaji": "Shashin o nendaijun ni narabemashita.",
+            "german": "Ich habe die Fotos chronologisch geordnet."
+          }
+        ],
+        "pitch": null
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1468970; spelling=年代順; reading=ねんだいじゅん",
+          "finding": "JMdict 1468970 年代順/ねんだいじゅん confirms the reading used for the romaji of \"chronologisch\".",
+          "selected": {
+            "sequence": "1468970",
+            "spelling": "年代順",
+            "reading": "ねんだいじゅん",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "nouns which may take the genitive case particle 'no'"
+                ],
+                "misc": [],
+                "gloss": [
+                  "chronological order"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "アーティスト/ディスプレイ → ātisuto/disupurei; passive joined (sarete)."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"chronologisch\" checked against the headword and JMdict 1468970; no issue found.",
+        "japanese": "【削除された例文 ebefd8b712】 / 写真を年代順に並べました。 — read in context; examples use the headword.",
+        "romanization": "Headword \"nendaijun\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz 33a26f5abe]",
+          "Ich habe die Fotos chronologisch geordnet."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row for 年代順 / ねんだいじゅん; previous 0 is unattested and not inferred from parts.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "research packet for vocab-n4:1292; exact written-form/kana lookup 年代順 / ねんだいじゅん",
+            "finding": "No exact-form row; pitch set to unknown (null)."
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. アーティスト/ディスプレイ → ātisuto/disupurei; passive joined (sarete). Final content, JMdict evidence and pitch disposition (unknown) inspected.",
+        "contentHash": "2b9f8e20559eec673fe12d377aa2ca7b09436b7029ed787c85e3903c2f246c8b",
+        "approvalHash": "87011a85e4847319b7df96bfe1a2f648ba52618ed7a51304d125cf7d87f078ec"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "myūjiamu, ātisuto, disupurei sarete correct; no exact row for 年代順, pitch null.",
+        "contentHash": "2b9f8e20559eec673fe12d377aa2ca7b09436b7029ed787c85e3903c2f246c8b",
+        "approvalHash": "87011a85e4847319b7df96bfe1a2f648ba52618ed7a51304d125cf7d87f078ec"
+      }
+    },
+    {
+      "id": "vocab-n4:1312",
+      "revisionId": "052-vocab-n4-1312",
+      "state": "accepted",
+      "predecessorHash": "65f558406c2b7805741693c0b18f8bc19600d6591600251c76974eb6cd752ac8",
+      "predecessorRevisionHash": null,
+      "originalHash": "65f558406c2b7805741693c0b18f8bc19600d6591600251c76974eb6cd752ac8",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. Stretch mark \"Sugo - i\" → Sugōi.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 d6250efeb0】",
+            "romaji": "[removed example 1b7377f85b]",
+            "german": "[entfernter Beispielsatz 9a2c4bb061]"
+          },
+          {
+            "japanese": "【削除された例文 20c1c145f9】",
+            "romaji": "[removed example f674e20802]",
+            "german": "[entfernter Beispielsatz 9e4e9147bc]"
+          }
+        ],
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 d6250efeb0】",
+            "romaji": "[removed example d5398054d9]",
+            "german": "[entfernter Beispielsatz 9a2c4bb061]"
+          },
+          {
+            "japanese": "【削除された例文 20c1c145f9】",
+            "romaji": "[removed example f674e20802]",
+            "german": "[entfernter Beispielsatz 9e4e9147bc]"
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@130991771",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "流石 / サスガ; 副詞/*/*/*; *; *; lemma 流石; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "流石",
+              "reading": "さすが",
+              "grammaticalForm": "副詞/*/*/*; *; *",
+              "sense": "流石 as \"wie erwartet\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1552390; spelling=流石; reading=さすが",
+          "finding": "JMdict 1552390 流石/さすが confirms the reading used for the romaji of \"wie erwartet\".",
+          "selected": {
+            "sequence": "1552390",
+            "spelling": "流石",
+            "reading": "さすが",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "adverb (fukushi)",
+                  "adjectival nouns or quasi-adjectives (keiyodoshi)"
+                ],
+                "misc": [
+                  "word usually written using kana alone"
+                ],
+                "gloss": [
+                  "as one would expect",
+                  "just as you'd expect (from)",
+                  "just like (someone)"
+                ],
+                "notes": []
+              },
+              {
+                "sense": 2,
+                "pos": [
+                  "adverb (fukushi)"
+                ],
+                "misc": [
+                  "word usually written using kana alone"
+                ],
+                "gloss": [
+                  "still",
+                  "all the same",
+                  "after all"
+                ],
+                "notes": [
+                  "usu. as 〜に"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "Stretch mark \"Sugo - i\" → Sugōi."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"wie erwartet\" checked against the headword and JMdict 1552390; no issue found.",
+        "japanese": "【削除された例文 d6250efeb0】 / 【削除された例文 20c1c145f9】 — read in context; examples use the headword.",
+        "romanization": "Headword \"sasuga\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz 9a2c4bb061]",
+          "[entfernter Beispielsatz 9e4e9147bc]"
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@130991771 attests 0. Existing pitch 0 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@130991771",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "流石 / サスガ; 副詞/*/*/*; *; *; lemma 流石; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "流石",
+              "reading": "さすが",
+              "grammaticalForm": "副詞/*/*/*; *; *",
+              "sense": "流石 as \"wie erwartet\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. Stretch mark \"Sugo - i\" → Sugōi. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "0205b75ed9676ff0f11878369f20c281ae8cbab89bdbab314fbfcc46ac960bbf",
+        "approvalHash": "62d39c881444ad90363cb919b4e93d908113097c05538866f1e83851654f12f9"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "Sugōi correct. Pitch 0 now cites the adverb row 流石/サスガ 副詞 sys.dic@130991771 (aType 0), not the given-name row; round-1 finding resolved.",
+        "contentHash": "0205b75ed9676ff0f11878369f20c281ae8cbab89bdbab314fbfcc46ac960bbf",
+        "approvalHash": "62d39c881444ad90363cb919b4e93d908113097c05538866f1e83851654f12f9"
+      }
+    },
+    {
+      "id": "vocab-n4:1323",
+      "revisionId": "052-vocab-n4-1323",
+      "state": "accepted",
+      "predecessorHash": "f027fbfd0fb972585668cbbbbfcbf2488e528bf7f77d806d6c89f9b4be2caa16",
+      "predecessorRevisionHash": null,
+      "originalHash": "f027fbfd0fb972585668cbbbbfcbf2488e528bf7f77d806d6c89f9b4be2caa16",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. カフェ → kafe; German ex2 said \"Einzelzimmer im Restaurant\", corrected to a restaurant with private rooms.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 762bbba685】",
+            "romaji": "[removed example 81fef2cba3]",
+            "german": "[entfernter Beispielsatz 37c034f9fb]"
+          },
+          {
+            "japanese": "個室のレストランを予約しました。",
+            "romaji": "Koshitsu no resutoran o yoyaku shimashita.",
+            "german": "Ich habe ein Einzelzimmer im Restaurant reserviert."
+          }
+        ],
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 762bbba685】",
+            "romaji": "[removed example eb07cea683]",
+            "german": "[entfernter Beispielsatz 37c034f9fb]"
+          },
+          {
+            "japanese": "個室のレストランを予約しました。",
+            "romaji": "Koshitsu no resutoran o yoyaku shimashita.",
+            "german": "Ich habe ein Restaurant mit Separees reserviert."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@122276154",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "個室 / コシツ; 名詞/普通名詞/一般/*; *; *; lemma 個室; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "個室",
+              "reading": "こしつ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "個室 as \"Einzelzimmer\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1264750; spelling=個室; reading=こしつ",
+          "finding": "JMdict 1264750 個室/こしつ confirms the reading used for the romaji of \"Einzelzimmer\".",
+          "selected": {
+            "sequence": "1264750",
+            "spelling": "個室",
+            "reading": "こしつ",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "single (room)",
+                  "room for one",
+                  "one's own room",
+                  "private room",
+                  "private compartment"
+                ],
+                "notes": []
+              },
+              {
+                "sense": 2,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "private room (in a restaurant, etc.)",
+                  "private dining room"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "カフェ → kafe; German ex2 said \"Einzelzimmer im Restaurant\", corrected to a restaurant with private rooms."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization",
+          "translation"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Einzelzimmer\" checked against the headword and JMdict 1264750; open issue noted: Meaning \"Einzelzimmer\" could add \"Separee, Privatraum\" (example 1 uses that sense).",
+        "japanese": "【削除された例文 762bbba685】 / 個室のレストランを予約しました。 — read in context; examples use the headword.",
+        "romanization": "Headword \"koshitsu\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translation corrected where it was wrong; others checked.",
+        "contexts": [
+          "[entfernter Beispielsatz 37c034f9fb]",
+          "Ich habe ein Restaurant mit Separees reserviert."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@122276154 attests 0. Existing pitch 0 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@122276154",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "個室 / コシツ; 名詞/普通名詞/一般/*; *; *; lemma 個室; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "個室",
+              "reading": "こしつ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "個室 as \"Einzelzimmer\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. カフェ → kafe; German ex2 said \"Einzelzimmer im Restaurant\", corrected to a restaurant with private rooms. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "41629a6a478f2b916bbce0d1b3a63f0d0fe8d0114e1925f9772d886fc3c32233",
+        "approvalHash": "4b3bc97a294307fcce52c2f1d5404ad2eb3c2af41931dab427b7b186acf15e9e"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "Kafe correct; new German \"Restaurant mit Separees\" fits 個室のレストラン. Pitch 0 = exact row 個室 aType 0.",
+        "contentHash": "41629a6a478f2b916bbce0d1b3a63f0d0fe8d0114e1925f9772d886fc3c32233",
+        "approvalHash": "4b3bc97a294307fcce52c2f1d5404ad2eb3c2af41931dab427b7b186acf15e9e"
+      }
+    },
+    {
+      "id": "vocab-n4:1328",
+      "revisionId": "052-vocab-n4-1328",
+      "state": "accepted",
+      "predecessorHash": "b3c9c4281c00471872a76124e870b25f752c0a906ab96a66a97138f117d6c96b",
+      "predecessorRevisionHash": null,
+      "originalHash": "b3c9c4281c00471872a76124e870b25f752c0a906ab96a66a97138f117d6c96b",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. 夜中 misread \"yachuu\" → yonaka.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 3000fb9d9e】",
+            "romaji": "[removed example 52585380bf]",
+            "german": "[entfernter Beispielsatz 55af549c9b]"
+          },
+          {
+            "japanese": "昨夜悪夢を見ました。",
+            "romaji": "Sakuya akumu o mimashita.",
+            "german": "Letzte Nacht hatte ich einen Albtraum."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 3000fb9d9e】",
+            "romaji": "[removed example e136d75c14]",
+            "german": "[entfernter Beispielsatz 55af549c9b]"
+          },
+          {
+            "japanese": "昨夜悪夢を見ました。",
+            "romaji": "Sakuya akumu o mimashita.",
+            "german": "Letzte Nacht hatte ich einen Albtraum."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@41856122",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "悪夢 / アクム; 名詞/普通名詞/一般/*; *; *; lemma 悪夢; aType 1. Existing 2 unattested by the exact row; corrected to 1.",
+            "match": {
+              "word": "悪夢",
+              "reading": "あくむ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "悪夢 as \"Albtraum\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1152530; spelling=悪夢; reading=あくむ",
+          "finding": "JMdict 1152530 悪夢/あくむ confirms the reading used for the romaji of \"Albtraum\".",
+          "selected": {
+            "sequence": "1152530",
+            "spelling": "悪夢",
+            "reading": "あくむ",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "nightmare",
+                  "bad dream"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "夜中 misread \"yachuu\" → yonaka."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Albtraum\" checked against the headword and JMdict 1152530; no issue found.",
+        "japanese": "【削除された例文 3000fb9d9e】 / 昨夜悪夢を見ました。 — read in context; examples use the headword.",
+        "romanization": "Headword \"akumu\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz 55af549c9b]",
+          "Letzte Nacht hatte ich einen Albtraum."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@41856122 attests 1. Existing 2 unattested by the exact row; corrected to 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@41856122",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "悪夢 / アクム; 名詞/普通名詞/一般/*; *; *; lemma 悪夢; aType 1. Existing 2 unattested by the exact row; corrected to 1.",
+            "match": {
+              "word": "悪夢",
+              "reading": "あくむ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "悪夢 as \"Albtraum\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. 夜中 misread \"yachuu\" → yonaka. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "798dace50aa2288ce306151ec98515a958f3374ea18745ed6f7e54c5648146d0",
+        "approvalHash": "201a680ade1cffeac908c2720c318e75b36e9b43a8cf894c18f6c087ca12aa00"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "夜中 = yonaka (not yachuu); pitch 2 -> 1 per exact row 悪夢 aType 1.",
+        "contentHash": "798dace50aa2288ce306151ec98515a958f3374ea18745ed6f7e54c5648146d0",
+        "approvalHash": "201a680ade1cffeac908c2720c318e75b36e9b43a8cf894c18f6c087ca12aa00"
+      }
+    },
+    {
+      "id": "vocab-n4:1351",
+      "revisionId": "052-vocab-n4-1351",
+      "state": "accepted",
+      "predecessorHash": "d5977d0cfa4d7764c77d324ea312271eeb475ed22109565eef3451d4c7563d75",
+      "predecessorRevisionHash": null,
+      "originalHash": "d5977d0cfa4d7764c77d324ea312271eeb475ed22109565eef3451d4c7563d75",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. コミュニティフォーラム garbled (\"komyunitei fuouramu\") → komyuniti fōramu.",
+      "original": {
+        "romaji": "boushi",
+        "examples": [
+          {
+            "japanese": "【削除された例文 32e00e5fca】",
+            "romaji": "[removed example d5bf6b4019]",
+            "german": "[entfernter Beispielsatz 2d2384b877]"
+          },
+          {
+            "japanese": "事故を防止するために気をつけましょう。",
+            "romaji": "Jiko o boushi suru tame ni ki o tsukemashou.",
+            "german": "Achten wir darauf, Unfälle zu verhindern."
+          }
+        ],
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "romaji": "bōshi",
+        "examples": [
+          {
+            "japanese": "【削除された例文 32e00e5fca】",
+            "romaji": "[removed example efb90e2b12]",
+            "german": "[entfernter Beispielsatz 2d2384b877]"
+          },
+          {
+            "japanese": "事故を防止するために気をつけましょう。",
+            "romaji": "Jiko o bōshi suru tame ni ki o tsukemashō.",
+            "german": "Achten wir darauf, Unfälle zu verhindern."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@245971326",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "防止 / ボウシ; 名詞/普通名詞/サ変可能/*; *; *; lemma 防止; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "防止",
+              "reading": "ぼうし",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "防止 as \"Vorbeugung\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1520380; spelling=防止; reading=ぼうし",
+          "finding": "JMdict 1520380 防止/ぼうし confirms the reading used for the romaji of \"Vorbeugung\".",
+          "selected": {
+            "sequence": "1520380",
+            "spelling": "防止",
+            "reading": "ぼうし",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "noun, used as a suffix",
+                  "noun or participle which takes the aux. verb suru",
+                  "transitive verb"
+                ],
+                "misc": [],
+                "gloss": [
+                  "prevention",
+                  "check"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "コミュニティフォーラム garbled (\"komyunitei fuouramu\") → komyuniti fōramu."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Vorbeugung\" checked against the headword and JMdict 1520380; no issue found.",
+        "japanese": "【削除された例文 32e00e5fca】 / 事故を防止するために気をつけましょう。 — read in context; examples use the headword.",
+        "romanization": "Headword \"bōshi\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz 2d2384b877]",
+          "Achten wir darauf, Unfälle zu verhindern."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Unchanged verb metadata.",
+        "conjugation": "Unchanged (suru).",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@245971326 attests 0. Existing pitch 0 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@245971326",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "防止 / ボウシ; 名詞/普通名詞/サ変可能/*; *; *; lemma 防止; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "防止",
+              "reading": "ぼうし",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "防止 as \"Vorbeugung\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. コミュニティフォーラム garbled (\"komyunitei fuouramu\") → komyuniti fōramu. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "78633fb0884269de54bf53c904f02c2520e033c58388f2ade2182e8e48e29898",
+        "approvalHash": "a26f0e1c08bbe6bdb00547628001f5281ad5e24ee92c221e782c290eb1546435"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "komyuniti fōramu, yūzā dōshi, bōshi correct. 防止 = bōshi correct. Suru verb now verified: pitch 0 = exact 防止 名詞/普通名詞/サ変可能 row sys.dic@245971326 (lemma 防止), rationale truthful.",
+        "contentHash": "78633fb0884269de54bf53c904f02c2520e033c58388f2ade2182e8e48e29898",
+        "approvalHash": "a26f0e1c08bbe6bdb00547628001f5281ad5e24ee92c221e782c290eb1546435"
+      }
+    },
+    {
+      "id": "vocab-n4:1360",
+      "revisionId": "052-vocab-n4-1360",
+      "state": "accepted",
+      "predecessorHash": "879b2c8fd20489ce867c24547b9adaea37723e454bb06945158ea277f4e6c3cc",
+      "predecessorRevisionHash": null,
+      "originalHash": "879b2c8fd20489ce867c24547b9adaea37723e454bb06945158ea277f4e6c3cc",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. 行った misread \"okonatta\" → itta; 小川 not a proper noun (ogawa); stray capitals removed.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 64895a3c24】",
+            "romaji": "[removed example a75a210884]",
+            "german": "[entfernter Beispielsatz f0f2237c3b]"
+          },
+          {
+            "japanese": "静々と部屋を出ました。",
+            "romaji": "Shizushizu to heya o demashita.",
+            "german": "Ich verließ still den Raum."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "【削除された例文 64895a3c24】",
+            "romaji": "[removed example 8e1e2b3c1a]",
+            "german": "[entfernter Beispielsatz f0f2237c3b]"
+          },
+          {
+            "japanese": "静々と部屋を出ました。",
+            "romaji": "Shizushizu to heya o demashita.",
+            "german": "Ich verließ still den Raum."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@135374858",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "静々 / シズシズ; 副詞/*/*/*; *; *; lemma 静々; aType 1. Existing 2 unattested by the exact row; corrected to 1.",
+            "match": {
+              "word": "静々",
+              "reading": "しずしず",
+              "grammaticalForm": "副詞/*/*/*; *; *",
+              "sense": "静々 as \"still\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1750940; spelling=静々; reading=しずしず",
+          "finding": "JMdict 1750940 静々/しずしず confirms the reading used for the romaji of \"still\".",
+          "selected": {
+            "sequence": "1750940",
+            "spelling": "静々",
+            "reading": "しずしず",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "adverb taking the 'to' particle",
+                  "adverb (fukushi)"
+                ],
+                "misc": [
+                  "word usually written using kana alone"
+                ],
+                "gloss": [
+                  "quietly",
+                  "slowly",
+                  "gracefully"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "行った misread \"okonatta\" → itta; 小川 not a proper noun (ogawa); stray capitals removed."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"still\" checked against the headword and JMdict 1750940; no issue found.",
+        "japanese": "【削除された例文 64895a3c24】 / 静々と部屋を出ました。 — read in context; examples use the headword.",
+        "romanization": "Headword \"shizushizu\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "[entfernter Beispielsatz f0f2237c3b]",
+          "Ich verließ still den Raum."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N4 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@135374858 attests 1. Existing 2 unattested by the exact row; corrected to 1.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@135374858",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "静々 / シズシズ; 副詞/*/*/*; *; *; lemma 静々; aType 1. Existing 2 unattested by the exact row; corrected to 1.",
+            "match": {
+              "word": "静々",
+              "reading": "しずしず",
+              "grammaticalForm": "副詞/*/*/*; *; *",
+              "sense": "静々 as \"still\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. 行った misread \"okonatta\" → itta; 小川 not a proper noun (ogawa); stray capitals removed. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "fe1277d868a8dfb768bc216c63df796e27cffd5f2aca2aaa724c84030fb4e6a8",
+        "approvalHash": "c92421576ff2563bce960b5d0de88b04c811abc793456c6aad3d87963d35f785"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "行った = itta, koryōriya, lowercase ogawa, mioroshinagara correct; pitch 2 -> 1 per exact adverb row 静々 aType 1.",
+        "contentHash": "fe1277d868a8dfb768bc216c63df796e27cffd5f2aca2aaa724c84030fb4e6a8",
+        "approvalHash": "c92421576ff2563bce960b5d0de88b04c811abc793456c6aad3d87963d35f785"
+      }
+    },
+    {
+      "id": "vocab-n3:61",
+      "revisionId": "052-vocab-n3-61",
+      "state": "accepted",
+      "predecessorHash": "acb1418759e514274fba07bf329a24d0faa598ae4684eee6122d03610afa4bd0",
+      "predecessorRevisionHash": null,
+      "originalHash": "acb1418759e514274fba07bf329a24d0faa598ae4684eee6122d03610afa4bd0",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. Garbled \"motomesugaide\" → motomesuginaide.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "完璧を求めすぎないでください。",
+            "romaji": "Kanpeki o motomesugaide kudasai.",
+            "german": "Verlangen Sie nicht zu viel Perfektion."
+          }
+        ],
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "完璧を求めすぎないでください。",
+            "romaji": "Kanpeki o motomesuginaide kudasai.",
+            "german": "Verlangen Sie nicht zu viel Perfektion."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@265094207",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              3
+            ],
+            "finding": "求める / モトメル; 動詞/一般/*/*; 下一段-マ行; 終止形-一般; lemma 求める; aType 3. Existing pitch 3 attested by the exact row.",
+            "match": {
+              "word": "求める",
+              "reading": "もとめる",
+              "grammaticalForm": "動詞/一般/*/*; 下一段-マ行; 終止形-一般",
+              "sense": "求める as \"fordern, verlangen, suchen\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1229350; spelling=求める; reading=もとめる",
+          "finding": "JMdict 1229350 求める/もとめる confirms the reading used for the romaji of \"fordern, verlangen, suchen\".",
+          "selected": {
+            "sequence": "1229350",
+            "spelling": "求める",
+            "reading": "もとめる",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "Ichidan verb",
+                  "transitive verb"
+                ],
+                "misc": [],
+                "gloss": [
+                  "to want",
+                  "to wish for"
+                ],
+                "notes": []
+              },
+              {
+                "sense": 2,
+                "pos": [
+                  "Ichidan verb",
+                  "transitive verb"
+                ],
+                "misc": [],
+                "gloss": [
+                  "to request",
+                  "to demand",
+                  "to require",
+                  "to ask for"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "Garbled \"motomesugaide\" → motomesuginaide."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"fordern, verlangen, suchen\" checked against the headword and JMdict 1229350; no issue found.",
+        "japanese": "完璧を求めすぎないでください。 — read in context; examples use the headword.",
+        "romanization": "Headword \"motomeru\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "Verlangen Sie nicht zu viel Perfektion."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Unchanged verb metadata.",
+        "conjugation": "Unchanged (ichidan).",
+        "level": "Existing N3 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@265094207 attests 3. Existing pitch 3 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@265094207",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              3
+            ],
+            "finding": "求める / モトメル; 動詞/一般/*/*; 下一段-マ行; 終止形-一般; lemma 求める; aType 3. Existing pitch 3 attested by the exact row.",
+            "match": {
+              "word": "求める",
+              "reading": "もとめる",
+              "grammaticalForm": "動詞/一般/*/*; 下一段-マ行; 終止形-一般",
+              "sense": "求める as \"fordern, verlangen, suchen\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. Garbled \"motomesugaide\" → motomesuginaide. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "1a645b73a00a0af78b3810b3f5ab94b59ac7fd5595cd2dedff67e6d756fd4e04",
+        "approvalHash": "da19ffce52f30cc5db807901b808c95262766e98246224b3983136e5fbb895ee"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "motomesuginaide (was motomesugaide); pitch 3 = exact verb row 求める aType 3.",
+        "contentHash": "1a645b73a00a0af78b3810b3f5ab94b59ac7fd5595cd2dedff67e6d756fd4e04",
+        "approvalHash": "da19ffce52f30cc5db807901b808c95262766e98246224b3983136e5fbb895ee"
+      }
+    },
+    {
+      "id": "vocab-n3:95",
+      "revisionId": "052-vocab-n3-95",
+      "state": "accepted",
+      "predecessorHash": "e43713df90ef0d9e6dfaf2d0df9bcb6d79076f1d9271adc12fb2b33411e2f0dc",
+      "predecessorRevisionHash": null,
+      "originalHash": "e43713df90ef0d9e6dfaf2d0df9bcb6d79076f1d9271adc12fb2b33411e2f0dc",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. Typo \"ukeiremahou\" → ukeiremashō.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "現実を受け入れましょう。",
+            "romaji": "Genjitsu o ukeiremahou.",
+            "german": "Akzeptieren wir die Realität."
+          }
+        ],
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "現実を受け入れましょう。",
+            "romaji": "Genjitsu o ukeiremashō.",
+            "german": "Akzeptieren wir die Realität."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@119365183",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "現実 / ゲンジツ; 名詞/普通名詞/一般/*; *; *; lemma 現実; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "現実",
+              "reading": "げんじつ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "現実 as \"Realität, Wirklichkeit\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1263710; spelling=現実; reading=げんじつ",
+          "finding": "JMdict 1263710 現実/げんじつ confirms the reading used for the romaji of \"Realität, Wirklichkeit\".",
+          "selected": {
+            "sequence": "1263710",
+            "spelling": "現実",
+            "reading": "げんじつ",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "reality",
+                  "actuality",
+                  "hard fact"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "Typo \"ukeiremahou\" → ukeiremashō."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Realität, Wirklichkeit\" checked against the headword and JMdict 1263710; no issue found.",
+        "japanese": "現実を受け入れましょう。 — read in context; examples use the headword.",
+        "romanization": "Headword \"genjitsu\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "Akzeptieren wir die Realität."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N3 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@119365183 attests 0. Existing pitch 0 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@119365183",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "現実 / ゲンジツ; 名詞/普通名詞/一般/*; *; *; lemma 現実; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "現実",
+              "reading": "げんじつ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "現実 as \"Realität, Wirklichkeit\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. Typo \"ukeiremahou\" → ukeiremashō. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "10578c15bebc4f816ffb5296d8da3696d5ce7e3cc00400eff0527bc8b0e24159",
+        "approvalHash": "6ca24248bbd8774ed8b2bc56e5a7ad4ca6c61f6b663ef441725a1fe37aebe085"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "ukeiremashō (was ukeiremahou); pitch 0 = exact row 現実 aType 0.",
+        "contentHash": "10578c15bebc4f816ffb5296d8da3696d5ce7e3cc00400eff0527bc8b0e24159",
+        "approvalHash": "6ca24248bbd8774ed8b2bc56e5a7ad4ca6c61f6b663ef441725a1fe37aebe085"
+      }
+    },
+    {
+      "id": "vocab-n3:237",
+      "revisionId": "052-vocab-n3-237",
+      "state": "accepted",
+      "predecessorHash": "c59cf34a227862e437573a325d314035757d6b1a7d4c141e222af584913e6a64",
+      "predecessorRevisionHash": null,
+      "originalHash": "c59cf34a227862e437573a325d314035757d6b1a7d4c141e222af584913e6a64",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. \"samatagenade\" → samatagenaide; kōtsū macronized.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "交通を妨げないでください。",
+            "romaji": "Koutsuu o samatagenade kudasai.",
+            "german": "Bitte behindern Sie den Verkehr nicht."
+          }
+        ],
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "交通を妨げないでください。",
+            "romaji": "Kōtsū o samatagenaide kudasai.",
+            "german": "Bitte behindern Sie den Verkehr nicht."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@132072576",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              4,
+              0
+            ],
+            "finding": "妨げる / サマタゲル; 動詞/一般/*/*; 下一段-ガ行; 終止形-一般; lemma 妨げる; aType 4,0. Existing pitch 4 attested by the exact row.",
+            "match": {
+              "word": "妨げる",
+              "reading": "さまたげる",
+              "grammaticalForm": "動詞/一般/*/*; 下一段-ガ行; 終止形-一般",
+              "sense": "妨げる as \"behindern, stören\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1519120; spelling=妨げる; reading=さまたげる",
+          "finding": "JMdict 1519120 妨げる/さまたげる confirms the reading used for the romaji of \"behindern, stören\".",
+          "selected": {
+            "sequence": "1519120",
+            "spelling": "妨げる",
+            "reading": "さまたげる",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "Ichidan verb",
+                  "transitive verb"
+                ],
+                "misc": [],
+                "gloss": [
+                  "to disturb",
+                  "to prevent",
+                  "to obstruct",
+                  "to hinder"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "\"samatagenade\" → samatagenaide; kōtsū macronized."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"behindern, stören\" checked against the headword and JMdict 1519120; no issue found.",
+        "japanese": "交通を妨げないでください。 — read in context; examples use the headword.",
+        "romanization": "Headword \"samatageru\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "Bitte behindern Sie den Verkehr nicht."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Unchanged verb metadata.",
+        "conjugation": "Unchanged (ichidan).",
+        "level": "Existing N3 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@132072576 attests 4,0. Existing pitch 4 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@132072576",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              4,
+              0
+            ],
+            "finding": "妨げる / サマタゲル; 動詞/一般/*/*; 下一段-ガ行; 終止形-一般; lemma 妨げる; aType 4,0. Existing pitch 4 attested by the exact row.",
+            "match": {
+              "word": "妨げる",
+              "reading": "さまたげる",
+              "grammaticalForm": "動詞/一般/*/*; 下一段-ガ行; 終止形-一般",
+              "sense": "妨げる as \"behindern, stören\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. \"samatagenade\" → samatagenaide; kōtsū macronized. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "408dd1501f8b64e2bbbb61625e42552186c5ee7caaa570b0f93e4838180a9160",
+        "approvalHash": "713d8899450f0c7375aaa5564191767d4d7bd482f3bd1738619dcad8513d2524"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "samatagenaide, Kōtsū correct; pitch 4 within exact verb row aType 4,0.",
+        "contentHash": "408dd1501f8b64e2bbbb61625e42552186c5ee7caaa570b0f93e4838180a9160",
+        "approvalHash": "713d8899450f0c7375aaa5564191767d4d7bd482f3bd1738619dcad8513d2524"
+      }
+    },
+    {
+      "id": "vocab-n3:371",
+      "revisionId": "052-vocab-n3-371",
+      "state": "accepted",
+      "predecessorHash": "22a2ec7186ee72ccfcee97af59cbc57051e01f3abdb2a3852ba625db60670bf1",
+      "predecessorRevisionHash": null,
+      "originalHash": "22a2ec7186ee72ccfcee97af59cbc57051e01f3abdb2a3852ba625db60670bf1",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. セキュリティ → sekyuriti (short, no ī); kyōka macronized.",
+      "original": {
+        "romaji": "kyouka",
+        "examples": [
+          {
+            "japanese": "セキュリティを強化します。",
+            "romaji": "Sekyuritii o kyouka shimasu.",
+            "german": "Wir verstärken die Sicherheit."
+          }
+        ],
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "romaji": "kyōka",
+        "examples": [
+          {
+            "japanese": "セキュリティを強化します。",
+            "romaji": "Sekyuriti o kyōka shimasu.",
+            "german": "Wir verstärken die Sicherheit."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@106092410",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1,
+              0
+            ],
+            "finding": "強化 / キョウカ; 名詞/普通名詞/サ変可能/*; *; *; lemma 強化; aType 1,0. Existing pitch 1 attested by the exact row.",
+            "match": {
+              "word": "強化",
+              "reading": "きょうか",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "強化 as \"Verstärkung\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1236200; spelling=強化; reading=きょうか",
+          "finding": "JMdict 1236200 強化/きょうか confirms the reading used for the romaji of \"Verstärkung\".",
+          "selected": {
+            "sequence": "1236200",
+            "spelling": "強化",
+            "reading": "きょうか",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "noun or participle which takes the aux. verb suru",
+                  "transitive verb"
+                ],
+                "misc": [],
+                "gloss": [
+                  "strengthening",
+                  "intensifying",
+                  "reinforcement",
+                  "enhancement",
+                  "solidification"
+                ],
+                "notes": []
+              },
+              {
+                "sense": 2,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "noun or participle which takes the aux. verb suru",
+                  "transitive verb"
+                ],
+                "misc": [],
+                "gloss": [
+                  "reinforcement"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "セキュリティ → sekyuriti (short, no ī); kyōka macronized."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Verstärkung\" checked against the headword and JMdict 1236200; no issue found.",
+        "japanese": "セキュリティを強化します。 — read in context; examples use the headword.",
+        "romanization": "Headword \"kyōka\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "Wir verstärken die Sicherheit."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N3 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@106092410 attests 1,0. Existing pitch 1 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@106092410",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1,
+              0
+            ],
+            "finding": "強化 / キョウカ; 名詞/普通名詞/サ変可能/*; *; *; lemma 強化; aType 1,0. Existing pitch 1 attested by the exact row.",
+            "match": {
+              "word": "強化",
+              "reading": "きょうか",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "強化 as \"Verstärkung\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. セキュリティ → sekyuriti (short, no ī); kyōka macronized. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "fb41b04894b35bfdfdf0c762f0fac0fcc1dbecdf3da6fc1044bb55fa9b996992",
+        "approvalHash": "9f2447da802aea1620365b340275bf11315f84390e1ffe2867507028ccdfa740"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "Sekyuriti, kyōka correct; pitch 1 within exact row 強化 aType 1,0.",
+        "contentHash": "fb41b04894b35bfdfdf0c762f0fac0fcc1dbecdf3da6fc1044bb55fa9b996992",
+        "approvalHash": "9f2447da802aea1620365b340275bf11315f84390e1ffe2867507028ccdfa740"
+      }
+    },
+    {
+      "id": "vocab-n3:601",
+      "revisionId": "052-vocab-n3-601",
+      "state": "accepted",
+      "predecessorHash": "f04e6f1423c36601bd4acd19abaf65a8d2a2bbad291862aba67b9f56d7518d58",
+      "predecessorRevisionHash": null,
+      "originalHash": "f04e6f1423c36601bd4acd19abaf65a8d2a2bbad291862aba67b9f56d7518d58",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. Kept H2O unchanged (Latin letters); already correct.",
+      "original": {
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@240076927",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "分子 / ブンシ; 名詞/普通名詞/一般/*; *; *; lemma 分子; aType 1. Existing pitch 1 attested by the exact row.",
+            "match": {
+              "word": "分子",
+              "reading": "ぶんし",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "分子 as \"Molekül\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1503630; spelling=分子; reading=ぶんし",
+          "finding": "JMdict 1503630 分子/ぶんし confirms the reading used for the romaji of \"Molekül\".",
+          "selected": {
+            "sequence": "1503630",
+            "spelling": "分子",
+            "reading": "ぶんし",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "molecule"
+                ],
+                "notes": []
+              },
+              {
+                "sense": 2,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "numerator"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "Kept H2O unchanged (Latin letters); already correct."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Molekül\" checked against the headword and JMdict 1503630; no issue found.",
+        "japanese": "水の分子はH2Oです。 — read in context; examples use the headword.",
+        "romanization": "Headword \"bunshi\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "Ein Wassermolekül ist H2O."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N3 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@240076927 attests 1. Existing pitch 1 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@240076927",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "分子 / ブンシ; 名詞/普通名詞/一般/*; *; *; lemma 分子; aType 1. Existing pitch 1 attested by the exact row.",
+            "match": {
+              "word": "分子",
+              "reading": "ぶんし",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "分子 as \"Molekül\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. Kept H2O unchanged (Latin letters); already correct. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "fd5786560849a7e7afd701e7d5dc701b79bcbb0568f0a767405cf3600098d2fa",
+        "approvalHash": "2309aacd7ff94443a69149d98377542affd30cf7e6ceaa2fc1390e880241490b"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "Romaji Mizu no bunshi wa H2O desu already correct; pitch 1 = exact row 分子 aType 1.",
+        "contentHash": "fd5786560849a7e7afd701e7d5dc701b79bcbb0568f0a767405cf3600098d2fa",
+        "approvalHash": "2309aacd7ff94443a69149d98377542affd30cf7e6ceaa2fc1390e880241490b"
+      }
+    },
+    {
+      "id": "vocab-n3:689",
+      "revisionId": "052-vocab-n3-689",
+      "state": "accepted",
+      "predecessorHash": "a0529a7c05b2360b042c12821ac0778dfaa2c62c2022c4413085c1132d6dd09a",
+      "predecessorRevisionHash": null,
+      "originalHash": "a0529a7c05b2360b042c12821ac0778dfaa2c62c2022c4413085c1132d6dd09a",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. Typo \"tachiagarimsahita\" → tachiagarimashita.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "一斉に立ち上がりました。",
+            "romaji": "Issei ni tachiagarimsahita.",
+            "german": "Alle standen gleichzeitig auf."
+          }
+        ],
+        "pitch": 0
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "一斉に立ち上がりました。",
+            "romaji": "Issei ni tachiagarimashita.",
+            "german": "Alle standen gleichzeitig auf."
+          }
+        ],
+        "pitch": null
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1164050; spelling=一斉に; reading=いっせいに",
+          "finding": "JMdict 1164050 一斉に/いっせいに confirms the reading used for the romaji of \"gleichzeitig, auf einmal\".",
+          "selected": {
+            "sequence": "1164050",
+            "spelling": "一斉に",
+            "reading": "いっせいに",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "adverb (fukushi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "simultaneously",
+                  "all at once",
+                  "in unison"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "Typo \"tachiagarimsahita\" → tachiagarimashita."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"gleichzeitig, auf einmal\" checked against the headword and JMdict 1164050; no issue found.",
+        "japanese": "一斉に立ち上がりました。 — read in context; examples use the headword.",
+        "romanization": "Headword \"issei ni\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "Alle standen gleichzeitig auf."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N3 retained."
+      },
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row for 一斉に / いっせいに; previous 0 is unattested and not inferred from parts.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "research packet for vocab-n3:689; exact written-form/kana lookup 一斉に / いっせいに",
+            "finding": "No exact-form row; pitch set to unknown (null)."
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. Typo \"tachiagarimsahita\" → tachiagarimashita. Final content, JMdict evidence and pitch disposition (unknown) inspected.",
+        "contentHash": "2ab6b5f5249e1992078c1b9daae696f6ec0ef8f0de1ef1d6ae0a2bcfea1715ab",
+        "approvalHash": "fd7f0c3b4601228f13fdc80cc8a58dd4be0e831897b8697ef07e980d69f3b387"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "tachiagarimashita typo fixed; no exact row for 一斉に, pitch null.",
+        "contentHash": "2ab6b5f5249e1992078c1b9daae696f6ec0ef8f0de1ef1d6ae0a2bcfea1715ab",
+        "approvalHash": "fd7f0c3b4601228f13fdc80cc8a58dd4be0e831897b8697ef07e980d69f3b387"
+      }
+    },
+    {
+      "id": "vocab-n3:865",
+      "revisionId": "052-vocab-n3-865",
+      "state": "accepted",
+      "predecessorHash": "0d830577e1c2a56e4f1db44b04ab6f51b70e02fa6e0a7e6b359ad2ac16cbc0bf",
+      "predecessorRevisionHash": null,
+      "originalHash": "0d830577e1c2a56e4f1db44b04ab6f51b70e02fa6e0a7e6b359ad2ac16cbc0bf",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. \"norikoemas\" → norikoemasu; macron added.",
+      "original": {
+        "romaji": "shougai",
+        "examples": [
+          {
+            "japanese": "障害を乗り越えます。",
+            "romaji": "Shougai o norikoemas.",
+            "german": "Wir überwinden das Hindernis."
+          }
+        ],
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "romaji": "shōgai",
+        "examples": [
+          {
+            "japanese": "障害を乗り越えます。",
+            "romaji": "Shōgai o norikoemasu.",
+            "german": "Wir überwinden das Hindernis."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@140683639",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "障害 / ショウガイ; 名詞/普通名詞/サ変可能/*; *; *; lemma 障害; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "障害",
+              "reading": "しょうがい",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "障害 as \"Hindernis, Behinderung\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1352060; spelling=障害; reading=しょうがい",
+          "finding": "JMdict 1352060 障害/しょうがい confirms the reading used for the romaji of \"Hindernis, Behinderung\".",
+          "selected": {
+            "sequence": "1352060",
+            "spelling": "障害",
+            "reading": "しょうがい",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)",
+                  "noun or participle which takes the aux. verb suru",
+                  "transitive verb"
+                ],
+                "misc": [],
+                "gloss": [
+                  "obstacle",
+                  "impediment",
+                  "hindrance",
+                  "barrier",
+                  "difficulty"
+                ],
+                "notes": []
+              },
+              {
+                "sense": 2,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "disability",
+                  "handicap",
+                  "impairment",
+                  "dysfunction",
+                  "disorder",
+                  "defect"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "\"norikoemas\" → norikoemasu; macron added."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Hindernis, Behinderung\" checked against the headword and JMdict 1352060; no issue found.",
+        "japanese": "障害を乗り越えます。 — read in context; examples use the headword.",
+        "romanization": "Headword \"shōgai\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "Wir überwinden das Hindernis."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N3 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@140683639 attests 0. Existing pitch 0 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@140683639",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "障害 / ショウガイ; 名詞/普通名詞/サ変可能/*; *; *; lemma 障害; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "障害",
+              "reading": "しょうがい",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "障害 as \"Hindernis, Behinderung\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. \"norikoemas\" → norikoemasu; macron added. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "33ab6d063385ee43333d28c9329424cad1b77a0661bda5ed14119b23a237baf7",
+        "approvalHash": "3508ed02e19e090d1b2814e0c9eedb684ff8402b497e9742743db6ed5a2b6deb"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "norikoemasu, shōgai correct; pitch 0 = exact row 障害 aType 0.",
+        "contentHash": "33ab6d063385ee43333d28c9329424cad1b77a0661bda5ed14119b23a237baf7",
+        "approvalHash": "3508ed02e19e090d1b2814e0c9eedb684ff8402b497e9742743db6ed5a2b6deb"
+      }
+    },
+    {
+      "id": "vocab-n3:994",
+      "revisionId": "052-vocab-n3-994",
+      "state": "accepted",
+      "predecessorHash": "0a79b5ed2f9ec72d127123413ba2d926599279fb12eccec2d53e958eb0acdb14",
+      "predecessorRevisionHash": null,
+      "originalHash": "0a79b5ed2f9ec72d127123413ba2d926599279fb12eccec2d53e958eb0acdb14",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. \"sumasmashou\" → sumasemashō.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "穏便に済ませましょう。",
+            "romaji": "Onbin ni sumasmashou.",
+            "german": "Lasst uns es friedlich regeln."
+          }
+        ],
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "穏便に済ませましょう。",
+            "romaji": "Onbin ni sumasemashō.",
+            "german": "Lasst uns es friedlich regeln."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@85266216",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "穏便 / オンビン; 形状詞/一般/*/*; *; *; lemma 穏便; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "穏便",
+              "reading": "おんびん",
+              "grammaticalForm": "形状詞/一般/*/*; *; *",
+              "sense": "穏便 as \"friedlich, gütilich\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1183620; spelling=穏便; reading=おんびん",
+          "finding": "JMdict 1183620 穏便/おんびん confirms the reading used for the romaji of \"friedlich, gütilich\".",
+          "selected": {
+            "sequence": "1183620",
+            "spelling": "穏便",
+            "reading": "おんびん",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "adjectival nouns or quasi-adjectives (keiyodoshi)",
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "gentle",
+                  "peaceable",
+                  "amicable",
+                  "quiet"
+                ],
+                "notes": []
+              },
+              {
+                "sense": 2,
+                "pos": [
+                  "adjectival nouns or quasi-adjectives (keiyodoshi)",
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "without fuss",
+                  "simply"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "\"sumasmashou\" → sumasemashō."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"friedlich, gütilich\" checked against the headword and JMdict 1183620; open issue noted: Meaning has a typo: \"gütilich\" should be \"gütlich\".",
+        "japanese": "穏便に済ませましょう。 — read in context; examples use the headword.",
+        "romanization": "Headword \"onbin\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "Lasst uns es friedlich regeln."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N3 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@85266216 attests 0. Existing pitch 0 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@85266216",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "穏便 / オンビン; 形状詞/一般/*/*; *; *; lemma 穏便; aType 0. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "穏便",
+              "reading": "おんびん",
+              "grammaticalForm": "形状詞/一般/*/*; *; *",
+              "sense": "穏便 as \"friedlich, gütilich\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. \"sumasmashou\" → sumasemashō. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "bd056ac9a18ef7c6d5ed1d842d3495d513044915babc1b75a476cb9f37c59541",
+        "approvalHash": "6c2a82a882770a2e66713b2dff7868ca4c80440889bb374061e40473941d7880"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "sumasemashō (was sumasmashou); pitch 0 = exact 形状詞 row 穏便 aType 0.",
+        "contentHash": "bd056ac9a18ef7c6d5ed1d842d3495d513044915babc1b75a476cb9f37c59541",
+        "approvalHash": "6c2a82a882770a2e66713b2dff7868ca4c80440889bb374061e40473941d7880"
+      }
+    },
+    {
+      "id": "vocab-n3:1065",
+      "revisionId": "052-vocab-n3-1065",
+      "state": "accepted",
+      "predecessorHash": "de69ebdf766ad38b26f3315df36a4ef445d2ac7cc9be2b45e88331ae5cfb30aa",
+      "predecessorRevisionHash": null,
+      "originalHash": "de69ebdf766ad38b26f3315df36a4ef445d2ac7cc9be2b45e88331ae5cfb30aa",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. Typo \"soemaeu\" → soemasu.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "薬味を添えます。",
+            "romaji": "Yakumi o soemaeu.",
+            "german": "Ich lege Gewürze bei."
+          }
+        ],
+        "pitchProvenance": null
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "薬味を添えます。",
+            "romaji": "Yakumi o soemasu.",
+            "german": "Ich lege Gewürze bei."
+          }
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@267811277",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0,
+              3
+            ],
+            "finding": "薬味 / ヤクミ; 名詞/普通名詞/一般/*; *; *; lemma 薬味; aType 0,3. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "薬味",
+              "reading": "やくみ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "薬味 as \"Gewürz, Beilage\"."
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1538310; spelling=薬味; reading=やくみ",
+          "finding": "JMdict 1538310 薬味/やくみ confirms the reading used for the romaji of \"Gewürz, Beilage\".",
+          "selected": {
+            "sequence": "1538310",
+            "spelling": "薬味",
+            "reading": "やくみ",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "condiment (e.g. grated or chopped topping such as daikon, wasabi, ginger, green onion, red pepper)",
+                  "spice"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "Typo \"soemaeu\" → soemasu."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"Gewürz, Beilage\" checked against the headword and JMdict 1538310; no issue found.",
+        "japanese": "薬味を添えます。 — read in context; examples use the headword.",
+        "romanization": "Headword \"yakumi\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "Ich lege Gewürze bei."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N3 retained."
+      },
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exact UniDic row sys.dic@267811277 attests 0,3. Existing pitch 0 attested by the exact row.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@267811277",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0,
+              3
+            ],
+            "finding": "薬味 / ヤクミ; 名詞/普通名詞/一般/*; *; *; lemma 薬味; aType 0,3. Existing pitch 0 attested by the exact row.",
+            "match": {
+              "word": "薬味",
+              "reading": "やくみ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "薬味 as \"Gewürz, Beilage\"."
+            }
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. Typo \"soemaeu\" → soemasu. Final content, JMdict evidence and pitch disposition (verified) inspected.",
+        "contentHash": "fd14c415a1da3f551e8a6c4527bd5f7f7b1217fe9dd2f5233be24c8d6d9789c8",
+        "approvalHash": "0e9b00932bd7d74f927473b56a8510395d8459a5f9e45cc7f133da2c8edc2612"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "soemasu (was soemaeu); pitch 0 within exact row 薬味 aType 0,3.",
+        "contentHash": "fd14c415a1da3f551e8a6c4527bd5f7f7b1217fe9dd2f5233be24c8d6d9789c8",
+        "approvalHash": "0e9b00932bd7d74f927473b56a8510395d8459a5f9e45cc7f133da2c8edc2612"
+      }
+    },
+    {
+      "id": "vocab-n3:1141",
+      "revisionId": "052-vocab-n3-1141",
+      "state": "accepted",
+      "predecessorHash": "79dcd3dd409d135df4d16038fa88d6abd347eb3bd46335b09892fd62206433e4",
+      "predecessorRevisionHash": null,
+      "originalHash": "79dcd3dd409d135df4d16038fa88d6abd347eb3bd46335b09892fd62206433e4",
+      "rationale": "Romaji rewritten in Modified Hepburn and corrected against the Japanese. \"totonoemas\" → totonoemasu.",
+      "original": {
+        "examples": [
+          {
+            "japanese": "身支度を整えます。",
+            "romaji": "Mijitaku o totonoemas.",
+            "german": "Ich mache mich fertig."
+          }
+        ],
+        "pitch": 0
+      },
+      "replacement": {
+        "examples": [
+          {
+            "japanese": "身支度を整えます。",
+            "romaji": "Mijitaku o totonoemasu.",
+            "german": "Ich mache mich fertig."
+          }
+        ],
+        "pitch": null
+      },
+      "evidence": [
+        {
+          "source": "JMdict_e",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "ent_seq=1705810; spelling=身支度; reading=みじたく",
+          "finding": "JMdict 1705810 身支度/みじたく confirms the reading used for the romaji of \"sich fertig machen, ankleiden\".",
+          "selected": {
+            "sequence": "1705810",
+            "spelling": "身支度",
+            "reading": "みじたく",
+            "readingRestrictions": [],
+            "spellingInfo": [],
+            "senses": [
+              {
+                "sense": 1,
+                "pos": [
+                  "noun (common) (futsuumeishi)"
+                ],
+                "misc": [],
+                "gloss": [
+                  "dress",
+                  "outfit",
+                  "getup"
+                ],
+                "notes": []
+              },
+              {
+                "sense": 2,
+                "pos": [
+                  "noun or participle which takes the aux. verb suru",
+                  "intransitive verb"
+                ],
+                "misc": [],
+                "gloss": [
+                  "to dress oneself",
+                  "to outfit oneself"
+                ],
+                "notes": []
+              }
+            ]
+          }
+        },
+        {
+          "source": "Romaji review (maintenance batch 052)",
+          "version": "2026-09-27",
+          "locator": ".content-cache/romaji/manual.json; UniDic cwj 2025.12 tokenization",
+          "finding": "\"totonoemas\" → totonoemasu."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "romanization"
+        ],
+        "enrichmentRequired": false,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "maintenance-052-editor",
+        "meaning": "\"sich fertig machen, ankleiden\" checked against the headword and JMdict 1705810; no issue found.",
+        "japanese": "身支度を整えます。 — read in context; examples use the headword.",
+        "romanization": "Headword \"mijitaku\" and every example romaji written in Modified Hepburn (macrons for long vowels, wa/e/o particles, n' before vowels) and checked against the Japanese reading.",
+        "translation": "German translations checked against the Japanese.",
+        "contexts": [
+          "Ich mache mich fertig."
+        ],
+        "lexical": "No sense added or removed.",
+        "register": "Unchanged.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Not a conjugating verb.",
+        "level": "Existing N3 retained."
+      },
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row for 身支度 / みじたく; previous 0 is unattested and not inferred from parts.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "research packet for vocab-n3:1141; exact written-form/kana lookup 身支度 / みじたく",
+            "finding": "No exact-form row; pitch set to unknown (null)."
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-editor",
+        "finding": "Editorial first pass: Romaji rewritten in Modified Hepburn and corrected against the Japanese. \"totonoemas\" → totonoemasu. Final content, JMdict evidence and pitch disposition (unknown) inspected.",
+        "contentHash": "15a47b546351b11e608ea52709a422619f721a054f8f55205503a6470bb364c6",
+        "approvalHash": "9f5ff47772020f0e11d00ecb76c9d0b6dd6ad1bfe995d8e2d1cf191618e9f19b"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "maintenance-052-independent-reviewer",
+        "finding": "totonoemasu (was totonoemas); no exact row for 身支度, pitch null.",
+        "contentHash": "15a47b546351b11e608ea52709a422619f721a054f8f55205503a6470bb364c6",
+        "approvalHash": "9f5ff47772020f0e11d00ecb76c9d0b6dd6ad1bfe995d8e2d1cf191618e9f19b"
+      }
+    }
+  ],
+  "decisions": []
+}

@@ -1,0 +1,70 @@
+{
+ "version": 1,
+ "id": "2026-11-kana-notice",
+ "title": "Kana-first headwords, November 2026: retirement notice",
+ "reviewer": "kana-first-headwords-2026-11",
+ "revisionPrefix": "kana-notice-2026-11-",
+ "batchPrefix": "scripts/vocabulary-completion/231-kana-notice-",
+ "decision": {
+  "source": "User decision",
+  "version": "2026-11-28",
+  "locator": "Chat instruction \"do it and use your own best judgment in edge cases\" after the kana-first headword explanation",
+  "finding": "The user asked for cards headed by a kanji spelling that is usually written in kana to show the kana form, keeping the kanji spelling, on the author's judgment in edge cases."
+ },
+ "reasons": {
+  "retire-notice": [
+   "retirement",
+   "duplicate-consolidation"
+  ]
+ },
+ "retargets": {
+  "vocab-n5:606": "vocab-n4:454",
+  "vocab-n4:680": "vocab-n2:336"
+ },
+ "renewalNote": "the target card was announced for retirement into the card that teaches the same word, and the decision moves to that card",
+ "checks": {
+  "retire-notice": "Checked that the note only gains the sentence announcing the retirement into the survivor, which teaches the same word and lists this spelling. Content carried over from the predecessor was not re-reviewed."
+ },
+ "corrections": [
+  {
+   "id": "vocab-n5:606",
+   "word": "ご馳走様",
+   "kind": "retire-notice",
+   "noteEdits": [
+    [
+     "ご馳走さま ist eine weitere Schreibung der kurzen Dankesformel.",
+     "ご馳走さま ist eine weitere Schreibung der kurzen Dankesformel. Diese Karte wird mit ごちそうさま zusammengelegt."
+    ]
+   ],
+   "rationale": "Announces that this card is retired into vocab-n4:454 (ごちそうさま), so the reference decisions bound to it can move to the survivor before the retirement (Kana-first headwords, November 2026).",
+   "evidence": [
+    {
+     "source": "JMdict_e (EDRDG), complete entry inspected",
+     "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+     "locator": "https://www.edrdg.org/jmdict/j_jmdict.html#ent_seq=1270520; spelling=ご馳走様; reading=ごちそうさま",
+     "finding": "JMdict entry 1270520 lists ご馳走様/ご馳走さま/御馳走様/ごちそうさま and marks every sense of ご馳走様 (ごちそうさま) as usually written in kana: thank you (for the meal); that was a delicious meal / thank you (for displaying lovey-dovey behaviour)."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n4:680",
+   "word": "瞼",
+   "kind": "retire-notice",
+   "noteEdits": [
+    [
+     "Das Lid mit Lidfalte heißt 二重まぶた, das ohne Falte 一重まぶた – ein häufiges Thema in Schönheitsfragen.",
+     "Das Lid mit Lidfalte heißt 二重まぶた, das ohne Falte 一重まぶた – ein häufiges Thema in Schönheitsfragen. Diese Karte wird mit まぶた zusammengelegt."
+    ]
+   ],
+   "rationale": "Announces that this card is retired into vocab-n2:336 (まぶた), so the reference decisions bound to it can move to the survivor before the retirement (Kana-first headwords, November 2026).",
+   "evidence": [
+    {
+     "source": "JMdict_e (EDRDG), complete entry inspected",
+     "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+     "locator": "https://www.edrdg.org/jmdict/j_jmdict.html#ent_seq=1569920; spelling=瞼; reading=まぶた",
+     "finding": "JMdict entry 1569920 lists 瞼/目蓋/眼蓋/まぶた and marks every sense of 瞼 (まぶた) as usually written in kana: eyelid."
+    }
+   ]
+  }
+ ]
+}

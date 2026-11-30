@@ -1,0 +1,124 @@
+{
+ "version": 1,
+ "id": "2026-11-romaji",
+ "title": "Romaji errors in example sentences, November 2026",
+ "reviewer": "romaji-hepburn-2026-11",
+ "revisionPrefix": "romaji-2026-11-",
+ "batchPrefix": "scripts/vocabulary-completion/233-romaji-",
+ "decision": {
+  "source": "User decision",
+  "version": "2026-11-28",
+  "locator": "Chat instruction \"continue then\" after the romaji consistency item on the to-do list",
+  "finding": "The user asked to continue with the open items, among them the consistency of the romaji spelling."
+ },
+ "reasons": {
+  "romaji-error": [
+   "romaji-correction"
+  ]
+ },
+ "checks": {
+  "romaji-error": "Read the corrected romaji against the Japanese sentence mora by mora: it now matches, in Modified Hepburn; the Japanese and the German translation are unchanged. Content carried over from the predecessor was not re-reviewed."
+ },
+ "corrections": [
+  {
+   "id": "vocab-n3:1771",
+   "word": "肖像権",
+   "kind": "romaji-error",
+   "rationale": "The romaji of an example did not match its Japanese: 写った is read うつった (utsutta); the authored romaji dropped the つ. The sentence is now written in Modified Hepburn throughout.",
+   "replaceExamples": [
+    {
+     "japanese": "知らない人の顔が写った写真をSNSに載せると、肖像権の侵害になることがあります。",
+     "with": {
+      "japanese": "知らない人の顔が写った写真をSNSに載せると、肖像権の侵害になることがあります。",
+      "romaji": "Shiranai hito no kao ga utsutta shashin o SNS ni noseru to, shōzōken no shingai ni naru koto ga arimasu.",
+      "german": "Wer Fotos mit Gesichtern Fremder in sozialen Medien postet, kann das Recht am eigenen Bild verletzen."
+     },
+     "context": "Same sentence and translation; only the romaji is corrected (utta → utsutta) and written in Modified Hepburn."
+    }
+   ],
+   "evidence": [
+    {
+     "source": "Nihongo Explorer vocabulary library",
+     "version": "GitHub main, 2026-11-28",
+     "locator": "vocab-n3:1771#examples.1 知らない人の顔が写った写真をSNSに載せると、肖像権の侵害になることがあります。",
+     "finding": "Authored romaji \"Shiranai hito no kao ga utta shashin o SNS ni noseru to, shouzouken no shingai ni naru koto ga arimasu.\" writes utta where the Japanese reads utsutta. Found in the Hepburn residual pass (.content-cache/romaji)."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n4:982",
+   "word": "運動会",
+   "kind": "romaji-error",
+   "rationale": "The romaji of an example did not match its Japanese: リレー ends in a long ē (ー), not \"ei\". The sentence is now written in Modified Hepburn throughout.",
+   "replaceExamples": [
+    {
+     "japanese": "運動会で息子がリレーに出ました。",
+     "with": {
+      "japanese": "運動会で息子がリレーに出ました。",
+      "romaji": "Undōkai de musuko ga rirē ni demashita.",
+      "german": "Beim Sportfest ist mein Sohn im Staffellauf gestartet."
+     },
+     "context": "Same sentence and translation; only the romaji is corrected (rirei → rirē) and written in Modified Hepburn."
+    }
+   ],
+   "evidence": [
+    {
+     "source": "Nihongo Explorer vocabulary library",
+     "version": "GitHub main, 2026-11-28",
+     "locator": "vocab-n4:982#examples.2 運動会で息子がリレーに出ました。",
+     "finding": "Authored romaji \"Undoukai de musuko ga rirei ni demashita.\" writes rirei where the Japanese reads rirē. Found in the Hepburn residual pass (.content-cache/romaji)."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:615",
+   "word": "恥じる",
+   "kind": "romaji-error",
+   "rationale": "The romaji of an example did not match its Japanese: プレー ends in a long ē (ー), not \"ei\". The sentence is now written in Modified Hepburn throughout.",
+   "replaceExamples": [
+    {
+     "japanese": "優勝チームの名に恥じないプレーをしたい。",
+     "with": {
+      "japanese": "優勝チームの名に恥じないプレーをしたい。",
+      "romaji": "Yūshō chīmu no na ni hajinai purē o shitai.",
+      "german": "Wir wollen so spielen, wie es eines Meisterteams würdig ist."
+     },
+     "context": "Same sentence and translation; only the romaji is corrected (purei → purē) and written in Modified Hepburn."
+    }
+   ],
+   "evidence": [
+    {
+     "source": "Nihongo Explorer vocabulary library",
+     "version": "GitHub main, 2026-11-28",
+     "locator": "vocab-n2:615#examples.1 優勝チームの名に恥じないプレーをしたい。",
+     "finding": "Authored romaji \"Yuushou chiimu no na ni hajinai purei o shitai.\" writes purei where the Japanese reads purē. Found in the Hepburn residual pass (.content-cache/romaji)."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:3576",
+   "word": "奉行",
+   "kind": "romaji-error",
+   "rationale": "The romaji of an example did not match its Japanese: 大岡 is read おおおか: a long ō plus o (Ōoka); the authored romaji had one o too few. The sentence is now written in Modified Hepburn throughout.",
+   "replaceExamples": [
+    {
+     "japanese": "【削除された例文 cf15ced27e】",
+     "with": {
+      "japanese": "【削除された例文 cf15ced27e】",
+      "romaji": "[removed example b6045b1e9f]",
+      "german": "[entfernter Beispielsatz 12ce48690d]"
+     },
+     "context": "Same sentence and translation; only the romaji is corrected (Ooka → Ōoka) and written in Modified Hepburn."
+    }
+   ],
+   "evidence": [
+    {
+     "source": "Nihongo Explorer vocabulary library",
+     "version": "GitHub main, 2026-11-28",
+     "locator": "vocab-n1:3576#examples.0 【削除された例文 cf15ced27e】",
+     "finding": "Authored romaji \"[removed example e5bb16de1e]\" writes Ooka where the Japanese reads Ōoka. Found in the Hepburn residual pass (.content-cache/romaji)."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2831 @@
+{
+ "version": 1,
+ "id": "2026-11-pitch-wiktionary-239",
+ "title": "Pitch accents from English Wiktionary for batch 239, November 2026",
+ "reviewer": "pitch-wiktionary-2026-11",
+ "revisionPrefix": "pitch-wikt-239-",
+ "batchPrefix": "scripts/vocabulary-completion/240-pitch-wikt-",
+ "decision": {
+  "source": "User decision",
+  "version": "2026-11-30",
+  "locator": "Chat instruction \"you also have my go-ahead for the wiktionary action\"",
+  "finding": "The user approved English Wiktionary as the outside source for the 299 batch-239 cards without a UniDic accent: about ten API requests, only accents with a cited dictionary."
+ },
+ "reasons": {
+  "wiktionary-pitch": [
+   "pitch-verification"
+  ]
+ },
+ "checks": {
+  "wiktionary-pitch": "Matched the card to a {{ja-pron}} template in the Japanese section of its English Wiktionary page (or of the lemma page its kana or variant spelling points to): same reading; only accents with their own acc_ref citation (Daijirin, NHK, Shin Meikai and similar); then read the card's German meaning against the entry's definitions in an independent sense review, which chose the etymology for homographs and rejected other senses. Only the pitch fields change. Content carried over from the predecessor was not re-reviewed."
+ },
+ "corrections": [
+  {
+   "id": "vocab-n2:correction:nousakubutsu",
+   "word": "農作物",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [
+     4
+    ],
+    "rationale": "Wiktionary revision 92287049 (農作物) gives 3, 4 for のうさくぶつ, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92287049 of 農作物, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E8%BE%B2%E4%BD%9C%E7%89%A9&oldid=92287049#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       3,
+       4
+      ],
+      "finding": "Japanese section, Noun \"crops, agricultural produce\": {{ja-pron}} for のうさくぶつ gives 3 cited from DJR; 4 cited from DJR.",
+      "match": {
+       "word": "農作物",
+       "reading": "のうさくぶつ",
+       "grammaticalForm": "Noun",
+       "sense": "農作物 as \"Feldfrüchte, landwirtschaftliche Erzeugnisse\"; Wiktionary: crops, agricultural produce"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92287049",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E8%BE%B2%E4%BD%9C%E7%89%A9&oldid=92287049#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"crops, agricultural produce\": {{ja-pron}} for のうさくぶつ gives 3 cited from DJR; 4 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:shutoken",
+   "word": "首都圏",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR,SMK5,NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 2,
+    "variants": [],
+    "rationale": "Wiktionary revision 92297772 (首都圏) gives 2 for しゅとけん, cited from DJR,SMK5,NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92297772 of 首都圏, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E9%A6%96%E9%83%BD%E5%9C%8F&oldid=92297772#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), Shin Meikai Kokugo Jiten 5th ed. (SMK5), NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       2
+      ],
+      "finding": "Japanese section, Noun/Proper noun \"capital city area; capital region\": {{ja-pron}} for しゅとけん gives 2 cited from DJR,SMK5,NHK.",
+      "match": {
+       "word": "首都圏",
+       "reading": "しゅとけん",
+       "grammaticalForm": "Noun/Proper noun",
+       "sense": "首都圏 as \"Großraum Tokio; Hauptstadtregion\"; Wiktionary: capital city area; capital region"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92297772",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E9%A6%96%E9%83%BD%E5%9C%8F&oldid=92297772#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun/Proper noun \"capital city area; capital region\": {{ja-pron}} for しゅとけん gives 2 cited from DJR,SMK5,NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:untenmenkyoshou",
+   "word": "運転免許証",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NKD2); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 0,
+    "variants": [
+     7
+    ],
+    "rationale": "Wiktionary revision 92220604 (運転免許証) gives 0, 7 for うんてんめんきょしょう, cited from NKD2; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92220604 of 運転免許証, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E9%81%8B%E8%BB%A2%E5%85%8D%E8%A8%B1%E8%A8%BC&oldid=92220604#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Nihon Kokugo Daijiten 2nd ed. (NKD2)",
+      "patterns": [
+       0,
+       7
+      ],
+      "finding": "Japanese section, Noun \"driver's license\": {{ja-pron}} for うんてん めんきょしょう gives 0 cited from NKD2; 7 cited from NKD2.",
+      "match": {
+       "word": "運転免許証",
+       "reading": "うんてんめんきょしょう",
+       "grammaticalForm": "Noun",
+       "sense": "運転免許証 as \"Führerschein (das Dokument)\"; Wiktionary: driver's license"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92220604",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E9%81%8B%E8%BB%A2%E5%85%8D%E8%A8%B1%E8%A8%BC&oldid=92220604#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"driver's license\": {{ja-pron}} for うんてん めんきょしょう gives 0 cited from NKD2; 7 cited from NKD2."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:ryoushirikigaku",
+   "word": "量子力学",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK,DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 5,
+    "variants": [
+     4
+    ],
+    "rationale": "Wiktionary revision 92251580 (量子力学) gives 5, 4 for りょうしりきがく, cited from NHK,DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92251580 of 量子力学, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6&oldid=92251580#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK), Daijirin (DJR)",
+      "patterns": [
+       5,
+       4
+      ],
+      "finding": "Japanese section, Noun \"quantum mechanics\": {{ja-pron}} for りょうし りきがく gives 5 cited from NHK,DJR; 4 cited from NHK,DJR.",
+      "match": {
+       "word": "量子力学",
+       "reading": "りょうしりきがく",
+       "grammaticalForm": "Noun",
+       "sense": "量子力学 as \"Quantenmechanik\"; Wiktionary: quantum mechanics"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92251580",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6&oldid=92251580#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"quantum mechanics\": {{ja-pron}} for りょうし りきがく gives 5 cited from NHK,DJR; 4 cited from NHK,DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:hanbouki",
+   "word": "繁忙期",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92210502 (繁忙期) gives 3 for はんぼうき, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92210502 of 繁忙期, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E7%B9%81%E5%BF%99%E6%9C%9F&oldid=92210502#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"busy season\": {{ja-pron}} for はんぼうき gives 3 cited from DJR.",
+      "match": {
+       "word": "繁忙期",
+       "reading": "はんぼうき",
+       "grammaticalForm": "Noun",
+       "sense": "繁忙期 as \"Hochsaison, arbeitsreiche Zeit\"; Wiktionary: busy season"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92210502",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E7%B9%81%E5%BF%99%E6%9C%9F&oldid=92210502#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"busy season\": {{ja-pron}} for はんぼうき gives 3 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:shotaimen",
+   "word": "初対面",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 2,
+    "variants": [],
+    "rationale": "Wiktionary revision 92209165 (初対面) gives 2 for しょたいめん, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92209165 of 初対面, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%88%9D%E5%AF%BE%E9%9D%A2&oldid=92209165#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       2
+      ],
+      "finding": "Japanese section, Noun \"first meeting (between two people)\": {{ja-pron}} for しょたいめん gives 2 cited from DJR.",
+      "match": {
+       "word": "初対面",
+       "reading": "しょたいめん",
+       "grammaticalForm": "Noun",
+       "sense": "初対面 as \"erste Begegnung, erstes Kennenlernen\"; Wiktionary: first meeting (between two people)"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92209165",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%88%9D%E5%AF%BE%E9%9D%A2&oldid=92209165#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"first meeting (between two people)\": {{ja-pron}} for しょたいめん gives 2 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:serufureji",
+   "word": "セルフレジ",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR4); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 4,
+    "variants": [],
+    "rationale": "Wiktionary revision 92259542 (セルフレジ) gives 4 for セルフレジ, cited from DJR4; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92259542 of セルフレジ, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%BB%E3%83%AB%E3%83%95%E3%83%AC%E3%82%B8&oldid=92259542#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin 4th ed. (DJR4)",
+      "patterns": [
+       4
+      ],
+      "finding": "Japanese section, Noun \"(retail) self-checkout\": {{ja-pron}} for セルフレジ gives 4 cited from DJR4.",
+      "match": {
+       "word": "セルフレジ",
+       "reading": "セルフレジ",
+       "grammaticalForm": "Noun",
+       "sense": "セルフレジ as \"Selbstbedienungskasse, Self-Checkout\"; Wiktionary: (retail) self-checkout"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92259542",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%BB%E3%83%AB%E3%83%95%E3%83%AC%E3%82%B8&oldid=92259542#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"(retail) self-checkout\": {{ja-pron}} for セルフレジ gives 4 cited from DJR4."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:saikai-lastplace",
+   "word": "最下位",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92213156 (最下位) gives 3 for さいかい, cited from NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92213156 of 最下位, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E6%9C%80%E4%B8%8B%E4%BD%8D&oldid=92213156#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"lowest rank; bottom; least significant\": {{ja-pron}} for さいかい gives 3 cited from NHK.",
+      "match": {
+       "word": "最下位",
+       "reading": "さいかい",
+       "grammaticalForm": "Noun",
+       "sense": "最下位 as \"letzter Platz, unterster Rang\"; Wiktionary: lowest rank; bottom; least significant"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92213156",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E6%9C%80%E4%B8%8B%E4%BD%8D&oldid=92213156#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"lowest rank; bottom; least significant\": {{ja-pron}} for さいかい gives 3 cited from NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:kappuraamen",
+   "word": "カップラーメン",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 4,
+    "variants": [],
+    "rationale": "Wiktionary revision 92060944 (カップラーメン) gives 4 for カップラーメン, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92060944 of カップラーメン, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%AB%E3%83%83%E3%83%97%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3&oldid=92060944#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       4
+      ],
+      "finding": "Japanese section, Noun \"cup noodles, instant noodle\": {{ja-pron}} for カップラーメン gives 4 cited from DJR.",
+      "match": {
+       "word": "カップラーメン",
+       "reading": "カップラーメン",
+       "grammaticalForm": "Noun",
+       "sense": "カップラーメン as \"Becher-Ramen, Instantnudeln im Becher\"; Wiktionary: cup noodles, instant noodle"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92060944",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%AB%E3%83%83%E3%83%97%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3&oldid=92060944#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"cup noodles, instant noodle\": {{ja-pron}} for カップラーメン gives 4 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:hoikushi",
+   "word": "保育士",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR,NHK16,SMK8); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92278670 (保育士) gives 3 for ほいくし, cited from DJR,NHK16,SMK8; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92278670 of 保育士, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BF%9D%E8%82%B2%E5%A3%AB&oldid=92278670#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16), Shin Meikai Kokugo Jiten 8th ed. (SMK8)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"a childcare worker, a nursery school teacher\": {{ja-pron}} for ほいくし gives 3 cited from DJR,NHK16,SMK8.",
+      "match": {
+       "word": "保育士",
+       "reading": "ほいくし",
+       "grammaticalForm": "Noun",
+       "sense": "保育士 as \"Erzieher, Erzieherin (Kinderkrippe, Kita)\"; Wiktionary: a childcare worker, a nursery school teacher"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92278670",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BF%9D%E8%82%B2%E5%A3%AB&oldid=92278670#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"a childcare worker, a nursery school teacher\": {{ja-pron}} for ほいくし gives 3 cited from DJR,NHK16,SMK8."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:bukeyashiki",
+   "word": "武家屋敷",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92266610 (武家屋敷) gives 3 for ぶけやしき, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92266610 of 武家屋敷, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7&oldid=92266610#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"samurai residence\": {{ja-pron}} for ぶけ やしき gives 3 cited from DJR.",
+      "match": {
+       "word": "武家屋敷",
+       "reading": "ぶけやしき",
+       "grammaticalForm": "Noun",
+       "sense": "武家屋敷 as \"Samurai-Residenz, Samuraihaus\"; Wiktionary: samurai residence"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92266610",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7&oldid=92266610#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"samurai residence\": {{ja-pron}} for ぶけ やしき gives 3 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:hokenshitsu",
+   "word": "保健室",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 2,
+    "variants": [],
+    "rationale": "Wiktionary revision 92247632 (保健室) gives 2 for ほけんしつ, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92247632 of 保健室, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BF%9D%E5%81%A5%E5%AE%A4&oldid=92247632#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       2
+      ],
+      "finding": "Japanese section, Noun \"a nurse's office , infirmary , dispensary\": {{ja-pron}} for ほけんしつ gives 2 cited from DJR.",
+      "match": {
+       "word": "保健室",
+       "reading": "ほけんしつ",
+       "grammaticalForm": "Noun",
+       "sense": "保健室 as \"Krankenzimmer (in der Schule), Sanitätsraum\"; Wiktionary: a nurse's office , infirmary , dispensary"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92247632",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BF%9D%E5%81%A5%E5%AE%A4&oldid=92247632#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"a nurse's office , infirmary , dispensary\": {{ja-pron}} for ほけんしつ gives 2 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:kakeibo",
+   "word": "家計簿",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK,DJR,SMK5); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 2,
+    "variants": [],
+    "rationale": "Wiktionary revision 92266745 (家計簿) gives 2 for かけいぼ, cited from NHK,DJR,SMK5; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92266745 of 家計簿, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%AE%B6%E8%A8%88%E7%B0%BF&oldid=92266745#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK), Daijirin (DJR), Shin Meikai Kokugo Jiten 5th ed. (SMK5)",
+      "patterns": [
+       2
+      ],
+      "finding": "Japanese section, Noun \"housekeeping book, household account book\": {{ja-pron}} for かけいぼ gives 2 cited from NHK,DJR,SMK5.",
+      "match": {
+       "word": "家計簿",
+       "reading": "かけいぼ",
+       "grammaticalForm": "Noun",
+       "sense": "家計簿 as \"Haushaltsbuch\"; Wiktionary: housekeeping book, household account book"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92266745",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%AE%B6%E8%A8%88%E7%B0%BF&oldid=92266745#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"housekeeping book, household account book\": {{ja-pron}} for かけいぼ gives 2 cited from NHK,DJR,SMK5."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:sekkaigan",
+   "word": "石灰岩",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92214088 (石灰岩) gives 3 for せっかいがん, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92214088 of 石灰岩, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E7%9F%B3%E7%81%B0%E5%B2%A9&oldid=92214088#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"(mineral) limestone\": {{ja-pron}} for せっかいがん gives 3 cited from DJR.",
+      "match": {
+       "word": "石灰岩",
+       "reading": "せっかいがん",
+       "grammaticalForm": "Noun",
+       "sense": "石灰岩 as \"Kalkstein\"; Wiktionary: (mineral) limestone"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92214088",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E7%9F%B3%E7%81%B0%E5%B2%A9&oldid=92214088#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"(mineral) limestone\": {{ja-pron}} for せっかいがん gives 3 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:teemapaaku",
+   "word": "テーマパーク",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 4,
+    "variants": [],
+    "rationale": "Wiktionary revision 92244121 (テーマパーク) gives 4 for テーマパーク, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92244121 of テーマパーク, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%86%E3%83%BC%E3%83%9E%E3%83%91%E3%83%BC%E3%82%AF&oldid=92244121#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       4
+      ],
+      "finding": "Japanese section, Noun \"a theme park\": {{ja-pron}} for テーマ パーク gives 4 cited from DJR.",
+      "match": {
+       "word": "テーマパーク",
+       "reading": "テーマパーク",
+       "grammaticalForm": "Noun",
+       "sense": "テーマパーク as \"Freizeitpark, Themenpark\"; Wiktionary: a theme park"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92244121",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%86%E3%83%BC%E3%83%9E%E3%83%91%E3%83%BC%E3%82%AF&oldid=92244121#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"a theme park\": {{ja-pron}} for テーマ パーク gives 4 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:raburetaa",
+   "word": "ラブレター",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92198130 (ラブレター) gives 3 for ラブレター, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92198130 of ラブレター, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%A9%E3%83%96%E3%83%AC%E3%82%BF%E3%83%BC&oldid=92198130#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"a love letter\": {{ja-pron}} for ラブ レター gives 3 cited from DJR.",
+      "match": {
+       "word": "ラブレター",
+       "reading": "ラブレター",
+       "grammaticalForm": "Noun",
+       "sense": "ラブレター as \"Liebesbrief\"; Wiktionary: a love letter"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92198130",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%A9%E3%83%96%E3%83%AC%E3%82%BF%E3%83%BC&oldid=92198130#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"a love letter\": {{ja-pron}} for ラブ レター gives 3 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:akazukin",
+   "word": "赤ずきん",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR,NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92250557 (赤ずきん) gives 3 for あかずきん, cited from DJR,NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92250557 of 赤ずきん, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E8%B5%A4%E3%81%9A%E3%81%8D%E3%82%93&oldid=92250557#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun/Proper noun \"any red hood or headscarf\": {{ja-pron}} for あかずきん gives 3 cited from DJR,NHK.",
+      "match": {
+       "word": "赤ずきん",
+       "reading": "あかずきん",
+       "grammaticalForm": "Noun/Proper noun",
+       "sense": "赤ずきん as \"Rotkäppchen\"; Wiktionary: any red hood or headscarf"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92250557",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E8%B5%A4%E3%81%9A%E3%81%8D%E3%82%93&oldid=92250557#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun/Proper noun \"any red hood or headscarf\": {{ja-pron}} for あかずきん gives 3 cited from DJR,NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:baishinin",
+   "word": "陪審員",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92262074 (陪審員) gives 3 for ばいしんいん, cited from NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92262074 of 陪審員, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E9%99%AA%E5%AF%A9%E5%93%A1&oldid=92262074#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"juror\": {{ja-pron}} for ばいしんいん gives 3 cited from NHK.",
+      "match": {
+       "word": "陪審員",
+       "reading": "ばいしんいん",
+       "grammaticalForm": "Noun",
+       "sense": "陪審員 as \"Geschworene(r)\"; Wiktionary: juror"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92262074",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E9%99%AA%E5%AF%A9%E5%93%A1&oldid=92262074#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"juror\": {{ja-pron}} for ばいしんいん gives 3 cited from NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n4:correction:houkago",
+   "word": "放課後",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR,NHK16); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 0,
+    "variants": [],
+    "rationale": "Wiktionary revision 92270827 (放課後) gives 0 for ほうかご, cited from DJR,NHK16; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92270827 of 放課後, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E6%94%BE%E8%AA%B2%E5%BE%8C&oldid=92270827#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16)",
+      "patterns": [
+       0
+      ],
+      "finding": "Japanese section, Noun \"after school\": {{ja-pron}} for ほうかご gives 0 cited from DJR,NHK16.",
+      "match": {
+       "word": "放課後",
+       "reading": "ほうかご",
+       "grammaticalForm": "Noun",
+       "sense": "放課後 as \"nach der Schule, nach dem Unterricht\"; Wiktionary: after school"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92270827",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E6%94%BE%E8%AA%B2%E5%BE%8C&oldid=92270827#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"after school\": {{ja-pron}} for ほうかご gives 0 cited from DJR,NHK16."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:kouishou",
+   "word": "後遺症",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 0,
+    "variants": [
+     3
+    ],
+    "rationale": "Wiktionary revision 92285336 (後遺症) gives 0, 3 for こういしょう, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92285336 of 後遺症, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%BE%8C%E9%81%BA%E7%97%87&oldid=92285336#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       0,
+       3
+      ],
+      "finding": "Japanese section, Noun \"aftereffect (of disease); sequela\": {{ja-pron}} for こういしょう gives 0 cited from DJR; 3 cited from DJR.",
+      "match": {
+       "word": "後遺症",
+       "reading": "こういしょう",
+       "grammaticalForm": "Noun",
+       "sense": "後遺症 as \"Folgeschäden, Spätfolgen (einer Krankheit oder Verletzung)\"; Wiktionary: aftereffect (of disease); sequela"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92285336",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%BE%8C%E9%81%BA%E7%97%87&oldid=92285336#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"aftereffect (of disease); sequela\": {{ja-pron}} for こういしょう gives 0 cited from DJR; 3 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n4:correction:jettokoosutaa",
+   "word": "ジェットコースター",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJS,NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 4,
+    "variants": [],
+    "rationale": "Wiktionary revision 92260397 (ジェットコースター) gives 4 for ジェットコースター, cited from DJS,NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92260397 of ジェットコースター, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88%E3%82%B3%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC&oldid=92260397#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijisen (DJS), NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       4
+      ],
+      "finding": "Japanese section, Noun \"rollercoaster\": {{ja-pron}} for ジェットコースター gives 4 cited from DJS,NHK.",
+      "match": {
+       "word": "ジェットコースター",
+       "reading": "ジェットコースター",
+       "grammaticalForm": "Noun",
+       "sense": "ジェットコースター as \"Achterbahn\"; Wiktionary: rollercoaster"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92260397",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88%E3%82%B3%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC&oldid=92260397#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"rollercoaster\": {{ja-pron}} for ジェットコースター gives 4 cited from DJS,NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:haikingukoosu",
+   "word": "ハイキングコース",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 6,
+    "variants": [],
+    "rationale": "Wiktionary revision 92223869 (ハイキングコース) gives 6 for ハイキングコース, cited from NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92223869 of ハイキングコース, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%8F%E3%82%A4%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%BC%E3%82%B9&oldid=92223869#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       6
+      ],
+      "finding": "Japanese section, Noun \"hiking trail\": {{ja-pron}} for ハイキング コース gives 6 cited from NHK.",
+      "match": {
+       "word": "ハイキングコース",
+       "reading": "ハイキングコース",
+       "grammaticalForm": "Noun",
+       "sense": "ハイキングコース as \"Wanderweg, Wanderroute\"; Wiktionary: hiking trail"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92223869",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%8F%E3%82%A4%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%BC%E3%82%B9&oldid=92223869#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"hiking trail\": {{ja-pron}} for ハイキング コース gives 6 cited from NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:yuubokumin",
+   "word": "遊牧民",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR,NHK16); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 4,
+    "variants": [],
+    "rationale": "Wiktionary revision 92264134 (遊牧民) gives 4 for ゆうぼくみん, cited from DJR,NHK16; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92264134 of 遊牧民, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E9%81%8A%E7%89%A7%E6%B0%91&oldid=92264134#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16)",
+      "patterns": [
+       4
+      ],
+      "finding": "Japanese section, Noun \"nomad\": {{ja-pron}} for ゆうぼくみん gives 4 cited from DJR,NHK16.",
+      "match": {
+       "word": "遊牧民",
+       "reading": "ゆうぼくみん",
+       "grammaticalForm": "Noun",
+       "sense": "遊牧民 as \"Nomade, Nomadenvolk\"; Wiktionary: nomad"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92264134",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E9%81%8A%E7%89%A7%E6%B0%91&oldid=92264134#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"nomad\": {{ja-pron}} for ゆうぼくみん gives 4 cited from DJR,NHK16."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:norikumiin",
+   "word": "乗組員",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK,DJR,SMK5); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 4,
+    "variants": [],
+    "rationale": "Wiktionary revision 92232418 (乗組員) gives 4 for のりくみいん, cited from NHK,DJR,SMK5; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92232418 of 乗組員, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E4%B9%97%E7%B5%84%E5%93%A1&oldid=92232418#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK), Daijirin (DJR), Shin Meikai Kokugo Jiten 5th ed. (SMK5)",
+      "patterns": [
+       4
+      ],
+      "finding": "Japanese section, Noun \"member of the crew, crewman\": {{ja-pron}} for のりくみいん gives 4 cited from NHK,DJR,SMK5.",
+      "match": {
+       "word": "乗組員",
+       "reading": "のりくみいん",
+       "grammaticalForm": "Noun",
+       "sense": "乗組員 as \"Besatzung, Besatzungsmitglied\"; Wiktionary: member of the crew, crewman"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92232418",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E4%B9%97%E7%B5%84%E5%93%A1&oldid=92232418#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"member of the crew, crewman\": {{ja-pron}} for のりくみいん gives 4 cited from NHK,DJR,SMK5."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:kankisen",
+   "word": "換気扇",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 0,
+    "variants": [
+     3
+    ],
+    "rationale": "Wiktionary revision 92218740 (換気扇) gives 0, 3 for かんきせん, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92218740 of 換気扇, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E6%8F%9B%E6%B0%97%E6%89%87&oldid=92218740#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       0,
+       3
+      ],
+      "finding": "Japanese section, Noun \"ventilation fan, ventilating fan\": {{ja-pron}} for かんきせん gives 0 cited from DJR; 3 cited from DJR.",
+      "match": {
+       "word": "換気扇",
+       "reading": "かんきせん",
+       "grammaticalForm": "Noun",
+       "sense": "換気扇 as \"Lüfter, Dunstabzug\"; Wiktionary: ventilation fan, ventilating fan"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92218740",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E6%8F%9B%E6%B0%97%E6%89%87&oldid=92218740#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"ventilation fan, ventilating fan\": {{ja-pron}} for かんきせん gives 0 cited from DJR; 3 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:kentaikan",
+   "word": "倦怠感",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92252157 (倦怠感) gives 3 for けんたいかん, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92252157 of 倦怠感, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%80%A6%E6%80%A0%E6%84%9F&oldid=92252157#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"malaise, weariness, lethargy\": {{ja-pron}} for けんたいかん gives 3 cited from DJR.",
+      "match": {
+       "word": "倦怠感",
+       "reading": "けんたいかん",
+       "grammaticalForm": "Noun",
+       "sense": "倦怠感 as \"Abgeschlagenheit, Mattigkeit\"; Wiktionary: malaise, weariness, lethargy"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92252157",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%80%A6%E6%80%A0%E6%84%9F&oldid=92252157#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"malaise, weariness, lethargy\": {{ja-pron}} for けんたいかん gives 3 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:gaimushou",
+   "word": "外務省",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92160735 (外務省) gives 3 for がいむしょう, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92160735 of 外務省, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%A4%96%E5%8B%99%E7%9C%81&oldid=92160735#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"ministry of foreign affairs\": {{ja-pron}} for がいむしょう gives 3 cited from DJR.",
+      "match": {
+       "word": "外務省",
+       "reading": "がいむしょう",
+       "grammaticalForm": "Noun",
+       "sense": "外務省 as \"Außenministerium\"; Wiktionary: ministry of foreign affairs"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92160735",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%A4%96%E5%8B%99%E7%9C%81&oldid=92160735#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"ministry of foreign affairs\": {{ja-pron}} for がいむしょう gives 3 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:monbukagakushou",
+   "word": "文部科学省",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 5,
+    "variants": [],
+    "rationale": "Wiktionary revision 92243772 (文部科学省) gives 5 for もんぶかがくしょう, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92243772 of 文部科学省, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E6%96%87%E9%83%A8%E7%A7%91%E5%AD%A6%E7%9C%81&oldid=92243772#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       5
+      ],
+      "finding": "Japanese section, Proper noun \"(government) the Ministry of Education, Culture, Sports, Science and Technology\": {{ja-pron}} for もんぶかがくしょう gives 5 cited from DJR.",
+      "match": {
+       "word": "文部科学省",
+       "reading": "もんぶかがくしょう",
+       "grammaticalForm": "Proper noun",
+       "sense": "文部科学省 as \"Ministerium für Bildung, Kultur, Sport, Wissenschaft und Technologie (MEXT)\"; Wiktionary: (government) the Ministry of Education, Culture, Sports, Science and Technology"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92243772",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E6%96%87%E9%83%A8%E7%A7%91%E5%AD%A6%E7%9C%81&oldid=92243772#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Proper noun \"(government) the Ministry of Education, Culture, Sports, Science and Technology\": {{ja-pron}} for もんぶかがくしょう gives 5 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:jukeisha",
+   "word": "受刑者",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 2,
+    "variants": [],
+    "rationale": "Wiktionary revision 92242063 (受刑者) gives 2 for じゅけいしゃ, cited from NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92242063 of 受刑者, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%8F%97%E5%88%91%E8%80%85&oldid=92242063#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       2
+      ],
+      "finding": "Japanese section, Noun \"convict sentenced to time in prison, a prisoner serving time for a crime\": {{ja-pron}} for じゅけいしゃ gives 2 cited from NHK.",
+      "match": {
+       "word": "受刑者",
+       "reading": "じゅけいしゃ",
+       "grammaticalForm": "Noun",
+       "sense": "受刑者 as \"Strafgefangener, Häftling\"; Wiktionary: convict sentenced to time in prison, a prisoner serving time for a crime"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92242063",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%8F%97%E5%88%91%E8%80%85&oldid=92242063#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"convict sentenced to time in prison, a prisoner serving time for a crime\": {{ja-pron}} for じゅけいしゃ gives 2 cited from NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:kikikan",
+   "word": "危機感",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR,NHK16,SMK8); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 2,
+    "variants": [],
+    "rationale": "Wiktionary revision 92265372 (危機感) gives 2 for ききかん, cited from DJR,NHK16,SMK8; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92265372 of 危機感, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%8D%B1%E6%A9%9F%E6%84%9F&oldid=92265372#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16), Shin Meikai Kokugo Jiten 8th ed. (SMK8)",
+      "patterns": [
+       2
+      ],
+      "finding": "Japanese section, Noun \"sense of impending danger\": {{ja-pron}} for ききかん gives 2 cited from DJR,NHK16,SMK8.",
+      "match": {
+       "word": "危機感",
+       "reading": "ききかん",
+       "grammaticalForm": "Noun",
+       "sense": "危機感 as \"Krisenbewusstsein, Gefühl der Bedrohung\"; Wiktionary: sense of impending danger"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92265372",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%8D%B1%E6%A9%9F%E6%84%9F&oldid=92265372#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"sense of impending danger\": {{ja-pron}} for ききかん gives 2 cited from DJR,NHK16,SMK8."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:kenbaiki",
+   "word": "券売機",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92253200 (券売機) gives 3 for けんばいき, cited from NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92253200 of 券売機, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%88%B8%E5%A3%B2%E6%A9%9F&oldid=92253200#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"ticket machine\": {{ja-pron}} for けんばいき gives 3 cited from NHK.",
+      "match": {
+       "word": "券売機",
+       "reading": "けんばいき",
+       "grammaticalForm": "Noun",
+       "sense": "券売機 as \"Fahrkartenautomat, Ticketautomat\"; Wiktionary: ticket machine"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92253200",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%88%B8%E5%A3%B2%E6%A9%9F&oldid=92253200#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"ticket machine\": {{ja-pron}} for けんばいき gives 3 cited from NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:fushizen",
+   "word": "不自然",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 2,
+    "variants": [],
+    "rationale": "Wiktionary revision 92160011 (不自然) gives 2 for ふしぜん, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92160011 of 不自然, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E4%B8%8D%E8%87%AA%E7%84%B6&oldid=92160011#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       2
+      ],
+      "finding": "Japanese section, Adjective/Noun \"abnormal; unnatural; forced; strained; artificial\": {{ja-pron}} for ふしぜん gives 2 cited from DJR.",
+      "match": {
+       "word": "不自然",
+       "reading": "ふしぜん",
+       "grammaticalForm": "Adjective/Noun",
+       "sense": "不自然 as \"unnatürlich, gekünstelt, gezwungen\"; Wiktionary: abnormal; unnatural; forced; strained; artificial"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92160011",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E4%B8%8D%E8%87%AA%E7%84%B6&oldid=92160011#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Adjective/Noun \"abnormal; unnatural; forced; strained; artificial\": {{ja-pron}} for ふしぜん gives 2 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:noukousoku",
+   "word": "脳梗塞",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92245317 (脳梗塞) gives 3 for のうこうそく, cited from NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92245317 of 脳梗塞, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E8%84%B3%E6%A2%97%E5%A1%9E&oldid=92245317#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"(neurology|pathology) a stroke; a cerebrovascular accident; a cerebrovascular insult\": {{ja-pron}} for のうこうそく gives 3 cited from NHK.",
+      "match": {
+       "word": "脳梗塞",
+       "reading": "のうこうそく",
+       "grammaticalForm": "Noun",
+       "sense": "脳梗塞 as \"Hirninfarkt, (ischämischer) Schlaganfall\"; Wiktionary: (neurology|pathology) a stroke; a cerebrovascular accident; a cerebrovascular insult"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92245317",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E8%84%B3%E6%A2%97%E5%A1%9E&oldid=92245317#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"(neurology|pathology) a stroke; a cerebrovascular accident; a cerebrovascular insult\": {{ja-pron}} for のうこうそく gives 3 cited from NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:enchousen",
+   "word": "延長戦",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 0,
+    "variants": [],
+    "rationale": "Wiktionary revision 92273128 (延長戦) gives 0 for えんちょうせん, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92273128 of 延長戦, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%BB%B6%E9%95%B7%E6%88%A6&oldid=92273128#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       0
+      ],
+      "finding": "Japanese section, Noun \"An extra game of soccer, baseball, martial arts, etc; an extra time; an extra innings.\": {{ja-pron}} for えんちょうせん gives 0 cited from DJR.",
+      "match": {
+       "word": "延長戦",
+       "reading": "えんちょうせん",
+       "grammaticalForm": "Noun",
+       "sense": "延長戦 as \"Verlängerung (eines Spiels); Extra-Innings (Baseball)\"; Wiktionary: An extra game of soccer, baseball, martial arts, etc; an extra time; an extra innings."
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92273128",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%BB%B6%E9%95%B7%E6%88%A6&oldid=92273128#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"An extra game of soccer, baseball, martial arts, etc; an extra time; an extra innings.\": {{ja-pron}} for えんちょうせん gives 0 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:suisenjou",
+   "word": "推薦状",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 0,
+    "variants": [],
+    "rationale": "Wiktionary revision 92254250 (推薦状) gives 0 for すいせんじょう, cited from NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92254250 of 推薦状, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E6%8E%A8%E8%96%A6%E7%8A%B6&oldid=92254250#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       0
+      ],
+      "finding": "Japanese section, Noun \"letter of recommendation, letter of reference\": {{ja-pron}} for すいせんじょう gives 0 cited from NHK.",
+      "match": {
+       "word": "推薦状",
+       "reading": "すいせんじょう",
+       "grammaticalForm": "Noun",
+       "sense": "推薦状 as \"Empfehlungsschreiben, Referenz\"; Wiktionary: letter of recommendation, letter of reference"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92254250",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E6%8E%A8%E8%96%A6%E7%8A%B6&oldid=92254250#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"letter of recommendation, letter of reference\": {{ja-pron}} for すいせんじょう gives 0 cited from NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:choukyori",
+   "word": "長距離",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92270756 (長距離) gives 3 for ちょうきょり, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92270756 of 長距離, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E9%95%B7%E8%B7%9D%E9%9B%A2&oldid=92270756#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"long distance; long range\": {{ja-pron}} for ちょうきょり gives 3 cited from DJR.",
+      "match": {
+       "word": "長距離",
+       "reading": "ちょうきょり",
+       "grammaticalForm": "Noun",
+       "sense": "長距離 as \"lange Strecke, Langstrecke; Langstreckenlauf\"; Wiktionary: long distance; long range"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92270756",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E9%95%B7%E8%B7%9D%E9%9B%A2&oldid=92270756#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"long distance; long range\": {{ja-pron}} for ちょうきょり gives 3 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n4:correction:shoppingu-mooru",
+   "word": "ショッピングモール",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 6,
+    "variants": [],
+    "rationale": "Wiktionary revision 92212786 (ショッピングモール) gives 6 for ショッピングモール, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92212786 of ショッピングモール, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%BC%E3%83%AB&oldid=92212786#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       6
+      ],
+      "finding": "Japanese section, Noun \"shopping mall\": {{ja-pron}} for ショッピング モール gives 6 cited from DJR.",
+      "match": {
+       "word": "ショッピングモール",
+       "reading": "ショッピングモール",
+       "grammaticalForm": "Noun",
+       "sense": "ショッピングモール as \"Einkaufszentrum, Shoppingmall\"; Wiktionary: shopping mall"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92212786",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%BC%E3%83%AB&oldid=92212786#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"shopping mall\": {{ja-pron}} for ショッピング モール gives 6 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:houmu-daijin",
+   "word": "法務大臣",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 4,
+    "variants": [],
+    "rationale": "Wiktionary revision 92213851 (法務大臣) gives 4 for ほうむだいじん, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92213851 of 法務大臣, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E6%B3%95%E5%8B%99%E5%A4%A7%E8%87%A3&oldid=92213851#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       4
+      ],
+      "finding": "Japanese section, Noun \"Minister of Justice\": {{ja-pron}} for ほうむだいじん gives 4 cited from DJR.",
+      "match": {
+       "word": "法務大臣",
+       "reading": "ほうむだいじん",
+       "grammaticalForm": "Noun",
+       "sense": "法務大臣 as \"Justizminister(in)\"; Wiktionary: Minister of Justice"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92213851",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E6%B3%95%E5%8B%99%E5%A4%A7%E8%87%A3&oldid=92213851#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"Minister of Justice\": {{ja-pron}} for ほうむだいじん gives 4 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:kansenshou",
+   "word": "感染症",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK,DJR,SMK5); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 0,
+    "variants": [],
+    "rationale": "Wiktionary revision 92161260 (感染症) gives 0 for かんせんしょう, cited from NHK,DJR,SMK5; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92161260 of 感染症, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E6%84%9F%E6%9F%93%E7%97%87&oldid=92161260#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK), Daijirin (DJR), Shin Meikai Kokugo Jiten 5th ed. (SMK5)",
+      "patterns": [
+       0
+      ],
+      "finding": "Japanese section, Noun \"(disease|sort=かんせんしょう) infectious disease\": {{ja-pron}} for かんせんしょう gives 0 cited from NHK,DJR,SMK5.",
+      "match": {
+       "word": "感染症",
+       "reading": "かんせんしょう",
+       "grammaticalForm": "Noun",
+       "sense": "感染症 as \"Infektionskrankheit\"; Wiktionary: (disease|sort=かんせんしょう) infectious disease"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92161260",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E6%84%9F%E6%9F%93%E7%97%87&oldid=92161260#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"(disease|sort=かんせんしょう) infectious disease\": {{ja-pron}} for かんせんしょう gives 0 cited from NHK,DJR,SMK5."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:shiitoberuto",
+   "word": "シートベルト",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR4,NHK16,SMK8); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 4,
+    "variants": [],
+    "rationale": "Wiktionary revision 92273303 (シートベルト) gives 4 for シートベルト, cited from DJR4,NHK16,SMK8; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92273303 of シートベルト, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%B7%E3%83%BC%E3%83%88%E3%83%99%E3%83%AB%E3%83%88&oldid=92273303#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin 4th ed. (DJR4), NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16), Shin Meikai Kokugo Jiten 8th ed. (SMK8)",
+      "patterns": [
+       4
+      ],
+      "finding": "Japanese section, Noun \"(automotive parts) seat belt\": {{ja-pron}} for シート ベルト gives 4 cited from DJR4,NHK16,SMK8.",
+      "match": {
+       "word": "シートベルト",
+       "reading": "シートベルト",
+       "grammaticalForm": "Noun",
+       "sense": "シートベルト as \"Sicherheitsgurt\"; Wiktionary: (automotive parts) seat belt"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92273303",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%B7%E3%83%BC%E3%83%88%E3%83%99%E3%83%AB%E3%83%88&oldid=92273303#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"(automotive parts) seat belt\": {{ja-pron}} for シート ベルト gives 4 cited from DJR4,NHK16,SMK8."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:sotsugyoushousho",
+   "word": "卒業証書",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 5,
+    "variants": [],
+    "rationale": "Wiktionary revision 92209146 (卒業証書) gives 5 for そつぎょうしょうしょ, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92209146 of 卒業証書, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%8D%92%E6%A5%AD%E8%A8%BC%E6%9B%B8&oldid=92209146#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       5
+      ],
+      "finding": "Japanese section, Noun \"diploma\": {{ja-pron}} for そつぎょう しょうしょ gives 5 cited from DJR.",
+      "match": {
+       "word": "卒業証書",
+       "reading": "そつぎょうしょうしょ",
+       "grammaticalForm": "Noun",
+       "sense": "卒業証書 as \"Abschlusszeugnis, Diplomurkunde\"; Wiktionary: diploma"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92209146",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%8D%92%E6%A5%AD%E8%A8%BC%E6%9B%B8&oldid=92209146#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"diploma\": {{ja-pron}} for そつぎょう しょうしょ gives 5 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:sengyoushufu",
+   "word": "専業主婦",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR4); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 5,
+    "variants": [],
+    "rationale": "Wiktionary revision 92288710 (専業主婦) gives 5 for せんぎょうしゅふ, cited from DJR4; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92288710 of 専業主婦, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%B0%82%E6%A5%AD%E4%B8%BB%E5%A9%A6&oldid=92288710#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin 4th ed. (DJR4)",
+      "patterns": [
+       5
+      ],
+      "finding": "Japanese section, Noun \"housewife\": {{ja-pron}} for せんぎょうしゅふ gives 5 cited from DJR4.",
+      "match": {
+       "word": "専業主婦",
+       "reading": "せんぎょうしゅふ",
+       "grammaticalForm": "Noun",
+       "sense": "専業主婦 as \"Vollzeithausfrau, Hausfrau (ohne Erwerbsarbeit)\"; Wiktionary: housewife"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92288710",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%B0%82%E6%A5%AD%E4%B8%BB%E5%A9%A6&oldid=92288710#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"housewife\": {{ja-pron}} for せんぎょうしゅふ gives 5 cited from DJR4."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:kunshusei",
+   "word": "君主制",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR4,NHK16); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 0,
+    "variants": [],
+    "rationale": "Wiktionary revision 92160547 (君主制) gives 0 for くんしゅせい, cited from DJR4,NHK16; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92160547 of 君主制, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%90%9B%E4%B8%BB%E5%88%B6&oldid=92160547#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin 4th ed. (DJR4), NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16)",
+      "patterns": [
+       0
+      ],
+      "finding": "Japanese section, Noun \"monarchy\": {{ja-pron}} for くんしゅせい gives 0 cited from DJR4,NHK16.",
+      "match": {
+       "word": "君主制",
+       "reading": "くんしゅせい",
+       "grammaticalForm": "Noun",
+       "sense": "君主制 as \"Monarchie (Staatsform)\"; Wiktionary: monarchy"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92160547",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%90%9B%E4%B8%BB%E5%88%B6&oldid=92160547#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"monarchy\": {{ja-pron}} for くんしゅせい gives 0 cited from DJR4,NHK16."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:shinkokyuu",
+   "word": "深呼吸",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR,NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92212171 (深呼吸) gives 3 for しんこきゅう, cited from DJR,NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92212171 of 深呼吸, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E6%B7%B1%E5%91%BC%E5%90%B8&oldid=92212171#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun/Verb \"a deep breath\": {{ja-pron}} for しんこきゅう gives 3 cited from DJR,NHK.",
+      "match": {
+       "word": "深呼吸",
+       "reading": "しんこきゅう",
+       "grammaticalForm": "Noun/Verb",
+       "sense": "深呼吸 as \"tiefer Atemzug, tiefes Durchatmen\"; Wiktionary: a deep breath"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92212171",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E6%B7%B1%E5%91%BC%E5%90%B8&oldid=92212171#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun/Verb \"a deep breath\": {{ja-pron}} for しんこきゅう gives 3 cited from DJR,NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:musekinin",
+   "word": "無責任",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (SMK7,DJR,NHK,NKD2); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 2,
+    "variants": [],
+    "rationale": "Wiktionary revision 92268478 (無責任) gives 2 for むせきにん, cited from SMK7,DJR,NHK,NKD2; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92268478 of 無責任, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E7%84%A1%E8%B2%AC%E4%BB%BB&oldid=92268478#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Shin Meikai Kokugo Jiten 7th ed. (SMK7), Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK), Nihon Kokugo Daijiten 2nd ed. (NKD2)",
+      "patterns": [
+       2
+      ],
+      "finding": "Japanese section, Noun/Adjective \"irresponsibility\": {{ja-pron}} for むせきにん gives 2 cited from SMK7,DJR,NHK,NKD2.",
+      "match": {
+       "word": "無責任",
+       "reading": "むせきにん",
+       "grammaticalForm": "Noun/Adjective",
+       "sense": "無責任 as \"verantwortungslos; Verantwortungslosigkeit\"; Wiktionary: irresponsibility"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92268478",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E7%84%A1%E8%B2%AC%E4%BB%BB&oldid=92268478#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun/Adjective \"irresponsibility\": {{ja-pron}} for むせきにん gives 2 cited from SMK7,DJR,NHK,NKD2."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:gasshuukoku",
+   "word": "合衆国",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92160526 (合衆国) gives 3 for がっしゅうこく, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92160526 of 合衆国, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%90%88%E8%A1%86%E5%9B%BD&oldid=92160526#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun/Proper noun \"federated nation; federation; united states\": {{ja-pron}} for がっしゅうこく gives 3 cited from DJR.",
+      "match": {
+       "word": "合衆国",
+       "reading": "がっしゅうこく",
+       "grammaticalForm": "Noun/Proper noun",
+       "sense": "合衆国 as \"Vereinigte Staaten (von Amerika); Bundesstaat, Föderation\"; Wiktionary: federated nation; federation; united states"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92160526",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%90%88%E8%A1%86%E5%9B%BD&oldid=92160526#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun/Proper noun \"federated nation; federation; united states\": {{ja-pron}} for がっしゅうこく gives 3 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n4:correction:orenjijuusu",
+   "word": "オレンジジュース",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR,NHK16); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 5,
+    "variants": [],
+    "rationale": "Wiktionary revision 92269331 (オレンジジュース) gives 5 for オレンジジュース, cited from DJR,NHK16; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92269331 of オレンジジュース, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%B9&oldid=92269331#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16)",
+      "patterns": [
+       5
+      ],
+      "finding": "Japanese section, Noun \"orange juice\": {{ja-pron}} for オレンジジュース gives 5 cited from DJR,NHK16.",
+      "match": {
+       "word": "オレンジジュース",
+       "reading": "オレンジジュース",
+       "grammaticalForm": "Noun",
+       "sense": "オレンジジュース as \"Orangensaft\"; Wiktionary: orange juice"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92269331",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%B9&oldid=92269331#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"orange juice\": {{ja-pron}} for オレンジジュース gives 5 cited from DJR,NHK16."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:furiimaaketto",
+   "word": "フリーマーケット",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 4,
+    "variants": [],
+    "rationale": "Wiktionary revision 92245607 (フリーマーケット) gives 4 for フリーマーケット, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92245607 of フリーマーケット, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88&oldid=92245607#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       4
+      ],
+      "finding": "Japanese section, Noun \"flea market\": {{ja-pron}} for フリーマーケット gives 4 cited from DJR.",
+      "match": {
+       "word": "フリーマーケット",
+       "reading": "フリーマーケット",
+       "grammaticalForm": "Noun",
+       "sense": "フリーマーケット as \"Flohmarkt\"; Wiktionary: flea market"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92245607",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%95%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88&oldid=92245607#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"flea market\": {{ja-pron}} for フリーマーケット gives 4 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n4:correction:suizokukan",
+   "word": "水族館",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92281896 (水族館) gives 3 for すいぞくかん, cited from NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92281896 of 水族館, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E6%B0%B4%E6%97%8F%E9%A4%A8&oldid=92281896#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"(a house of) aquarium\": {{ja-pron}} for すいぞくかん gives 3 cited from NHK.",
+      "match": {
+       "word": "水族館",
+       "reading": "すいぞくかん",
+       "grammaticalForm": "Noun",
+       "sense": "水族館 as \"Aquarium (Einrichtung)\"; Wiktionary: (a house of) aquarium"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92281896",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E6%B0%B4%E6%97%8F%E9%A4%A8&oldid=92281896#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"(a house of) aquarium\": {{ja-pron}} for すいぞくかん gives 3 cited from NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:hitomishiri",
+   "word": "人見知り",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR,NHK,SMK5); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 0,
+    "variants": [
+     3
+    ],
+    "rationale": "Wiktionary revision 92138713 (人見知り) gives 0, 3 for ひとみしり, cited from DJR,NHK,SMK5; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92138713 of 人見知り, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BA%BA%E8%A6%8B%E7%9F%A5%E3%82%8A&oldid=92138713#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK), Shin Meikai Kokugo Jiten 5th ed. (SMK5)",
+      "patterns": [
+       0,
+       3
+      ],
+      "finding": "Japanese section, Noun/Verb \"shyness, fear of strangers\": {{ja-pron}} for ひとみしり gives 0 cited from DJR,NHK,SMK5; 3 cited from DJR,NHK,SMK5.",
+      "match": {
+       "word": "人見知り",
+       "reading": "ひとみしり",
+       "grammaticalForm": "Noun/Verb",
+       "sense": "人見知り as \"Schüchternheit gegenüber Fremden; Fremdeln\"; Wiktionary: shyness, fear of strangers"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92138713",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BA%BA%E8%A6%8B%E7%9F%A5%E3%82%8A&oldid=92138713#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun/Verb \"shyness, fear of strangers\": {{ja-pron}} for ひとみしり gives 0 cited from DJR,NHK,SMK5; 3 cited from DJR,NHK,SMK5."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:genetsuzai",
+   "word": "解熱剤",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (SMK7,DJR,NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [
+     0
+    ],
+    "rationale": "Wiktionary revision 92213011 (解熱剤) gives 3, 0 for げねつざい, cited from SMK7,DJR,NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92213011 of 解熱剤, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E8%A7%A3%E7%86%B1%E5%89%A4&oldid=92213011#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Shin Meikai Kokugo Jiten 7th ed. (SMK7), Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       3,
+       0
+      ],
+      "finding": "Japanese section, Noun \"(pharmaceutical drug) antipyretic\": {{ja-pron}} for げねつざい gives 3 cited from SMK7,DJR,NHK; 0 cited from SMK7,NHK.",
+      "match": {
+       "word": "解熱剤",
+       "reading": "げねつざい",
+       "grammaticalForm": "Noun",
+       "sense": "解熱剤 as \"fiebersenkendes Mittel\"; Wiktionary: (pharmaceutical drug) antipyretic"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92213011",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E8%A7%A3%E7%86%B1%E5%89%A4&oldid=92213011#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"(pharmaceutical drug) antipyretic\": {{ja-pron}} for げねつざい gives 3 cited from SMK7,DJR,NHK; 0 cited from SMK7,NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:arumihoiru",
+   "word": "アルミホイル",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 4,
+    "variants": [],
+    "rationale": "Wiktionary revision 92271183 (アルミホイル) gives 4 for アルミホイル, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92271183 of アルミホイル, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%9B%E3%82%A4%E3%83%AB&oldid=92271183#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       4
+      ],
+      "finding": "Japanese section, Noun \"aluminium foil\": {{ja-pron}} for アルミ ホイル gives 4 cited from DJR.",
+      "match": {
+       "word": "アルミホイル",
+       "reading": "アルミホイル",
+       "grammaticalForm": "Noun",
+       "sense": "アルミホイル as \"Alufolie\"; Wiktionary: aluminium foil"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92271183",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%9B%E3%82%A4%E3%83%AB&oldid=92271183#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"aluminium foil\": {{ja-pron}} for アルミ ホイル gives 4 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:reiwa",
+   "word": "令和",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJS2,SKK8); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 1,
+    "variants": [
+     0
+    ],
+    "rationale": "Wiktionary revision 92328707 (令和) gives 1, 0 for れいわ, cited from DJS2,SKK8; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92328707 of 令和, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BB%A4%E5%92%8C&oldid=92328707#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijisen 2nd ed. (DJS2), Sanseido Kokugo Jiten 8th ed. (SKK8)",
+      "patterns": [
+       1,
+       0
+      ],
+      "finding": "Japanese section, Proper noun \"the Reiwa era, 2019-present\": {{ja-pron}} for れいわ gives 1 cited from DJS2,SKK8; 0 cited from DJS2.",
+      "match": {
+       "word": "令和",
+       "reading": "れいわ",
+       "grammaticalForm": "Proper noun",
+       "sense": "令和 as \"Reiwa (japanische Ära seit Mai 2019)\"; Wiktionary: the Reiwa era, 2019-present"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92328707",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BB%A4%E5%92%8C&oldid=92328707#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Proper noun \"the Reiwa era, 2019-present\": {{ja-pron}} for れいわ gives 1 cited from DJS2,SKK8; 0 cited from DJS2."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:kousei-roudoushou",
+   "word": "厚生労働省",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 7,
+    "variants": [],
+    "rationale": "Wiktionary revision 92247198 (厚生労働省) gives 7 for こうせいろうどうしょう, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92247198 of 厚生労働省, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81&oldid=92247198#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       7
+      ],
+      "finding": "Japanese section, Proper noun \"(government) Ministry of Health, Labour and Welfare\": {{ja-pron}} for こうせいろうどうしょう gives 7 cited from DJR.",
+      "match": {
+       "word": "厚生労働省",
+       "reading": "こうせいろうどうしょう",
+       "grammaticalForm": "Proper noun",
+       "sense": "厚生労働省 as \"Ministerium für Gesundheit, Arbeit und Soziales (Japan)\"; Wiktionary: (government) Ministry of Health, Labour and Welfare"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92247198",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81&oldid=92247198#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Proper noun \"(government) Ministry of Health, Labour and Welfare\": {{ja-pron}} for こうせいろうどうしょう gives 7 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:boufuurin",
+   "word": "防風林",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK,DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [
+     0
+    ],
+    "rationale": "Wiktionary revision 92475827 (防風林) gives 3, 0 for ぼうふうりん, cited from NHK,DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92475827 of 防風林, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E9%98%B2%E9%A2%A8%E6%9E%97&oldid=92475827#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK), Daijirin (DJR)",
+      "patterns": [
+       3,
+       0
+      ],
+      "finding": "Japanese section, Noun \"shelterbelt\": {{ja-pron}} for ぼうふうりん gives 3 cited from NHK,DJR; 0 cited from NHK.",
+      "match": {
+       "word": "防風林",
+       "reading": "ぼうふうりん",
+       "grammaticalForm": "Noun",
+       "sense": "防風林 as \"Windschutzwald, Windschutzstreifen\"; Wiktionary: shelterbelt"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92475827",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E9%98%B2%E9%A2%A8%E6%9E%97&oldid=92475827#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"shelterbelt\": {{ja-pron}} for ぼうふうりん gives 3 cited from NHK,DJR; 0 cited from NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:genjiten",
+   "word": "現時点",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (SMK8); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 95494531 (現時点) gives 3 for げんじてん, cited from SMK8; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 95494531 of 現時点, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E7%8F%BE%E6%99%82%E7%82%B9&oldid=95494531#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Shin Meikai Kokugo Jiten 8th ed. (SMK8)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"the present moment (often with )\": {{ja-pron}} for げんじてん gives 3 cited from SMK8.",
+      "match": {
+       "word": "現時点",
+       "reading": "げんじてん",
+       "grammaticalForm": "Noun",
+       "sense": "現時点 as \"gegenwärtiger Zeitpunkt, derzeitiger Stand\"; Wiktionary: the present moment (often with )"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 95494531",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E7%8F%BE%E6%99%82%E7%82%B9&oldid=95494531#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"the present moment (often with )\": {{ja-pron}} for げんじてん gives 3 cited from SMK8."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:fukushimaken",
+   "word": "福島県",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 4,
+    "variants": [],
+    "rationale": "Wiktionary revision 92272583 (福島県) gives 4 for ふくしまけん, cited from NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92272583 of 福島県, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E7%A6%8F%E5%B3%B6%E7%9C%8C&oldid=92272583#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       4
+      ],
+      "finding": "Japanese section, Proper noun \"a prefecture in  region of Japan facing the Pacific Ocean; its capital city is also\": {{ja-pron}} for ふくしまけん gives 4 cited from NHK.",
+      "match": {
+       "word": "福島県",
+       "reading": "ふくしまけん",
+       "grammaticalForm": "Proper noun",
+       "sense": "福島県 as \"Präfektur Fukushima\"; Wiktionary: a prefecture in  region of Japan facing the Pacific Ocean; its capital city is also"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92272583",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E7%A6%8F%E5%B3%B6%E7%9C%8C&oldid=92272583#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Proper noun \"a prefecture in  region of Japan facing the Pacific Ocean; its capital city is also\": {{ja-pron}} for ふくしまけん gives 4 cited from NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:musakui",
+   "word": "無作為",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK,DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 2,
+    "variants": [],
+    "rationale": "Wiktionary revision 92285286 (無作為) gives 2 for むさくい, cited from NHK,DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92285286 of 無作為, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E7%84%A1%E4%BD%9C%E7%82%BA&oldid=92285286#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK), Daijirin (DJR)",
+      "patterns": [
+       2
+      ],
+      "finding": "Japanese section, Adjective/Noun \"random (sampling)\": {{ja-pron}} for むさくい gives 2 cited from NHK,DJR.",
+      "match": {
+       "word": "無作為",
+       "reading": "むさくい",
+       "grammaticalForm": "Adjective/Noun",
+       "sense": "無作為 as \"zufällig, wahllos (ausgewählt)\"; Wiktionary: random (sampling)"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92285286",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E7%84%A1%E4%BD%9C%E7%82%BA&oldid=92285286#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Adjective/Noun \"random (sampling)\": {{ja-pron}} for むさくい gives 2 cited from NHK,DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:hattentojoukoku",
+   "word": "発展途上国",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 6,
+    "variants": [],
+    "rationale": "Wiktionary revision 92162261 (発展途上国) gives 6 for はってんとじょうこく, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92162261 of 発展途上国, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E7%99%BA%E5%B1%95%E9%80%94%E4%B8%8A%E5%9B%BD&oldid=92162261#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       6
+      ],
+      "finding": "Japanese section, Noun \"developing country, emerging economy\": {{ja-pron}} for はってん とじょう こく gives 6 cited from DJR.",
+      "match": {
+       "word": "発展途上国",
+       "reading": "はってんとじょうこく",
+       "grammaticalForm": "Noun",
+       "sense": "発展途上国 as \"Entwicklungsland\"; Wiktionary: developing country, emerging economy"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92162261",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E7%99%BA%E5%B1%95%E9%80%94%E4%B8%8A%E5%9B%BD&oldid=92162261#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"developing country, emerging economy\": {{ja-pron}} for はってん とじょう こく gives 6 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:sagyouin",
+   "word": "作業員",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK16); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 2,
+    "variants": [],
+    "rationale": "Wiktionary revision 92270030 (作業員) gives 2 for さぎょういん, cited from NHK16; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92270030 of 作業員, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BD%9C%E6%A5%AD%E5%93%A1&oldid=92270030#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16)",
+      "patterns": [
+       2
+      ],
+      "finding": "Japanese section, Noun \"blue-collar worker; laborer\": {{ja-pron}} for さぎょういん gives 2 cited from NHK16.",
+      "match": {
+       "word": "作業員",
+       "reading": "さぎょういん",
+       "grammaticalForm": "Noun",
+       "sense": "作業員 as \"Arbeiter(in), Arbeitskraft (bei körperlicher Arbeit)\"; Wiktionary: blue-collar worker; laborer"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92270030",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BD%9C%E6%A5%AD%E5%93%A1&oldid=92270030#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"blue-collar worker; laborer\": {{ja-pron}} for さぎょういん gives 2 cited from NHK16."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:shiroshouzoku",
+   "word": "白装束",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92235039 (白装束) gives 3 for しろしょうぞく, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92235039 of 白装束, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E7%99%BD%E8%A3%85%E6%9D%9F&oldid=92235039#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"white attire, (especially) those worn religiously\": {{ja-pron}} for しろしょうぞく gives 3 cited from DJR.",
+      "match": {
+       "word": "白装束",
+       "reading": "しろしょうぞく",
+       "grammaticalForm": "Noun",
+       "sense": "白装束 as \"weiße Kleidung, weißes Gewand (bei Shintō-Ritualen, Pilgerfahrten, Begräbnissen)\"; Wiktionary: white attire, (especially) those worn religiously"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92235039",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E7%99%BD%E8%A3%85%E6%9D%9F&oldid=92235039#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"white attire, (especially) those worn religiously\": {{ja-pron}} for しろしょうぞく gives 3 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:yamaguchiken",
+   "word": "山口県",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 4,
+    "variants": [],
+    "rationale": "Wiktionary revision 92160991 (山口県) gives 4 for やまぐちけん, cited from NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92160991 of 山口県, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%B1%B1%E5%8F%A3%E7%9C%8C&oldid=92160991#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       4
+      ],
+      "finding": "Japanese section, Proper noun \"a prefecture in the  region of Japan facing the Seto Inland Sea and the Sea of Japan; its capital city is also\": {{ja-pron}} for やまぐちけん gives 4 cited from NHK.",
+      "match": {
+       "word": "山口県",
+       "reading": "やまぐちけん",
+       "grammaticalForm": "Proper noun",
+       "sense": "山口県 as \"Präfektur Yamaguchi\"; Wiktionary: a prefecture in the  region of Japan facing the Seto Inland Sea and the Sea of Japan; its capital city is also"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92160991",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%B1%B1%E5%8F%A3%E7%9C%8C&oldid=92160991#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Proper noun \"a prefecture in the  region of Japan facing the Seto Inland Sea and the Sea of Japan; its capital city is also\": {{ja-pron}} for やまぐちけん gives 4 cited from NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:gairoju",
+   "word": "街路樹",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (SMK7,DJR,NHK,NKD2); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92249005 (街路樹) gives 3 for がいろじゅ, cited from SMK7,DJR,NHK,NKD2; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92249005 of 街路樹, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E8%A1%97%E8%B7%AF%E6%A8%B9&oldid=92249005#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Shin Meikai Kokugo Jiten 7th ed. (SMK7), Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK), Nihon Kokugo Daijiten 2nd ed. (NKD2)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"roadside tree\": {{ja-pron}} for がいろじゅ gives 3 cited from SMK7,DJR,NHK,NKD2.",
+      "match": {
+       "word": "街路樹",
+       "reading": "がいろじゅ",
+       "grammaticalForm": "Noun",
+       "sense": "街路樹 as \"Straßenbäume, Alleebäume\"; Wiktionary: roadside tree"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92249005",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E8%A1%97%E8%B7%AF%E6%A8%B9&oldid=92249005#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"roadside tree\": {{ja-pron}} for がいろじゅ gives 3 cited from SMK7,DJR,NHK,NKD2."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:kyuukeishitsu",
+   "word": "休憩室",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK,NKD2); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92198411 (休憩室) gives 3 for きゅうけいしつ, cited from NHK,NKD2; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92198411 of 休憩室, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BC%91%E6%86%A9%E5%AE%A4&oldid=92198411#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK), Nihon Kokugo Daijiten 2nd ed. (NKD2)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"lounge\": {{ja-pron}} for きゅうけいしつ gives 3 cited from NHK,NKD2.",
+      "match": {
+       "word": "休憩室",
+       "reading": "きゅうけいしつ",
+       "grammaticalForm": "Noun",
+       "sense": "休憩室 as \"Pausenraum, Aufenthaltsraum; Ruheraum\"; Wiktionary: lounge"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92198411",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BC%91%E6%86%A9%E5%AE%A4&oldid=92198411#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"lounge\": {{ja-pron}} for きゅうけいしつ gives 3 cited from NHK,NKD2."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:shinsain",
+   "word": "審査員",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92270139 (審査員) gives 3 for しんさいん, cited from NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92270139 of 審査員, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%AF%A9%E6%9F%BB%E5%93%A1&oldid=92270139#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"judge\": {{ja-pron}} for しんさいん gives 3 cited from NHK.",
+      "match": {
+       "word": "審査員",
+       "reading": "しんさいん",
+       "grammaticalForm": "Noun",
+       "sense": "審査員 as \"Jurymitglied, Preisrichter; Prüfer\"; Wiktionary: judge"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92270139",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%AF%A9%E6%9F%BB%E5%93%A1&oldid=92270139#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"judge\": {{ja-pron}} for しんさいん gives 3 cited from NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:kyuuseishu",
+   "word": "救世主",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK,DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92274782 (救世主) gives 3 for きゅうせいしゅ, cited from NHK,DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92274782 of 救世主, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E6%95%91%E4%B8%96%E4%B8%BB&oldid=92274782#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK), Daijirin (DJR)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun/Proper noun \"savior, messiah\": {{ja-pron}} for きゅうせいしゅ gives 3 cited from NHK,DJR.",
+      "match": {
+       "word": "救世主",
+       "reading": "きゅうせいしゅ",
+       "grammaticalForm": "Noun/Proper noun",
+       "sense": "救世主 as \"Retter, Erlöser, Messias; Jesus Christus\"; Wiktionary: savior, messiah"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92274782",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E6%95%91%E4%B8%96%E4%B8%BB&oldid=92274782#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun/Proper noun \"savior, messiah\": {{ja-pron}} for きゅうせいしゅ gives 3 cited from NHK,DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n1:correction:futegiwa",
+   "word": "不手際",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR,NHK,SMK5); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 2,
+    "variants": [],
+    "rationale": "Wiktionary revision 92235500 (不手際) gives 2 for ふてぎわ, cited from DJR,NHK,SMK5; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92235500 of 不手際, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E4%B8%8D%E6%89%8B%E9%9A%9B&oldid=92235500#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK), Shin Meikai Kokugo Jiten 5th ed. (SMK5)",
+      "patterns": [
+       2
+      ],
+      "finding": "Japanese section, Adjective/Noun \"clumsy, awkward\": {{ja-pron}} for ふてぎわ gives 2 cited from DJR,NHK,SMK5.",
+      "match": {
+       "word": "不手際",
+       "reading": "ふてぎわ",
+       "grammaticalForm": "Adjective/Noun",
+       "sense": "不手際 as \"Ungeschick, Versäumnis, Panne (bei der Abwicklung)\"; Wiktionary: clumsy, awkward"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92235500",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E4%B8%8D%E6%89%8B%E9%9A%9B&oldid=92235500#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Adjective/Noun \"clumsy, awkward\": {{ja-pron}} for ふてぎわ gives 2 cited from DJR,NHK,SMK5."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:mooningukooru",
+   "word": "モーニングコール",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR,NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 6,
+    "variants": [],
+    "rationale": "Wiktionary revision 89692140 (モーニングコール) gives 6 for モーニングコール, cited from DJR,NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 89692140 of モーニングコール, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%BC%E3%83%AB&oldid=89692140#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       6
+      ],
+      "finding": "Japanese section, Noun \"wake-up call\": {{ja-pron}} for モーニング コール gives 6 cited from DJR,NHK.",
+      "match": {
+       "word": "モーニングコール",
+       "reading": "モーニングコール",
+       "grammaticalForm": "Noun",
+       "sense": "モーニングコール as \"Weckruf (im Hotel)\"; Wiktionary: wake-up call"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 89692140",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%BC%E3%83%AB&oldid=89692140#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"wake-up call\": {{ja-pron}} for モーニング コール gives 6 cited from DJR,NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:kojiki",
+   "word": "古事記",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NKD2,ZAJ,NHK16,DJS2); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 1,
+    "variants": [
+     2
+    ],
+    "rationale": "Wiktionary revision 92297752 (古事記) gives 1, 2 for こじき, cited from NKD2,ZAJ,NHK16,DJS2; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92297752 of 古事記, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E5%8F%A4%E4%BA%8B%E8%A8%98&oldid=92297752#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Nihon Kokugo Daijiten 2nd ed. (NKD2), Zenkoku Akusento Jiten (ZAJ), NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16), Daijisen 2nd ed. (DJS2)",
+      "patterns": [
+       1,
+       2
+      ],
+      "finding": "Japanese section, Proper noun \"the earliest historical record of ancient Japan, written in 711–712\": {{ja-pron}} for こじき gives 1 cited from NKD2,ZAJ,NHK16,DJS2; 2 cited from NKD2,ZAJ.",
+      "match": {
+       "word": "古事記",
+       "reading": "こじき",
+       "grammaticalForm": "Proper noun",
+       "sense": "古事記 as \"Kojiki, „Aufzeichnung alter Begebenheiten“ (ältestes Geschichtswerk Japans, 712)\"; Wiktionary: the earliest historical record of ancient Japan, written in 711–712"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92297752",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E5%8F%A4%E4%BA%8B%E8%A8%98&oldid=92297752#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Proper noun \"the earliest historical record of ancient Japan, written in 711–712\": {{ja-pron}} for こじき gives 1 cited from NKD2,ZAJ,NHK16,DJS2; 2 cited from NKD2,ZAJ."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:jinkenhi",
+   "word": "人件費",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92261482 (人件費) gives 3 for じんけんひ, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92261482 of 人件費, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BA%BA%E4%BB%B6%E8%B2%BB&oldid=92261482#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"labor cost, payroll cost, personnel expenditures\": {{ja-pron}} for じんけんひ gives 3 cited from DJR.",
+      "match": {
+       "word": "人件費",
+       "reading": "じんけんひ",
+       "grammaticalForm": "Noun",
+       "sense": "人件費 as \"Personalkosten, Lohnkosten\"; Wiktionary: labor cost, payroll cost, personnel expenditures"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92261482",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BA%BA%E4%BB%B6%E8%B2%BB&oldid=92261482#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"labor cost, payroll cost, personnel expenditures\": {{ja-pron}} for じんけんひ gives 3 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:zeirishi",
+   "word": "税理士",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 3,
+    "variants": [],
+    "rationale": "Wiktionary revision 92216406 (税理士) gives 3 for ぜいりし, cited from NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92216406 of 税理士, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E7%A8%8E%E7%90%86%E5%A3%AB&oldid=92216406#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       3
+      ],
+      "finding": "Japanese section, Noun \"a tax accountant\": {{ja-pron}} for ぜいりし gives 3 cited from NHK.",
+      "match": {
+       "word": "税理士",
+       "reading": "ぜいりし",
+       "grammaticalForm": "Noun",
+       "sense": "税理士 as \"Steuerberater(in)\"; Wiktionary: a tax accountant"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92216406",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E7%A8%8E%E7%90%86%E5%A3%AB&oldid=92216406#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"a tax accountant\": {{ja-pron}} for ぜいりし gives 3 cited from NHK."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n2:correction:kuraudofandingu",
+   "word": "クラウドファンディング",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJR); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 5,
+    "variants": [],
+    "rationale": "Wiktionary revision 92246895 (クラウドファンディング) gives 5 for クラウドファンディング, cited from DJR; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92246895 of クラウドファンディング, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0&oldid=92246895#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+      "patterns": [
+       5
+      ],
+      "finding": "Japanese section, Noun \"crowdfunding\": {{ja-pron}} for クラウドファンディング gives 5 cited from DJR.",
+      "match": {
+       "word": "クラウドファンディング",
+       "reading": "クラウドファンディング",
+       "grammaticalForm": "Noun",
+       "sense": "クラウドファンディング as \"Crowdfunding, Schwarmfinanzierung\"; Wiktionary: crowdfunding"
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92246895",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0&oldid=92246895#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"crowdfunding\": {{ja-pron}} for クラウドファンディング gives 5 cited from DJR."
+    }
+   ]
+  },
+  {
+   "id": "vocab-n3:correction:maikaa",
+   "word": "マイカー",
+   "kind": "wiktionary-pitch",
+   "rationale": "UniDic has no exact row with an accent for this card (added in batch 239). English Wiktionary gives the accent of this word and reading with a cited dictionary (DJS,DJR,NHK); the entry is the card's own word and sense (checked mechanically and in an independent sense review).",
+   "pitch": {
+    "value": 2,
+    "variants": [
+     3
+    ],
+    "rationale": "Wiktionary revision 92253076 (マイカー) gives 2, 3 for マイカー, cited from DJS,DJR,NHK; uncited accents were ignored.",
+    "evidence": [
+     {
+      "source": "English Wiktionary",
+      "version": "revision 92253076 of マイカー, fetched 2026-11-30",
+      "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%9E%E3%82%A4%E3%82%AB%E3%83%BC&oldid=92253076#Japanese",
+      "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijisen (DJS), Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+      "patterns": [
+       2,
+       3
+      ],
+      "finding": "Japanese section, Noun \"A privately-owned car.\": {{ja-pron}} for マイカー gives 2 cited from DJS; 3 cited from DJR,DJS,NHK.",
+      "match": {
+       "word": "マイカー",
+       "reading": "マイカー",
+       "grammaticalForm": "Noun",
+       "sense": "マイカー as \"eigenes Auto, Privatauto\"; Wiktionary: A privately-owned car."
+      }
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "source": "English Wiktionary",
+     "version": "revision 92253076",
+     "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%9E%E3%82%A4%E3%82%AB%E3%83%BC&oldid=92253076#Japanese",
+     "attribution": "Wiktionary contributors, CC BY-SA 4.0",
+     "finding": "Japanese section, Noun \"A privately-owned car.\": {{ja-pron}} for マイカー gives 2 cited from DJS; 3 cited from DJR,DJS,NHK."
+    }
+   ]
+  }
+ ]
+}

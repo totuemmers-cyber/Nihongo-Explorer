@@ -1,0 +1,143 @@
+{
+  "version": 3,
+  "reviews": [
+    {
+      "id": "vocab-n4:1361",
+      "revisionId": "quality-sweep-monku-phrase",
+      "state": "accepted",
+      "predecessorHash": "e260f60ae1abf647807b1a79b3b6dd56dad1f97c577a174b21260db943ad0860",
+      "predecessorRevisionHash": null,
+      "originalHash": "e260f60ae1abf647807b1a79b3b6dd56dad1f97c577a174b21260db943ad0860",
+      "rationale": "Replace nonstandard 文句する with attested 文句を言う while preserving stable runtime ID and intended complaint sense; repair both examples and dependent conjugation metadata.",
+      "original": {
+        "word": "文句する",
+        "reading": "もんくする",
+        "romaji": "monkusuru",
+        "notes": null,
+        "examples": [
+          {
+            "japanese": "【削除された例文 a81c571142】",
+            "romaji": "[removed example 035e31880b]",
+            "german": "[entfernter Beispielsatz fe5fe9b118]"
+          },
+          {
+            "japanese": "いつも文句しないでください。",
+            "romaji": "Itsumo monku shinaide kudasai.",
+            "german": "Bitte beschweren Sie sich nicht ständig."
+          }
+        ],
+        "pitch": 0,
+        "pitchVariants": null,
+        "pitchProvenance": null,
+        "verbGroup": null,
+        "conjugation": {
+          "conjugationKind": "excluded",
+          "verbGroup": null,
+          "conjugationReading": null
+        },
+        "conjugationKind": "excluded",
+        "conjugationReading": null
+      },
+      "replacement": {
+        "word": "文句を言う",
+        "reading": "もんくをいう",
+        "romaji": "monku o iu",
+        "notes": "Für „sich beschweren“ sagt man 文句を言う. 文句 ist hier ein Nomen mit を; das Verb 言う wird konjugiert: 文句を言います, 文句を言わない.",
+        "examples": [
+          {
+            "japanese": "【削除された例文 d04a402139】",
+            "romaji": "[removed example 8bc891b18f]",
+            "german": "[entfernter Beispielsatz fe5fe9b118]"
+          },
+          {
+            "japanese": "いつも文句を言わないでください。",
+            "romaji": "Itsumo monku o iwanaide kudasai.",
+            "german": "Bitte beschweren Sie sich nicht ständig."
+          }
+        ],
+        "pitch": null,
+        "pitchVariants": [],
+        "pitchProvenance": [],
+        "verbGroup": "godan",
+        "conjugation": {
+          "verbGroup": "godan",
+          "conjugationReading": "もんくをいう",
+          "conjugationKind": "verb"
+        },
+        "conjugationKind": "verb",
+        "conjugationReading": "もんくをいう"
+      },
+      "evidence": [
+        {
+          "source": "小学館 プログレッシブ和英中辞典",
+          "version": "第4版; accessed 2026-09-22",
+          "locator": "https://kotobank.jp/jeword/%E6%96%87%E5%8F%A5#complaint",
+          "attribution": "Shogakukan; dictionary excerpt hosted by Kotobank",
+          "finding": "Complaint sense explicitly uses 文句を言う for complain/object/find fault. Supports replacing invented 文句する while retaining intended German sich beschweren. Stable noun entry 文句 remains separate."
+        },
+        {
+          "source": "Existing reviewed verb classification",
+          "version": "scripts/verb-review.json at sweep runtime 5d23570e885c0353362816861789e19a6071c874547aaf6b52a69baeb7787240",
+          "locator": "scripts/verb-review.json#vocab-n4:1361",
+          "attribution": "Project verb review; JMdict 1505260 evidence",
+          "finding": "Existing disposition excludes 文句する because no supported modern verb class. Supporting JMdict noun 文句 supplies complaint sense; this does not establish a suru verb."
+        }
+      ],
+      "policy": {
+        "id": "risk-based-v2",
+        "risk": "consequential",
+        "reasons": [
+          "grammar-correction",
+          "ambiguous-grammar"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "quality-sweep-worker-3",
+        "meaning": "Preserve sich beschweren; publisher dictionary explicitly supports complaint phrase 文句を言う.",
+        "japanese": "Repair quoted prohibition to 文句を言うな and polite negative request to 文句を言わないでください; both use the noun object 文句を with 言う.",
+        "romanization": "monku o iu and monku o iwanaide match repaired Japanese; full example1 passive donararemashita agrees with 怒鳴られました.",
+        "translation": "Existing German complaint translations remain faithful after correcting Japanese grammar.",
+        "contexts": [
+          "Workplace complaint prohibition embedded in reported speech.",
+          "Polite request not to complain constantly."
+        ],
+        "lexical": "Dictionary-attested phrase replaces unsupported suru construction; no extra sense or new runtime ID.",
+        "register": "Ordinary complaint phrase; blunt quoted prohibition contrasted with polite request.",
+        "transitivity": "文句 is the object of 言う with を; whole phrase translates as intransitive sich beschweren.",
+        "conjugation": "Godan 言う: いう, いいます, いわない, いって. Phrase metadata inflects final verb and preserves preceding もんくを.",
+        "level": "Retain N4 estimate and original stable ID; no level reassignment."
+      },
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Changed headword is a whole phrase with no bound complete-phrase pitch attestation. Remove inherited unsupported0; do not generalize component pitch.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic research cache",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": ".content-cache/correction-pitch-research.json; exact-form lookup 文句を言う / もんくをいう",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "No complete-phrase match available for corrected 文句を言う. Old accent0 belongs to erroneous 文句する and cannot be carried across identity-form change; mark unknown without inferring phrase accent from individual words."
+          }
+        ]
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "quality-sweep-worker-3",
+        "finding": "Read full corrected phrase, both example sentences, German translations and metadata; publisher complaint sense confirms 文句を言う. Godan phrase forms and necessary note agree; no identity collision with noun 文句. Complete-phrase pitch remains unknown.",
+        "contentHash": "b4ef40955b1dda8a0234a188cf6ffff5b8f5bfbde185b05ff1dae49072f99e1d",
+        "approvalHash": "6cbebc38982a445c555ea4ba7c56fb19118da7499283e5dd3950fb617a5d4a98"
+      },
+      "secondPass": {
+        "decision": "accepted",
+        "reviewer": "quality-sweep-root",
+        "finding": "Independently read Shogakukan Progressive4 complaint sense at https://kotobank.jp/jeword/%E6%96%87%E5%8F%A5: 文句を言う is the supported complain phrase. Corrected quoted workplace prohibition and polite habitual-complaint request preserve intended translations and provide distinct contexts. Checked romanization, necessary grammar note and actual engine forms: もんくをいいます, もんくをいわない, もんくをいって and もんくをいうな. Stable ID retained and no phrase collision; noun 文句 remains separate. Exact whole-phrase pitch unavailable, so null prevents an unsupported inherited accent claim.",
+        "contentHash": "b4ef40955b1dda8a0234a188cf6ffff5b8f5bfbde185b05ff1dae49072f99e1d",
+        "approvalHash": "6cbebc38982a445c555ea4ba7c56fb19118da7499283e5dd3950fb617a5d4a98"
+      }
+    }
+  ],
+  "decisions": []
+}

@@ -1,0 +1,865 @@
+{
+  "version": 3,
+  "merges": [],
+  "reviews": [
+    {
+      "id": "vocab-n4:correction:okaeri-welcome-home",
+      "revisionId": "levels-2026-11-phrase-vocab-n4-correction-okaeri-welcome-home",
+      "state": "accepted",
+      "predecessorHash": "0d9052f759d8ed9a0f5830f89119d2d2a3c46776840c2b9a3bde233f9a0497c3",
+      "originalHash": "0d9052f759d8ed9a0f5830f89119d2d2a3c46776840c2b9a3bde233f9a0497c3",
+      "predecessorRevisionHash": "0e6d91bdc1e6d232b01adb10e6c93983224d3bbeeb9d07473ed7bd762ded27ef",
+      "original": {
+        "level": "N4"
+      },
+      "replacement": {
+        "level": "N5"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N4 → N5 by rule \"phrase\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from pitch-wikt-2026-11-vocab-n4-correction-okaeri-welcome-home; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Genki I lesson 0; Waller list N2 (harder); longer form おかえりなさい N5",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n4:correction:okaeri-welcome-home",
+          "finding": "N4 → N5 by rule \"phrase\": a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json)."
+        },
+        {
+          "source": "Genki I & II (3rd edition) vocabulary with lesson numbers (jackiewkr/genki1-vocab)",
+          "version": "genki1vocab.csv SHA256 50db4f05efff107fd460ac76b81527ce739a1f1001e5b981a79b2d3893d07b25",
+          "attribution": "Vocabulary of Genki (The Japan Times), compiled by jackiewkr; no licence stated, cited only",
+          "locator": "https://github.com/jackiewkr/genki1-vocab; Genki I, lesson 0 (kana match)",
+          "finding": "お帰り is taught in Genki I lesson 0 (Lessons 0-12 (Genki I) = N5, lessons 13-23 (Genki II) = N4)."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n2.csv SHA256 42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n2.csv#L167; JMdict entry 1612780",
+          "finding": "お帰り (おかえり) is listed at N2 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n2.csv SHA256 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n2.csv#L282",
+          "finding": "お帰り (おかえり) is listed at N2 in this edition."
+        },
+        {
+          "source": "Vocabulary-level calibration: longer form of the phrase",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:306",
+          "finding": "The longer form おかえりなさい (vocab-n5:306) is at N5. お帰り is the casual form of the home greeting おかえりなさい."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to all of that\" approving the phrase rule for eight greeting pairs found by the learner lookup test",
+          "finding": "The user approved that these short forms take the level of their longer form, listed in scripts/vocabulary-levels/phrases.json."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Wiktionary revision 92213177 (お帰り) gives 0 for おかえり, cited from DJR; uncited accents were ignored.",
+        "evidence": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92213177 of お帰り, fetched 2026-11-28",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E3%81%8A%E5%B8%B0%E3%82%8A&oldid=92213177#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section, Interjection/Noun \"(honorific) someone's return\": {{ja-pron}} for おかえり gives 0 cited from DJR.",
+            "match": {
+              "word": "お帰り",
+              "reading": "おかえり",
+              "grammaticalForm": "Interjection/Noun",
+              "sense": "お帰り as \"Willkommen zurück! (kurz für お帰りなさい); Heimkehr, Rückweg (höflich)\"; Wiktionary: (honorific) someone's return"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Willkommen zurück! (kurz für お帰りなさい); Heimkehr, Rückweg (höflich). JMdict 1612780 sense 2, int abbr: welcome home; sense 1, n hon: return",
+        "japanese": "「ただいま！」「お帰り。今日は早かったね。」 / お帰りはあちらの出口をご利用ください。 / 社長のお帰りは何時ごろになりますか。",
+        "romanization": "okaeri; \"Tadaima!\" \"Okaeri. Kyou wa hayakatta ne.\" / Okaeri wa achira no deguchi o goriyou kudasai. / Shachou no okaeri wa nanji goro ni narimasu ka. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "„Bin wieder da!“ – „Willkommen zurück. Du bist heute aber früh.“ / Für den Heimweg benutzen Sie bitte den Ausgang dort drüben. / Um wie viel Uhr wird der Chef zurück sein?",
+        "contexts": [
+          "family greeting",
+          "event venue exit",
+          "office inquiry"
+        ],
+        "lexical": "JMdict 1612780 sense 2, int abbr: welcome home; sense 1, n hon: return",
+        "register": "casual (greeting); polite/honorific (noun)",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Genki I lesson 0; Waller list N2 (harder); longer form おかえりなさい N5",
+        "carriedOver": "All fields except level are copied unchanged from pitch-wikt-2026-11-vocab-n4-correction-okaeri-welcome-home; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "cb2d717e67495b18e8c7746c9ea4b30826447282d32fa477f8ccaf84e89ea253",
+        "approvalHash": "cb2c01a1fc597da34011c298deb9e6cd2e0ea978088c39b48441f4cfe4dbcd64"
+      }
+    },
+    {
+      "id": "vocab-n3:2365",
+      "revisionId": "levels-2026-11-phrase-vocab-n3-2365",
+      "state": "accepted",
+      "predecessorHash": "1364b8145db4a7c8195ffbe4d6c8c99d9995251f56446cd8a7135b693ceb5483",
+      "originalHash": "1364b8145db4a7c8195ffbe4d6c8c99d9995251f56446cd8a7135b693ceb5483",
+      "predecessorRevisionHash": "cb3863b2edb27aa39fc2e0a79c03f11e4606fb23f8acf291377b077a3a32a5ef",
+      "original": {
+        "level": "N3"
+      },
+      "replacement": {
+        "level": "N5"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N3 → N5 by rule \"phrase\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from kana-2026-11-vocab-n3-2365; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N3 (confirms); longer form ありがとうございます N5",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n3:2365",
+          "finding": "N3 → N5 by rule \"phrase\": a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json)."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n3.csv SHA256 bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n3.csv#L44; JMdict entry 1586820",
+          "finding": "有り難う (ありがとう) is listed at N3 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n3.csv SHA256 ba071571d344e60b0e1fd11cd2e98a6aaa04515361653ca45147129460531297",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n3.csv#L348",
+          "finding": "有り難う (ありがとう) is listed at N3 in this edition."
+        },
+        {
+          "source": "Vocabulary-level calibration: longer form of the phrase",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:298",
+          "finding": "The longer form ありがとうございます (vocab-n5:298) is at N5. ありがとう is taught with ありがとうございます as the casual thanks."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to all of that\" approving the phrase rule for eight greeting pairs found by the learner lookup test",
+          "finding": "The user approved that these short forms take the level of their longer form, listed in scripts/vocabulary-levels/phrases.json."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [2] via exact UniDic row; stored primary 0 corrected to 2. Exact whole 有り難う/アリガトウ; lemma 有り難う; 感動詞/一般/*/*; *; *; aType 2. Rejected for this role: 有り難う/アリガトウ; lemma 有り難い; 形容詞/一般/*/*; 形容詞; 連用形-ウ音便; aType 4.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@48374326",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exact whole 有り難う/アリガトウ; lemma 有り難う; 感動詞/一般/*/*; *; *; aType 2. Rejected for this role: 有り難う/アリガトウ; lemma 有り難い; 形容詞/一般/*/*; 形容詞; 連用形-ウ音便; aType 4. Restated for the headword ありがとう (Kana-first headwords, November 2026): same word and reading, spelled in kana.",
+            "match": {
+              "word": "ありがとう",
+              "reading": "ありがとう",
+              "grammaticalForm": "感動詞/一般/*/*; *; *",
+              "sense": "Ausdruck 有り難う/ありがとう \"Danke\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Danke. JMdict 1586820 sense 1, interjection: thank you, thanks",
+        "japanese": "【削除された例文 f6ab2a5f23】 / 手伝ってくれて、ありがとう。 / 先生、一年間本当にありがとうございました。",
+        "romanization": "arigatou; [removed example ee89bcc6f2] / Tetsudatte kurete, arigatō. / Sensei, ichinenkan hontō ni arigatō gozaimashita. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz fb42811dae] / Danke, dass du mir geholfen hast. / Herzlichen Dank für das ganze Jahr, Herr Lehrer.",
+        "contexts": [
+          "Arguing with someone stubborn",
+          "Thanking a friend",
+          "End of the school year"
+        ],
+        "lexical": "JMdict 1586820 sense 1, interjection: thank you, thanks Added reviewed spelling alias(es) ありがとう, 有難う for the same reading and sense (form of the same JMdict entry or its usual kana writing). ありがとう is almost always written in kana, as the note says; the examples already use kana.",
+        "register": "casual; polite form ありがとうございます",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb (set expression; polite ありがとうございます, past ありがとうございました)",
+        "level": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N3 (confirms); longer form ありがとうございます N5",
+        "carriedOver": "All fields except level are copied unchanged from kana-2026-11-vocab-n3-2365; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "acdf1431f78a2220624eb1484c0944b1eb65b5fc0bbdb8f013de7be82f05f835",
+        "approvalHash": "0dc5b4ab7de713583086465ffbbb7bab1946c9d43e092440fbe76d79883ca3f5"
+      }
+    },
+    {
+      "id": "vocab-n3:correction:irasshai",
+      "revisionId": "levels-2026-11-phrase-vocab-n3-correction-irasshai",
+      "state": "accepted",
+      "predecessorHash": "790906341b546ac155d0ddfe356cce437db0359cf493192b160de5a5ffc30278",
+      "originalHash": "790906341b546ac155d0ddfe356cce437db0359cf493192b160de5a5ffc30278",
+      "predecessorRevisionHash": "6c30b24e7ab478b1f350d1dcc10af8ee0abd9084de06c516eb6d58aa5f5adc97",
+      "original": {
+        "level": "N3"
+      },
+      "replacement": {
+        "level": "N5"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N3 → N5 by rule \"phrase\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from pitch-wikt-2026-11-vocab-n3-correction-irasshai; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N3 (confirms); longer form いらっしゃいませ N5",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n3:correction:irasshai",
+          "finding": "N3 → N5 by rule \"phrase\": a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json)."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n3.csv SHA256 bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n3.csv#L120; JMdict entry 1000920",
+          "finding": "いらっしゃい (いらっしゃい) is listed at N3 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n3.csv SHA256 ba071571d344e60b0e1fd11cd2e98a6aaa04515361653ca45147129460531297",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n3.csv#L423",
+          "finding": "いらっしゃい (いらっしゃい) is listed at N3 in this edition."
+        },
+        {
+          "source": "Vocabulary-level calibration: longer form of the phrase",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:519",
+          "finding": "The longer form いらっしゃいませ (vocab-n5:519) is at N5. いらっしゃい is the casual welcome beside the shop greeting いらっしゃいませ."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to all of that\" approving the phrase rule for eight greeting pairs found by the learner lookup test",
+          "finding": "The user approved that these short forms take the level of their longer form, listed in scripts/vocabulary-levels/phrases.json."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Wiktionary revision 92197440 (いらっしゃい) gives 4 for いらっしゃい, cited from DJR; uncited accents were ignored.",
+        "evidence": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92197440 of いらっしゃい, fetched 2026-11-28",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E3%81%84%E3%82%89%E3%81%A3%E3%81%97%E3%82%83%E3%81%84&oldid=92197440#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              4
+            ],
+            "finding": "Japanese section, Phrase \"(polite) come; go; be <ref name=\"DJR\"/>\": {{ja-pron}} for いらっしゃい gives 4 cited from DJR.",
+            "match": {
+              "word": "いらっしゃい",
+              "reading": "いらっしゃい",
+              "grammaticalForm": "Phrase",
+              "sense": "いらっしゃい as \"Willkommen!; komm (herein)\"; Wiktionary: (polite) come; go; be <ref name=\"DJR\"/>"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "meaning": "\"Willkommen!; komm (herein)\" matches JMdict 1000920 sense(s) 1,2.",
+        "japanese": "Both example sentences authored for this entry and checked for grammar and natural usage.",
+        "romanization": "Headword romaji from scripts/vocabulary-romaji.cjs (long vowels doubled); example romaji checked word by word.",
+        "translation": "German translations are faithful and idiomatic.",
+        "contexts": [
+          "Welcoming a guest at home.",
+          "Friendly invitation (imperative)."
+        ],
+        "reviewedDistinctContexts": true,
+        "lexical": "Single lexeme JMdict 1000920; no homophone merged.",
+        "register": "Register explained where relevant in the German note.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Fixed expression; not given conjugation metadata.",
+        "level": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N3 (confirms); longer form いらっしゃいませ N5",
+        "carriedOver": "All fields except level are copied unchanged from pitch-wikt-2026-11-vocab-n3-correction-irasshai; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "36e8e7e391a80c24266ccd22391bee2d5a516fb9843c8e0292ec2f445b8f6d09",
+        "approvalHash": "d0fb71491c8cfa8d781aff2f38c64b89b6cb81b4badfc8a777a94a7803e6cc9a"
+      }
+    },
+    {
+      "id": "vocab-n5:300",
+      "revisionId": "levels-2026-11-phrase-vocab-n5-300",
+      "state": "accepted",
+      "predecessorHash": "d5146a57269321a7f34d85218f0cf4c62373a98397f8f6c805f2fb2bc1557634",
+      "originalHash": "d5146a57269321a7f34d85218f0cf4c62373a98397f8f6c805f2fb2bc1557634",
+      "predecessorRevisionHash": "22dc7e8f96aa2ee72c2d46d1567ec45182ab048ca05579ce0cd5ea68f9b9fef1",
+      "original": {
+        "level": "N3"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N3 → N4 by rule \"phrase\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from levels-2026-11-vocab-n5-300; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N2 (harder); longer form よろしくお願いします N4",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:300",
+          "finding": "N3 → N4 by rule \"phrase\": a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json). The evidence gives N2; moves are capped at two levels."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n2.csv SHA256 42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n2.csv#L203; JMdict entry 1001720",
+          "finding": "お願いします (おねがいします) is listed at N2 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n2.csv SHA256 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n2.csv#L312",
+          "finding": "お願いします (おねがいします) is listed at N2 in this edition."
+        },
+        {
+          "source": "Vocabulary-level calibration: longer form of the phrase",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n4:456",
+          "finding": "The longer form よろしくお願いします (vocab-n4:456) is at N4. お願いします is the core of よろしくお願いします and is used on its own from the first lessons."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to all of that\" approving the phrase rule for eight greeting pairs found by the learner lookup test",
+          "finding": "The user approved that these short forms take the level of their longer form, listed in scripts/vocabulary-levels/phrases.json."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Full-form primary evidence independently rechecked; retain exactly attested runtime patterns 6. Höfliche, lexikalisch bescheidene Bitte; Aufgabenübertragung und Warenbestellung innerhalb der Bitte-Funktion.",
+        "evidence": [
+          {
+            "source": "The Japan Foundation, Irodori Starter vocabulary list (Nepali)",
+            "version": "2021/10/01; retrieved 2026-10-03",
+            "locator": "https://nd.jpf.go.jp/wp-content/uploads/2022/06/wordlist_X.pdf#page=14",
+            "attribution": "The Japan Foundation",
+            "patterns": [
+              6
+            ],
+            "finding": "Rechecked the official Irodori Starter vocabulary PDF at https://nd.jpf.go.jp/wp-content/uploads/2022/06/wordlist_X.pdf#page=14: exact whole target form printed as おねがいしま↓す. Page 2 defines ↓ as the pitch fall and ○ as no fall; printed notation supports pattern 6 for this complete お願いします/おねがいします. No pitch inferred from a component. ",
+            "match": {
+              "word": "お願いします",
+              "reading": "おねがいします",
+              "grammaticalForm": "Whole polite expression",
+              "sense": "Exact お願いします/おねがいします, JMdict 1001720, senses 1: please. Höfliche, lexikalisch bescheidene Bitte; Aufgabenübertragung und Warenbestellung innerhalb der Bitte-Funktion. German notes and every example checked against the selected lexical meanings."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Bitte (Bitte tun Sie das). Exact お願いします/おねがいします, JMdict 1001720, senses 1: please. Höfliche, lexikalisch bescheidene Bitte; Aufgabenübertragung und Warenbestellung innerhalb der Bitte-Funktion. German notes and every example checked against the selected lexical meanings.",
+        "japanese": "コーヒーをお願いします。 / 「お願いします」と店員に言いました。 / この仕事をお願いします。",
+        "romanization": "Headword onegai shimasu; Kōhī o onegai shimasu. / \"Onegai shimasu\" to ten'in ni iimashita. / Kono shigoto o onegai shimasu.. Modified Hepburn checked, long vowels and quoted wording retained; は/を/へ particles and final greeting は pronounced wa where applicable.",
+        "translation": "Einen Kaffee, bitte. / Ich sagte „Bitte“ zum Verkäufer. / Bitte übernehmen Sie diese Arbeit.",
+        "contexts": [
+          "In einem Geschäft einen Kaffee bestellen: gewünschten Gegenstand mit を nennen.",
+          "Einem Verkäufer gegenüber eine Bitte aussprechen: erhaltene Formel im Gespräch.",
+          "Eine konkrete Arbeit einer anderen Person übertragen: Bitte um Ausführung statt Bestellung."
+        ],
+        "lexical": "Exact お願いします/おねがいします, JMdict 1001720, senses 1: please. Höfliche, lexikalisch bescheidene Bitte; Aufgabenübertragung und Warenbestellung innerhalb der Bitte-Funktion. German notes and every example checked against the selected lexical meanings. Fresh exact-spelling review: Please maps the exact humble request formula. Coffee order and entrusting a task are taught explicitly; quotation preserves the optional stand-alone use. Exact whole-form pitch6 retained.",
+        "register": "Höfliche, lexikalisch bescheidene Bitte; Aufgabenübertragung und Warenbestellung innerhalb der Bitte-Funktion.",
+        "transitivity": "Conventional expression/interjection. Preserve complete target phrase; auxiliary portions are not separate headwords or separately inferred accent patterns.",
+        "conjugation": "Conventional expression/interjection. Preserve complete target phrase; auxiliary portions are not separate headwords or separately inferred accent patterns.",
+        "level": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N2 (harder); longer form よろしくお願いします N4",
+        "carriedOver": "All fields except level are copied unchanged from levels-2026-11-vocab-n5-300; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "10718b55b5a10a67b47242dd623c129889493c7e3f0ee5580557730519e254c9",
+        "approvalHash": "cd0558d4887d2bfdc5f298cb51ad410b8a18275b0866e639d38e7c187e709064"
+      }
+    },
+    {
+      "id": "vocab-n5:517",
+      "revisionId": "levels-2026-11-phrase-vocab-n5-517",
+      "state": "accepted",
+      "predecessorHash": "f8d3ff75905d0f483c7d78466cc9d68cb3a5b313885989551adf0c42f2acd168",
+      "originalHash": "f8d3ff75905d0f483c7d78466cc9d68cb3a5b313885989551adf0c42f2acd168",
+      "predecessorRevisionHash": "9af968fc48926074c320caaa084261b21fb09cf106d0b1d7c44cc43e215bfefb",
+      "original": {
+        "level": "N3"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N3 → N4 by rule \"phrase\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from pitch-wikt-2026-11-vocab-n5-517; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N3 (harder); longer form おめでとうございます N4",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:517",
+          "finding": "N3 → N4 by rule \"phrase\": a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json)."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n3.csv SHA256 bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n3.csv#L215; JMdict entry 1270700",
+          "finding": "おめでとう (おめでとう) is listed at N3 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n3.csv SHA256 ba071571d344e60b0e1fd11cd2e98a6aaa04515361653ca45147129460531297",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n3.csv#L529",
+          "finding": "おめでとう (おめでとう) is listed at N3 in this edition."
+        },
+        {
+          "source": "Vocabulary-level calibration: longer form of the phrase",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n4:correction:omedetou-gozaimasu",
+          "finding": "The longer form おめでとうございます (vocab-n4:correction:omedetou-gozaimasu) is at N4. おめでとう is the casual form of おめでとうございます."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to all of that\" approving the phrase rule for eight greeting pairs found by the learner lookup test",
+          "finding": "The user approved that these short forms take the level of their longer form, listed in scripts/vocabulary-levels/phrases.json."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Wiktionary revision 93761114 (おめでとう) gives 0 for おめでとう, cited from DJR; uncited accents were ignored.",
+        "evidence": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 93761114 of おめでとう, fetched 2026-11-28",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86&oldid=93761114#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section, Interjection \"congratulations, congrats\": {{ja-pron}} for おめでとう gives 0 cited from DJR.",
+            "match": {
+              "word": "おめでとう",
+              "reading": "おめでとう",
+              "grammaticalForm": "Interjection",
+              "sense": "おめでとう as \"Glückwunsch\"; Wiktionary: congratulations, congrats"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Glückwunsch — JMdict1270700 Bedeutung1 interjectionGlückwunsch; Süßigkeit2077340ausgeschlossen. GeburtstagdirektversusgeschriebenerHeiratsglückwunschsindandereAnlässeundMedien. KurzeexakteFormnichtalslängereございます-Kartebehandelt.",
+        "japanese": "誕生日おめでとう！ / 結婚した友達に「おめでとう」とメールを送りました。 — 誕生日 als Gratulationsanlass vor Formel; 結婚した modifiziert友達, に Adressat, と tatsächlicherGlückwunschinhalt undメールを gesendetesObjekt. Tanjōbi/omedetō/mēru Makronen, kekkon Doppelkonsonant.",
+        "romanization": "Tanjōbi omedetō! / Kekkon shita tomodachi ni \"omedetō\" to mēru o okurimashita. — Modified Hepburn mit langen Vokalen, Doppelkonsonanten, moraischem n, Partikeln wa/o/e und tatsächlich gelesenen Satzformen geprüft.",
+        "translation": "Alles Gute zum Geburtstag! / Ich habe einem Freund, der geheiratet hat, eine E-Mail mit „Herzlichen Glückwunsch“ geschickt. — 誕生日 als Gratulationsanlass vor Formel; 結婚した modifiziert友達, に Adressat, と tatsächlicherGlückwunschinhalt undメールを gesendetesObjekt. Tanjōbi/omedetō/mēru Makronen, kekkon Doppelkonsonant.",
+        "contexts": [
+          "Zum Geburtstag direkt gratulieren.",
+          "Eine schriftliche Gratulation zur Heirat an einen Freund senden."
+        ],
+        "lexical": "JMdict1270700 Bedeutung1 interjectionGlückwunsch; Süßigkeit2077340ausgeschlossen. GeburtstagdirektversusgeschriebenerHeiratsglückwunschsindandereAnlässeundMedien. KurzeexakteFormnichtalslängereございます-Kartebehandelt. Fresh spelling qualification: Birthday congratulations and written wedding congratulations match the short congratulatory interjection, not candy homophone. お目出度う is search-only; researched unknown pitch remains honest and distinct from the longer polite formula.",
+        "register": "Vertraute direkte Gratulation und schriftlicher Freundesglückwunsch; höflichere ございます erklärt.",
+        "transitivity": "誕生日 als Gratulationsanlass vor Formel; 結婚した modifiziert友達, に Adressat, と tatsächlicherGlückwunschinhalt undメールを gesendetesObjekt. Tanjōbi/omedetō/mēru Makronen, kekkon Doppelkonsonant.",
+        "conjugation": "Fester Ausdruck und Begleitverbformen einzeln geprüft. 誕生日 als Gratulationsanlass vor Formel; 結婚した modifiziert友達, に Adressat, と tatsächlicherGlückwunschinhalt undメールを gesendetesObjekt. Tanjōbi/omedetō/mēru Makronen, kekkon Doppelkonsonant.",
+        "level": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N3 (harder); longer form おめでとうございます N4",
+        "carriedOver": "All fields except level are copied unchanged from pitch-wikt-2026-11-vocab-n5-517; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "e8bf6320ea063156a0ed745d089d8ebc8bb4ac376c731f34485cdcfa6d116bef",
+        "approvalHash": "fa25cd22a34e72df807912cb187c99c081d1bf78362ef39d1fb674eba4024f3a"
+      }
+    },
+    {
+      "id": "vocab-n5:844",
+      "revisionId": "levels-2026-11-phrase-vocab-n5-844",
+      "state": "accepted",
+      "predecessorHash": "b534ed03f0fd9e99d346e6f07da9fd3e40b8e82b2388cd1e4d2c5d2435a55b69",
+      "originalHash": "b534ed03f0fd9e99d346e6f07da9fd3e40b8e82b2388cd1e4d2c5d2435a55b69",
+      "predecessorRevisionHash": "1ab5132c28d3b320147dce084b639cc565bccab02e4e16992f48fa115d4434fa",
+      "original": {
+        "level": "N3"
+      },
+      "replacement": {
+        "level": "N5"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N3 → N5 by rule \"phrase\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from levels-2026-11-vocab-n5-844; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N2 (harder); longer form おはようございます N5",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:844",
+          "finding": "N3 → N5 by rule \"phrase\": a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json). The evidence gives N2; moves are capped at two levels."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n2.csv SHA256 42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n2.csv#L206; JMdict entry 1612820",
+          "finding": "おはよう (おはよう) is listed at N2 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n2.csv SHA256 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n2.csv#L317",
+          "finding": "おはよう (おはよう) is listed at N2 in this edition."
+        },
+        {
+          "source": "Vocabulary-level calibration: longer form of the phrase",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:294",
+          "finding": "The longer form おはようございます (vocab-n5:294) is at N5. おはよう is the casual form of the first greeting beginners learn, おはようございます."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to all of that\" approving the phrase rule for eight greeting pairs found by the learner lookup test",
+          "finding": "The user approved that these short forms take the level of their longer form, listed in scripts/vocabulary-levels/phrases.json."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@81079855: exact おはよう/オハヨウ, lemma 御早う, 感動詞/一般/*/*; *; *; aType 0. Morninggreeting1612820sense1 exactinterjection御早うa0. -chanboundary normalized, fullphraseおはようございますpoliterextension notclaimedasheadaccent0 orseparateidentity; sourceworkplaceexception explainedscoped.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@81079855",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "sys.dic@81079855: おはよう/オハヨウ, lemma 御早う, 感動詞/一般/*/*; *; *; aType 0. Morninggreeting1612820sense1 exactinterjection御早うa0. -chanboundary normalized, fullphraseおはようございますpoliterextension notclaimedasheadaccent0 orseparateidentity; sourceworkplaceexception explainedscoped. Whole-form scope reviewed.",
+            "match": {
+              "word": "おはよう",
+              "reading": "おはよう",
+              "grammaticalForm": "感動詞/一般/*/*; *; *",
+              "sense": "Exact おはよう/おはよう, JMdict 1612820, senses 1: good morning. Spelling, reading and restrictions inspected. Morninggreeting1612820sense1 exactinterjection御早うa0. -chanboundary normalized, fullphraseおはようございますpoliterextension notclaimedasheadaccent0 orseparateidentity; sourceworkplaceexception explainedscoped. All retained/new Japanese contexts, Hepburn, German and guidance reviewed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Guten Morgen. Exact おはよう/おはよう, JMdict 1612820, senses 1: good morning. Spelling, reading and restrictions inspected. Morninggreeting1612820sense1 exactinterjection御早うa0. -chanboundary normalized, fullphraseおはようございますpoliterextension notclaimedasheadaccent0 orseparateidentity; sourceworkplaceexception explainedscoped. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "japanese": "【削除された例文 e7ad9dc521】 / 友達に「おはよう」と言いました。 / 朝、先生に「おはようございます」と挨拶しました。",
+        "romanization": "Headword ohayō; [removed example 16597202fb] / Tomodachi ni \"ohayō\" to iimashita. / Asa, sensei ni \"ohayō gozaimasu\" to aisatsu shimashita.. Modified Hepburn checked across all retained/new contexts, including macrons and conventional mizuumi.",
+        "translation": "[entfernter Beispielsatz ffdd8e1f6e] / Ich sagte zum Freund 'Guten Morgen'. / Am Morgen habe ich die Lehrkraft mit „Guten Morgen“ begrüßt.",
+        "contexts": [
+          "Miho-chan vertraut morgens begrüßen.",
+          "Vom kurzen Morgengruß gegenüber einem Freund berichten.",
+          "Eine Lehrkraft morgens mit der höflichen erweiterten Form begrüßen: anderer sozialer Abstand."
+        ],
+        "lexical": "Whole short morning greeting, usually kana; familiar Miho greeting, reported friend greeting and formal teacher greeting preserve short-versus-full distinction. Whole short pitch unchanged; no shortened derivative of おはようございます accent. Occupational later-day use already qualified.",
+        "register": "Modern everyday uses inspected individually: calendar months, animals, nationality, institutions and objects; 外人 explicitly marked sensitive, 友人 more formal, おはよう familiar with a polite extension. Existing source-supported restrictions preserved.",
+        "transitivity": "Morninggreeting1612820sense1 exactinterjection御早うa0. -chanboundary normalized, fullphraseおはようございますpoliterextension notclaimedasheadaccent0 orseparateidentity; sourceworkplaceexception explainedscoped.",
+        "conjugation": "Morninggreeting1612820sense1 exactinterjection御早うa0. -chanboundary normalized, fullphraseおはようございますpoliterextension notclaimedasheadaccent0 orseparateidentity; sourceworkplaceexception explainedscoped.",
+        "level": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N2 (harder); longer form おはようございます N5",
+        "carriedOver": "All fields except level are copied unchanged from levels-2026-11-vocab-n5-844; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "8865ccb7f7393c0cb0ea0f910a25c13354fc9456eda2f67b77bb757b75b1a074",
+        "approvalHash": "fd0377784f61bfc4d29fae3233d13ba6b5fd3abd2d31b63df99ac72ee94acea2"
+      }
+    },
+    {
+      "id": "vocab-n2:1579",
+      "revisionId": "levels-2026-11-phrase-vocab-n2-1579",
+      "state": "accepted",
+      "predecessorHash": "961bef68f964e031ed3ab52d8761f6c3ebe1d671e454bc29574778b26d0a5968",
+      "originalHash": "961bef68f964e031ed3ab52d8761f6c3ebe1d671e454bc29574778b26d0a5968",
+      "predecessorRevisionHash": "4bd75d172ffb44af9238cf4d19c34ee6702eee072a7064a784b04ca8a6d03afd",
+      "original": {
+        "level": "N2"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N2 → N3 by rule \"phrase\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from kana-2026-11-vocab-n2-1579; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N2 (confirms); longer form 御免なさい N3",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n2:1579",
+          "finding": "N2 → N3 by rule \"phrase\": a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json)."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n2.csv SHA256 42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n2.csv#L570; JMdict entry 1270670",
+          "finding": "御免 (ごめん) is listed at N2 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n2.csv SHA256 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n2.csv#L678",
+          "finding": "御免 (ごめん) is listed at N2 in this edition."
+        },
+        {
+          "source": "Vocabulary-level calibration: longer form of the phrase",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n2:1701",
+          "finding": "The longer form 御免なさい (vocab-n2:1701) is at N3. ごめん is the casual form of ごめんなさい."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to all of that\" approving the phrase rule for eight greeting pairs found by the learner lookup test",
+          "finding": "The user approved that these short forms take the level of their longer form, listed in scripts/vocabulary-levels/phrases.json."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Verified [0] via exact UniDic row; stored primary 1 corrected to 0. Exact whole 御免/ゴメン; lemma 御免; 名詞/普通名詞/一般/*; *; *; aType 0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@126714767",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exact whole 御免/ゴメン; lemma 御免; 名詞/普通名詞/一般/*; *; *; aType 0. Restated for the headword ごめん (Kana-first headwords, November 2026): same word and reading, spelled in kana.",
+            "match": {
+              "word": "ごめん",
+              "reading": "ごめん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Ausdruck 御免/ごめん \"Entschuldigung\""
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Entschuldigung. JMdict 1270670 senses 1, 2, 5, interjection / noun: I'm sorry; may I come in? (ごめんください); not wanting, being fed up with",
+        "japanese": "【削除された例文 ee8fe935e2】 / ごめんください。どなたかいらっしゃいますか。 / 満員電車で毎日二時間も通勤するなんて、もうごめんだ。",
+        "romanization": "gomen; [removed example da3543a64f] / Gomen kudasai. Donata ka irasshaimasu ka. / Man'in densha de mainichi nijikan mo tsuukin suru nante, mou gomen da. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "[entfernter Beispielsatz 382c48ee1d] / Hallo? Ist jemand zu Hause? / Jeden Tag zwei Stunden in überfüllten Zügen pendeln – davon habe ich endgültig genug.",
+        "contexts": [
+          "Can't pick a friend up",
+          "Calling at a front door",
+          "Fed up with commuting"
+        ],
+        "lexical": "JMdict 1270670 senses 1, 2, 5, interjection / noun: I'm sorry; may I come in? (ごめんください); not wanting, being fed up with The apology is almost always written ごめん; 御免 survives only in set phrases like 天下御免.",
+        "register": "colloquial (ごめん); ごめんください polite set phrase",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb",
+        "level": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N2 (confirms); longer form 御免なさい N3",
+        "carriedOver": "All fields except level are copied unchanged from kana-2026-11-vocab-n2-1579; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "c9ab57c479ef12bc43384e925f28d2260a1e22be5e6eadde3e5d72d925ed1ec6",
+        "approvalHash": "2b685dd9c0e8721c153f45a01d690fcb1891628503642be0669330dbc2cac885"
+      }
+    },
+    {
+      "id": "vocab-n2:correction:osakini",
+      "revisionId": "levels-2026-11-phrase-vocab-n2-correction-osakini",
+      "state": "accepted",
+      "predecessorHash": "08316c325a609948bf82e61ad190e2088280d4965d31a970b66a062a4c98e462",
+      "originalHash": "08316c325a609948bf82e61ad190e2088280d4965d31a970b66a062a4c98e462",
+      "predecessorRevisionHash": "ec92b1c323bbc0dd5f39311cfcd5ffd52b99bb55f0665ac3e4f02b64546b36f0",
+      "original": {
+        "level": "N2"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N2 → N4 by rule \"phrase\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 032-add-osakini; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N2 (confirms); longer form お先に失礼します N4",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n2:correction:osakini",
+          "finding": "N2 → N4 by rule \"phrase\": a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json)."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n2.csv SHA256 42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n2.csv#L181; JMdict entry 1002280",
+          "finding": "お先に (おさきに) is listed at N2 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n2.csv SHA256 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n2.csv#L296",
+          "finding": "お先に (おさきに) is listed at N2 in this edition."
+        },
+        {
+          "source": "Vocabulary-level calibration: longer form of the phrase",
+          "version": "evidence.json SHA256 55ae53d8722ea961a2e2f16f90d89f7e779f475e9225264c36e5f1a769f7dc67",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n4:458",
+          "finding": "The longer form お先に失礼します (vocab-n4:458) is at N4. お先に is the short form of お先に失礼します."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"yes to all of that\" approving the phrase rule for eight greeting pairs found by the learner lookup test",
+          "finding": "The user approved that these short forms take the level of their longer form, listed in scripts/vocabulary-levels/phrases.json."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "No exact written-form/kana UniDic row for お先に / おさきに; pitch left unknown (null).",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "scripts/vocabulary-completion/maintenance-032/research-supplement.json (lookup-exact-forms.py, same restricted matching as scripts/research-vocabulary-*.py); exact written-form/kana lookup お先に / おさきに",
+            "finding": "No exact-form row; no accent inferred from components."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "meaning": "\"zuerst, vor Ihnen; (ich gehe) schon mal\" matches JMdict 1002280 sense(s) 1,2,3.",
+        "japanese": "Both example sentences authored for this entry and checked for grammar and natural usage.",
+        "romanization": "Headword romaji spaced by word like the existing idiom source; example romaji checked word by word (long vowels doubled).",
+        "translation": "German translations are faithful and idiomatic.",
+        "contexts": [
+          "Letting someone go first.",
+          "Starting to eat before others."
+        ],
+        "reviewedDistinctContexts": true,
+        "lexical": "Single lexeme JMdict 1002280; no homophone merged.",
+        "register": "Register explained where relevant in the German note.",
+        "transitivity": "Not a verb.",
+        "conjugation": "Fixed expression; not given conjugation metadata.",
+        "level": "phrase: a reviewed short form of a set phrase is never harder than its longer form (scripts/vocabulary-levels/phrases.json); Waller list N2 (confirms); longer form お先に失礼します N4",
+        "carriedOver": "All fields except level are copied unchanged from 032-add-osakini; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "f9a2f4b85dfb2e7445ee67e15d1fb41803a5a478aa5b600bdc3bd2085e81fca3",
+        "approvalHash": "3dfc3715b0b99b180e80e3da56153b2eda3f87c1c8b7438ba5a4f39ef2f96ae8"
+      }
+    }
+  ]
+}

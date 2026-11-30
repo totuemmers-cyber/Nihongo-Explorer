@@ -1,0 +1,2517 @@
+{
+  "version": 3,
+  "merges": [],
+  "reviews": [
+    {
+      "id": "vocab-n5:1042",
+      "revisionId": "levels-2026-11-vocab-n5-1042",
+      "state": "accepted",
+      "predecessorHash": "6e7542a84545e54c0c7e35d71c7cdc64f9198cdd773f78a29d70b630daa48623",
+      "originalHash": "6e7542a84545e54c0c7e35d71c7cdc64f9198cdd773f78a29d70b630daa48623",
+      "predecessorRevisionHash": "13ee63b330ff526990fce6802dd11e7439a044cfafc90a87b7a56d3b1a032e30",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075b-full-n5-1042; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1042",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n3.csv SHA256 bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n3.csv#L301; JMdict entry 1208270",
+          "finding": "活気 (かっき) is listed at N3 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n3.csv SHA256 ba071571d344e60b0e1fd11cd2e98a6aaa04515361653ca45147129460531297",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n3.csv#L625",
+          "finding": "活気 (かっき) is listed at N3 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@95355587: 活気/カッキ, Lemma 活気, 名詞/普通名詞/一般/*, */*, aType 0. 1208270/1 energy/liveliness exactnoun0. Existingmunicipalvitality assessment differs from restoredretailactivityonthefestday; duplicateplainvitalitystatement removed. Returningvitality figurativeoriginalsense, notnewunsupportedcausation.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@95355587",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exakte Form 活気/カッキ, 名詞/普通名詞/一般/*, */*, aType 0. 1208270/1 energy/liveliness exactnoun0. Existingmunicipalvitality assessment differs from restoredretailactivityonthefestday; duplicateplainvitalitystatement removed. Returningvitality figurativeoriginalsense, notnewunsupportedcausation.",
+            "match": {
+              "word": "活気",
+              "reading": "かっき",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "活気 als Lebhaftigkeit"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Lebhaftigkeit — 1208270/1 energy/liveliness exactnoun0. Existingmunicipalvitality assessment differs from restoredretailactivityonthefestday; duplicateplainvitalitystatement removed. Returningvitality figurativeoriginalsense, notnewunsupportedcausation.",
+        "japanese": "【削除された例文 7a2f92c722】 / 祭りの日、店に活気が戻りました。 — この町topic/活気が existingsubject/totemo intensity versus 祭りの日 temporal/店に returnedstateplace/活気が subject of 戻るGodanpast. kakki sokuon, modorimashita checked; German livelynotliteralbiologicallife.",
+        "romanization": "[removed example f6d2a3c61a] / Matsuri no hi, mise ni kakki ga modorimashita. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "[entfernter Beispielsatz 88c2b7738f] / Am Tag des Festes kehrte Leben in den Laden zurück. — この町topic/活気が existingsubject/totemo intensity versus 祭りの日 temporal/店に returnedstateplace/活気が subject of 戻るGodanpast. kakki sokuon, modorimashita checked; German livelynotliteralbiologicallife.",
+        "contexts": [
+          "Lebhaftigkeit einer Stadt beurteilen",
+          "Zurückkehrende Lebendigkeit in einem Laden berichten"
+        ],
+        "lexical": "1208270/1 energy/liveliness exactnoun0. Existingmunicipalvitality assessment differs from restoredretailactivityonthefestday; duplicateplainvitalitystatement removed. Returningvitality figurativeoriginalsense, notnewunsupportedcausation.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. この町topic/活気が existingsubject/totemo intensity versus 祭りの日 temporal/店に returnedstateplace/活気が subject of 戻るGodanpast. kakki sokuon, modorimashita checked; German livelynotliteralbiologicallife.",
+        "transitivity": "この町topic/活気が existingsubject/totemo intensity versus 祭りの日 temporal/店に returnedstateplace/活気が subject of 戻るGodanpast. kakki sokuon, modorimashita checked; German livelynotliteralbiologicallife.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. この町topic/活気が existingsubject/totemo intensity versus 祭りの日 temporal/店に returnedstateplace/活気が subject of 戻るGodanpast. kakki sokuon, modorimashita checked; German livelynotliteralbiologicallife.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 075b-full-n5-1042; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "5cf31539ee378a29c5a34150cb3ff8dbe81467314b8ed292fb1cd47b7ab46412",
+        "approvalHash": "c8e3bcff95460d259644bde0b5cc2768887f2098b75de9405ab6044b93ee8a8a"
+      }
+    },
+    {
+      "id": "vocab-n5:1046",
+      "revisionId": "levels-2026-11-vocab-n5-1046",
+      "state": "accepted",
+      "predecessorHash": "c73bcbbaf1396ceb0fa175fbe1c88be8381b5f44f40e2039e969240b20a948fa",
+      "originalHash": "c73bcbbaf1396ceb0fa175fbe1c88be8381b5f44f40e2039e969240b20a948fa",
+      "predecessorRevisionHash": "96424bed1e7094097d63f2c3cedc905f7856f1efee824621aee983a3f0b2f102",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"frequency\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075b-full-n5-1046; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "frequency: an unlisted single word rarer than 95% of listed N5-N3 words moves one band harder; Zipf 2.9",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1046",
+          "finding": "N5 → N3 by rule \"frequency\": an unlisted single word rarer than 95% of listed N5-N3 words moves one band harder."
+        },
+        {
+          "source": "wordfreq Japanese word frequencies (Zipf scale)",
+          "version": "wordfreq 3.1.1; mecab-python3 1.0.12; ipadic 1.0.0",
+          "attribution": "wordfreq by Robyn Speer, data CC BY-SA 4.0",
+          "locator": "https://github.com/rspeer/wordfreq",
+          "finding": "Zipf 2.9 is below 3.1, the 5th percentile of listed single-token N5-N3 words."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@54596675: 石ころ/イシコロ, Lemma 石ころ, 名詞/普通名詞/一般/*, */*, aType 3,4. 1649700/1 smallstone/rock/pebble exactnoun3,4 both correct0. Fallingstoneevent differs from childpickup; 入った vagueenter replaced by 落ちた matchingGermanfell, オレンジ色 actualiro notorenjishoku.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@54596675",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              3,
+              4
+            ],
+            "finding": "Exakte Form 石ころ/イシコロ, 名詞/普通名詞/一般/*, */*, aType 3,4. 1649700/1 smallstone/rock/pebble exactnoun3,4 both correct0. Fallingstoneevent differs from childpickup; 入った vagueenter replaced by 落ちた matchingGermanfell, オレンジ色 actualiro notorenjishoku.",
+            "match": {
+              "word": "石ころ",
+              "reading": "いしころ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "石ころ als kleiner Stein, Kieselstein"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "kleiner Stein, Kieselstein — 1649700/1 smallstone/rock/pebble exactnoun3,4 both correct0. Fallingstoneevent differs from childpickup; 入った vagueenter replaced by 落ちた matchingGermanfell, オレンジ色 actualiro notorenjishoku.",
+        "japanese": "【削除された例文 c98d3dd3c1】 / 子供が石ころを拾いました。 — Colorの modifier/石ころが intransitivefallsubject/川に destination/落ちるplainpast versus 子供が agent/石ころを pickedobject/拾うGodanpast. ochita Ichidan, iro correct色 compoundhere, hiroimashita no macroinvented.",
+        "romanization": "[removed example f3b69c28e8] / Kodomo ga ishikoro o hiroimashita. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "[entfernter Beispielsatz fa7750807d] / Das Kind hat einen Kieselstein aufgehoben. — Colorの modifier/石ころが intransitivefallsubject/川に destination/落ちるplainpast versus 子供が agent/石ころを pickedobject/拾うGodanpast. ochita Ichidan, iro correct色 compoundhere, hiroimashita no macroinvented.",
+        "contexts": [
+          "Fallen eines farbigen Steins in den Fluss berichten",
+          "Aufheben eines Kieselsteins durch ein Kind beschreiben"
+        ],
+        "lexical": "1649700/1 smallstone/rock/pebble exactnoun3,4 both correct0. Fallingstoneevent differs from childpickup; 入った vagueenter replaced by 落ちた matchingGermanfell, オレンジ色 actualiro notorenjishoku.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. Colorの modifier/石ころが intransitivefallsubject/川に destination/落ちるplainpast versus 子供が agent/石ころを pickedobject/拾うGodanpast. ochita Ichidan, iro correct色 compoundhere, hiroimashita no macroinvented.",
+        "transitivity": "Colorの modifier/石ころが intransitivefallsubject/川に destination/落ちるplainpast versus 子供が agent/石ころを pickedobject/拾うGodanpast. ochita Ichidan, iro correct色 compoundhere, hiroimashita no macroinvented.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. Colorの modifier/石ころが intransitivefallsubject/川に destination/落ちるplainpast versus 子供が agent/石ころを pickedobject/拾うGodanpast. ochita Ichidan, iro correct色 compoundhere, hiroimashita no macroinvented.",
+        "level": "frequency: an unlisted single word rarer than 95% of listed N5-N3 words moves one band harder; Zipf 2.9",
+        "carriedOver": "All fields except level are copied unchanged from 075b-full-n5-1046; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "682b0935b3013382c96d4a4d8ebdb11bcc990584d2f2b88cde7104c92e29c5bf",
+        "approvalHash": "9b1b4b990c602c1b1ec434bcff06e89bac041684e1039ea08a365ce2501dcbcd"
+      }
+    },
+    {
+      "id": "vocab-n5:1056",
+      "revisionId": "levels-2026-11-vocab-n5-1056",
+      "state": "accepted",
+      "predecessorHash": "2255aa132cebbd7246c0182a95dc8d37511929a73e60e64312cee09cf8bd38a1",
+      "originalHash": "2255aa132cebbd7246c0182a95dc8d37511929a73e60e64312cee09cf8bd38a1",
+      "predecessorRevisionHash": "4c8646def6f9f4ce8c2b5746b8b525013f0d26bdbb55a0863e200a83a3cbc2f8",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075b-full-n5-1056; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1056",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n3.csv SHA256 bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n3.csv#L1722; JMdict entry 1503000",
+          "finding": "分ける (わける) is listed at N3 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n3.csv SHA256 ba071571d344e60b0e1fd11cd2e98a6aaa04515361653ca45147129460531297",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n3.csv#L1197",
+          "finding": "分ける (わける) is listed at N3 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@282099244: 分ける/ワケル, Lemma 分ける, 動詞/一般/*/*, 下一段-カ行/終止形-一般, aType 2. 1503000/1 divideintoparts plus2 share/distribute explicitly selected; mediation/tie/saleetc excluded. Exact 下一段カterminal2. Sharingbetweentwopeople differs from dividingintothreeresultparts; wrong ninin replaced by futari.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@282099244",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exakte Form 分ける/ワケル, 動詞/一般/*/*, 下一段-カ行/終止形-一般, aType 2. 1503000/1 divideintoparts plus2 share/distribute explicitly selected; mediation/tie/saleetc excluded. Exact 下一段カterminal2. Sharingbetweentwopeople differs from dividingintothreeresultparts; wrong ninin replaced by futari.",
+            "match": {
+              "word": "分ける",
+              "reading": "わける",
+              "grammaticalForm": "動詞/一般/*/*; 下一段-カ行; 終止形-一般",
+              "sense": "分ける als teilen"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "teilen — 1503000/1 divideintoparts plus2 share/distribute explicitly selected; mediation/tie/saleetc excluded. Exact 下一段カterminal2. Sharingbetweentwopeople differs from dividingintothreeresultparts; wrong ninin replaced by futari.",
+        "japanese": "【削除された例文 192bcd0c92】 / ケーキを三つに分けましょう。 — パスタを dividedobject/二人で sharedparticipantcount/plainverb versus ケーキを object/三つに resultdivisions/Ichidanpolitevolitional分けましょう. futari, kēki/mashō macros and mittsu sokuon checked; no intrans分かれる conflation.",
+        "romanization": "[removed example 767557c8d4] / Kēki o mittsu ni wakemashō. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "[entfernter Beispielsatz 9bf1dfd666] / Teilen wir den Kuchen in drei Stücke. — パスタを dividedobject/二人で sharedparticipantcount/plainverb versus ケーキを object/三つに resultdivisions/Ichidanpolitevolitional分けましょう. futari, kēki/mashō macros and mittsu sokuon checked; no intrans分かれる conflation.",
+        "contexts": [
+          "Pasta zwischen zwei Personen teilen",
+          "Kuchen in drei Stücke aufteilen vorschlagen"
+        ],
+        "lexical": "1503000/1 divideintoparts plus2 share/distribute explicitly selected; mediation/tie/saleetc excluded. Exact 下一段カterminal2. Sharingbetweentwopeople differs from dividingintothreeresultparts; wrong ninin replaced by futari.",
+        "register": "First plaindescriptionofjointsharing, second politevolitional proposal.",
+        "transitivity": "パスタを dividedobject/二人で sharedparticipantcount/plainverb versus ケーキを object/三つに resultdivisions/Ichidanpolitevolitional分けましょう. futari, kēki/mashō macros and mittsu sokuon checked; no intrans分かれる conflation.",
+        "conjugation": "Kartenwortart Verb; Wortformen und begleitende Verben/Adjektive einzeln geprüft. パスタを dividedobject/二人で sharedparticipantcount/plainverb versus ケーキを object/三つに resultdivisions/Ichidanpolitevolitional分けましょう. futari, kēki/mashō macros and mittsu sokuon checked; no intrans分かれる conflation.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 075b-full-n5-1056; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "475bd06f9d8f39f75a2cde2d2bdc81e2be50456196f14cb08313ead4084df447",
+        "approvalHash": "b53791919490788d4e3581bf4a2adb4436ee957a0ecfd52b6a6145c9521a758c"
+      }
+    },
+    {
+      "id": "vocab-n5:1057",
+      "revisionId": "levels-2026-11-vocab-n5-1057",
+      "state": "accepted",
+      "predecessorHash": "31d5b7b5ed1cc1ac26f549f183f8850103b1e83134b1c6de0f21b48a3c93b0a1",
+      "originalHash": "31d5b7b5ed1cc1ac26f549f183f8850103b1e83134b1c6de0f21b48a3c93b0a1",
+      "predecessorRevisionHash": "32992c47235fcf1c09e7ffbd91a7eca50518471872b34aa8bed7bb12552f80b3",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 095a-spelling-1057; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1057",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n2.csv SHA256 42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n2.csv#L342; JMdict entry 1590820",
+          "finding": "代わる (かわる) is listed at N2 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n3.csv SHA256 ba071571d344e60b0e1fd11cd2e98a6aaa04515361653ca45147129460531297",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n3.csv#L662",
+          "finding": "代わる (かわる) is listed at N3 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@99908429: 代わる/カワル, Lemma 変わる, 動詞/一般/*/*, 五段-ラ行/終止形-一般, aType 0. 1590820/1 succeedingrelieving plus2 takingplaceofperson explicitlyselected, spellingnotesesp替わる/代わる inspected. Actual terminal代わる lemma変わる0 samecanonicalspellingcorrect. Substitutedphoneanswering differs from teacherrole replacement; oddtransitive-shiftobject removed.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@99908429",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exakte Form 代わる/カワル, 動詞/一般/*/*, 五段-ラ行/終止形-一般, aType 0. 1590820/1 succeedingrelieving plus2 takingplaceofperson explicitlyselected, spellingnotesesp替わる/代わる inspected. Actual terminal代わる lemma変わる0 samecanonicalspellingcorrect. Substitutedphoneanswering differs from teacherrole replacement; oddtransitive-shiftobject removed.",
+            "match": {
+              "word": "代わる",
+              "reading": "かわる",
+              "grammaticalForm": "動詞/一般/*/*; 五段-ラ行; 終止形-一般",
+              "sense": "代わる als die Stelle von jemandem einnehmen; abgelöst werden"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "die Stelle von jemandem einnehmen; abgelöst werden — 1590820/1 succeedingrelieving plus2 takingplaceofperson explicitlyselected, spellingnotesesp替わる/代わる inspected. Actual terminal代わる lemma変わる0 samecanonicalspellingcorrect. Substitutedphoneanswering differs from teacherrole replacement; oddtransitive-shiftobject removed.",
+        "japanese": "母に代わって、私が電話に出ました。 / 先生が代わりました。 — 母に replacedperson/代わって Godanて representation/私が actor/電話に出る answercall versus 先生が replacementsubject/Godanpolitepast. kawatte sokuon, Sensei ei, intranswordnotmistakenfortransitive代える.",
+        "romanization": "Haha ni kawatte, watashi ga denwa ni demashita. / Sensei ga kawarimashita. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "Ich habe anstelle meiner Mutter den Anruf entgegengenommen. / Eine andere Person hat die Lehrerrolle übernommen. — 母に replacedperson/代わって Godanて representation/私が actor/電話に出る answercall versus 先生が replacementsubject/Godanpolitepast. kawatte sokuon, Sensei ei, intranswordnotmistakenfortransitive代える.",
+        "contexts": [
+          "Anstelle der Mutter einen Anruf annehmen",
+          "Wechsel der Lehrerperson berichten"
+        ],
+        "lexical": "Raw1590820 v5r/vi1/2: teacher role replaced versus temporarily answering telephone in mothers place. Explicit esp代わる/代る sense2, no homophone変わる semantic substitution or exchangedmoney sense3. Haha ni kawatte/watashi ga denwa ni demashita versus sensei ga kawarimashita, full German role changes accurate. Existing godan and促音て kawatte/causative-passive variant retained.",
+        "register": "代わる ist ein intransitives Godan-Verb: 代わります, 代わって. 先生が代わる sagt, dass eine andere Person die Lehrerrolle übernimmt. 母に代わって nennt die Mutter als Person, deren Stelle man vorübergehend einnimmt. Die Schreibung 代わる hebt häufig eine Vertretung hervor; die Bedeutung ergibt sich aus dem ganzen Satz. 代る ist eine weitere verzeichnete Schreibung für diese Vertretungs- und Ablösungsbedeutung.",
+        "transitivity": "母に replacedperson/代わって Godanて representation/私が actor/電話に出る answercall versus 先生が replacementsubject/Godanpolitepast. kawatte sokuon, Sensei ei, intranswordnotmistakenfortransitive代える.",
+        "conjugation": "Kartenwortart Verb; Wortformen und begleitende Verben/Adjektive einzeln geprüft. 母に replacedperson/代わって Godanて representation/私が actor/電話に出る answercall versus 先生が replacementsubject/Godanpolitepast. kawatte sokuon, Sensei ei, intranswordnotmistakenfortransitive代える.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 095a-spelling-1057; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "1b55583ae56ba3dd5a29108351d7597f4cbc12e25b0c370ba4a4e1c8517c8c10",
+        "approvalHash": "b94b0b6e4b0c968b243da5d9dc0f6bbfa33febaff692fe170640b044a08e8bda"
+      }
+    },
+    {
+      "id": "vocab-n5:1058",
+      "revisionId": "levels-2026-11-vocab-n5-1058",
+      "state": "accepted",
+      "predecessorHash": "718ab00154be9640f2a9a4b29d9d0d2bbb7d08f87529e674e7aadb7d12d628d8",
+      "originalHash": "718ab00154be9640f2a9a4b29d9d0d2bbb7d08f87529e674e7aadb7d12d628d8",
+      "predecessorRevisionHash": "5f86132a1c8369e59002ca5e72378b1bb91ca9e5d511a9f185549f432a8320d8",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1058; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1058",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n3.csv SHA256 bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n3.csv#L331; JMdict entry 1281000",
+          "finding": "考え (かんがえ) is listed at N3 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n3.csv SHA256 ba071571d344e60b0e1fd11cd2e98a6aaa04515361653ca45147129460531297",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n3.csv#L665",
+          "finding": "考え (かんがえ) is listed at N3 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@100012235: 考え/カンガエ, Lemma 考え, 名詞/普通名詞/一般/*, */*, aType 3. 1281000/1 thought plus2 idea plus3 intention selected; hope5notclaimed. Exactnominal考え3, truncated考えるinflections3,4 rejected. Lackofuniversityentryintention differs from presentideaannouncement, meaningprecisioncoversretained functions.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@100012235",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              3
+            ],
+            "finding": "Exakte Form 考え/カンガエ, 名詞/普通名詞/一般/*, */*, aType 3. 1281000/1 thought plus2 idea plus3 intention selected; hope5notclaimed. Exactnominal考え3, truncated考えるinflections3,4 rejected. Lackofuniversityentryintention differs from presentideaannouncement, meaningprecisioncoversretained functions.",
+            "match": {
+              "word": "考え",
+              "reading": "かんがえ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "考え als Gedanke, Idee; Absicht"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Gedanke, Idee; Absicht — 1281000/1 thought plus2 idea plus3 intention selected; hope5notclaimed. Exactnominal考え3, truncated考えるinflections3,4 rejected. Lackofuniversityentryintention differs from presentideaannouncement, meaningprecisioncoversretained functions.",
+        "japanese": "【削除された例文 69fde906b2】 / いい考えがあります。 — 大学に enrollmentdestination/入学する attributiveintentclause/考えは negativesubject versus いい modifiesidea/考えが existingsubject. nyūgaku macro fixed, kangae fourmoras distinctshortae, Ichidanverbnotnounconjugated.",
+        "romanization": "[removed example 4085ae5827] / Ii kangae ga arimasu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "[entfernter Beispielsatz ba2c80079b] / Ich habe eine gute Idee. — 大学に enrollmentdestination/入学する attributiveintentclause/考えは negativesubject versus いい modifiesidea/考えが existingsubject. nyūgaku macro fixed, kangae fourmoras distinctshortae, Ichidanverbnotnounconjugated.",
+        "contexts": [
+          "Keine Absicht zur Einschreibung an einer Universität haben",
+          "Gute Idee ankündigen"
+        ],
+        "lexical": "1281000/1 thought plus2 idea plus3 intention selected; hope5notclaimed. Exactnominal考え3, truncated考えるinflections3,4 rejected. Lackofuniversityentryintention differs from presentideaannouncement, meaningprecisioncoversretained functions.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 大学に enrollmentdestination/入学する attributiveintentclause/考えは negativesubject versus いい modifiesidea/考えが existingsubject. nyūgaku macro fixed, kangae fourmoras distinctshortae, Ichidanverbnotnounconjugated.",
+        "transitivity": "大学に enrollmentdestination/入学する attributiveintentclause/考えは negativesubject versus いい modifiesidea/考えが existingsubject. nyūgaku macro fixed, kangae fourmoras distinctshortae, Ichidanverbnotnounconjugated.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. 大学に enrollmentdestination/入学する attributiveintentclause/考えは negativesubject versus いい modifiesidea/考えが existingsubject. nyūgaku macro fixed, kangae fourmoras distinctshortae, Ichidanverbnotnounconjugated.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1058; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "b93202529ca2bb45cc6ff557498f81433eb5442a561f43fb4d72f256c6e5e257",
+        "approvalHash": "62dc12c60c813d33cdbb1c2b1030bf6ec9974e141e6a9b0095906a543a7a7db0"
+      }
+    },
+    {
+      "id": "vocab-n5:1059",
+      "revisionId": "levels-2026-11-vocab-n5-1059",
+      "state": "accepted",
+      "predecessorHash": "68f41d50914a8a2ec1fc2e634cffc8de6679bb83f62c42a025ac2248f22172a3",
+      "originalHash": "68f41d50914a8a2ec1fc2e634cffc8de6679bb83f62c42a025ac2248f22172a3",
+      "predecessorRevisionHash": "6653e2c6902cc62ce3283d9c2813d4e553d5d6bbf567586fb9fd26b4d8c54a1a",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 128a-role-and-spelling-1059; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1059",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n3.csv SHA256 bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n3.csv#L657; JMdict entry 2101130",
+          "finding": "〜氏 (し) is listed at N3 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Personally reread both current original1059 honorificname examples with田中氏の book attribution and山田氏が speech agent, allJP/German/Hepburn and notes. Complete original2101130 suffix1 Mr/Mrs/Ms supports this role, while clan noun2 receives its own new N3 card. Existing literal氏 alias alreadycovered. Current bound title accent remains investigatedunknown; directly reread complete133715529 suffixaType* and reject distinct free-noun133715406aType1. Add stablehonorific-name-suffix senseKey to protect identity in normalization; immutablehead〜氏/し/N5 and currentpitch preserved. Renew existingMaster氏し#1 with exact new targethash and two actual approvals; no silent earlierbinding rewrite.",
+        "evidence": [
+          {
+            "source": "NINJAL UniDic-cwj",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Actual canonical 氏/シ suffix sys.dic@133715529 接尾辞名詞的一般 has aType*. Independent noun 氏/シ @133715406 aType1 does not attest the nominal name suffix; no name-compound contour computed."
+          },
+          {
+            "source": "OJAD — University of Tokyo",
+            "version": "Saved UTF-8 HTML SHA256 f1015e0ebfeb0b4e793cd327723ac653596e7e4102a01d9ba6d2e14a03f49832",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E3%80%9C%E6%B0%8F",
+            "attribution": "OJAD, University of Tokyo",
+            "finding": "Saved query returns no complete 〜氏 numeric lexical result. No shortened otherform accepted."
+          },
+          {
+            "source": "WaniKani — original lexical publication",
+            "version": "Saved UTF-8 HTML SHA256 b9f45c1bc777d10726783a028a3d41954b9c1d66bf025949e56b7a0cfdee85c8",
+            "locator": "https://www.wanikani.com/vocabulary/%E3%80%9C%E6%B0%8F",
+            "attribution": "Tofugu LLC; no audio copied",
+            "finding": "Actual original full 〜氏/し and lexical role inspected, includesprefixslot whereapplicable. Tokyo audio labels contain no numeric contour; unknown honest."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "-Herr, -Frau (formeller Namenszusatz); Personally reread both current original1059 honorificname examples with田中氏の book attribution and山田氏が speech agent, allJP/German/Hepburn and notes. Complete original2101130 suffix1 Mr/Mrs/Ms supports this role, while clan noun2 receives its own new N3 card. Existing literal氏 alias alreadycovered. Current bound title accent remains investigatedunknown; directly reread complete133715529 suffixaType* and reject distinct free-noun133715406aType1. Add stablehonorific-name-suffix senseKey to protect identity in normalization; immutablehead〜氏/し/N5 and currentpitch preserved. Renew existingMaster氏し#1 with exact new targethash and two actual approvals; no silent earlierbinding rewrite.",
+        "japanese": "田中氏の本を読みました。 / 山田氏がスピーチをしました。",
+        "romanization": "Tanaka-shi no hon o yomimashita. / Yamada-shi ga supīchi o shimashita.",
+        "translation": "Ich habe das Buch von Herrn Tanaka gelesen. / Herr Yamada hielt eine Rede.",
+        "contexts": [
+          "Buch eines formell benannten Autors lesen",
+          "Rede einer formell benannten Person berichten"
+        ],
+        "lexical": "Personally reread both current original1059 honorificname examples with田中氏の book attribution and山田氏が speech agent, allJP/German/Hepburn and notes. Complete original2101130 suffix1 Mr/Mrs/Ms supports this role, while clan noun2 receives its own new N3 card. Existing literal氏 alias alreadycovered. Current bound title accent remains investigatedunknown; directly reread complete133715529 suffixaType* and reject distinct free-noun133715406aType1. Add stablehonorific-name-suffix senseKey to protect identity in normalization; immutablehead〜氏/し/N5 and currentpitch preserved. Renew existingMaster氏し#1 with exact new targethash and two actual approvals; no silent earlierbinding rewrite.",
+        "register": "〜氏 ist ein formeller Zusatz nach einem Namen, besonders in geschriebenen Berichten: 田中氏. Er kann sich auf Männer oder Frauen beziehen. 〜 markiert hier die Stelle für den Namen. Im normalen direkten Ansprechen verwendet man eher さん. Nach dem ganzen Namen samt 氏 folgen Partikeln wie が oder の. Die Schreibung ohne den Platzhalter lautet 氏; 〜 steht hier für den vorangehenden Namen. Die selbstständige Bedeutung „Familienverband“ gehört zu einem anderen Gebrauch von 氏.",
+        "transitivity": "Bound honorific name suffix; adjacent attributionの and subjectが read.",
+        "conjugation": "No conjugation on this head; all surrounding verb forms and contractions read.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 128a-role-and-spelling-1059; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "618d47e98487500d944f42283965b3e0b54d7ea29f82ae5ddf185bf818621e1e",
+        "approvalHash": "66589b6183efb0e1ede8db3cc6d6ee4f604512fcbfc0e7a8a299219116b9c341"
+      }
+    },
+    {
+      "id": "vocab-n5:1060",
+      "revisionId": "levels-2026-11-vocab-n5-1060",
+      "state": "accepted",
+      "predecessorHash": "1a3029e8480d90dc560e8db06695788731995e6fda9d775501fe99cb7cf8438c",
+      "originalHash": "1a3029e8480d90dc560e8db06695788731995e6fda9d775501fe99cb7cf8438c",
+      "predecessorRevisionHash": "f6f0c99bdc5762a12cf2388d6fcad4020522bcb15269e8cf8e874c764882c5cd",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1060; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder); capped from N2",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1060",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading. The evidence gives N2; moves are capped at two levels."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n2.csv SHA256 42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n2.csv#L702; JMdict entry 1311060",
+          "finding": "氏名 (しめい) is listed at N2 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n2.csv SHA256 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n2.csv#L808",
+          "finding": "氏名 (しめい) is listed at N2 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@138372334: 氏名/シメイ, Lemma 氏名, 名詞/普通名詞/一般/*, */*, aType 1. 1311060/1 fullname noun; exactordinary1 corrects0. Forminputrequest contrasts with unknownidentity statement, duplicatehandwritingrequest removed. Vollstaendiger→vollständiger spelling repaired.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@138372334",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exakte Form 氏名/シメイ, 名詞/普通名詞/一般/*, */*, aType 1. 1311060/1 fullname noun; exactordinary1 corrects0. Forminputrequest contrasts with unknownidentity statement, duplicatehandwritingrequest removed. Vollstaendiger→vollständiger spelling repaired.",
+            "match": {
+              "word": "氏名",
+              "reading": "しめい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "氏名 als vollständiger Name"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "vollständiger Name — 1311060/1 fullname noun; exactordinary1 corrects0. Forminputrequest contrasts with unknownidentity statement, duplicatehandwritingrequest removed. Vollstaendiger→vollständiger spelling repaired.",
+        "japanese": "【削除された例文 9372dbf8cd】 / その人の氏名は分かりません。 — 氏名を inputobject/入力するterequest versus その人の namepossession/氏名は negativeknowingtopic/分かるpolitenegative. nyūryoku macro, shimei ei preserved, nominativenameabsence notallinformationaboutpersonunknown.",
+        "romanization": "[removed example a21e31c231] / Sono hito no shimei wa wakarimasen. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "[entfernter Beispielsatz b82d6a3260] / Ich kenne den vollständigen Namen dieser Person nicht. — 氏名を inputobject/入力するterequest versus その人の namepossession/氏名は negativeknowingtopic/分かるpolitenegative. nyūryoku macro, shimei ei preserved, nominativenameabsence notallinformationaboutpersonunknown.",
+        "contexts": [
+          "Vollständigen Namen eingeben lassen",
+          "Unbekannten vollständigen Namen einer Person nennen"
+        ],
+        "lexical": "1311060/1 fullname noun; exactordinary1 corrects0. Forminputrequest contrasts with unknownidentity statement, duplicatehandwritingrequest removed. Vollstaendiger→vollständiger spelling repaired.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 氏名を inputobject/入力するterequest versus その人の namepossession/氏名は negativeknowingtopic/分かるpolitenegative. nyūryoku macro, shimei ei preserved, nominativenameabsence notallinformationaboutpersonunknown.",
+        "transitivity": "氏名を inputobject/入力するterequest versus その人の namepossession/氏名は negativeknowingtopic/分かるpolitenegative. nyūryoku macro, shimei ei preserved, nominativenameabsence notallinformationaboutpersonunknown.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. 氏名を inputobject/入力するterequest versus その人の namepossession/氏名は negativeknowingtopic/分かるpolitenegative. nyūryoku macro, shimei ei preserved, nominativenameabsence notallinformationaboutpersonunknown.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder); capped from N2",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1060; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "347225107616d5f3e069637b7f286bc3aff8e8382ab8eadcc2e4747e8f697263",
+        "approvalHash": "6b0829fdc4e9abfd8c8bfc1a4258bb7396a3a3b792584ed9be7a8d3f0842ba53"
+      }
+    },
+    {
+      "id": "vocab-n5:1061",
+      "revisionId": "levels-2026-11-vocab-n5-1061",
+      "state": "accepted",
+      "predecessorHash": "277b1181973a12d6fe5e5af92e45178cc4730a1216d9bbbd34833b5315684eea",
+      "originalHash": "277b1181973a12d6fe5e5af92e45178cc4730a1216d9bbbd34833b5315684eea",
+      "predecessorRevisionHash": "188d9bd80151f588d2def7231670430b81a7816d19917d7514ec703c1da2badc",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1061; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1061",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n3.csv SHA256 bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n3.csv#L635; JMdict entry 1298960",
+          "finding": "〜札 (さつ) is listed at N3 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Actual1298960/1 札さつ banknote n/n-suf whole source selected, not tag/charmふだ1298970. Nominal suffix→Nomen corrects Partikel; numericcompound is counted枚 notsuffix札counter. Walletinventory differs from changingbigdenominationrequest; no suffixnumericaccentguessed. No compound or prefixed phrase transferred to isolated suffix; whole form must be attested.",
+        "evidence": [
+          {
+            "source": "NINJAL UniDic-cwj",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Canonical 札/サツ @131438814 is ordinary free noun aType0; no separate complete-suffix contour is printed. Do not transfer that free-noun contour to amounts ending in札."
+          },
+          {
+            "source": "OJAD — University of Tokyo",
+            "version": "Saved UTF-8 HTML SHA256 7475c38cd48681c78a7c7000792ef39b3e8d62b60abdbef6174f70790922f2fd",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E3%80%9C%E6%9C%AD",
+            "attribution": "OJAD, University of Tokyo",
+            "finding": "Saved query returns no complete 〜札 numeric lexical result. No shortened otherform accepted."
+          },
+          {
+            "source": "WaniKani — original lexical publication",
+            "version": "Saved UTF-8 HTML SHA256 386b89700ea3404de718f96b1e9956fcef377d407d55b0c2f3bc7ee1fc15138e",
+            "locator": "https://www.wanikani.com/vocabulary/%E3%80%9C%E6%9C%AD",
+            "attribution": "Tofugu LLC; no audio copied",
+            "finding": "Actual original full 〜札/さつ and lexical role inspected, includesprefixslot whereapplicable. Tokyo audio labels contain no numeric contour; unknown honest."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "-schein (Banknote) — Actual1298960/1 札さつ banknote n/n-suf whole source selected, not tag/charmふだ1298970. Nominal suffix→Nomen corrects Partikel; numericcompound is counted枚 notsuffix札counter. Walletinventory differs from changingbigdenominationrequest; no suffixnumericaccentguessed.",
+        "japanese": "財布に千円札が二枚あります。 / 一万円札を崩してください。 — 財布に place/千円札が contents/二枚 count versus 一万円札を changednoteobject/Godan崩すて崩してrequest. sen’ensatsu/ichiman’ensatsu moraicn beforee explicit; saifu ai, kuzushite correctshite.",
+        "romanization": "Saifu ni sen’ensatsu ga nimai arimasu. / Ichiman’ensatsu o kuzushite kudasai. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft. Kopfwort -satsu ebenfalls geprüft.",
+        "translation": "In meinem Portemonnaie sind zwei Tausend-Yen-Scheine. / Bitte wechseln Sie den Zehntausend-Yen-Schein. — 財布に place/千円札が contents/二枚 count versus 一万円札を changednoteobject/Godan崩すて崩してrequest. sen’ensatsu/ichiman’ensatsu moraicn beforee explicit; saifu ai, kuzushite correctshite.",
+        "contexts": [
+          "Zwei Tausend-Yen-Scheine im Portemonnaie zählen",
+          "Wechseln eines Zehntausend-Yen-Scheins erbitten"
+        ],
+        "lexical": "Actual1298960/1 札さつ banknote n/n-suf whole source selected, not tag/charmふだ1298970. Nominal suffix→Nomen corrects Partikel; numericcompound is counted枚 notsuffix札counter. Walletinventory differs from changingbigdenominationrequest; no suffixnumericaccentguessed.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 財布に place/千円札が contents/二枚 count versus 一万円札を changednoteobject/Godan崩すて崩してrequest. sen’ensatsu/ichiman’ensatsu moraicn beforee explicit; saifu ai, kuzushite correctshite.",
+        "transitivity": "財布に place/千円札が contents/二枚 count versus 一万円札を changednoteobject/Godan崩すて崩してrequest. sen’ensatsu/ichiman’ensatsu moraicn beforee explicit; saifu ai, kuzushite correctshite.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. 財布に place/千円札が contents/二枚 count versus 一万円札を changednoteobject/Godan崩すて崩してrequest. sen’ensatsu/ichiman’ensatsu moraicn beforee explicit; saifu ai, kuzushite correctshite.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1061; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "840b4b8ef2f0e4dde8f5532c2fa29a1acbc0983a36911b7ef1bf6b9fdc963c83",
+        "approvalHash": "e03ac55042f1c1fbb1a72a79d35814e11258ad8ec0de020ddde00d7309fc50eb"
+      }
+    },
+    {
+      "id": "vocab-n5:1063",
+      "revisionId": "levels-2026-11-vocab-n5-1063",
+      "state": "accepted",
+      "predecessorHash": "b74f7b7e58118fbe4cff63384d17706367f316e233a6496cff19dbc2127db9fc",
+      "originalHash": "b74f7b7e58118fbe4cff63384d17706367f316e233a6496cff19dbc2127db9fc",
+      "predecessorRevisionHash": "2e01eef7a6dcaed683e1aaadbc29ea0e8894b6c95e86dafcedde5c80472671a8",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N4 by rule \"textbook\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1063; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "textbook: taught in a beginner textbook (Minna no Nihongo I / Genki lessons 0-12 = N5; Minna no Nihongo II / Genki 13-23 = N4); Minna no Nihongo II lesson 29",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1063",
+          "finding": "N5 → N4 by rule \"textbook\": taught in a beginner textbook (Minna no Nihongo I / Genki lessons 0-12 = N5; Minna no Nihongo II / Genki 13-23 = N4)."
+        },
+        {
+          "source": "Minna no Nihongo Shokyu I & II vocabulary with lesson numbers (vitto4/MinnaNoDS)",
+          "version": "minna-no-ds.yaml SHA256 3d7ecef4b2b0ae188b456c0301eb0db806db6604eed65b7fd6507063a86d6f8f",
+          "attribution": "Vocabulary of Minna no Nihongo (3A Corporation), compiled by vitto4; no licence stated, cited only",
+          "locator": "https://github.com/vitto4/MinnaNoDS; Minna no Nihongo II, lesson 29 (exact match)",
+          "finding": "この辺 is taught in Minna no Nihongo II lesson 29 (Lessons 1-25 (Shokyu I) = N5, lessons 26-50 (Shokyu II) = N4)."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Actual OJAD wholeこの辺こ/の/へ/ん displaysnopeak, highplainのへん:0. Prefixこのincluded, not derived辺base.",
+        "evidence": [
+          {
+            "source": "OJAD — University of Tokyo",
+            "version": "Saved whole-form UTF-8 HTML SHA256 72b97c405791df28af7d7ac013a9ad41a51eff0026e791bf1a1803002a08a71e",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E3%81%93%E3%81%AE%E8%BE%BA#dictionary-form",
+            "attribution": "OJAD, University of Tokyo; accent facts cited without copying audio",
+            "patterns": [
+              0
+            ],
+            "finding": "Actual OJAD wholeこの辺こ/の/へ/ん displaysnopeak, highplainのへん:0. Prefixこのincluded, not derived辺base.",
+            "match": {
+              "word": "この辺",
+              "reading": "このへん",
+              "grammaticalForm": "Nomen; exact complete dictionary form",
+              "sense": "この辺 als diese Gegend"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "diese Gegend — 1004750/1 thisarea/aroundhere noun, extent2excluded; actualcomplete OJAD0. Adjektiv→Nomen, mistakenexampleatari correctedcanonicalhen. Populationassessment versus placeamenityquery distinct.",
+        "japanese": "【削除された例文 a8fa381c2e】 / この辺にコンビニはありますか。 — この辺topic/人が subject少ない versus この辺に existencelocation/コンビニは thematicquery. sukunai desu spacingfixed, konbini modifiedn retained and kono hen phrasebound.",
+        "romanization": "[removed example ccb15606de] / Kono hen ni konbini wa arimasu ka. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft. Kopfwort kono hen ebenfalls geprüft.",
+        "translation": "[entfernter Beispielsatz a2db161066] / Gibt es in dieser Gegend einen Convenience-Store? — この辺topic/人が subject少ない versus この辺に existencelocation/コンビニは thematicquery. sukunai desu spacingfixed, konbini modifiedn retained and kono hen phrasebound.",
+        "contexts": [
+          "Menschenzahl in der Umgebung beurteilen",
+          "Laden in der Umgebung erfragen"
+        ],
+        "lexical": "1004750/1 thisarea/aroundhere noun, extent2excluded; actualcomplete OJAD0. Adjektiv→Nomen, mistakenexampleatari correctedcanonicalhen. Populationassessment versus placeamenityquery distinct.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. この辺topic/人が subject少ない versus この辺に existencelocation/コンビニは thematicquery. sukunai desu spacingfixed, konbini modifiedn retained and kono hen phrasebound.",
+        "transitivity": "この辺topic/人が subject少ない versus この辺に existencelocation/コンビニは thematicquery. sukunai desu spacingfixed, konbini modifiedn retained and kono hen phrasebound.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. この辺topic/人が subject少ない versus この辺に existencelocation/コンビニは thematicquery. sukunai desu spacingfixed, konbini modifiedn retained and kono hen phrasebound.",
+        "level": "textbook: taught in a beginner textbook (Minna no Nihongo I / Genki lessons 0-12 = N5; Minna no Nihongo II / Genki 13-23 = N4); Minna no Nihongo II lesson 29",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1063; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "122074a74628ad1a055f1eec32aa5a8b75e7ca4d34245680887897fd9b8498bf",
+        "approvalHash": "0d97a720b5330ffd286083e44c496a3eeb4515ab9658e1e0e1fe0d7bf1bffc96"
+      }
+    },
+    {
+      "id": "vocab-n5:1065",
+      "revisionId": "levels-2026-11-vocab-n5-1065",
+      "state": "accepted",
+      "predecessorHash": "6c20fa79a10d87cd3661a0d87b218fd18ffb3ccd1a83ce009433b06d68768415",
+      "originalHash": "6c20fa79a10d87cd3661a0d87b218fd18ffb3ccd1a83ce009433b06d68768415",
+      "predecessorRevisionHash": "eab52e584d796a0cab5334fed5368883e0da627eb3c207d8653a525283eb3128",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N4 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1065; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N4 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1065",
+          "finding": "N5 → N4 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n4.csv SHA256 a14dcc7fdc02259b22331a486c6ff66df74c16472c8aeb5a0ebe7e5fa8ee8eb4",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n4.csv#L37; JMdict entry 1155120",
+          "finding": "〜以上 (いじょう) is listed at N4 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Actual whole1155120/1 以上いじょう nominalnumbersuffix inclusiveatleast explicitlyselected; ~ slotnotation notactualdictionarycharacter, no beyond2 or thatsall5 claims. Priceacceptance differs from ageeligibilitycondition. Exactsuffixpitch notattested independentofprecedingcounter, unknown replaces0. No compound or prefixed phrase transferred to isolated suffix; whole form must be attested.",
+        "evidence": [
+          {
+            "source": "NINJAL UniDic-cwj",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Canonical 以上/イジョウ @54817799 is nominal-adverbial aType1; no complete amount-plus-以上 contour is printed. That isolated-word contour is not an independently attested slot-suffix pattern."
+          },
+          {
+            "source": "OJAD — University of Tokyo",
+            "version": "Saved UTF-8 HTML SHA256 8ac3edfdf3d460a0b018985bda7d685b64aee756cab17ce5da81aff0bfb28a31",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E3%80%9C%E4%BB%A5%E4%B8%8A",
+            "attribution": "OJAD, University of Tokyo",
+            "finding": "Saved query returns no complete 〜以上 numeric lexical result. No shortened otherform accepted."
+          },
+          {
+            "source": "WaniKani — original lexical publication",
+            "version": "Saved UTF-8 HTML SHA256 bd13c8b491a668c8bd023a02609256af61117e42121bb62eea7306422374a8e8",
+            "locator": "https://www.wanikani.com/vocabulary/%E3%80%9C%E4%BB%A5%E4%B8%8A",
+            "attribution": "Tofugu LLC; no audio copied",
+            "finding": "Actual original full 〜以上/いじょう and lexical role inspected, includesprefixslot whereapplicable. Tokyo audio labels contain no numeric contour; unknown honest."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "oder mehr — Actual whole1155120/1 以上いじょう nominalnumbersuffix inclusiveatleast explicitlyselected; ~ slotnotation notactualdictionarycharacter, no beyond2 or thatsall5 claims. Priceacceptance differs from ageeligibilitycondition. Exactsuffixpitch notattested independentofprecedingcounter, unknown replaces0.",
+        "japanese": "【削除された例文 91e3ea3271】 / 十八歳以上の方だけ入れます。 — 一万円以上の minimumpriceattributive/でも acceptancecontrast/いいです versus 十八歳以上の方 nominalpersonrestriction/だけ limitedentry/入るpotential入れるpolite. ijō macro/Jūhassai doubleconsonant/hairemasu potential permission context checked.",
+        "romanization": "[removed example b4ceca029b] / Jūhassai ijō no kata dake hairemasu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft. Kopfwort -ijō ebenfalls geprüft.",
+        "translation": "[entfernter Beispielsatz ed50666afb] / Nur Personen ab achtzehn Jahren dürfen eintreten. — 一万円以上の minimumpriceattributive/でも acceptancecontrast/いいです versus 十八歳以上の方 nominalpersonrestriction/だけ limitedentry/入るpotential入れるpolite. ijō macro/Jūhassai doubleconsonant/hairemasu potential permission context checked.",
+        "contexts": [
+          "Hotelpreis ab zehntausend Yen akzeptieren",
+          "Mindestalter achtzehn als Eintrittsbedingung nennen"
+        ],
+        "lexical": "Actual whole1155120/1 以上いじょう nominalnumbersuffix inclusiveatleast explicitlyselected; ~ slotnotation notactualdictionarycharacter, no beyond2 or thatsall5 claims. Priceacceptance differs from ageeligibilitycondition. Exactsuffixpitch notattested independentofprecedingcounter, unknown replaces0.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 一万円以上の minimumpriceattributive/でも acceptancecontrast/いいです versus 十八歳以上の方 nominalpersonrestriction/だけ limitedentry/入るpotential入れるpolite. ijō macro/Jūhassai doubleconsonant/hairemasu potential permission context checked.",
+        "transitivity": "一万円以上の minimumpriceattributive/でも acceptancecontrast/いいです versus 十八歳以上の方 nominalpersonrestriction/だけ limitedentry/入るpotential入れるpolite. ijō macro/Jūhassai doubleconsonant/hairemasu potential permission context checked.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. 一万円以上の minimumpriceattributive/でも acceptancecontrast/いいです versus 十八歳以上の方 nominalpersonrestriction/だけ limitedentry/入るpotential入れるpolite. ijō macro/Jūhassai doubleconsonant/hairemasu potential permission context checked.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N4 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1065; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "ffb310fa3f2ee14aedccc585f89712401856d2522cec98ffaf54fe2373a02727",
+        "approvalHash": "f7bd6f346959569c6254a68d5ad1708f91c34d29011c863ba0c2e016b7668ee9"
+      }
+    },
+    {
+      "id": "vocab-n5:1066",
+      "revisionId": "levels-2026-11-vocab-n5-1066",
+      "state": "accepted",
+      "predecessorHash": "6940cd0b27edb31f0e1c1c8d14b5113f22cd94b12d768d238a6ac2ff026c490f",
+      "originalHash": "6940cd0b27edb31f0e1c1c8d14b5113f22cd94b12d768d238a6ac2ff026c490f",
+      "predecessorRevisionHash": "aa76fe5e5eda306e114c7769f1ef799e202299bb34305c7c281abe03ca7e82ed",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1066; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1066",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n3.csv SHA256 bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n3.csv#L140; JMdict entry 1319750",
+          "finding": "失う (うしなう) is listed at N3 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n3.csv SHA256 ba071571d344e60b0e1fd11cd2e98a6aaa04515361653ca45147129460531297",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n3.csv#L444",
+          "finding": "失う (うしなう) is listed at N3 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@61878878: 失う/ウシナウ, Lemma 失う, 動詞/一般/*/*, 五段-ワア行/終止形-一般, aType 0. 1319750/1 loseobject only; chance2 excluded and final learner note restricted to objects/trust. ExactGodanワアterminal0. Friendstrustloss versus desireavoidlosingvaluedthing distinct; genericjump-healthcausation removed.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@61878878",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exakte Form 失う/ウシナウ, 動詞/一般/*/*, 五段-ワア行/終止形-一般, aType 0. 1319750/1 loseobject only; chance2 excluded and final learner note restricted to objects/trust. ExactGodanワアterminal0. Friendstrustloss versus desireavoidlosingvaluedthing distinct; genericjump-healthcausation removed.",
+            "match": {
+              "word": "失う",
+              "reading": "うしなう",
+              "grammaticalForm": "動詞/一般/*/*; 五段-ワア行; 終止形-一般",
+              "sense": "失う als verlieren"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "verlieren — 1319750/1 loseobject only; chance2 excluded and final learner note restricted to objects/trust. ExactGodanワアterminal0. Friendstrustloss versus desireavoidlosingvaluedthing distinct; genericjump-healthcausation removed.",
+        "japanese": "彼は友達の信頼を失いました。 / 大切なものを失いたくないです。 — 友達の trustholder/信頼を lostobject/失うpolitepast versus 大切な attributedvaluedthing/ものを desiredlosstarget/失いたいnegative失いたくない. shinrai ai, ushinaimashita notpotential; ushinaitakunai oneadjectiveword.",
+        "romanization": "Kare wa tomodachi no shinrai o ushinaimashita. / Taisetsu na mono o ushinaitakunai desu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "Er hat das Vertrauen seines Freundes verloren. / Ich möchte nichts Wichtiges verlieren. — 友達の trustholder/信頼を lostobject/失うpolitepast versus 大切な attributedvaluedthing/ものを desiredlosstarget/失いたいnegative失いたくない. shinrai ai, ushinaimashita notpotential; ushinaitakunai oneadjectiveword.",
+        "contexts": [
+          "Verlust des Vertrauens eines Freundes berichten",
+          "Verlust wichtiger Dinge vermeiden wollen"
+        ],
+        "lexical": "1319750/1 loseobject only; chance2 excluded and final learner note restricted to objects/trust. ExactGodanワアterminal0. Friendstrustloss versus desireavoidlosingvaluedthing distinct; genericjump-healthcausation removed.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 友達の trustholder/信頼を lostobject/失うpolitepast versus 大切な attributedvaluedthing/ものを desiredlosstarget/失いたいnegative失いたくない. shinrai ai, ushinaimashita notpotential; ushinaitakunai oneadjectiveword.",
+        "transitivity": "友達の trustholder/信頼を lostobject/失うpolitepast versus 大切な attributedvaluedthing/ものを desiredlosstarget/失いたいnegative失いたくない. shinrai ai, ushinaimashita notpotential; ushinaitakunai oneadjectiveword.",
+        "conjugation": "Kartenwortart Verb; Wortformen und begleitende Verben/Adjektive einzeln geprüft. 友達の trustholder/信頼を lostobject/失うpolitepast versus 大切な attributedvaluedthing/ものを desiredlosstarget/失いたいnegative失いたくない. shinrai ai, ushinaimashita notpotential; ushinaitakunai oneadjectiveword.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1066; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "4aa8963d8e016cf13a722e6ae3e11257405e7f286feac754ec24551dcbe8d5d2",
+        "approvalHash": "1b872a53b6fda26a637f9c707631428f2380f5f220661ede414917429c1ce0ec"
+      }
+    },
+    {
+      "id": "vocab-n5:1067",
+      "revisionId": "levels-2026-11-vocab-n5-1067",
+      "state": "accepted",
+      "predecessorHash": "8ab143de6488eafa6bf7c6f06c3f597c1368a9efcf28859f1ce727cc0b121160",
+      "originalHash": "8ab143de6488eafa6bf7c6f06c3f597c1368a9efcf28859f1ce727cc0b121160",
+      "predecessorRevisionHash": "a66a57870a3fc388ac3c314a5e93ff88ac22ded9d60e71797f08395809005f3e",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N4 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1067; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N4 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1067",
+          "finding": "N5 → N4 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n4.csv SHA256 0e835f40a8d2a1f191d7aa499076002756fa099b95634758376f43c73793e9f6",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n4.csv#L58",
+          "finding": "失礼 (しつれい) is listed at N4 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@136406831: 失礼/シツレイ, Lemma 失礼, 名詞/普通名詞/サ変形状詞可能/*, */*, aType 2. 1320230/1 impolitenessn/na plus2 excuseme expression explicitlyselected, depart3notclaimed. Actualordinaryサ変形状詞可能noun2 supportsnafunction. Negativepersonassessment differs from politerequestprelude; fullword notshortenedformula variantproof.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@136406831",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exakte Form 失礼/シツレイ, 名詞/普通名詞/サ変形状詞可能/*, */*, aType 2. 1320230/1 impolitenessn/na plus2 excuseme expression explicitlyselected, depart3notclaimed. Actualordinaryサ変形状詞可能noun2 supportsnafunction. Negativepersonassessment differs from politerequestprelude; fullword notshortenedformula variantproof.",
+            "match": {
+              "word": "失礼",
+              "reading": "しつれい",
+              "grammaticalForm": "名詞/普通名詞/サ変形状詞可能/*; *; *",
+              "sense": "失礼 als unhöflich; Entschuldigung"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "unhöflich; Entschuldigung — 1320230/1 impolitenessn/na plus2 excuseme expression explicitlyselected, depart3notclaimed. Actualordinaryサ変形状詞可能noun2 supportsnafunction. Negativepersonassessment differs from politerequestprelude; fullword notshortenedformula variantproof.",
+        "japanese": "【削除された例文 bbcc38413a】 / 失礼ですが、お名前は何ですか。 — なんて exclamatorydegree/失礼な attributive/男nominalplaincopula versus nominalpolite失礼です+が prelude/お名前は question何. shitsurei conventionalei/onamae prefixbound and nandesuka politeform checked.",
+        "romanization": "[removed example 0991e6cc4f] / Shitsurei desu ga, onamae wa nan desu ka. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "[entfernter Beispielsatz da82103198] / Entschuldigen Sie, wie heißen Sie? — なんて exclamatorydegree/失礼な attributive/男nominalplaincopula versus nominalpolite失礼です+が prelude/お名前は question何. shitsurei conventionalei/onamae prefixbound and nandesuka politeform checked.",
+        "contexts": [
+          "Unhöfliches Verhalten eines Mannes bewerten",
+          "Persönliche Frage höflich einleiten"
+        ],
+        "lexical": "1320230/1 impolitenessn/na plus2 excuseme expression explicitlyselected, depart3notclaimed. Actualordinaryサ変形状詞可能noun2 supportsnafunction. Negativepersonassessment differs from politerequestprelude; fullword notshortenedformula variantproof.",
+        "register": "First plaintonecriticalexclamation; second politenamequeryprelude.",
+        "transitivity": "なんて exclamatorydegree/失礼な attributive/男nominalplaincopula versus nominalpolite失礼です+が prelude/お名前は question何. shitsurei conventionalei/onamae prefixbound and nandesuka politeform checked.",
+        "conjugation": "Kartenwortart Adjektiv; Wortformen und begleitende Verben/Adjektive einzeln geprüft. なんて exclamatorydegree/失礼な attributive/男nominalplaincopula versus nominalpolite失礼です+が prelude/お名前は question何. shitsurei conventionalei/onamae prefixbound and nandesuka politeform checked.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N4 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1067; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "6f434de119c19c0bf702c0befecf871c56555e404d7fe722c2d253c0871c76de",
+        "approvalHash": "6334a5e17fffde250e42351f3bb8af5cc6eac5272adcf751390dda3cd37ff819"
+      }
+    },
+    {
+      "id": "vocab-n5:1068",
+      "revisionId": "levels-2026-11-vocab-n5-1068",
+      "state": "accepted",
+      "predecessorHash": "195416ba8e7ced9675c700bd798d1fe318bc76e294062a6743bf5f8255841470",
+      "originalHash": "195416ba8e7ced9675c700bd798d1fe318bc76e294062a6743bf5f8255841470",
+      "predecessorRevisionHash": "d4a30e9b685297db68f92498cc57e05e69aae3538af1915045d6aa272240fb5d",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1068; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1068",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n3.csv SHA256 bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n3.csv#L1388; JMdict entry 1601890",
+          "finding": "必死 (ひっし) is listed at N3 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n3.csv SHA256 ba071571d344e60b0e1fd11cd2e98a6aaa04515361653ca45147129460531297",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n3.csv#L1823",
+          "finding": "必死 (ひっし) is listed at N3 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@226263905: 必死/ヒッシ, Lemma 必死, 形状詞/一般/*/*, */*, aType 0. 1601890/1 franticdesperate na/no only, inevitabledying2/shogimate3excluded. Exact形状詞0. Goal-oriented effort versus visibleurgentplea distinct; translationkeepsstrongstrivingnotclinicaldespair. No actualuserdietadvice asserted.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@226263905",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exakte Form 必死/ヒッシ, 形状詞/一般/*/*, */*, aType 0. 1601890/1 franticdesperate na/no only, inevitabledying2/shogimate3excluded. Exact形状詞0. Goal-oriented effort versus visibleurgentplea distinct; translationkeepsstrongstrivingnotclinicaldespair. No actualuserdietadvice asserted.",
+            "match": {
+              "word": "必死",
+              "reading": "ひっし",
+              "grammaticalForm": "形状詞/一般/*/*; *; *",
+              "sense": "必死 als verzweifelt; mit aller Kraft"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "verzweifelt; mit aller Kraft — 1601890/1 franticdesperate na/no only, inevitabledying2/shogimate3excluded. Exact形状詞0. Goal-oriented effort versus visibleurgentplea distinct; translationkeepsstrongstrivingnotclinicaldespair. No actualuserdietadvice asserted.",
+        "japanese": "【削除された例文 012968c5a0】 / 必死な顔で助けを求めました。 — Dietに efforttarget/必死na-adjectiveplainpredicate versus 必死な顔で manner/助けを requestedobject/求めるIchidanpast. Okāsan longā fixed/daietto sokuon/hisshi sokuonsh, motomemashita checked.",
+        "romanization": "[removed example 4f416f2dd2] / Hisshi na kao de tasuke o motomemashita. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "[entfernter Beispielsatz 516ccb34bd] / Mit einem verzweifelten Gesichtsausdruck bat ich um Hilfe. — Dietに efforttarget/必死na-adjectiveplainpredicate versus 必死な顔で manner/助けを requestedobject/求めるIchidanpast. Okāsan longā fixed/daietto sokuon/hisshi sokuonsh, motomemashita checked.",
+        "contexts": [
+          "Starken Einsatz der Mutter für ihr Vorhaben beschreiben",
+          "Mit verzweifeltem Gesichtsausdruck um Hilfe bitten"
+        ],
+        "lexical": "1601890/1 franticdesperate na/no only, inevitabledying2/shogimate3excluded. Exact形状詞0. Goal-oriented effort versus visibleurgentplea distinct; translationkeepsstrongstrivingnotclinicaldespair. No actualuserdietadvice asserted.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. Dietに efforttarget/必死na-adjectiveplainpredicate versus 必死な顔で manner/助けを requestedobject/求めるIchidanpast. Okāsan longā fixed/daietto sokuon/hisshi sokuonsh, motomemashita checked.",
+        "transitivity": "Dietに efforttarget/必死na-adjectiveplainpredicate versus 必死な顔で manner/助けを requestedobject/求めるIchidanpast. Okāsan longā fixed/daietto sokuon/hisshi sokuonsh, motomemashita checked.",
+        "conjugation": "Kartenwortart Adjektiv; Wortformen und begleitende Verben/Adjektive einzeln geprüft. Dietに efforttarget/必死na-adjectiveplainpredicate versus 必死な顔で manner/助けを requestedobject/求めるIchidanpast. Okāsan longā fixed/daietto sokuon/hisshi sokuonsh, motomemashita checked.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1068; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "fd07bb8e7735334b92b4348199fb1e9ce83844c942dfe7ba99dc265eccab3e4e",
+        "approvalHash": "01992488bb9d02675912fec10ec695efa3ed05adf75203e7fdb7c6f742112f70"
+      }
+    },
+    {
+      "id": "vocab-n5:1069",
+      "revisionId": "levels-2026-11-vocab-n5-1069",
+      "state": "accepted",
+      "predecessorHash": "78fa2b8168d598636886ac959d8279236960850688b0b085805df7945adf9d33",
+      "originalHash": "78fa2b8168d598636886ac959d8279236960850688b0b085805df7945adf9d33",
+      "predecessorRevisionHash": "0e5b83eab8eb5a7c13a0ffff275222cc47e52b1c0b4a7416d792a14088572204",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1069; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1069",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n3.csv SHA256 bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n3.csv#L1568; JMdict entry 1528060",
+          "finding": "未来 (みらい) is listed at N3 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n3.csv SHA256 ba071571d344e60b0e1fd11cd2e98a6aaa04515361653ca45147129460531297",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n3.csv#L1024",
+          "finding": "未来 (みらい) is listed at N3 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@257536087: 未来/ミライ, Lemma 未来, 名詞/普通名詞/一般/*, */*, aType 1. 1528060/1 ordinaryfuture noun, afterlife2/grammaticalfuture3 excluded. Exactcommon noun1 selected overpersonalname1, Adjektiv→Nomen. Unknownfuturecircumstances contrasts with reflectingonchildrensfuture; duplicated分かりませんstatement removed.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@257536087",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exakte Form 未来/ミライ, 名詞/普通名詞/一般/*, */*, aType 1. 1528060/1 ordinaryfuture noun, afterlife2/grammaticalfuture3 excluded. Exactcommon noun1 selected overpersonalname1, Adjektiv→Nomen. Unknownfuturecircumstances contrasts with reflectingonchildrensfuture; duplicated分かりませんstatement removed.",
+            "match": {
+              "word": "未来",
+              "reading": "みらい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "未来 als Zukunft"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Zukunft — 1528060/1 ordinaryfuture noun, afterlife2/grammaticalfuture3 excluded. Exactcommon noun1 selected overpersonalname1, Adjektiv→Nomen. Unknownfuturecircumstances contrasts with reflectingonchildrensfuture; duplicated分かりませんstatement removed.",
+        "japanese": "【削除された例文 4435e1801d】 / 子供たちの未来を考えています。 — 未来のこと topic/分かるpolitenegative versus 子供たちの futurepossession/未来を thoughtobject/考えるIchidanてongoing. mirai no macro, kodomotachi compound plural, kangaete checked.",
+        "romanization": "[removed example 3c033881cb] / Kodomotachi no mirai o kangaete imasu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "[entfernter Beispielsatz 6a7e982394] / Ich denke über die Zukunft der Kinder nach. — 未来のこと topic/分かるpolitenegative versus 子供たちの futurepossession/未来を thoughtobject/考えるIchidanてongoing. mirai no macro, kodomotachi compound plural, kangaete checked.",
+        "contexts": [
+          "Ungewissheit über zukünftige Ereignisse nennen",
+          "Über Zukunft der Kinder nachdenken"
+        ],
+        "lexical": "1528060/1 ordinaryfuture noun, afterlife2/grammaticalfuture3 excluded. Exactcommon noun1 selected overpersonalname1, Adjektiv→Nomen. Unknownfuturecircumstances contrasts with reflectingonchildrensfuture; duplicated分かりませんstatement removed.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 未来のこと topic/分かるpolitenegative versus 子供たちの futurepossession/未来を thoughtobject/考えるIchidanてongoing. mirai no macro, kodomotachi compound plural, kangaete checked.",
+        "transitivity": "未来のこと topic/分かるpolitenegative versus 子供たちの futurepossession/未来を thoughtobject/考えるIchidanてongoing. mirai no macro, kodomotachi compound plural, kangaete checked.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. 未来のこと topic/分かるpolitenegative versus 子供たちの futurepossession/未来を thoughtobject/考えるIchidanてongoing. mirai no macro, kodomotachi compound plural, kangaete checked.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1069; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "bd915ec2dfe50f767392876b01c3e68f976f4e893c5695e99001e61edb2d5fe6",
+        "approvalHash": "09d4f830f2a99c7fe25a76e83a449704239f31207ae22261dd16cbedfcceafa8"
+      }
+    },
+    {
+      "id": "vocab-n5:1071",
+      "revisionId": "levels-2026-11-vocab-n5-1071",
+      "state": "accepted",
+      "predecessorHash": "2f3ea7765d7d4bf38cc9fe23f5fa0e539ae3054976f0a6840fb2f460c392214a",
+      "originalHash": "2f3ea7765d7d4bf38cc9fe23f5fa0e539ae3054976f0a6840fb2f460c392214a",
+      "predecessorRevisionHash": "0e781eac02265e464298689ad93304f996979161b7de13fd047133c2023d6d67",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1071; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder); capped from N2",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1071",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading. The evidence gives N2; moves are capped at two levels."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n2.csv SHA256 42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n2.csv#L473; JMdict entry 1255840",
+          "finding": "月末 (げつまつ) is listed at N2 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n2.csv SHA256 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n2.csv#L582",
+          "finding": "月末 (げつまつ) is listed at N2 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@119199473: 月末/ゲツマツ, Lemma 月末, 名詞/普通名詞/副詞可能/*, */*, aType 0. 1255840/1 monthend n/adverb exactnominal0. Deadlineexitcommitment contrasts with paydaytimeframe, duplicateddeadlinepaymentrequest removed; temporalprecisionまでに vsに taught.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@119199473",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exakte Form 月末/ゲツマツ, 名詞/普通名詞/副詞可能/*, */*, aType 0. 1255840/1 monthend n/adverb exactnominal0. Deadlineexitcommitment contrasts with paydaytimeframe, duplicateddeadlinepaymentrequest removed; temporalprecisionまでに vsに taught.",
+            "match": {
+              "word": "月末",
+              "reading": "げつまつ",
+              "grammaticalForm": "名詞/普通名詞/副詞可能/*; *; *",
+              "sense": "月末 als Monatsende"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Monatsende — 1255840/1 monthend n/adverb exactnominal0. Deadlineexitcommitment contrasts with paydaytimeframe, duplicateddeadlinepaymentrequest removed; temporalprecisionまでに vsに taught.",
+        "japanese": "【削除された例文 0ce3638789】 / 月末に給料をもらいます。 — 月末までに completiondeadline/アパートを departuresource/出るIchidanpolite versus 月末に receipttime/給料を receivedobject/もらうpolite. apāto/kyūryō macros, demasu nottransitiveexpelling.",
+        "romanization": "[removed example 43430d7d87] / Getsumatsu ni kyūryō o moraimasu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "[entfernter Beispielsatz 20bcfa62ee] / Ich bekomme meinen Lohn am Monatsende. — 月末までに completiondeadline/アパートを departuresource/出るIchidanpolite versus 月末に receipttime/給料を receivedobject/もらうpolite. apāto/kyūryō macros, demasu nottransitiveexpelling.",
+        "contexts": [
+          "Wohnung spätestens am Monatsende verlassen wollen",
+          "Lohnzahlung am Monatsende nennen"
+        ],
+        "lexical": "1255840/1 monthend n/adverb exactnominal0. Deadlineexitcommitment contrasts with paydaytimeframe, duplicateddeadlinepaymentrequest removed; temporalprecisionまでに vsに taught.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 月末までに completiondeadline/アパートを departuresource/出るIchidanpolite versus 月末に receipttime/給料を receivedobject/もらうpolite. apāto/kyūryō macros, demasu nottransitiveexpelling.",
+        "transitivity": "月末までに completiondeadline/アパートを departuresource/出るIchidanpolite versus 月末に receipttime/給料を receivedobject/もらうpolite. apāto/kyūryō macros, demasu nottransitiveexpelling.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. 月末までに completiondeadline/アパートを departuresource/出るIchidanpolite versus 月末に receipttime/給料を receivedobject/もらうpolite. apāto/kyūryō macros, demasu nottransitiveexpelling.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder); capped from N2",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1071; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "563f5cc4e9554de8cf1abc25c73444ead06780ebe1e91a3fb1a8dd62121622cc",
+        "approvalHash": "4925d1976bc268b80ca55c021e1989b528f645362df3f884f0a2db95bec84c7c"
+      }
+    },
+    {
+      "id": "vocab-n5:1074",
+      "revisionId": "levels-2026-11-vocab-n5-1074",
+      "state": "accepted",
+      "predecessorHash": "dc98bab6af689d1a5d395bc86d119f01db4d22e0e8f7c834e1c45fa8ccdc7842",
+      "originalHash": "dc98bab6af689d1a5d395bc86d119f01db4d22e0e8f7c834e1c45fa8ccdc7842",
+      "predecessorRevisionHash": "67f00bd64ae8fab938c4dedfca13c85a3af53bba8dd33558b2a8688c23deb31d",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1074; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder); capped from N2",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1074",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading. The evidence gives N2; moves are capped at two levels."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n2.csv SHA256 42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n2.csv#L710; JMdict entry 1324870",
+          "finding": "弱点 (じゃくてん) is listed at N2 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n2.csv SHA256 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n2.csv#L819",
+          "finding": "弱点 (じゃくてん) is listed at N2 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@144023454: 弱点/ジャクテン, Lemma 弱点, 名詞/普通名詞/一般/*, */*, aType 3,0. 1324870/1 weakpoint/flaw exactordinarynoun3,0 both retained withexistingvalid0 primary. Personalacademicdifficulty differs from identifyingplanflaw; redundanttwopersonalweaknessassessment replaced. German umlautmeaning fixed.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@144023454",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0,
+              3
+            ],
+            "finding": "Exakte Form 弱点/ジャクテン, 名詞/普通名詞/一般/*, */*, aType 3,0. 1324870/1 weakpoint/flaw exactordinarynoun3,0 both retained withexistingvalid0 primary. Personalacademicdifficulty differs from identifyingplanflaw; redundanttwopersonalweaknessassessment replaced. German umlautmeaning fixed.",
+            "match": {
+              "word": "弱点",
+              "reading": "じゃくてん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "弱点 als Schwäche, Schwachpunkt"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Schwäche, Schwachpunkt — 1324870/1 weakpoint/flaw exactordinarynoun3,0 both retained withexistingvalid0 primary. Personalacademicdifficulty differs from identifyingplanflaw; redundanttwopersonalweaknessassessment replaced. German umlautmeaning fixed.",
+        "japanese": "数学は私の弱点です。 / この計画の弱点を見つけました。 — Mathtopic/私の possessedweakpointcopula versus この計画の attributedplanweakness/を foundobject/見つけるIchidanpast. sūgaku macro, keikaku ei preserved, jakuten contractedja notjiyaku.",
+        "romanization": "Sūgaku wa watashi no jakuten desu. / Kono keikaku no jakuten o mitsukemashita. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "Mathematik ist meine Schwäche. / Ich habe den Schwachpunkt dieses Plans gefunden. — Mathtopic/私の possessedweakpointcopula versus この計画の attributedplanweakness/を foundobject/見つけるIchidanpast. sūgaku macro, keikaku ei preserved, jakuten contractedja notjiyaku.",
+        "contexts": [
+          "Mathematik als persönliche Schwäche nennen",
+          "Schwachstelle eines Plans finden"
+        ],
+        "lexical": "1324870/1 weakpoint/flaw exactordinarynoun3,0 both retained withexistingvalid0 primary. Personalacademicdifficulty differs from identifyingplanflaw; redundanttwopersonalweaknessassessment replaced. German umlautmeaning fixed.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. Mathtopic/私の possessedweakpointcopula versus この計画の attributedplanweakness/を foundobject/見つけるIchidanpast. sūgaku macro, keikaku ei preserved, jakuten contractedja notjiyaku.",
+        "transitivity": "Mathtopic/私の possessedweakpointcopula versus この計画の attributedplanweakness/を foundobject/見つけるIchidanpast. sūgaku macro, keikaku ei preserved, jakuten contractedja notjiyaku.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. Mathtopic/私の possessedweakpointcopula versus この計画の attributedplanweakness/を foundobject/見つけるIchidanpast. sūgaku macro, keikaku ei preserved, jakuten contractedja notjiyaku.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder); capped from N2",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1074; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "655c7dab6eb098ffed627dfc8c1677e578f3a72549efe3ad88d58020a3ee4464",
+        "approvalHash": "b3cb2ce1eab15f7889531577f5b628912204dd677a219e20e60a76089b017bcf"
+      }
+    },
+    {
+      "id": "vocab-n5:1076",
+      "revisionId": "levels-2026-11-vocab-n5-1076",
+      "state": "accepted",
+      "predecessorHash": "4bea345f80088ea7a14e35ef7e935cacd03a65c18c130bf5a0a21f1a01c9486f",
+      "originalHash": "4bea345f80088ea7a14e35ef7e935cacd03a65c18c130bf5a0a21f1a01c9486f",
+      "predecessorRevisionHash": "be9fa0c3c4ad771bfa27f4f714c64007c826857e9d477c71766482855be5f557",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1076; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1076",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n3.csv SHA256 bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n3.csv#L1166; JMdict entry 1452500",
+          "finding": "同時 (どうじ) is listed at N3 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n3.csv SHA256 ba071571d344e60b0e1fd11cd2e98a6aaa04515361653ca45147129460531297",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n3.csv#L1580",
+          "finding": "同時 (どうじ) is listed at N3 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@192406532: 同時/ドウジ, Lemma 同時, 名詞/普通名詞/一般/*, */*, aType 0,1. 1452500/1 sametime noun plus2 simultaneousprenominal selected; actualnoun0,1 both retained withexisting1 first. Adjektiv→Nomen. Coincidentbrightness event differs from assessingdifficultyofsimultaneousspeechwriting, duplicatetwotrainsarrival removed.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@192406532",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1,
+              0
+            ],
+            "finding": "Exakte Form 同時/ドウジ, 名詞/普通名詞/一般/*, */*, aType 0,1. 1452500/1 sametime noun plus2 simultaneousprenominal selected; actualnoun0,1 both retained withexisting1 first. Adjektiv→Nomen. Coincidentbrightness event differs from assessingdifficultyofsimultaneousspeechwriting, duplicatetwotrainsarrival removed.",
+            "match": {
+              "word": "同時",
+              "reading": "どうじ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "同時 als gleicher Zeitpunkt; gleichzeitig"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "gleicher Zeitpunkt; gleichzeitig — 1452500/1 sametime noun plus2 simultaneousprenominal selected; actualnoun0,1 both retained withexisting1 first. Adjektiv→Nomen. Coincidentbrightness event differs from assessingdifficultyofsimultaneousspeechwriting, duplicatetwotrainsarrival removed.",
+        "japanese": "【削除された例文 6598030c4f】 / 話すのと書くのを同時にするのは難しいです。 — 二つのライトが subject/同時に temporalcoincidence/明るいku+なるpastnatta versus twoactionsnominalizedの linkedと/を objectする, finalのは difficultytopic. dōji macro/ni spacing, natta sokuon and muzukashii correct.",
+        "romanization": "[removed example 6fd55b557a] / Hanasu no to kaku no o dōji ni suru no wa muzukashii desu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft. Kopfwort dōji ebenfalls geprüft.",
+        "translation": "[entfernter Beispielsatz da7931a226] / Gleichzeitig zu sprechen und zu schreiben ist schwierig. — 二つのライトが subject/同時に temporalcoincidence/明るいku+なるpastnatta versus twoactionsnominalizedの linkedと/を objectする, finalのは difficultytopic. dōji macro/ni spacing, natta sokuon and muzukashii correct.",
+        "contexts": [
+          "Gleichzeitiges Hellwerden zweier Lichter berichten",
+          "Schwierigkeit gleichzeitigen Sprechens und Schreibens beurteilen"
+        ],
+        "lexical": "1452500/1 sametime noun plus2 simultaneousprenominal selected; actualnoun0,1 both retained withexisting1 first. Adjektiv→Nomen. Coincidentbrightness event differs from assessingdifficultyofsimultaneousspeechwriting, duplicatetwotrainsarrival removed.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 二つのライトが subject/同時に temporalcoincidence/明るいku+なるpastnatta versus twoactionsnominalizedの linkedと/を objectする, finalのは difficultytopic. dōji macro/ni spacing, natta sokuon and muzukashii correct.",
+        "transitivity": "二つのライトが subject/同時に temporalcoincidence/明るいku+なるpastnatta versus twoactionsnominalizedの linkedと/を objectする, finalのは difficultytopic. dōji macro/ni spacing, natta sokuon and muzukashii correct.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. 二つのライトが subject/同時に temporalcoincidence/明るいku+なるpastnatta versus twoactionsnominalizedの linkedと/を objectする, finalのは difficultytopic. dōji macro/ni spacing, natta sokuon and muzukashii correct.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1076; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "3b5363ab8fd027308e1256849fef259c78e46819ca691f5fa28ddfbbc4ab4b8f",
+        "approvalHash": "ab6e661329081cfc3b7956e3e6501cc5348b6cabbb747ffd7c36d0907222a85b"
+      }
+    },
+    {
+      "id": "vocab-n5:1077",
+      "revisionId": "levels-2026-11-vocab-n5-1077",
+      "state": "accepted",
+      "predecessorHash": "8a2f3cee3467721076f56ba51377f9fbed206081ab83a0bd31b21829e4b4bd98",
+      "originalHash": "8a2f3cee3467721076f56ba51377f9fbed206081ab83a0bd31b21829e4b4bd98",
+      "predecessorRevisionHash": "0962dd4f5f489817e1e838913e996a916aabee8893ffb1a3d0965242d6c3d6e9",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1077; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1077",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n3.csv SHA256 bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n3.csv#L417; JMdict entry 1236600",
+          "finding": "強力 (きょうりょく) is listed at N3 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n3.csv SHA256 ba071571d344e60b0e1fd11cd2e98a6aaa04515361653ca45147129460531297",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n3.csv#L757",
+          "finding": "強力 (きょうりょく) is listed at N3 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@106383929: 強力/キョウリョク, Lemma 強力, 形状詞/一般/*/*, */*, aType 0. 1236600/1 powerfulstrong na/n, exact形状詞0. Appliancepowerassessment differs from stronglampselectionfor darkpath, duplicategenericdrugpotency removed withouthealthadvice. HeadandHepburnmacrorepairs bound.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@106383929",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exakte Form 強力/キョウリョク, 形状詞/一般/*/*, */*, aType 0. 1236600/1 powerfulstrong na/n, exact形状詞0. Appliancepowerassessment differs from stronglampselectionfor darkpath, duplicategenericdrugpotency removed withouthealthadvice. HeadandHepburnmacrorepairs bound.",
+            "match": {
+              "word": "強力",
+              "reading": "きょうりょく",
+              "grammaticalForm": "形状詞/一般/*/*; *; *",
+              "sense": "強力 als stark"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "stark — 1236600/1 powerfulstrong na/n, exact形状詞0. Appliancepowerassessment differs from stronglampselectionfor darkpath, duplicategenericdrugpotency removed withouthealthadvice. HeadandHepburnmacrorepairs bound.",
+        "japanese": "【削除された例文 f1fa2d0dcf】 / 暗い道では強力なライトを使います。 — Hairdryer topic/かなり degree/強力plainpredicate versus 暗い道では activitysetting/強力な attributiveライト/を usedobject/使うpolite. doraiyā/kyōryoku macros, kurai shortai and raito naturalilluminator.",
+        "romanization": "[removed example 959a76e3b3] / Kurai michi de wa kyōryoku na raito o tsukaimasu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft. Kopfwort kyōryoku ebenfalls geprüft.",
+        "translation": "[entfernter Beispielsatz c12f4be6f2] / Auf dunklen Wegen benutze ich eine starke Lampe. — Hairdryer topic/かなり degree/強力plainpredicate versus 暗い道では activitysetting/強力な attributiveライト/を usedobject/使うpolite. doraiyā/kyōryoku macros, kurai shortai and raito naturalilluminator.",
+        "contexts": [
+          "Leistungsfähigkeit eines Haartrockners beurteilen",
+          "Starke Lampe auf dunklem Weg benutzen"
+        ],
+        "lexical": "1236600/1 powerfulstrong na/n, exact形状詞0. Appliancepowerassessment differs from stronglampselectionfor darkpath, duplicategenericdrugpotency removed withouthealthadvice. HeadandHepburnmacrorepairs bound.",
+        "register": "First plainassessment, second neutralpoliteuse statement.",
+        "transitivity": "Hairdryer topic/かなり degree/強力plainpredicate versus 暗い道では activitysetting/強力な attributiveライト/を usedobject/使うpolite. doraiyā/kyōryoku macros, kurai shortai and raito naturalilluminator.",
+        "conjugation": "Kartenwortart Adjektiv; Wortformen und begleitende Verben/Adjektive einzeln geprüft. Hairdryer topic/かなり degree/強力plainpredicate versus 暗い道では activitysetting/強力な attributiveライト/を usedobject/使うpolite. doraiyā/kyōryoku macros, kurai shortai and raito naturalilluminator.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1077; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "5874a2c9d555135df3f90520a9b24715cc71d14d15d1cfec6ca1b94cd91fac69",
+        "approvalHash": "bbc4b1a0ffb9f14de18ef8452af5fde3057ccdc5b2a3000a9f05855d72d2b0a5"
+      }
+    },
+    {
+      "id": "vocab-n5:1078",
+      "revisionId": "levels-2026-11-vocab-n5-1078",
+      "state": "accepted",
+      "predecessorHash": "f2b10a35fe2f0812f6537e6e3c3b0b826c489db0c660954c9a0de51416af97fb",
+      "originalHash": "f2b10a35fe2f0812f6537e6e3c3b0b826c489db0c660954c9a0de51416af97fb",
+      "predecessorRevisionHash": "498f42cf7dd6c00b9f127ca3b7dd6ee85d4d74abfc3262d7307734cc2229a7d9",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N4 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1078; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N4 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1078",
+          "finding": "N5 → N4 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n4.csv SHA256 a14dcc7fdc02259b22331a486c6ff66df74c16472c8aeb5a0ebe7e5fa8ee8eb4",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n4.csv#L402; JMdict entry 1421540",
+          "finding": "地理 (ちり) is listed at N4 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n4.csv SHA256 0e835f40a8d2a1f191d7aa499076002756fa099b95634758376f43c73793e9f6",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n4.csv#L139",
+          "finding": "地理 (ちり) is listed at N4 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@170656787: 地理/チリ, Lemma 地理, 名詞/普通名詞/一般/*, */*, aType 1. 1421540/1 geography exactnoun1. Educationalpurposeaction differs from preferenceofcourse; homophonecountryChile nothead/pitchsource. Existingpurposeexample Germanfaithfulwithoutclaimformaldegreecompletion.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@170656787",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exakte Form 地理/チリ, 名詞/普通名詞/一般/*, */*, aType 1. 1421540/1 geography exactnoun1. Educationalpurposeaction differs from preferenceofcourse; homophonecountryChile nothead/pitchsource. Existingpurposeexample Germanfaithfulwithoutclaimformaldegreecompletion.",
+            "match": {
+              "word": "地理",
+              "reading": "ちり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "地理 als Geographie"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Geographie — 1421540/1 geography exactnoun1. Educationalpurposeaction differs from preferenceofcourse; homophonecountryChile nothead/pitchsource. Existingpurposeexample Germanfaithfulwithoutclaimformaldegreecompletion.",
+        "japanese": "【削除された例文 3e67adee71】 / 地理の授業が好きです。 — 地理を studyobject/学ぶattributivepurposeために/大学へ destination versus 地理の coursedomain/授業が objectof好き. jugyō macro corrected, particleへe and manabuGodan correct.",
+        "romanization": "[removed example d545eb6eab] / Chiri no jugyō ga suki desu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "[entfernter Beispielsatz 0c4eb07dd3] / Ich mag den Geografieunterricht. — 地理を studyobject/学ぶattributivepurposeために/大学へ destination versus 地理の coursedomain/授業が objectof好き. jugyō macro corrected, particleへe and manabuGodan correct.",
+        "contexts": [
+          "Universitätsbesuch zum Lernen von Geografie nennen",
+          "Geografieunterricht mögen"
+        ],
+        "lexical": "1421540/1 geography exactnoun1. Educationalpurposeaction differs from preferenceofcourse; homophonecountryChile nothead/pitchsource. Existingpurposeexample Germanfaithfulwithoutclaimformaldegreecompletion.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 地理を studyobject/学ぶattributivepurposeために/大学へ destination versus 地理の coursedomain/授業が objectof好き. jugyō macro corrected, particleへe and manabuGodan correct.",
+        "transitivity": "地理を studyobject/学ぶattributivepurposeために/大学へ destination versus 地理の coursedomain/授業が objectof好き. jugyō macro corrected, particleへe and manabuGodan correct.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. 地理を studyobject/学ぶattributivepurposeために/大学へ destination versus 地理の coursedomain/授業が objectof好き. jugyō macro corrected, particleへe and manabuGodan correct.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N4 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1078; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "02a91cb0b77641be4b15998d23b6d5334db275635b1d9f49cbd849d4ecca7845",
+        "approvalHash": "dcc8377c38d6bde4e664f5ba32fc22d8a4fca6cf2faddadaad6be976ce514d5c"
+      }
+    },
+    {
+      "id": "vocab-n5:1079",
+      "revisionId": "levels-2026-11-vocab-n5-1079",
+      "state": "accepted",
+      "predecessorHash": "df2e042d14d467b3a68a17c81093018ea47f29ebe580f3cef970e923dac23a8d",
+      "originalHash": "df2e042d14d467b3a68a17c81093018ea47f29ebe580f3cef970e923dac23a8d",
+      "predecessorRevisionHash": "8a33b4ed3378944a1a6672dce4c917202fcb5ddb3ef7c219438045d505d8f3db",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 075c-full-n5-1079; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder); capped from N2",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1079",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading. The evidence gives N2; moves are capped at two levels."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n2.csv SHA256 42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n2.csv#L1446; JMdict entry 1499940",
+          "finding": "風船 (ふうせん) is listed at N2 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n2.csv SHA256 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n2.csv#L1544",
+          "finding": "風船 (ふうせん) is listed at N2 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@230759390: 風船/フウセン, Lemma 風船, 名詞/普通名詞/一般/*, */*, aType 0. 1499940/1 toy/decorative balloon only, datedaeronauticballoon2 excluded. Actualnoun0, fullreadingfūsen. Visibleairbornegroup differs from individualheldballoon; Germanpluralcontext and no currentobservationclaimed.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@230759390",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exakte Form 風船/フウセン, 名詞/普通名詞/一般/*, */*, aType 0. 1499940/1 toy/decorative balloon only, datedaeronauticballoon2 excluded. Actualnoun0, fullreadingfūsen. Visibleairbornegroup differs from individualheldballoon; Germanpluralcontext and no currentobservationclaimed.",
+            "match": {
+              "word": "風船",
+              "reading": "ふうせん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "風船 als Luftballon"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Luftballon — 1499940/1 toy/decorative balloon only, datedaeronauticballoon2 excluded. Actualnoun0, fullreadingfūsen. Visibleairbornegroup differs from individualheldballoon; Germanpluralcontext and no currentobservationclaimed.",
+        "japanese": "【削除された例文 8f1c8f6e99】 / 子供が風船を持っています。 — 空に visibilityplace/たくさんの modifiesballoons/風船が intransitive見えるsubject versus 子供が actor/風船を heldobject/持つteongoingmotte. fūsen head/example macro, motte sokuon.",
+        "romanization": "[removed example 1eb1f97b79] / Kodomo ga fūsen o motte imasu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft. Kopfwort fūsen ebenfalls geprüft.",
+        "translation": "[entfernter Beispielsatz a392dcc76c] / Das Kind hält einen Luftballon. — 空に visibilityplace/たくさんの modifiesballoons/風船が intransitive見えるsubject versus 子供が actor/風船を heldobject/持つteongoingmotte. fūsen head/example macro, motte sokuon.",
+        "contexts": [
+          "Viele Ballons am Himmel wahrnehmen",
+          "Von einem Kind gehaltenen Ballon beschreiben"
+        ],
+        "lexical": "1499940/1 toy/decorative balloon only, datedaeronauticballoon2 excluded. Actualnoun0, fullreadingfūsen. Visibleairbornegroup differs from individualheldballoon; Germanpluralcontext and no currentobservationclaimed.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 空に visibilityplace/たくさんの modifiesballoons/風船が intransitive見えるsubject versus 子供が actor/風船を heldobject/持つteongoingmotte. fūsen head/example macro, motte sokuon.",
+        "transitivity": "空に visibilityplace/たくさんの modifiesballoons/風船が intransitive見えるsubject versus 子供が actor/風船を heldobject/持つteongoingmotte. fūsen head/example macro, motte sokuon.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. 空に visibilityplace/たくさんの modifiesballoons/風船が intransitive見えるsubject versus 子供が actor/風船を heldobject/持つteongoingmotte. fūsen head/example macro, motte sokuon.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder); capped from N2",
+        "carriedOver": "All fields except level are copied unchanged from 075c-full-n5-1079; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "40f04e71ccc3562230408094c34a6971bdf350649315ab90ae32c095a12cba18",
+        "approvalHash": "76c3f8564070727a1050a9b4ef697c2eaf365e5e0e9f063aace4f987f4b459b8"
+      }
+    },
+    {
+      "id": "vocab-n5:1083",
+      "revisionId": "levels-2026-11-vocab-n5-1083",
+      "state": "accepted",
+      "predecessorHash": "48369ebbfd1f54e4ab67a873af84e5582fc4dd3c7ab117377f8040712ded991b",
+      "originalHash": "48369ebbfd1f54e4ab67a873af84e5582fc4dd3c7ab117377f8040712ded991b",
+      "predecessorRevisionHash": "ccf689a40e6f80622dba8fb71fb7a62814f5358fdf4f5f961d7357c9a2eb8d3a",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 076a-full-n5-1083; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder); capped from N2",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1083",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading. The evidence gives N2; moves are capped at two levels."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n2.csv SHA256 42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n2.csv#L406; JMdict entry 1242750",
+          "finding": "金魚 (きんぎょ) is listed at N2 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n2.csv SHA256 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n2.csv#L519",
+          "finding": "金魚 (きんぎょ) is listed at N2 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@108764153: 金魚/キンギョ; lemma金魚; 名詞/普通名詞/一般/*; *; *; aType1. 1242750 goldfish1 exact commonnoun sys.dic@108764153 aType1 selected, excludes personname108763337 despite same1. Animal-identification and festivalgame contexts fit retained material.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@108764153",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "sys.dic@108764153: 金魚/キンギョ; lemma金魚; 名詞/普通名詞/一般/*; *; *; aType1. 1242750 goldfish1 exact commonnoun sys.dic@108764153 aType1 selected, excludes personname108763337 despite same1. Animal-identification and festivalgame contexts fit retained material.",
+            "match": {
+              "word": "金魚",
+              "reading": "きんぎょ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Exact 金魚/きんぎょ, JMdict1242750, senses1: goldfish (Carassius auratus). Spelling, reading and restrictions inspected. 1242750 goldfish1 exact commonnoun sys.dic@108764153 aType1 selected, excludes personname108763337 despite same1. Animal-identification and festivalgame contexts fit retained material."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Goldfisch. Exact 金魚/きんぎょ, JMdict1242750, senses1: goldfish (Carassius auratus). Spelling, reading and restrictions inspected. 1242750 goldfish1 exact commonnoun sys.dic@108764153 aType1 selected, excludes personname108763337 despite same1. Animal-identification and festivalgame contexts fit retained material.",
+        "japanese": "【削除された例文 b3bb25855e】 / お祭りで金魚すくいをしました。",
+        "romanization": "Head kingyo; [removed example 917bf04db9] / Omatsuri de kingyo sukui o shimashita.. All retained/new ModifiedHepburn inspected.",
+        "translation": "[entfernter Beispielsatz 0123ad288c] / Beim Fest habe ich Goldfischfangen gespielt.",
+        "contexts": [
+          "Ein Tier bestimmen und zwischen Goldfisch und Karpfen unterscheiden.",
+          "Von einer Festaktivität namens Goldfischschöpfen erzählen."
+        ],
+        "lexical": "Exact 金魚/きんぎょ, JMdict1242750, senses1: goldfish (Carassius auratus). Spelling, reading and restrictions inspected. 1242750 goldfish1 exact commonnoun sys.dic@108764153 aType1 selected, excludes personname108763337 despite same1. Animal-identification and festivalgame contexts fit retained material.",
+        "register": "金魚 ist ein Goldfisch. Es ist ein Tiername; für ein lebendes Tier verwendet man いる. Die erste Frage unterscheidet 金魚 von コイ, einem Karpfen. 金魚すくい nennt ein Spiel auf Festen, bei dem man Goldfische mit einem kleinen Schöpfer aus dem Wasser holt. Dabei ist 金魚 Teil einer zusammengesetzten Spielbezeichnung.",
+        "transitivity": "1242750 goldfish1 exact commonnoun sys.dic@108764153 aType1 selected, excludes personname108763337 despite same1. Animal-identification and festivalgame contexts fit retained material.",
+        "conjugation": "1242750 goldfish1 exact commonnoun sys.dic@108764153 aType1 selected, excludes personname108763337 despite same1. Animal-identification and festivalgame contexts fit retained material.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder); capped from N2",
+        "carriedOver": "All fields except level are copied unchanged from 076a-full-n5-1083; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "7f48748578507dae367906c387bf4bf2d29041c2603067e6c5b37c4d46757239",
+        "approvalHash": "25acd7446d4bc6050b16c1ab2554d6d829dbe5fd251503610f07b879538583c8"
+      }
+    },
+    {
+      "id": "vocab-n5:1087",
+      "revisionId": "levels-2026-11-vocab-n5-1087",
+      "state": "accepted",
+      "predecessorHash": "f5133bb33bf6d1868da53bf3ce5c26a66d1085cf35f77edf2d61deb983189f99",
+      "originalHash": "f5133bb33bf6d1868da53bf3ce5c26a66d1085cf35f77edf2d61deb983189f99",
+      "predecessorRevisionHash": "642f22fc21bf2e1d8c41bd5a98b734c38b1bd593539565a7363dfca6abfb580f",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N4 by rule \"textbook\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 076a-full-n5-1087; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "textbook: taught in a beginner textbook (Minna no Nihongo I / Genki lessons 0-12 = N5; Minna no Nihongo II / Genki 13-23 = N4); Minna no Nihongo II lesson 30; Waller list N4 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1087",
+          "finding": "N5 → N4 by rule \"textbook\": taught in a beginner textbook (Minna no Nihongo I / Genki lessons 0-12 = N5; Minna no Nihongo II / Genki 13-23 = N4)."
+        },
+        {
+          "source": "Minna no Nihongo Shokyu I & II vocabulary with lesson numbers (vitto4/MinnaNoDS)",
+          "version": "minna-no-ds.yaml SHA256 3d7ecef4b2b0ae188b456c0301eb0db806db6604eed65b7fd6507063a86d6f8f",
+          "attribution": "Vocabulary of Minna no Nihongo (3A Corporation), compiled by vitto4; no licence stated, cited only",
+          "locator": "https://github.com/vitto4/MinnaNoDS; Minna no Nihongo II, lesson 30 (exact match)",
+          "finding": "人形 is taught in Minna no Nihongo II lesson 30 (Lessons 1-25 (Shokyu I) = N5, lessons 26-50 (Shokyu II) = N4)."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n4.csv SHA256 a14dcc7fdc02259b22331a486c6ff66df74c16472c8aeb5a0ebe7e5fa8ee8eb4",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n4.csv#L468; JMdict entry 1367120",
+          "finding": "人形 (にんぎょう) is listed at N4 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n4.csv SHA256 0e835f40a8d2a1f191d7aa499076002756fa099b95634758376f43c73793e9f6",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n4.csv#L148",
+          "finding": "人形 (にんぎょう) is listed at N4 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@202866946: 人形/ニンギョウ; lemma人形; 名詞/普通名詞/一般/*; *; *; aType0. 1367120 literal doll/puppet1 not controlledperson2 exact2028669460. Ownershipreference versus gift transaction distinct; ningyō/imōto and benefactive katteageru checked.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@202866946",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "sys.dic@202866946: 人形/ニンギョウ; lemma人形; 名詞/普通名詞/一般/*; *; *; aType0. 1367120 literal doll/puppet1 not controlledperson2 exact2028669460. Ownershipreference versus gift transaction distinct; ningyō/imōto and benefactive katteageru checked.",
+            "match": {
+              "word": "人形",
+              "reading": "にんぎょう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Exact 人形/にんぎょう, JMdict1367120, senses1: doll, puppet, marionette. Spelling, reading and restrictions inspected. 1367120 literal doll/puppet1 not controlledperson2 exact2028669460. Ownershipreference versus gift transaction distinct; ningyō/imōto and benefactive katteageru checked."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Puppe. Exact 人形/にんぎょう, JMdict1367120, senses1: doll, puppet, marionette. Spelling, reading and restrictions inspected. 1367120 literal doll/puppet1 not controlledperson2 exact2028669460. Ownershipreference versus gift transaction distinct; ningyō/imōto and benefactive katteageru checked.",
+        "japanese": "【削除された例文 057daf6730】 / 娘に人形を買ってあげました。",
+        "romanization": "Head ningyō; [removed example 2c345f6aa4] / Musume ni ningyō o katte agemashita.. All retained/new ModifiedHepburn inspected.",
+        "translation": "[entfernter Beispielsatz 5c8f6d1237] / Ich habe meiner Tochter eine Puppe gekauft.",
+        "contexts": [
+          "Eine bestimmte Puppe als Besitz der jüngeren Schwester zuordnen.",
+          "Der eigenen Tochter eine Puppe kaufen und den begünstigenden Geschenkgebrauch zeigen."
+        ],
+        "lexical": "Exact 人形/にんぎょう, JMdict1367120, senses1: doll, puppet, marionette. Spelling, reading and restrictions inspected. 1367120 literal doll/puppet1 not controlledperson2 exact2028669460. Ownershipreference versus gift transaction distinct; ningyō/imōto and benefactive katteageru checked.",
+        "register": "人形 ist eine Puppe oder eine Figur, die einen Menschen darstellt. 人形です identifiziert den Gegenstand; 娘に人形を買ってあげた nennt ein Geschenk für die Tochter. あげる hebt dabei hervor, dass man etwas für jemand anderen getan hat. Für lebendige Menschen verwendet man 人; bei einer Puppe ist ある die gewöhnliche Existenzform.",
+        "transitivity": "1367120 literal doll/puppet1 not controlledperson2 exact2028669460. Ownershipreference versus gift transaction distinct; ningyō/imōto and benefactive katteageru checked.",
+        "conjugation": "1367120 literal doll/puppet1 not controlledperson2 exact2028669460. Ownershipreference versus gift transaction distinct; ningyō/imōto and benefactive katteageru checked.",
+        "level": "textbook: taught in a beginner textbook (Minna no Nihongo I / Genki lessons 0-12 = N5; Minna no Nihongo II / Genki 13-23 = N4); Minna no Nihongo II lesson 30; Waller list N4 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 076a-full-n5-1087; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "d341d48d5c2c03d8319fa0458087738872f232eeba13354ac8c71c9524a5beaa",
+        "approvalHash": "d38e02e3dc84d1a36140d99d7e0ef8032dd2483c72dbdaab3ae1b6a7ee5f4311"
+      }
+    },
+    {
+      "id": "vocab-n5:1093",
+      "revisionId": "levels-2026-11-vocab-n5-1093",
+      "state": "accepted",
+      "predecessorHash": "9b4beb9ec477cd761229989168348511fe6d430571d89654675dea874025ae64",
+      "originalHash": "9b4beb9ec477cd761229989168348511fe6d430571d89654675dea874025ae64",
+      "predecessorRevisionHash": "796434bf5b21e12b906aed7d94fc3604abddad176a6e359d719210b7154b2e3d",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N3 by rule \"list\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 076a-full-n5-1093; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder); capped from N2",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1093",
+          "finding": "N5 → N3 by rule \"list\": Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading. The evidence gives N2; moves are capped at two levels."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n2.csv SHA256 42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n2.csv#L1036; JMdict entry 1578110",
+          "finding": "近々 (ちかぢか) is listed at N2 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n2.csv SHA256 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n2.csv#L1151",
+          "finding": "近々 (ちかぢか) is listed at N2 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@168538171: 近々/チカヂカ; lemma近々; 名詞/普通名詞/副詞可能/*; *; *; aType0,2. 1578110 soonadverb1 selected, nearbyspatial2 excluded. Actualadverb-capable1685381710,2 bothretained; existingcorrectedAdverb retained despite rawVerb, chikajikaぢ Hepburn valid. Invitation vs relocationplan inspected.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@168538171",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0,
+              2
+            ],
+            "finding": "sys.dic@168538171: 近々/チカヂカ; lemma近々; 名詞/普通名詞/副詞可能/*; *; *; aType0,2. 1578110 soonadverb1 selected, nearbyspatial2 excluded. Actualadverb-capable1685381710,2 bothretained; existingcorrectedAdverb retained despite rawVerb, chikajikaぢ Hepburn valid. Invitation vs relocationplan inspected.",
+            "match": {
+              "word": "近々",
+              "reading": "ちかぢか",
+              "grammaticalForm": "名詞/普通名詞/副詞可能/*; *; *",
+              "sense": "Exact 近々/ちかぢか, JMdict1578110, senses1: soon, before long, shortly, in the near future. Spelling, reading and restrictions inspected. 1578110 soonadverb1 selected, nearbyspatial2 excluded. Actualadverb-capable1685381710,2 bothretained; existingcorrectedAdverb retained despite rawVerb, chikajikaぢ Hepburn valid. Invitation vs relocationplan inspected."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "bald. Exact 近々/ちかぢか, JMdict1578110, senses1: soon, before long, shortly, in the near future. Spelling, reading and restrictions inspected. 1578110 soonadverb1 selected, nearbyspatial2 excluded. Actualadverb-capable1685381710,2 bothretained; existingcorrectedAdverb retained despite rawVerb, chikajikaぢ Hepburn valid. Invitation vs relocationplan inspected.",
+        "japanese": "【削除された例文 471bdee639】 / 近々引っ越す予定です。",
+        "romanization": "Head chikajika; [removed example d5d430dd29] / Chikajika hikkosu yotei desu.. All retained/new ModifiedHepburn inspected.",
+        "translation": "[entfernter Beispielsatz 5b33f2e27d] / Ich habe vor, bald umzuziehen.",
+        "contexts": [
+          "Ein Treffen in naher Zukunft vorschlagen, ohne einen Tag festzulegen.",
+          "Einen bevorstehenden Umzug als eigenen Plan ankündigen."
+        ],
+        "lexical": "Exact 近々/ちかぢか, JMdict1578110, senses1: soon, before long, shortly, in the near future. Spelling, reading and restrictions inspected. 1578110 soonadverb1 selected, nearbyspatial2 excluded. Actualadverb-capable1685381710,2 bothretained; existingcorrectedAdverb retained despite rawVerb, chikajikaぢ Hepburn valid. Invitation vs relocationplan inspected.",
+        "register": "近々 bedeutet hier „bald“ oder „in nächster Zeit“. Es legt keinen genauen Tag fest und passt zu Plänen oder Einladungen: 近々会いましょう. Man verwendet es direkt vor der Handlung, ohne する oder な anzuhängen. Die Lesung ist ちかぢか, in Hepburn chikajika. Eine konkrete Frist wie 明日 ist genauer als diese offene Zeitangabe.",
+        "transitivity": "1578110 soonadverb1 selected, nearbyspatial2 excluded. Actualadverb-capable1685381710,2 bothretained; existingcorrectedAdverb retained despite rawVerb, chikajikaぢ Hepburn valid. Invitation vs relocationplan inspected.",
+        "conjugation": "1578110 soonadverb1 selected, nearbyspatial2 excluded. Actualadverb-capable1685381710,2 bothretained; existingcorrectedAdverb retained despite rawVerb, chikajikaぢ Hepburn valid. Invitation vs relocationplan inspected.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N2 (harder); capped from N2",
+        "carriedOver": "All fields except level are copied unchanged from 076a-full-n5-1093; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "776d22830ed8814f8b2e773443103acaa432a1601cab45cdbae3a2fe4a073133",
+        "approvalHash": "3f8cf0ea27a300c78c7b5a2078bb0087038e5085c9b97a97254ce5b786369202"
+      }
+    },
+    {
+      "id": "vocab-n5:1095",
+      "revisionId": "levels-2026-11-vocab-n5-1095",
+      "state": "accepted",
+      "predecessorHash": "164e09bdba9daefb8a439381bc1dbe4fbefa0524df6e8d118addd4556fa96538",
+      "originalHash": "164e09bdba9daefb8a439381bc1dbe4fbefa0524df6e8d118addd4556fa96538",
+      "predecessorRevisionHash": "7a7713b7cad84b738a8813db722532830ef954f7c4ea4217203e4a3cad0d0a98",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N4 by rule \"textbook\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 076a-full-n5-1095; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "textbook: taught in a beginner textbook (Minna no Nihongo I / Genki lessons 0-12 = N5; Minna no Nihongo II / Genki 13-23 = N4); Minna no Nihongo II lesson 48; Waller list N2 (harder)",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1095",
+          "finding": "N5 → N4 by rule \"textbook\": taught in a beginner textbook (Minna no Nihongo I / Genki lessons 0-12 = N5; Minna no Nihongo II / Genki 13-23 = N4)."
+        },
+        {
+          "source": "Minna no Nihongo Shokyu I & II vocabulary with lesson numbers (vitto4/MinnaNoDS)",
+          "version": "minna-no-ds.yaml SHA256 3d7ecef4b2b0ae188b456c0301eb0db806db6604eed65b7fd6507063a86d6f8f",
+          "attribution": "Vocabulary of Minna no Nihongo (3A Corporation), compiled by vitto4; no licence stated, cited only",
+          "locator": "https://github.com/vitto4/MinnaNoDS; Minna no Nihongo II, lesson 48 (exact match)",
+          "finding": "小学生 is taught in Minna no Nihongo II lesson 48 (Lessons 1-25 (Shokyu I) = N5, lessons 26-50 (Shokyu II) = N4)."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, edition with JMdict entry numbers (stephenmk/yomitan-jlpt-vocab, original_data)",
+          "version": "n2.csv SHA256 42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; JMdict entry mapping by stephenmk",
+          "locator": "https://raw.githubusercontent.com/stephenmk/yomitan-jlpt-vocab/main/original_data/n2.csv#L755; JMdict entry 1347880",
+          "finding": "小学生 (しょうがくせい) is listed at N2 in this edition."
+        },
+        {
+          "source": "Jonathan Waller's JLPT vocabulary lists, community-corrected edition (jamsinclair/open-anki-jlpt-decks, src)",
+          "version": "n2.csv SHA256 2d0f1ddd6222881cd9fc2ca701db74300af99b3f1f84d5ac3c18411c20f0c055",
+          "attribution": "JLPT lists by Jonathan Waller (tanos.co.uk), Creative Commons BY; corrections by open-anki-jlpt-decks contributors",
+          "locator": "https://raw.githubusercontent.com/jamsinclair/open-anki-jlpt-decks/main/src/n2.csv#L870",
+          "finding": "小学生 (しょうがくせい) is listed at N2 in this edition."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Actual primary OJAD complete 小学生/しょうがくせい, dictionary-form word7137, 6morae; separately inspected complete accent cells しょうがくせい pattern3. All attested variants retained; no prefix/component inference. 1347880 primaryschoolstudent1 actual OJAD7137 completeしょうがくせい sixmora accent3 directlyverified, priornull resolved. Retained two schoolstatus statements expanded by retrospective everydayroute; shōgakusei/kyōdai/futari accurate.",
+        "evidence": [
+          {
+            "source": "OJAD, Online Japanese Accent Dictionary, University of Tokyo",
+            "version": "Actual primary dictionary-form row inspected2026-10-04",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E5%B0%8F%E5%AD%A6%E7%94%9F#word_7137",
+            "attribution": "University of Tokyo, Minematsu/Saito Laboratory; OJAD",
+            "patterns": [
+              3
+            ],
+            "finding": "Actual primary OJAD complete 小学生/しょうがくせい, dictionary-form word7137, 6morae; separately inspected complete accent cells しょうがくせい pattern3. All attested variants retained; no prefix/component inference. Exact 小学生/しょうがくせい, JMdict1347880, senses1: elementary school student, primary school student, grade school student. Spelling, reading and restrictions inspected. 1347880 primaryschoolstudent1 actual OJAD7137 completeしょうがくせい sixmora accent3 directlyverified, priornull resolved. Retained two schoolstatus statements expanded by retrospective everydayroute; shōgakusei/kyōdai/futari accurate.",
+            "match": {
+              "word": "小学生",
+              "reading": "しょうがくせい",
+              "grammaticalForm": "Complete common noun dictionaryform",
+              "sense": "Exact 小学生/しょうがくせい, JMdict1347880, senses1: elementary school student, primary school student, grade school student. Spelling, reading and restrictions inspected. 1347880 primaryschoolstudent1 actual OJAD7137 completeしょうがくせい sixmora accent3 directlyverified, priornull resolved. Retained two schoolstatus statements expanded by retrospective everydayroute; shōgakusei/kyōdai/futari accurate."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Grundschüler. Exact 小学生/しょうがくせい, JMdict1347880, senses1: elementary school student, primary school student, grade school student. Spelling, reading and restrictions inspected. 1347880 primaryschoolstudent1 actual OJAD7137 completeしょうがくせい sixmora accent3 directlyverified, priornull resolved. Retained two schoolstatus statements expanded by retrospective everydayroute; shōgakusei/kyōdai/futari accurate.",
+        "japanese": "【削除された例文 f24359887d】 / 弟は小学生です。 / 小学生の時、毎日歩いて学校に行きました。",
+        "romanization": "Head shōgakusei; [removed example a3d131f011] / Otōto wa shōgakusei desu. / Shōgakusei no toki, mainichi aruite gakkō ni ikimashita.. All retained/new ModifiedHepburn inspected.",
+        "translation": "[entfernter Beispielsatz 23ab559b20] / Mein jüngerer Bruder ist Grundschüler. / In meiner Grundschulzeit bin ich jeden Tag zu Fuß zur Schule gegangen.",
+        "contexts": [
+          "Zwei Brüder gemeinsam als noch in der Grundschule befindlich beschreiben.",
+          "Den jüngeren Bruder einer Schulstufe zuordnen.",
+          "Eine frühere tägliche Schulweggewohnheit während der Grundschulzeit erzählen."
+        ],
+        "lexical": "Exact 小学生/しょうがくせい, JMdict1347880, senses1: elementary school student, primary school student, grade school student. Spelling, reading and restrictions inspected. 1347880 primaryschoolstudent1 actual OJAD7137 completeしょうがくせい sixmora accent3 directlyverified, priornull resolved. Retained two schoolstatus statements expanded by retrospective everydayroute; shōgakusei/kyōdai/futari accurate.",
+        "register": "小学生 bezeichnet ein Kind, das die Grundschule besucht. Das Nomen ist geschlechtsneutral; 弟 macht in einem Beispiel deutlich, dass der jüngere Bruder gemeint ist. 二人とも sagt, dass beide Personen diese Schulstufe besuchen, まだ betont „noch“. 小学生の時 kann eine Tätigkeit zeitlich auf die eigene Grundschulzeit beziehen.",
+        "transitivity": "1347880 primaryschoolstudent1 actual OJAD7137 completeしょうがくせい sixmora accent3 directlyverified, priornull resolved. Retained two schoolstatus statements expanded by retrospective everydayroute; shōgakusei/kyōdai/futari accurate.",
+        "conjugation": "1347880 primaryschoolstudent1 actual OJAD7137 completeしょうがくせい sixmora accent3 directlyverified, priornull resolved. Retained two schoolstatus statements expanded by retrospective everydayroute; shōgakusei/kyōdai/futari accurate.",
+        "level": "textbook: taught in a beginner textbook (Minna no Nihongo I / Genki lessons 0-12 = N5; Minna no Nihongo II / Genki 13-23 = N4); Minna no Nihongo II lesson 48; Waller list N2 (harder)",
+        "carriedOver": "All fields except level are copied unchanged from 076a-full-n5-1095; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "4aafd7771eee9e7a698fd9f0fe7de6df4fa8bbd08e94549e83a2a2292e24d2d8",
+        "approvalHash": "875a81b1619f04831506460d96569c4a2a9a2eff642fd7b260cffc4172e85ec2"
+      }
+    },
+    {
+      "id": "vocab-n5:1096",
+      "revisionId": "levels-2026-11-vocab-n5-1096",
+      "state": "accepted",
+      "predecessorHash": "9f6ff3cc811e5a26b0abcf12ef6de4c66725f212ed5c5669ef80d5d4eff37b5e",
+      "originalHash": "9f6ff3cc811e5a26b0abcf12ef6de4c66725f212ed5c5669ef80d5d4eff37b5e",
+      "predecessorRevisionHash": "c2c5793fd4b65909f747180c2ebd6f92e95371b2a4cb9c74d7347434c27f9885",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Level-only revision (vocabulary-level calibration, November 2026): N5 → N4 by rule \"textbook\". Word, reading, meaning, notes, examples, pitch and all other fields are unchanged from 076a-full-n5-1096; their review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "textbook: taught in a beginner textbook (Minna no Nihongo I / Genki lessons 0-12 = N5; Minna no Nihongo II / Genki 13-23 = N4); Genki II lesson 19",
+      "evidence": [
+        {
+          "source": "Vocabulary-level calibration rules (scripts/build-vocabulary-levels.cjs)",
+          "version": "evidence.json SHA256 395916e758ab18f092e96fd920d357546354c9dc7e108c69edfb85e6d01e342f",
+          "locator": "scripts/vocabulary-levels/evidence.json#vocab-n5:1096",
+          "finding": "N5 → N4 by rule \"textbook\": taught in a beginner textbook (Minna no Nihongo I / Genki lessons 0-12 = N5; Minna no Nihongo II / Genki 13-23 = N4)."
+        },
+        {
+          "source": "Genki I & II (3rd edition) vocabulary with lesson numbers (jackiewkr/genki1-vocab)",
+          "version": "genki1vocab.csv SHA256 50db4f05efff107fd460ac76b81527ce739a1f1001e5b981a79b2d3893d07b25",
+          "attribution": "Vocabulary of Genki (The Japan Times), compiled by jackiewkr; no licence stated, cited only",
+          "locator": "https://github.com/jackiewkr/genki1-vocab; Genki II, lesson 19 (exact match)",
+          "finding": "中学生 is taught in Genki II lesson 19 (Lessons 0-12 (Genki I) = N5, lessons 13-23 (Genki II) = N4)."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-10",
+          "locator": "Chat instruction \"Go\" approving the final vocabulary-level calibration plan",
+          "finding": "The user asked for the vocabulary levels to be recalibrated with these rules after reviewing the plan and its limits."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Actual primary OJAD complete 中学生/ちゅうがくせい, dictionary-form word8548, 6morae; separately inspected complete accent cells ちゅうがくせい pattern3 | ちゅうがくせい pattern4. All attested variants retained; no prefix/component inference. 1423660 juniorhighstudent1, actual OJAD8548 completeちゅうがくせい sixmora accents3and4 directlyverifiedboth. Ima correction from erroneouskon and chūgakusei macrons; currentstatus versus retrospectivesport distinct.",
+        "evidence": [
+          {
+            "source": "OJAD, Online Japanese Accent Dictionary, University of Tokyo",
+            "version": "Actual primary dictionary-form row inspected2026-10-04",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E4%B8%AD%E5%AD%A6%E7%94%9F#word_8548",
+            "attribution": "University of Tokyo, Minematsu/Saito Laboratory; OJAD",
+            "patterns": [
+              3,
+              4
+            ],
+            "finding": "Actual primary OJAD complete 中学生/ちゅうがくせい, dictionary-form word8548, 6morae; separately inspected complete accent cells ちゅうがくせい pattern3 | ちゅうがくせい pattern4. All attested variants retained; no prefix/component inference. Exact 中学生/ちゅうがくせい, JMdict1423660, senses1: junior high school student, middle school pupil. Spelling, reading and restrictions inspected. 1423660 juniorhighstudent1, actual OJAD8548 completeちゅうがくせい sixmora accents3and4 directlyverifiedboth. Ima correction from erroneouskon and chūgakusei macrons; currentstatus versus retrospectivesport distinct.",
+            "match": {
+              "word": "中学生",
+              "reading": "ちゅうがくせい",
+              "grammaticalForm": "Complete common noun dictionaryform",
+              "sense": "Exact 中学生/ちゅうがくせい, JMdict1423660, senses1: junior high school student, middle school pupil. Spelling, reading and restrictions inspected. 1423660 juniorhighstudent1, actual OJAD8548 completeちゅうがくせい sixmora accents3and4 directlyverifiedboth. Ima correction from erroneouskon and chūgakusei macrons; currentstatus versus retrospectivesport distinct."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-calibration"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Mittelschüler, Mittelschülerin. Exact 中学生/ちゅうがくせい, JMdict1423660, senses1: junior high school student, middle school pupil. Spelling, reading and restrictions inspected. 1423660 juniorhighstudent1, actual OJAD8548 completeちゅうがくせい sixmora accents3and4 directlyverifiedboth. Ima correction from erroneouskon and chūgakusei macrons; currentstatus versus retrospectivesport distinct.",
+        "japanese": "【削除された例文 d49d9530e0】 / 姉は中学生の時テニスをしていました。",
+        "romanization": "Head chūgakusei; [removed example 2d90bdd1dc] / Ane wa chūgakusei no toki tenisu o shite imashita.. All retained/new ModifiedHepburn inspected.",
+        "translation": "[entfernter Beispielsatz ea028dfc7b] / Meine ältere Schwester spielte in der Mittelschule Tennis.",
+        "contexts": [
+          "Den aktuellen Ausbildungsstatus des eigenen Kindes nennen.",
+          "An die Tennisaktivität der älteren Schwester in deren Mittelschulzeit erinnern."
+        ],
+        "lexical": "Exact 中学生/ちゅうがくせい, JMdict1423660, senses1: junior high school student, middle school pupil. Spelling, reading and restrictions inspected. 1423660 juniorhighstudent1, actual OJAD8548 completeちゅうがくせい sixmora accents3and4 directlyverifiedboth. Ima correction from erroneouskon and chūgakusei macrons; currentstatus versus retrospectivesport distinct.",
+        "register": "中学生 ist eine Schülerin oder ein Schüler der japanischen Mittelschule, also der Schulstufe zwischen Grundschule und Oberschule. 中学生です nennt den aktuellen Status. 中学生の時 blickt dagegen auf die Mittelschulzeit zurück. 今 wird im ersten Beispiel いま gelesen; es bedeutet „jetzt“ und ist kein Teil des Worts 中学生.",
+        "transitivity": "1423660 juniorhighstudent1, actual OJAD8548 completeちゅうがくせい sixmora accents3and4 directlyverifiedboth. Ima correction from erroneouskon and chūgakusei macrons; currentstatus versus retrospectivesport distinct.",
+        "conjugation": "1423660 juniorhighstudent1, actual OJAD8548 completeちゅうがくせい sixmora accents3and4 directlyverifiedboth. Ima correction from erroneouskon and chūgakusei macrons; currentstatus versus retrospectivesport distinct.",
+        "level": "textbook: taught in a beginner textbook (Minna no Nihongo I / Genki lessons 0-12 = N5; Minna no Nihongo II / Genki 13-23 = N4); Genki II lesson 19",
+        "carriedOver": "All fields except level are copied unchanged from 076a-full-n5-1096; this revision did not re-review them."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-level-calibration-2026-11",
+        "finding": "Checked that the only change is the level and that it matches the calibration evidence for this card (source rows cited in the evidence). Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "8557b21425702b58bbe9e64962e5e66aa6b81ee5e83dfa37c5ff42f8ba75f1fc",
+        "approvalHash": "561cf58e2e43bc15264c6cadebb4e616ef936ef347370f6d697d87a813d150d1"
+      }
+    }
+  ]
+}

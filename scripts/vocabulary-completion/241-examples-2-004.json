@@ -1,0 +1,233 @@
+{
+  "version": 3,
+  "reviews": [
+    {
+      "id": "vocab-n5:1319",
+      "revisionId": "examples-2-2026-11-vocab-n5-1319",
+      "state": "accepted",
+      "predecessorHash": "baddbedb1dbf08103cd19744112518b2d849f659f59a887fa943b06e75fcbab2",
+      "originalHash": "baddbedb1dbf08103cd19744112518b2d849f659f59a887fa943b06e75fcbab2",
+      "predecessorRevisionHash": "61d800561d4dd993ed8445194fd52a6f261194d4f7810b1cdeeea5fb5d455a7f",
+      "original": {
+        "notes": "私大 ist eine Abkürzung von 私立大学, also Privatuniversität. 私大に入学する nennt den Eintritt in eine solche Universität, 私大に通う den regelmäßigen Besuch. Die Lesung ist しだい ohne langen Vokal. Das Wort allein enthält keine Aussage über Gebühren oder Qualität.",
+        "examples": [
+          {
+            "japanese": "東京には、有名な私大がたくさんあります。",
+            "romaji": "Tōkyō ni wa, yūmei na shidai ga takusan arimasu.",
+            "german": "In Tokio gibt es viele bekannte Privatuniversitäten."
+          },
+          {
+            "japanese": "【削除された例文 0d41ded97e】",
+            "romaji": "[removed example 9c59ef8e94]",
+            "german": "[entfernter Beispielsatz 64b961a1e3]"
+          }
+        ]
+      },
+      "replacement": {
+        "notes": "私大 ist eine Abkürzung von 私立大学, also Privatuniversität. 私大に入学する nennt den Eintritt in eine solche Universität, 私大を受験する die Teilnahme an ihrer Aufnahmeprüfung. Die Lesung ist しだい ohne langen Vokal. Das Wort allein enthält keine Aussage über Gebühren oder Qualität.",
+        "examples": [
+          {
+            "japanese": "東京には、有名な私大がたくさんあります。",
+            "romaji": "Tōkyō ni wa, yūmei na shidai ga takusan arimasu.",
+            "german": "In Tokio gibt es viele bekannte Privatuniversitäten."
+          },
+          {
+            "japanese": "受験した私大の中で、一校だけ合格した。",
+            "romaji": "Juken shita shidai no naka de, ikkō dake gōkaku shita.",
+            "german": "Von den Privatuniversitäten, an denen ich die Aufnahmeprüfung gemacht habe, hat mich nur eine angenommen."
+          }
+        ]
+      },
+      "rationale": "Variants of example sentences from the WaniKani import replaced, November 2026 (batch 241, second round) (replaced-example-with-note): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 2 is a variant of the sentence the import gave this word, kept beside it until the first round of batch 241 replaced that sentence (similarity 0.53 by longest common subsequence). It is replaced by a sentence written for this card, and the usage note no longer refers to the removed sentence. Changed: the usage note, the examples. Every other field is unchanged from examples-2026-11-vocab-n5-1319; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 私大／しだい of that import, compared with vocab-n5:1319 examples[1]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 2 is a variant of the sentence the import gave this word, kept beside it until the first round of batch 241 replaced that sentence (similarity 0.53 by longest common subsequence). The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@136133024: 私大/シダイ, Lemma 私大, 名詞/普通名詞/一般/*, */*, aType 0. 1658290/1 abbreviatedprivateuniversity actualabbr flagrawread andordinary sys.dic@136133024 aType0. Ownenrollmentwish versus oldersistercurrentattendance distinct retained, no sense次第homophone.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@136133024",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exakte Form 私大/シダイ, 名詞/普通名詞/一般/*, */*, aType 0. 1658290/1 abbreviatedprivateuniversity actualabbr flagrawread andordinary sys.dic@136133024 aType0. Ownenrollmentwish versus oldersistercurrentattendance distinct retained, no sense次第homophone.",
+            "match": {
+              "word": "私大",
+              "reading": "しだい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "私大 als Privatuniversität"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement",
+          "usage-note"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "Privatuniversität — 1658290/1 abbreviatedprivateuniversity actualabbr flagrawread andordinary sys.dic@136133024 aType0. Ownenrollmentwish versus oldersistercurrentattendance distinct retained, no sense次第homophone.",
+        "japanese": "東京には、有名な私大がたくさんあります。 / 受験した私大の中で、一校だけ合格した。 — 私大に enrollmenttarget/入学するたい quotedwish+思うてongoing versus 姉topic/私大に attenddestination/通うGodanてongoing. nyūgaku macro/omotte kayotte sokuon/Ane olderownrelative, Germanwishesnotalreadyattendingfirst.",
+        "romanization": "Tōkyō ni wa, yūmei na shidai ga takusan arimasu. / Juken shita shidai no naka de, ikkō dake gōkaku shita. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "In Tokio gibt es viele bekannte Privatuniversitäten. / Von den Privatuniversitäten, an denen ich die Aufnahmeprüfung gemacht habe, hat mich nur eine angenommen. — 私大に enrollmenttarget/入学するたい quotedwish+思うてongoing versus 姉topic/私大に attenddestination/通うGodanてongoing. nyūgaku macro/omotte kayotte sokuon/Ane olderownrelative, Germanwishesnotalreadyattendingfirst.",
+        "contexts": [
+          "Universities in Tokyo",
+          "Entrance exam results"
+        ],
+        "lexical": "1658290/1 abbreviatedprivateuniversity actualabbr flagrawread andordinary sys.dic@136133024 aType0. Ownenrollmentwish versus oldersistercurrentattendance distinct retained, no sense次第homophone.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 私大に enrollmenttarget/入学するたい quotedwish+思うてongoing versus 姉topic/私大に attenddestination/通うGodanてongoing. nyūgaku macro/omotte kayotte sokuon/Ane olderownrelative, Germanwishesnotalreadyattendingfirst.",
+        "transitivity": "私大に enrollmenttarget/入学するたい quotedwish+思うてongoing versus 姉topic/私大に attenddestination/通うGodanてongoing. nyūgaku macro/omotte kayotte sokuon/Ane olderownrelative, Germanwishesnotalreadyattendingfirst.",
+        "conjugation": "Kartenwortart Nomen; Wortformen und begleitende Verben/Adjektive einzeln geprüft. 私大に enrollmenttarget/入学するたい quotedwish+思うてongoing versus 姉topic/私大に attenddestination/通うGodanてongoing. nyūgaku macro/omotte kayotte sokuon/Ane olderownrelative, Germanwishesnotalreadyattendingfirst.",
+        "level": "frequency: an unlisted single word rarer than 95% of listed N5-N3 words moves one band harder; Zipf 2.99",
+        "carriedOver": "Everything except the usage note, the examples is copied unchanged from examples-2026-11-vocab-n5-1319; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading and kept examples, and the edited usage note against all examples the card now shows: the note no longer describes the removed sentence and every other statement is unchanged. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "73d57f0d179b57bc3c70eeef105cdeff59487c92d27a723dd1ded54505fa5301",
+        "approvalHash": "cbfe3d9d58b26c89b6ad2d265a5d48ab63789b64e16f0207ebe527f8a1c31450"
+      }
+    },
+    {
+      "id": "vocab-n5:1324",
+      "revisionId": "examples-2-2026-11-vocab-n5-1324",
+      "state": "accepted",
+      "predecessorHash": "890bd37b7af912ce4845128bc59363e4529b58f7995f3f1f0a82941cdf2c88ad",
+      "originalHash": "890bd37b7af912ce4845128bc59363e4529b58f7995f3f1f0a82941cdf2c88ad",
+      "predecessorRevisionHash": "a5304da11a720a219057b696433e4b76d6b52d36dbf6f349a645da35cf02ecf5",
+      "original": {
+        "notes": "思わず beschreibt eine Reaktion, die unwillkürlich oder ohne vorherige Absicht geschieht. Es steht als Adverb vor der Handlung. 思わず本音を口にする heißt, seine eigentlichen Gedanken herauszulassen. 思わず笑ってしまう beschreibt Lachen, das einem herausrutscht. してしまいました kann hervorheben, dass die Handlung unabsichtlich abgeschlossen wurde.",
+        "examples": [
+          {
+            "japanese": "おいしそうなケーキを見て、思わず買ってしまいました。",
+            "romaji": "Oishisō na kēki o mite, omowazu katte shimaimashita.",
+            "german": "Als ich den lecker aussehenden Kuchen sah, habe ich ihn ganz spontan gekauft."
+          },
+          {
+            "japanese": "【削除された例文 acf7b03b74】",
+            "romaji": "[removed example 661e8bdf3c]",
+            "german": "[entfernter Beispielsatz 3c15944447]"
+          }
+        ]
+      },
+      "replacement": {
+        "notes": "思わず beschreibt eine Reaktion, die unwillkürlich oder ohne vorherige Absicht geschieht. Es steht als Adverb vor der Handlung. 思わず本音を口にする heißt, seine eigentlichen Gedanken herauszulassen. 思わず大きな声を出す beschreibt einen Aufschrei, der einem herausrutscht. してしまいました kann hervorheben, dass die Handlung unabsichtlich abgeschlossen wurde.",
+        "examples": [
+          {
+            "japanese": "おいしそうなケーキを見て、思わず買ってしまいました。",
+            "romaji": "Oishisō na kēki o mite, omowazu katte shimaimashita.",
+            "german": "Als ich den lecker aussehenden Kuchen sah, habe ich ihn ganz spontan gekauft."
+          },
+          {
+            "japanese": "急に犬がほえたので、思わず大きな声を出してしまった。",
+            "romaji": "Kyū ni inu ga hoeta node, omowazu ōkina koe o dashite shimatta.",
+            "german": "Weil plötzlich ein Hund bellte, habe ich unwillkürlich laut aufgeschrien."
+          }
+        ]
+      },
+      "rationale": "Variants of example sentences from the WaniKani import replaced, November 2026 (batch 241, second round) (replaced-example-with-note): The card carried an example sentence that came with the import of WaniKani vocabulary on 2 March 2026 and was not written for this app: example 2 is a variant of the sentence the import gave this word, kept beside it until the first round of batch 241 replaced that sentence (similarity 0.63 by longest common subsequence). It is replaced by a sentence written for this card, and the usage note no longer refers to the removed sentence. Changed: the usage note, the examples. Every other field is unchanged from examples-2026-11-vocab-n5-1324; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer repository history",
+          "version": "Commit 09da898 of 2 March 2026, \"Import 3,771 missing WaniKani vocabulary entries\"",
+          "locator": "Entry 思わず／おもわず of that import, compared with vocab-n5:1324 examples[1]",
+          "finding": "Compared every example of the library with the sentences that commit added: example 2 is a variant of the sentence the import gave this word, kept beside it until the first round of batch 241 replaced that sentence (similarity 0.63 by longest common subsequence). The import's sentences are not original to this project; dozens name the makers and the mascot of WaniKani. The replacement was written from the card alone, without the outgoing sentence, and checked by an independent reviewer."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"fix 2 first and replace with suitable alternatives\" (open point 2 of 30 November 2026: example sentences that came from WaniKani)",
+          "finding": "The user asked for the example sentences that came with the WaniKani import to be replaced by suitable sentences of the app's own."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Actualadverb思わずおもわず fullcanonicalUniDicabsent, saved OJADfuzzy20heads nonefulladverb. Negative思うorotherderivative numericcontours nottransferred.",
+        "evidence": [
+          {
+            "source": "NINJAL UniDic-cwj",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Allocatedcomplete思わず/オモワズ lookup and independentwholecanonicalsys.dicscan have no exactadverbrow. No 思うderivednegative component contour used."
+          },
+          {
+            "source": "OJAD — University of Tokyo",
+            "version": "Saved UTF-8 HTML SHA256 07eeed277213c86b0f0bc9a39a96d426471827e260072fe10b168ea45013fb45",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E6%80%9D%E3%82%8F%E3%81%9A",
+            "attribution": "OJAD, University of Tokyo",
+            "finding": "Actualsavedquery has20 fuzzyheads including思う, 思い切る, 思い込む, 思い立つ, 思い出す and nouns思考/思想; none iscomplete思わず. No shorterorrelateddifferenthead accent transferred."
+          },
+          {
+            "source": "WaniKani — original lexical publication",
+            "version": "Saved UTF-8 HTML SHA256 3dc3d71177fbaa2ae67fdf78c869d474de1017696ae6454baee95444244c78b0",
+            "locator": "https://www.wanikani.com/vocabulary/%E6%80%9D%E3%82%8F%E3%81%9A",
+            "attribution": "Tofugu LLC; no audio copied",
+            "finding": "Actualoriginalfulladverb思わずおもわず unintentional/reflexive meaningandreading inspected. Tokyo audio labels no numericcontour; unknown retained."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "example-replacement",
+          "usage-note"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "example-replacement-241",
+        "reviewedDistinctContexts": true,
+        "meaning": "unwillkürlich — 1309460/1 involuntary/spontaneous adverb exactrawread. Inadvertentthoughtdisclosure versus involuntarylaughter distinct retained. ActualwholeUniDicempty; OJAD20fuzzy思う/思い切る etc no 思わず, unknown notderivednegative思うpattern; German本音thoughtnotnarrowAbsichten corrected.",
+        "japanese": "おいしそうなケーキを見て、思わず買ってしまいました。 / 急に犬がほえたので、思わず大きな声を出してしまった。 — 思わず manner/本音を disclosedcontent/口にするidiomて+しまうcompletedunintended versus 笑うGodansokuonwaratte+しまうpolitepast. honne doubledn/omowazu short/shimaimashita ai no macro, preservesadverbexcludedconjugation.",
+        "romanization": "Oishisō na kēki o mite, omowazu katte shimaimashita. / Kyū ni inu ga hoeta node, omowazu ōkina koe o dashite shimatta. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "Als ich den lecker aussehenden Kuchen sah, habe ich ihn ganz spontan gekauft. / Weil plötzlich ein Hund bellte, habe ich unwillkürlich laut aufgeschrien. — 思わず manner/本音を disclosedcontent/口にするidiomて+しまうcompletedunintended versus 笑うGodansokuonwaratte+しまうpolitepast. honne doubledn/omowazu short/shimaimashita ai no macro, preservesadverbexcludedconjugation.",
+        "contexts": [
+          "Impulse cake purchase",
+          "Startled by a dog"
+        ],
+        "lexical": "1309460/1 involuntary/spontaneous adverb exactrawread. Inadvertentthoughtdisclosure versus involuntarylaughter distinct retained. ActualwholeUniDicempty; OJAD20fuzzy思う/思い切る etc no 思わず, unknown notderivednegative思うpattern; German本音thoughtnotnarrowAbsichten corrected.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 思わず manner/本音を disclosedcontent/口にするidiomて+しまうcompletedunintended versus 笑うGodansokuonwaratte+しまうpolitepast. honne doubledn/omowazu short/shimaimashita ai no macro, preservesadverbexcludedconjugation.",
+        "transitivity": "思わず manner/本音を disclosedcontent/口にするidiomて+しまうcompletedunintended versus 笑うGodansokuonwaratte+しまうpolitepast. honne doubledn/omowazu short/shimaimashita ai no macro, preservesadverbexcludedconjugation.",
+        "conjugation": "Kartenwortart Adverb; Wortformen und begleitende Verben/Adjektive einzeln geprüft. 思わず manner/本音を disclosedcontent/口にするidiomて+しまうcompletedunintended versus 笑うGodansokuonwaratte+しまうpolitepast. honne doubledn/omowazu short/shimaimashita ai no macro, preservesadverbexcludedconjugation.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+        "carriedOver": "Everything except the usage note, the examples is copied unchanged from examples-2026-11-vocab-n5-1324; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "example-replacement-241",
+        "finding": "Read the new example (Japanese, romanization, German) against the card's meaning, reading and kept examples, and the edited usage note against all examples the card now shows: the note no longer describes the removed sentence and every other statement is unchanged. Written by an author without sight of the outgoing sentence and checked by an independent reviewer; the review fields list the new sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "4e06c2757b1beeafa65c2eaac53179b8a76325a5031ff2887acc29e380a53738",
+        "approvalHash": "d2cb546102d838fb5e8ae125652da2708025dd8cf0b92121574727dd0f832a47"
+      }
+    }
+  ],
+  "merges": []
+}

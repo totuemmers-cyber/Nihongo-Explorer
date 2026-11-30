@@ -1,0 +1,404 @@
+{
+  "version": 3,
+  "reviews": [
+    {
+      "id": "vocab-n5:1285",
+      "revisionId": "side-2026-11-vocab-n5-1285",
+      "state": "accepted",
+      "predecessorHash": "e58b3bff78b3d542a1e9d50befc30b118033db0ab0ed2f5b27ba7d38a88561d1",
+      "originalHash": "e58b3bff78b3d542a1e9d50befc30b118033db0ab0ed2f5b27ba7d38a88561d1",
+      "predecessorRevisionHash": "ac4d90c43b40aed1bb18b3715bd6db099bfd7eb7e545bae088e5e934abf8e1df",
+      "original": {
+        "notes": "進行 bezeichnet hier den Fortgang einer Arbeit oder Veranstaltung. 進行する wird in den Beispielen für einen Ablauf verwendet, der voranschreitet. 順調に sagt zusätzlich, dass dies reibungslos geschieht; 進行 allein bewertet den Verlauf noch nicht positiv. 会議の進行 nennt als Nomen den Ablauf einer Besprechung. Der Eintrag übt diese Arbeits- und Veranstaltungsbedeutung."
+      },
+      "replacement": {
+        "notes": "進行 bezeichnet den Fortgang einer Arbeit oder Veranstaltung; 進行する heißt „voranschreiten, ablaufen“. 順調に sagt zusätzlich, dass dies reibungslos geschieht; 進行 allein bewertet den Verlauf noch nicht positiv. 会議の進行 nennt als Nomen den Ablauf einer Besprechung. In der Medizin bezeichnet es das Fortschreiten einer Krankheit: 病気が進行する."
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: the note speaks of Fortgang einer Arbeit; the examples are a sports day, a party and a meeting. The note pointed at the examples (hier, in den Beispielen) and ended with an editorial sentence; 工事の進行 makes Arbeit true in general, so only the pointers go, and the last sentence is replaced by the disease sense the meaning line lists (病気が進行する). Corrected: the usage note. Changed: the usage note. Every other field is unchanged from examples-2-2026-11-vocab-n5-1285; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n5:1285 as shown in the app before this correction",
+          "finding": "the note speaks of Fortgang einer Arbeit; the examples are a sports day, a party and a meeting Verified against the card by an editor and confirmed by an independent reviewer: The note pointed at the examples (hier, in den Beispielen) and ended with an editorial sentence; 工事の進行 makes Arbeit true in general, so only the pointers go, and the last sentence is replaced by the disease sense the meaning line lists (病気が進行する)."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@142680971: 進行/シンコウ; lemma進行; 名詞/普通名詞/サ変可能/*; *; *; aType0. 1366060 work/activityprogress noun/suru vt/vi2 selected, vehicle1/disease3/music4 excluded. Actual1426809710 barehead. Addedmeetingprocesschecking nouncontext distinctfromconstructionpair; kōji/junchō/shinkō/shimashō corrected, existingnominalsuru valid.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@142680971",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "sys.dic@142680971: 進行/シンコウ; lemma進行; 名詞/普通名詞/サ変可能/*; *; *; aType0. 1366060 work/activityprogress noun/suru vt/vi2 selected, vehicle1/disease3/music4 excluded. Actual1426809710 barehead. Addedmeetingprocesschecking nouncontext distinctfromconstructionpair; kōji/junchō/shinkō/shimashō corrected, existingnominalsuru valid.",
+            "match": {
+              "word": "進行",
+              "reading": "しんこう",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "Exact 進行/しんこう, rawJMdict1366060, senses2: progress (of work, activities, etc.), advance, making headway. Spelling/reading/restrictions inspected. 1366060 work/activityprogress noun/suru vt/vi2 selected, vehicle1/disease3/music4 excluded. Actual1426809710 barehead. Addedmeetingprocesschecking nouncontext distinctfromconstructionpair; kōji/junchō/shinkō/shimashō corrected, existingnominalsuru valid."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Fortschritt, Voranschreiten; Ablauf (einer Sitzung); Fortschreiten (Krankheit). JMdict 1366060, senses 1, 2, 3: 1 moving forward (e.g. of a vehicle), onward movement; 2 progress (of work, activities, etc.), advance, making headway; 3 progression (of a disease, global warming, etc.). Extended in batch 238 from „Fortschritt“ (author and independent reviewer); the card's examples and note were read against the new meaning.",
+        "japanese": "雨のため、運動会の進行が少し遅れています。 / 司会者のおかげで、パーティーは順調に進行した。 / 会議の進行について、先に確認しましょう。",
+        "romanization": "Head shinkō; Ame no tame, undōkai no shinkō ga sukoshi okurete imasu. / Shikaisha no okage de, pātī wa junchō ni shinkō shita. / Kaigi no shinkō ni tsuite, saki ni kakunin shimashō.. All ModifiedHepburn actually inspected.",
+        "translation": "Wegen des Regens verzögert sich der Ablauf des Sportfests etwas. / Dank des Moderators lief die Feier reibungslos ab. / Prüfen wir zuerst den Ablauf der Besprechung.",
+        "contexts": [
+          "Sports day running late",
+          "A well-run party",
+          "Den Ablauf einer Besprechung vorab prüfen."
+        ],
+        "lexical": "Exact 進行/しんこう, rawJMdict1366060, senses2: progress (of work, activities, etc.), advance, making headway. Spelling/reading/restrictions inspected. 1366060 work/activityprogress noun/suru vt/vi2 selected, vehicle1/disease3/music4 excluded. Actual1426809710 barehead. Addedmeetingprocesschecking nouncontext distinctfromconstructionpair; kōji/junchō/shinkō/shimashō corrected, existingnominalsuru valid.",
+        "register": "進行 bezeichnet den Fortgang einer Arbeit oder Veranstaltung; 進行する heißt „voranschreiten, ablaufen“. 順調に sagt zusätzlich, dass dies reibungslos geschieht; 進行 allein bewertet den Verlauf noch nicht positiv. 会議の進行 nennt als Nomen den Ablauf einer Besprechung. In der Medizin bezeichnet es das Fortschreiten einer Krankheit: 病気が進行する.",
+        "transitivity": "1366060 work/activityprogress noun/suru vt/vi2 selected, vehicle1/disease3/music4 excluded. Actual1426809710 barehead. Addedmeetingprocesschecking nouncontext distinctfromconstructionpair; kōji/junchō/shinkō/shimashō corrected, existingnominalsuru valid.",
+        "conjugation": "1366060 work/activityprogress noun/suru vt/vi2 selected, vehicle1/disease3/music4 excluded. Actual1426809710 barehead. Addedmeetingprocesschecking nouncontext distinctfromconstructionpair; kōji/junchō/shinkō/shimashō corrected, existingnominalsuru valid.",
+        "level": "list: Jonathan Waller's JLPT lists, matched through the card's cited JMdict entry and reading; Waller list N3 (harder)",
+        "carriedOver": "Everything except the usage note is copied unchanged from examples-2-2026-11-vocab-n5-1285; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "63abd70878f328e219052f7ef6cd2678816df3dd4b58f3c6f9c01e064ee71da4",
+        "approvalHash": "a4310dd7e2bfc2151f66600f04dec2ebf66c8e82e36fc39edf472381c96b6ad7"
+      }
+    },
+    {
+      "id": "vocab-n5:1293",
+      "revisionId": "side-2026-11-vocab-n5-1293",
+      "state": "accepted",
+      "predecessorHash": "149ad4e81d0716288714fe2fb8fe73d2e9253d9b606ab3ed8504e125dff62c7e",
+      "originalHash": "149ad4e81d0716288714fe2fb8fe73d2e9253d9b606ab3ed8504e125dff62c7e",
+      "predecessorRevisionHash": "85cef39f0db4399a45bf08cfc740066480097f5d0c669bd790dcda5adcd9fdfe",
+      "original": {
+        "notes": "電鉄 ist eine elektrische Eisenbahn und begegnet häufig als Teil des Namens einer Bahngesellschaft. 電鉄の開通 ist die Eröffnung einer solchen Bahnlinie; この電鉄 bezieht sich im zweiten Beispiel auf die besprochene Bahnverbindung. Die Zeichen 電 und 鉄 helfen beim Erkennen des Wortes, ersetzen aber nicht seine vollständige Lesung でんてつ.",
+        "examples": [
+          {
+            "japanese": "この町は、電鉄の開通とともに大きく発展しました。",
+            "romaji": "Kono machi wa, dentetsu no kaitsū to tomo ni ōkiku hatten shimashita.",
+            "german": "Mit der Eröffnung der elektrischen Bahnlinie hat sich diese Stadt stark entwickelt."
+          },
+          {
+            "japanese": "この電鉄は便利です。",
+            "romaji": "Kono dentetsu wa benri desu.",
+            "german": "Diese elektrische Bahnverbindung ist praktisch."
+          }
+        ]
+      },
+      "replacement": {
+        "notes": "電鉄 ist eine elektrische Eisenbahn und begegnet häufig als Teil des Namens einer Bahngesellschaft. 電鉄の開通 ist die Eröffnung einer solchen Bahnlinie, 電鉄会社 eine Bahngesellschaft. Die Zeichen 電 und 鉄 helfen beim Erkennen des Wortes, ersetzen aber nicht seine vollständige Lesung でんてつ.",
+        "examples": [
+          {
+            "japanese": "この町は、電鉄の開通とともに大きく発展しました。",
+            "romaji": "Kono machi wa, dentetsu no kaitsū to tomo ni ōkiku hatten shimashita.",
+            "german": "Mit der Eröffnung der elektrischen Bahnlinie hat sich diese Stadt stark entwickelt."
+          },
+          {
+            "japanese": "地元の電鉄会社が、新しい駅を作る計画を発表した。",
+            "romaji": "Jimoto no dentetsu gaisha ga, atarashii eki o tsukuru keikaku o happyō shita.",
+            "german": "Die örtliche Bahngesellschaft hat Pläne für einen neuen Bahnhof bekannt gegeben."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: kept example この電鉄は便利です uses 電鉄 as a free noun (rare); stiff German translation. 電鉄 is used mainly in company names and in 電鉄会社, not as a free noun for a line; the new sentence shows 電鉄会社 and the note's reference to the old second example is replaced. Corrected: the usage note, an example. Changed: the usage note, the examples. Every other field is unchanged from examples-2026-11-vocab-n5-1293; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n5:1293 as shown in the app before this correction",
+          "finding": "kept example この電鉄は便利です uses 電鉄 as a free noun (rare); stiff German translation Verified against the card by an editor and confirmed by an independent reviewer: 電鉄 is used mainly in company names and in 電鉄会社, not as a free noun for a line; the new sentence shows 電鉄会社 and the note's reference to the old second example is replaced."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@182915680: 電鉄/デンテツ; lemma電鉄; 名詞/普通名詞/一般/*; *; *; aType0. 1443650 electricrailway1 exact182915680 noun0. German narrowed to attested electrical scope, employer versus route-use distinct; nyūsha shitai segmentation, conditional future translation faithful.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@182915680",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "sys.dic@182915680: 電鉄/デンテツ; lemma電鉄; 名詞/普通名詞/一般/*; *; *; aType0. 1443650 electricrailway1 exact182915680 noun0. German narrowed to attested electrical scope, employer versus route-use distinct; nyūsha shitai segmentation, conditional future translation faithful.",
+            "match": {
+              "word": "電鉄",
+              "reading": "でんてつ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Exact 電鉄/でんてつ, rawJMdict1443650, senses1: electric railway. Spelling/reading/restrictions inspected. 1443650 electricrailway1 exact182915680 noun0. German narrowed to attested electrical scope, employer versus route-use distinct; nyūsha shitai segmentation, conditional future translation faithful."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "elektrische Eisenbahn. Exact 電鉄/でんてつ, rawJMdict1443650, senses1: electric railway. Spelling/reading/restrictions inspected. 1443650 electricrailway1 exact182915680 noun0. German narrowed to attested electrical scope, employer versus route-use distinct; nyūsha shitai segmentation, conditional future translation faithful.",
+        "japanese": "この町は、電鉄の開通とともに大きく発展しました。 / 地元の電鉄会社が、新しい駅を作る計画を発表した。",
+        "romanization": "Head dentetsu; Kono machi wa, dentetsu no kaitsū to tomo ni ōkiku hatten shimashita. / Jimoto no dentetsu gaisha ga, atarashii eki o tsukuru keikaku o happyō shita.. All ModifiedHepburn actually inspected.",
+        "translation": "Mit der Eröffnung der elektrischen Bahnlinie hat sich diese Stadt stark entwickelt. / Die örtliche Bahngesellschaft hat Pläne für einen neuen Bahnhof bekannt gegeben.",
+        "contexts": [
+          "Town growth with the railway",
+          "Railway company's new station"
+        ],
+        "lexical": "Exact 電鉄/でんてつ, rawJMdict1443650, senses1: electric railway. Spelling/reading/restrictions inspected. 1443650 electricrailway1 exact182915680 noun0. German narrowed to attested electrical scope, employer versus route-use distinct; nyūsha shitai segmentation, conditional future translation faithful.",
+        "register": "電鉄 ist eine elektrische Eisenbahn und begegnet häufig als Teil des Namens einer Bahngesellschaft. 電鉄の開通 ist die Eröffnung einer solchen Bahnlinie, 電鉄会社 eine Bahngesellschaft. Die Zeichen 電 und 鉄 helfen beim Erkennen des Wortes, ersetzen aber nicht seine vollständige Lesung でんてつ.",
+        "transitivity": "1443650 electricrailway1 exact182915680 noun0. German narrowed to attested electrical scope, employer versus route-use distinct; nyūsha shitai segmentation, conditional future translation faithful.",
+        "conjugation": "1443650 electricrailway1 exact182915680 noun0. German narrowed to attested electrical scope, employer versus route-use distinct; nyūsha shitai segmentation, conditional future translation faithful.",
+        "level": "Existing N5 preserved with specific German usage support. Einen zukünftigen Berufswunsch bei einer elektrischen Bahngesellschaft nennen. Die besprochene elektrische Bahnverbindung als praktisch bewerten.",
+        "carriedOver": "Everything except the usage note, the examples is copied unchanged from examples-2026-11-vocab-n5-1293; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "ed9f3ca8a7f0e32cc2a4aafaa081b238d451f27305efccff78f2b9e950561418",
+        "approvalHash": "84607bdfc6c818ce3d1583632ba12b18898b7fb64a8a61420ae29fb64c24e8f9"
+      }
+    },
+    {
+      "id": "vocab-n5:1313",
+      "revisionId": "side-2026-11-vocab-n5-1313",
+      "state": "accepted",
+      "predecessorHash": "c4aabd92fec29025a63e05e71da7c8f7ff01ff67e1b47175b49f9ddfe4f4cd84",
+      "originalHash": "c4aabd92fec29025a63e05e71da7c8f7ff01ff67e1b47175b49f9ddfe4f4cd84",
+      "predecessorRevisionHash": "bd50adf89fdbf8467fa870876fbeb6fd9a5e34c77f3a419b3175612aee6f3700",
+      "original": {
+        "notes": "投げ付ける ist ein kräftiges oder gezielt gegen jemanden gerichtetes Werfen. Das geworfene Objekt steht mit を, das Ziel kann mit に genannt werden. Mit 言葉 oder Beleidigungen als Objekt ist es bildlich: Man wirft jemandem verletzende Worte an den Kopf. Das Ichidan-Verb bildet 投げ付けます und 投げ付けて. Die Verneinung 投げ付けないでください bittet darum, diese Handlung zu unterlassen; ein nicht genanntes Ziel wird nicht hinzuübersetzt.",
+        "examples": [
+          {
+            "japanese": "兄はかばんを床に投げ付けて、部屋に入っていきました。",
+            "romaji": "Ani wa kaban o yuka ni nagetsukete, heya ni haitte ikimashita.",
+            "german": "Mein älterer Bruder schleuderte seine Tasche auf den Boden und ging in sein Zimmer."
+          },
+          {
+            "japanese": "ボールを投げ付けないでください。",
+            "romaji": "Bōru o nagetsukenaide kudasai.",
+            "german": "Bitte schleudern Sie den Ball nicht."
+          },
+          {
+            "japanese": "相手にひどい言葉を投げ付けてしまった。",
+            "romaji": "Aite ni hidoi kotoba o nagetsukete shimatta.",
+            "german": "Ich habe meinem Gegenüber leider verletzende Worte an den Kopf geworfen."
+          }
+        ]
+      },
+      "replacement": {
+        "notes": "投げ付ける ist ein kräftiges oder gezielt gegen jemanden gerichtetes Werfen. Das geworfene Objekt steht mit を, das Ziel kann mit に genannt werden. Mit 言葉 oder Beleidigungen als Objekt ist es bildlich: Man wirft jemandem verletzende Worte an den Kopf. Das Ichidan-Verb bildet 投げ付けます und 投げ付けて. Die Verneinung 投げ付けないでください bittet darum, diese Handlung zu unterlassen; das Ziel muss dabei nicht genannt werden.",
+        "examples": [
+          {
+            "japanese": "兄はかばんを床に投げ付けて、部屋に入っていきました。",
+            "romaji": "Ani wa kaban o yuka ni nagetsukete, heya ni haitte ikimashita.",
+            "german": "Mein älterer Bruder schleuderte seine Tasche auf den Boden und ging in sein Zimmer."
+          },
+          {
+            "japanese": "ボールを投げ付けないでください。",
+            "romaji": "Bōru o nagetsukenaide kudasai.",
+            "german": "Bitte werfen Sie den Ball nicht nach anderen."
+          },
+          {
+            "japanese": "相手にひどい言葉を投げ付けてしまった。",
+            "romaji": "Aite ni hidoi kotoba o nagetsukete shimatta.",
+            "german": "Ich habe meinem Gegenüber leider verletzende Worte an den Kopf geworfen."
+          }
+        ]
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: kept translation „Bitte schleudern Sie den Ball nicht.“ is unnatural. 投げ付ける implies throwing at someone, so German and English name the target; the note's translator remark that contradicted this is reworded. Corrected: the usage note, an example. Changed: the usage note, the examples. Every other field is unchanged from examples-2026-11-vocab-n5-1313; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "vocab-n5:1313 as shown in the app before this correction",
+          "finding": "kept translation „Bitte schleudern Sie den Ball nicht.“ is unnatural Verified against the card by an editor and confirmed by an independent reviewer: 投げ付ける implies throwing at someone, so German and English name the target; the note's translator remark that contradicted this is reworded."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@196356356: 投げ付ける/ナゲツケル; lemma投げ付ける; 動詞/一般/*/*; 下一段-カ行; 終止形-一般; aType0,4. 1447350 physicalhurl1/metaphorichurlabuse2 transitiveichidan; actual196356356 terminal0,4 both retained. Addedfigurativewords substantive sensecontext, secondGerman removesinventedpeople-target, bōru/nagetsukenaide and colloquialだろdaro actualchecked; ichidan preserved.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@196356356",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0,
+              4
+            ],
+            "finding": "sys.dic@196356356: 投げ付ける/ナゲツケル; lemma投げ付ける; 動詞/一般/*/*; 下一段-カ行; 終止形-一般; aType0,4. 1447350 physicalhurl1/metaphorichurlabuse2 transitiveichidan; actual196356356 terminal0,4 both retained. Addedfigurativewords substantive sensecontext, secondGerman removesinventedpeople-target, bōru/nagetsukenaide and colloquialだろdaro actualchecked; ichidan preserved.",
+            "match": {
+              "word": "投げ付ける",
+              "reading": "なげつける",
+              "grammaticalForm": "動詞/一般/*/*; 下一段-カ行; 終止形-一般",
+              "sense": "Exact 投げ付ける/なげつける, rawJMdict1447350, senses1,2: to throw at, to fling at, to hurl at, to throw (someone) down; to hurl (abuse, insults, etc.) at, to use (rough language) with (someone). Spelling/reading/restrictions inspected. 1447350 physicalhurl1/metaphorichurlabuse2 transitiveichidan; actual196356356 terminal0,4 both retained. Addedfigurativewords substantive sensecontext, secondGerman removesinventedpeople-target, bōru/nagetsukenaide and colloquialだろdaro actualchecked; ichidan preserved."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "schleudern; Beschimpfungen an den Kopf werfen. Exact 投げ付ける/なげつける, rawJMdict1447350, senses1,2: to throw at, to fling at, to hurl at, to throw (someone) down; to hurl (abuse, insults, etc.) at, to use (rough language) with (someone). Spelling/reading/restrictions inspected. 1447350 physicalhurl1/metaphorichurlabuse2 transitiveichidan; actual196356356 terminal0,4 both retained. Addedfigurativewords substantive sensecontext, secondGerman removesinventedpeople-target, bōru/nagetsukenaide and colloquialだろdaro actualchecked; ichidan preserved.",
+        "japanese": "兄はかばんを床に投げ付けて、部屋に入っていきました。 / ボールを投げ付けないでください。 / 相手にひどい言葉を投げ付けてしまった。",
+        "romanization": "Head nagetsukeru; Ani wa kaban o yuka ni nagetsukete, heya ni haitte ikimashita. / Bōru o nagetsukenaide kudasai. / Aite ni hidoi kotoba o nagetsukete shimatta.. All ModifiedHepburn actually inspected.",
+        "translation": "Mein älterer Bruder schleuderte seine Tasche auf den Boden und ging in sein Zimmer. / Bitte werfen Sie den Ball nicht nach anderen. / Ich habe meinem Gegenüber leider verletzende Worte an den Kopf geworfen.",
+        "contexts": [
+          "Flinging a bag down",
+          "Rule on throwing balls",
+          "Bedauern über verletzende Worte gegenüber einer anderen Person ausdrücken."
+        ],
+        "lexical": "Exact 投げ付ける/なげつける, rawJMdict1447350, senses1,2: to throw at, to fling at, to hurl at, to throw (someone) down; to hurl (abuse, insults, etc.) at, to use (rough language) with (someone). Spelling/reading/restrictions inspected. 1447350 physicalhurl1/metaphorichurlabuse2 transitiveichidan; actual196356356 terminal0,4 both retained. Addedfigurativewords substantive sensecontext, secondGerman removesinventedpeople-target, bōru/nagetsukenaide and colloquialだろdaro actualchecked; ichidan preserved.",
+        "register": "投げ付ける ist ein kräftiges oder gezielt gegen jemanden gerichtetes Werfen. Das geworfene Objekt steht mit を, das Ziel kann mit に genannt werden. Mit 言葉 oder Beleidigungen als Objekt ist es bildlich: Man wirft jemandem verletzende Worte an den Kopf. Das Ichidan-Verb bildet 投げ付けます und 投げ付けて. Die Verneinung 投げ付けないでください bittet darum, diese Handlung zu unterlassen; das Ziel muss dabei nicht genannt werden.",
+        "transitivity": "1447350 physicalhurl1/metaphorichurlabuse2 transitiveichidan; actual196356356 terminal0,4 both retained. Addedfigurativewords substantive sensecontext, secondGerman removesinventedpeople-target, bōru/nagetsukenaide and colloquialだろdaro actualchecked; ichidan preserved.",
+        "conjugation": "1447350 physicalhurl1/metaphorichurlabuse2 transitiveichidan; actual196356356 terminal0,4 both retained. Addedfigurativewords substantive sensecontext, secondGerman removesinventedpeople-target, bōru/nagetsukenaide and colloquialだろdaro actualchecked; ichidan preserved.",
+        "level": "frequency: an unlisted single word rarer than 95% of listed N5-N3 words moves one band harder; Zipf 1.76",
+        "carriedOver": "Everything except the usage note, the examples is copied unchanged from examples-2026-11-vocab-n5-1313; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "78a1ecc69329fd51f215c823a2cf6071ae94482271a4b713f72dd9085cb4f622",
+        "approvalHash": "30b91b9003d0d3a8ca56eda2574d7f112cf5723134e726f1b2346dc4cd6d167d"
+      }
+    },
+    {
+      "id": "yojijukugo:140",
+      "revisionId": "side-2026-11-yojijukugo-140",
+      "state": "accepted",
+      "predecessorHash": "fb877e5957561c7cffca21016fb8073f6293b94f908cfc38f73eb433e96abe3a",
+      "originalHash": "fb877e5957561c7cffca21016fb8073f6293b94f908cfc38f73eb433e96abe3a",
+      "predecessorRevisionHash": "33817d28a03a741b63f00e6de5d9b59fa001ff57b0d9db71066d4d0a594a12bd",
+      "original": {
+        "level": "N3"
+      },
+      "replacement": {
+        "level": "N1"
+      },
+      "rationale": "Flaws noticed during batch 241 corrected, November 2026 (batch 242) (side-finding): Reported while batch 241 was written and reviewed: The card is level N3, but the word is far above that; its level was an estimate. No textbook, list or frequency evidence places the card; editor and reviewer both judged N3 clearly too low for a formal yojijukugo. Corrected: the level. Changed: the level. Every other field is unchanged from examples-2026-11-yojijukugo-140; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "時期尚早 is a formal four-character compound of news and business language; no beginner or intermediate source has it.",
+      "evidence": [
+        {
+          "source": "Authors and reviewers of batch 241 (side findings)",
+          "version": "30 November 2026",
+          "locator": "yojijukugo:140 as shown in the app before this correction",
+          "finding": "The card is level N3, but the word is far above that; its level was an estimate. Verified against the card by an editor and decided in the main session: No textbook, list or frequency evidence places the card; editor and reviewer both judged N3 clearly too low for a formal yojijukugo."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-30",
+          "locator": "Chat instruction \"remove the old sentences and fix the side findings\" (30 November 2026)",
+          "finding": "The user asked for the flaws that the authors and reviewers of batch 241 had noticed on the same cards, outside the new sentences, to be fixed."
+        }
+      ],
+      "pitch": {
+        "status": "unknown",
+        "rationale": "Exact whole spelling/reading and selected role investigated; no compatible whole selected-role pattern licensed. Exact whole 時期尚早/じきしょうそう scan has zero matching rows; no constituent pattern inference.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic whole-form and role investigation",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#exact-orth=%E6%99%82%E6%9C%9F%E5%B0%9A%E6%97%A9",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "finding": "Exact whole 時期尚早/じきしょうそう scan has zero matching rows; no constituent pattern inference."
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "content-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "side-findings-242",
+        "reviewedDistinctContexts": true,
+        "meaning": "Es ist noch zu früh; der Zeitpunkt ist verfrüht. JMdict 1316070 sense 1, na-adj / noun: premature",
+        "japanese": "一点勝っているだけで喜ぶのは時期尚早だ。 / 新しい店を出すのは、まだ時期尚早だと思います。 / その計画は時期尚早として見送られた。",
+        "romanization": "jiki shōsō; Itten katte iru dake de yorokobu no wa jiki shōsō da. / Atarashii mise o dasu no wa, mada jiki shōsō da to omoimasu. / Sono keikaku wa jiki shōsō to shite miokurareta. Modified Hepburn read individually, including particles and long vowels.",
+        "translation": "Schon zu jubeln, nur weil wir mit einem Punkt vorn liegen, ist verfrüht. / Ich halte es für verfrüht, schon eine neue Filiale zu eröffnen. / Der Plan wurde als verfrüht zurückgestellt.",
+        "contexts": [
+          "Premature celebration",
+          "Business expansion meeting",
+          "Postponed plan"
+        ],
+        "lexical": "JMdict 1316070 sense 1, na-adj / noun: premature",
+        "register": "written / formal",
+        "transitivity": "Nonverb",
+        "conjugation": "Nonverb (mostly 〜は時期尚早だ)",
+        "level": "Existing frozen N3 estimate retained; no publisher-source substitution or official JLPT claim.",
+        "carriedOver": "Everything except the level is copied unchanged from examples-2026-11-yojijukugo-140; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the reported flaw against the card as the app showed it and applied the exact correction: a wrong statement or broken German in the usage note, a faulty or duplicated example (Japanese, romanization or German), a misleading meaning or a wrong word type. Each correction was written by an editor and read by an independent reviewer; the review fields list a replaced sentence. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "eacc4f12cb98de32675d20512c1e8e1f3628a26f5201ae04c1023df6fdfa4ca8",
+        "approvalHash": "a8225f5a6c830fda3a99ccbe32ac570c2f9412fef582c836b96d4dfcd143d6d3"
+      }
+    }
+  ],
+  "merges": []
+}

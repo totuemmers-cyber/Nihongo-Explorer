@@ -1,0 +1,2345 @@
+{
+  "version": 3,
+  "reviews": [
+    {
+      "id": "vocab-n5:476",
+      "revisionId": "cleanup-2026-11-vocab-n5-476",
+      "state": "accepted",
+      "predecessorHash": "c41c95cdce3facb4c34abb386651983a2ecca2b6802dcb5bc60284bf953bc6a1",
+      "originalHash": "c41c95cdce3facb4c34abb386651983a2ecca2b6802dcb5bc60284bf953bc6a1",
+      "predecessorRevisionHash": "a8543067fd072093bdd4830cc8f514a67a55938936de262235909e8b863f1fb2",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): 隣人 is a formal Sino-Japanese word; beginners use 隣の人 or 近所の人 instead. Changed: level. Every other field is unchanged from 064a-full-n5-476; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N3), no source places this word: 隣人 is a formal Sino-Japanese word; beginners use 隣の人 or 近所の人 instead.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:476 隣人/りんじん (N5, level basis estimate)",
+          "finding": "隣人 is a formal Sino-Japanese word; beginners use 隣の人 or 近所の人 instead."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:476",
+          "finding": "隣人 is a formal Sino-Japanese word; beginners use 隣の人 or 近所の人 instead."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Exakte UniDic-Gesamtform sys.dic@279224148 mit orth=隣人, kana=リンジン, lemma=隣人, POS=名詞/普通名詞/一般/*, */*, aType=0. Gewählter Sinn und aktuelle Wörterbuchform geprüft.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@279224148",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Genau 隣人/リンジン, Lexeme 隣人, 名詞/普通名詞/一般/*, *, *, aType 0. JMdict1555850 Bedeutung1: Nachbar/Personen in der Nachbarschaft. Zweite gleiche Grußhandlung in Vergangenheit wird durch erhaltenes Gemüse als nachbarschaftliche Interaktion ersetzt; keine neue Nachbaridentität erstellt.",
+            "match": {
+              "word": "隣人",
+              "reading": "りんじん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "隣人 als Nachbar"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Nachbar — JMdict1555850 Bedeutung1: Nachbar/Personen in der Nachbarschaft. Zweite gleiche Grußhandlung in Vergangenheit wird durch erhaltenes Gemüse als nachbarschaftliche Interaktion ersetzt; keine neue Nachbaridentität erstellt.",
+        "japanese": "隣人に挨拶します。 / 隣人から野菜をもらいました。 — Nomen mit に als Grußadressat und から als Quelle einer Gabe. 野菜を ist erhaltenes Gemüse bei もらいました; höfliche Gruß- und Empfangsformen korrekt.",
+        "romanization": "Rinjin ni aisatsu shimasu. / Rinjin kara yasai o moraimashita. — Modified Hepburn, Makronen, richtige て-Formen und Partikeln wa/o/e einzeln geprüft; moraisches n vor Vokal in ten'in getrennt.",
+        "translation": "Ich grüße meinen Nachbarn. / Ich habe von meinem Nachbarn Gemüse bekommen. — Nomen mit に als Grußadressat und から als Quelle einer Gabe. 野菜を ist erhaltenes Gemüse bei もらいました; höfliche Gruß- und Empfangsformen korrekt. Zustandsresultat, Handlungsrichtung und Auslöser sind treu übersetzt; kein unbelegter Trocknungsgrund oder laufende Zustandsveränderung ergänzt.",
+        "contexts": [
+          "Einen Nachbarn begrüßen.",
+          "Eine Gemüsegabe von einem Nachbarn erhalten."
+        ],
+        "lexical": "JMdict1555850 Bedeutung1: Nachbar/Personen in der Nachbarschaft. Zweite gleiche Grußhandlung in Vergangenheit wird durch erhaltenes Gemüse als nachbarschaftliche Interaktion ersetzt; keine neue Nachbaridentität erstellt.",
+        "register": "Sachliches Nachbarschaftsnomen mit neutralen höflichen Interaktionssätzen.",
+        "transitivity": "Nomen mit に als Grußadressat und から als Quelle einer Gabe. 野菜を ist erhaltenes Gemüse bei もらいました; höfliche Gruß- und Empfangsformen korrekt.",
+        "conjugation": "Nomen bleibt unverändert klassifiziert; begleitende Satzverben, Menge und Empfängerrollen geprüft. Nomen mit に als Grußadressat und から als Quelle einer Gabe. 野菜を ist erhaltenes Gemüse bei もらいました; höfliche Gruß- und Empfangsformen korrekt.",
+        "level": "N5 bleibt erhalten; konkrete Grundwortfunktionen in diesen einzeln geprüften Kontexten: Einen Nachbarn begrüßen. / Eine Gemüsegabe von einem Nachbarn erhalten.",
+        "carriedOver": "Everything except level is copied unchanged from 064a-full-n5-476; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "d2555ddc0ae4fe74ce0e5cbdeb8ec7f6dbfb2657c418ade74397bcf4c4847353",
+        "approvalHash": "2cdc6239fb1b93c5345fdebafbe63a29c1b134b27b434c7dd09248d938e43e7c"
+      }
+    },
+    {
+      "id": "vocab-n5:564",
+      "revisionId": "cleanup-2026-11-vocab-n5-564",
+      "state": "accepted",
+      "predecessorHash": "dd47c8664a5c581aaac48171104e59e2d9b18e068a60a071232d22ee1fd6dbb9",
+      "originalHash": "dd47c8664a5c581aaac48171104e59e2d9b18e068a60a071232d22ee1fd6dbb9",
+      "predecessorRevisionHash": "4d886398e9e440ca375df50df894c1426108d7ef9fde4e8c10a9102b341dd504",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): The さ-nominalisation of 速い is a step beyond beginner vocabulary and fits N4. Changed: level. Every other field is unchanged from 066a-full-n5-564; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: The さ-nominalisation of 速い is a step beyond beginner vocabulary and fits N4.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:564 速さ/はやさ (N5, level basis estimate)",
+          "finding": "The さ-nominalisation of 速い is a step beyond beginner vocabulary and fits N4."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:564",
+          "finding": "The さ-nominalisation of 速い is a step beyond beginner vocabulary and fits N4."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "OJAD exakt 速さ/はやさ: は/や/さ, accent_top auf ersterは, danach tief. GanzeNominalform1, Kanji速さ passt ausgewähltem Geschwindigkeitssinn.",
+        "evidence": [
+          {
+            "source": "OJAD — University of Tokyo",
+            "version": "Saved whole-form UTF-8 HTML SHA256 38f5407afb9c036affed2a2f9427b01b2f64b10e3a8dfb104549b37cee6ff990",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E9%80%9F%E3%81%95#dictionary-form",
+            "attribution": "OJAD, University of Tokyo; accent facts cited without copying audio",
+            "patterns": [
+              1
+            ],
+            "finding": "OJAD exakt 速さ/はやさ: は/や/さ, accent_top auf ersterは, danach tief. GanzeNominalform1, Kanji速さ passt ausgewähltem Geschwindigkeitssinn.",
+            "match": {
+              "word": "速さ",
+              "reading": "はやさ",
+              "grammaticalForm": "Nomen; exact complete dictionary form",
+              "sense": "速さ als Geschwindigkeit"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Geschwindigkeit — JMdict1404990 Sinn1 Geschwindigkeit mitNotizesp.速さ; frühesEintreten2 esp.早さ ausgeschlossen. OffeneFragenachTempo undbeeindruckteBewertungetablierterZugschnelligkeitunterschiedene Sprechakte.",
+        "japanese": "車の速さはどのくらいですか。 / 新幹線の速さはすごいですね。 — 車の/新幹線の Bezugsgegenstände vorNomen速さ; どのくらい fragtAusmaß, すごいですね bewertet. KeineKilometerzahlodermaximaleGeschwindigkeitunbelegtergänzt.",
+        "romanization": "Kuruma no hayasa wa dono kurai desu ka. / Shinkansen no hayasa wa sugoi desu ne. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "Wie schnell ist das Auto? / Die Geschwindigkeit des Shinkansen ist erstaunlich, nicht wahr? — 車の/新幹線の Bezugsgegenstände vorNomen速さ; どのくらい fragtAusmaß, すごいですね bewertet. KeineKilometerzahlodermaximaleGeschwindigkeitunbelegtergänzt.",
+        "contexts": [
+          "Die Geschwindigkeit eines Autos erfragen.",
+          "Über die hohe Geschwindigkeit eines Shinkansen staunen."
+        ],
+        "lexical": "JMdict1404990 Sinn1 Geschwindigkeit mitNotizesp.速さ; frühesEintreten2 esp.早さ ausgeschlossen. OffeneFragenachTempo undbeeindruckteBewertungetablierterZugschnelligkeitunterschiedene Sprechakte.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 車の/新幹線の Bezugsgegenstände vorNomen速さ; どのくらい fragtAusmaß, すごいですね bewertet. KeineKilometerzahlodermaximaleGeschwindigkeitunbelegtergänzt.",
+        "transitivity": "車の/新幹線の Bezugsgegenstände vorNomen速さ; どのくらい fragtAusmaß, すごいですね bewertet. KeineKilometerzahlodermaximaleGeschwindigkeitunbelegtergänzt.",
+        "conjugation": "Vorhandene Kartenwortart erhalten; nominale Rollen und begleitende Verb-/Adjektivformen einzeln geprüft. 車の/新幹線の Bezugsgegenstände vorNomen速さ; どのくらい fragtAusmaß, すごいですね bewertet. KeineKilometerzahlodermaximaleGeschwindigkeitunbelegtergänzt.",
+        "level": "N5 unverändert; konkrete alltägliche Aussagefunktionen: Die Geschwindigkeit eines Autos erfragen. / Über die hohe Geschwindigkeit eines Shinkansen staunen.",
+        "carriedOver": "Everything except level is copied unchanged from 066a-full-n5-564; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "0e854df5af918bc8675ab5728d7f55a23e35e353d12a688643114d27679c311c",
+        "approvalHash": "011a0abe60d4baf12594d79b4e2948f4809f5f7e7276160ff6187f3771f5cac8"
+      }
+    },
+    {
+      "id": "vocab-n5:592",
+      "revisionId": "cleanup-2026-11-vocab-n5-592",
+      "state": "accepted",
+      "predecessorHash": "2989edb25ff31c636ffb68d9f3012f4e04baa79ea330976119c2023408544fb7",
+      "originalHash": "2989edb25ff31c636ffb68d9f3012f4e04baa79ea330976119c2023408544fb7",
+      "predecessorRevisionHash": "981d4e2cbf6b210866e9f3b23ac3748e69e9f801cafdcca3105301cea35e1d79",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Pickles are everyday food but not core first-year textbook vocabulary, so N4 fits better. Changed: level. Every other field is unchanged from 066b-full-n5-592; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: Pickles are everyday food but not core first-year textbook vocabulary, so N4 fits better.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:592 漬物/つけもの (N5, level basis estimate)",
+          "finding": "Pickles are everyday food but not core first-year textbook vocabulary, so N4 fits better."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:592",
+          "finding": "Pickles are everyday food but not core first-year textbook vocabulary, so N4 fits better."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@175220147: 漬物/ツケモノ, Lemma 漬け物, 名詞/普通名詞/一般/*, */*, aType 0. JMdict1433700 Sinn1 eingelegtesGemüse. Vorliebe versus Erfahrungsfrage, keineAllergieoderEingelegeverfahrenbehauptung. GanzesUniDicNomen0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@175220147",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exakte Form 漬物/ツケモノ, 名詞/普通名詞/一般/*, */*, aType 0. JMdict1433700 Sinn1 eingelegtesGemüse. Vorliebe versus Erfahrungsfrage, keineAllergieoderEingelegeverfahrenbehauptung. GanzesUniDicNomen0.",
+            "match": {
+              "word": "漬物",
+              "reading": "つけもの",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "漬物 als Eingelegtes Gemüse"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Eingelegtes Gemüse — JMdict1433700 Sinn1 eingelegtesGemüse. Vorliebe versus Erfahrungsfrage, keineAllergieoderEingelegeverfahrenbehauptung. GanzesUniDicNomen0.",
+        "japanese": "漬物が好きです。 / 日本の漬物を食べたことがありますか。 — 好きです mitが, Erfahrungsfrage食べたこと mitを Speiseobjekt. 食べた vergangeneGrundformnominalisiert Erfahrung, keinaktuellesEssen.",
+        "romanization": "Tsukemono ga suki desu. / Nihon no tsukemono o tabeta koto ga arimasu ka. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "Ich mag eingelegtes Gemüse. / Haben Sie schon einmal japanisches eingelegtes Gemüse gegessen? — 好きです mitが, Erfahrungsfrage食べたこと mitを Speiseobjekt. 食べた vergangeneGrundformnominalisiert Erfahrung, keinaktuellesEssen.",
+        "contexts": [
+          "Eine Vorliebe für eingelegtes Gemüse äußern.",
+          "Nach Erfahrung mit japanischem eingelegtem Gemüse fragen."
+        ],
+        "lexical": "JMdict1433700 Sinn1 eingelegtesGemüse. Vorliebe versus Erfahrungsfrage, keineAllergieoderEingelegeverfahrenbehauptung. GanzesUniDicNomen0.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 好きです mitが, Erfahrungsfrage食べたこと mitを Speiseobjekt. 食べた vergangeneGrundformnominalisiert Erfahrung, keinaktuellesEssen.",
+        "transitivity": "好きです mitが, Erfahrungsfrage食べたこと mitを Speiseobjekt. 食べた vergangeneGrundformnominalisiert Erfahrung, keinaktuellesEssen.",
+        "conjugation": "Vorhandene Kartenwortart erhalten; nominale Rollen und begleitende Verb-/Adjektivformen einzeln geprüft. 好きです mitが, Erfahrungsfrage食べたこと mitを Speiseobjekt. 食べた vergangeneGrundformnominalisiert Erfahrung, keinaktuellesEssen.",
+        "level": "N5 unverändert; konkrete alltägliche Aussagefunktionen: Eine Vorliebe für eingelegtes Gemüse äußern. / Nach Erfahrung mit japanischem eingelegtem Gemüse fragen.",
+        "carriedOver": "Everything except level is copied unchanged from 066b-full-n5-592; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "909ef407105f8e3b74b30ab2ea511dc9fe83d320460b32408313ded112f78867",
+        "approvalHash": "49bb1a998412ecf72484a4688380c1dd98aa9825be7ebb2dfe6aae7ad17676b5"
+      }
+    },
+    {
+      "id": "vocab-n5:675",
+      "revisionId": "cleanup-2026-11-vocab-n5-675",
+      "state": "accepted",
+      "predecessorHash": "0816fb5586f816bb0048982311c76f890b304edb4574fd1af2b5d23e97dd06fa",
+      "originalHash": "0816fb5586f816bb0048982311c76f890b304edb4574fd1af2b5d23e97dd06fa",
+      "predecessorRevisionHash": "ead3d22d99cfe1445a4f5f8e36523455222c43b22352c7dd5eace6f1833661e6",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): The compound 切符売り場 builds on N4 売り場 and is typical N4 station vocabulary. Changed: level. Every other field is unchanged from 067b-full-n5-675; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: The compound 切符売り場 builds on N4 売り場 and is typical N4 station vocabulary.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:675 切符売り場/きっぷうりば (N5, level basis estimate)",
+          "finding": "The compound 切符売り場 builds on N4 売り場 and is typical N4 station vocabulary."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:675",
+          "finding": "The compound 切符売り場 builds on N4 売り場 and is typical N4 station vocabulary."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Actual OJAD word12040 dictionary-form complete 切符売り場/きっぷうりば has six morae and accent_top at mora4 (う), followed by low morae5–6, hence whole-word4. Exact ticket-window noun1, complete OJAD切符売り場 word12040きっぷうりば accent_top on fourth moraう gives4; no component or boundary pitch inference. の前に place relation and列ができている resulting queue state reviewed.",
+        "evidence": [
+          {
+            "source": "OJAD, Online Japanese Accent Dictionary, University of Tokyo",
+            "version": "Actual primary OJAD dictionary-form row inspected 2026-10-04",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E5%88%87%E7%AC%A6%E5%A3%B2%E3%82%8A%E5%A0%B4#word_12040",
+            "attribution": "University of Tokyo, Minematsu/Saito Laboratory; OJAD",
+            "patterns": [
+              4
+            ],
+            "finding": "Actual OJAD word12040 dictionary-form complete 切符売り場/きっぷうりば has six morae and accent_top at mora4 (う), followed by low morae5–6, hence whole-word4. Exact 切符売り場/きっぷうりば, JMdict 1591310, senses 1: ticket window, box office, ticket. Spelling, reading and restrictions inspected. Exact ticket-window noun1, complete OJAD切符売り場 word12040きっぷうりば accent_top on fourth moraう gives4; no component or boundary pitch inference. の前に place relation and列ができている resulting queue state reviewed. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+            "match": {
+              "word": "切符売り場",
+              "reading": "きっぷうりば",
+              "grammaticalForm": "Complete noun 切符売り場/きっぷうりば",
+              "sense": "Exact 切符売り場/きっぷうりば, JMdict 1591310, senses 1: ticket window, box office, ticket. Spelling, reading and restrictions inspected. Exact ticket-window noun1, complete OJAD切符売り場 word12040きっぷうりば accent_top on fourth moraう gives4; no component or boundary pitch inference. の前に place relation and列ができている resulting queue state reviewed. All retained/new Japanese contexts, Hepburn, German and guidance reviewed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Fahrkartenschalter. Exact 切符売り場/きっぷうりば, JMdict 1591310, senses 1: ticket window, box office, ticket. Spelling, reading and restrictions inspected. Exact ticket-window noun1, complete OJAD切符売り場 word12040きっぷうりば accent_top on fourth moraう gives4; no component or boundary pitch inference. の前に place relation and列ができている resulting queue state reviewed. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "japanese": "切符売り場はあちらです。 / 切符売り場の前に長い列ができています。",
+        "romanization": "Headword kippu uriba; Kippu uriba wa achira desu. / Kippu uriba no mae ni nagai retsu ga dekite imasu.. Modified Hepburn checked across all retained/new contexts, including macrons and conventional mizuumi.",
+        "translation": "Der Fahrkartenschalter ist dort drüben. / Vor dem Fahrkartenschalter hat sich eine lange Schlange gebildet.",
+        "contexts": [
+          "Den Weg zum Fahrkartenschalter zeigen: Orientierung mit あちら.",
+          "Eine bereits entstandene lange Schlange vor dem Schalter beschreiben: Wartesituation und Ergebniszustand."
+        ],
+        "lexical": "Exact 切符売り場/きっぷうりば, JMdict 1591310, senses 1: ticket window, box office, ticket. Spelling, reading and restrictions inspected. Exact ticket-window noun1, complete OJAD切符売り場 word12040きっぷうりば accent_top on fourth moraう gives4; no component or boundary pitch inference. の前に place relation and列ができている resulting queue state reviewed. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "register": "Neutral modern everyday usage. Polite requests, everyday cooking, feelings, school and transport contexts individually inspected; cultural sequence scoped and idiomatic German reviewed.",
+        "transitivity": "Exact ticket-window noun1, complete OJAD切符売り場 word12040きっぷうりば accent_top on fourth moraう gives4; no component or boundary pitch inference. の前に place relation and列ができている resulting queue state reviewed.",
+        "conjugation": "Exact ticket-window noun1, complete OJAD切符売り場 word12040きっぷうりば accent_top on fourth moraう gives4; no component or boundary pitch inference. の前に place relation and列ができている resulting queue state reviewed.",
+        "level": "Existing N5 retained. Familiar actions, feelings and transport with concise German guidance; useful everyday meanings taught without identity or level migration.",
+        "carriedOver": "Everything except level is copied unchanged from 067b-full-n5-675; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "1f07e9415f524556d90c7cef5680b610bcac46f418985d7d0fa6b1594c3b7dfa",
+        "approvalHash": "a92f2d67d522ad6c94d14dc39814f016e131e93388964ee16fd0077bf223cad9"
+      }
+    },
+    {
+      "id": "vocab-n5:680",
+      "revisionId": "cleanup-2026-11-vocab-n5-680",
+      "state": "accepted",
+      "predecessorHash": "51983f031905136615a191551dcd87133b743e577685782ff6d81e732622149b",
+      "originalHash": "51983f031905136615a191551dcd87133b743e577685782ff6d81e732622149b",
+      "predecessorRevisionHash": "01ccbd7a4d0e05d12b9b6ddb972501dbed1a9756b27dd266c76bbc818288a46d",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): 駐輪場 is a specialised Sino-Japanese compound not expected of beginners. Changed: level. Every other field is unchanged from 067c-full-n5-680; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N3), no source places this word: 駐輪場 is a specialised Sino-Japanese compound not expected of beginners.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:680 駐輪場/ちゅうりんじょう (N5, level basis estimate)",
+          "finding": "駐輪場 is a specialised Sino-Japanese compound not expected of beginners."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:680",
+          "finding": "駐輪場 is a specialised Sino-Japanese compound not expected of beginners."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Actual primary OJAD complete 駐輪場/ちゅうりんじょう, dictionary-form word12917, 6 morae; no accent_top, high continuation through final mora, whole flat0. Full row inspected; no prefix, component or inflected-form inference. Exact bicycle-parking noun1, actual OJAD12917 completeちゅうりんじょう6mora flat0 corrects unsupported3. Parking destinationに, capacity causeので natural; head not inferred駐輪＋場.",
+        "evidence": [
+          {
+            "source": "OJAD, Online Japanese Accent Dictionary, University of Tokyo",
+            "version": "Actual primary dictionary-form row inspected 2026-10-04",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E9%A7%90%E8%BC%AA%E5%A0%B4#word_12917",
+            "attribution": "University of Tokyo, Minematsu/Saito Laboratory; OJAD",
+            "patterns": [
+              0
+            ],
+            "finding": "Actual primary OJAD complete 駐輪場/ちゅうりんじょう, dictionary-form word12917, 6 morae; no accent_top, high continuation through final mora, whole flat0. Full row inspected; no prefix, component or inflected-form inference. Exact bicycle-parking noun1, actual OJAD12917 completeちゅうりんじょう6mora flat0 corrects unsupported3. Parking destinationに, capacity causeので natural; head not inferred駐輪＋場.",
+            "match": {
+              "word": "駐輪場",
+              "reading": "ちゅうりんじょう",
+              "grammaticalForm": "Complete common noun; dictionary form",
+              "sense": "Exact 駐輪場/ちゅうりんじょう, JMdict 1427000, senses 1: parking area for bicycles, bicycle parking. Spelling, reading and restrictions inspected. Exact bicycle-parking noun1, actual OJAD12917 completeちゅうりんじょう6mora flat0 corrects unsupported3. Parking destinationに, capacity causeので natural; head not inferred駐輪＋場. All retained/new Japanese contexts, Hepburn, German and guidance reviewed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Fahrradparkplatz. Exact 駐輪場/ちゅうりんじょう, JMdict 1427000, senses 1: parking area for bicycles, bicycle parking. Spelling, reading and restrictions inspected. Exact bicycle-parking noun1, actual OJAD12917 completeちゅうりんじょう6mora flat0 corrects unsupported3. Parking destinationに, capacity causeので natural; head not inferred駐輪＋場. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "japanese": "駐輪場に自転車を止めます。 / 駐輪場に自転車を止めてください。 / 駅の駐輪場はいっぱいだったので、別の場所を探しました。",
+        "romanization": "Headword chūrinjō; Chūrinjō ni jitensha o tomemasu. / Chūrinjō ni jitensha o tomete kudasai. / Eki no chūrinjō wa ippai datta node, betsu no basho o sagashimashita.. Modified Hepburn checked across all retained/new contexts, including macrons and conventional mizuumi.",
+        "translation": "Ich stelle das Fahrrad am Fahrradparkplatz ab. / Bitte stellen Sie Ihr Fahrrad auf dem Fahrradparkplatz ab. / Der Fahrradparkplatz am Bahnhof war voll, deshalb habe ich einen anderen Platz gesucht.",
+        "contexts": [
+          "Das Fahrrad am vorgesehenen Abstellort abstellen.",
+          "Jemanden zum Abstellen auf dem Fahrradparkplatz auffordern.",
+          "Wegen eines vollen Fahrradparkplatzes einen anderen Platz suchen: Verfügbarkeit und Alternative."
+        ],
+        "lexical": "Exact 駐輪場/ちゅうりんじょう, JMdict 1427000, senses 1: parking area for bicycles, bicycle parking. Spelling, reading and restrictions inspected. Exact bicycle-parking noun1, actual OJAD12917 completeちゅうりんじょう6mora flat0 corrects unsupported3. Parking destinationに, capacity causeので natural; head not inferred駐輪＋場. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "register": "Neutral modern everyday usage. Polite requests, everyday cooking, feelings, school and transport contexts individually inspected; cultural sequence scoped and idiomatic German reviewed.",
+        "transitivity": "Exact bicycle-parking noun1, actual OJAD12917 completeちゅうりんじょう6mora flat0 corrects unsupported3. Parking destinationに, capacity causeので natural; head not inferred駐輪＋場.",
+        "conjugation": "Exact bicycle-parking noun1, actual OJAD12917 completeちゅうりんじょう6mora flat0 corrects unsupported3. Parking destinationに, capacity causeので natural; head not inferred駐輪＋場.",
+        "level": "Existing N5 retained. Familiar actions, feelings and transport with concise German guidance; useful everyday meanings taught without identity or level migration.",
+        "carriedOver": "Everything except level is copied unchanged from 067c-full-n5-680; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "eda92668fff75f037e8033facfe390dcd11ed0dded06c51135217b8f415e35e2",
+        "approvalHash": "5be4decb5f8ce71f210ff1734fd0dd28cededf18e20c2747c0dc9f8b517966ae"
+      }
+    },
+    {
+      "id": "vocab-n5:685",
+      "revisionId": "cleanup-2026-11-vocab-n5-685",
+      "state": "accepted",
+      "predecessorHash": "b2088ec5237b11dfbb26505953db5c28c4c10e98c9ed5e32b803f9965c91655c",
+      "originalHash": "b2088ec5237b11dfbb26505953db5c28c4c10e98c9ed5e32b803f9965c91655c",
+      "predecessorRevisionHash": "80984741bc9db39d3c9000be67b0e2a7be60341dda84545992eff7d8878e7d56",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Ankle is a less basic body part than hand or foot and fits N4. Changed: level. Every other field is unchanged from 067c-full-n5-685; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: Ankle is a less basic body part than hand or foot and fits N4.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:685 足首/あしくび (N5, level basis estimate)",
+          "finding": "Ankle is a less basic body part than hand or foot and fits N4."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:685",
+          "finding": "Ankle is a less basic body part than hand or foot and fits N4."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@42879825: exact 足首/アシクビ, lemma 足首, 名詞/普通名詞/一般/*; *; *; aType 2,3. Exact ankle noun1, common row a2,3 retains2/adds3. Duplicate original spelling contexts retained but genuine third clothing role added; hinerimashita one verb, visible-stateている and result短くて reviewed.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@42879825",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2,
+              3
+            ],
+            "finding": "sys.dic@42879825: 足首/アシクビ, lemma 足首, 名詞/普通名詞/一般/*; *; *; aType 2,3. Exact ankle noun1, common row a2,3 retains2/adds3. Duplicate original spelling contexts retained but genuine third clothing role added; hinerimashita one verb, visible-stateている and result短くて reviewed. Whole-form scope reviewed.",
+            "match": {
+              "word": "足首",
+              "reading": "あしくび",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Exact 足首/あしくび, JMdict 1404840, senses 1: ankle. Spelling, reading and restrictions inspected. Exact ankle noun1, common row a2,3 retains2/adds3. Duplicate original spelling contexts retained but genuine third clothing role added; hinerimashita one verb, visible-stateている and result短くて reviewed. All retained/new Japanese contexts, Hepburn, German and guidance reviewed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Knöchel. Exact 足首/あしくび, JMdict 1404840, senses 1: ankle. Spelling, reading and restrictions inspected. Exact ankle noun1, common row a2,3 retains2/adds3. Duplicate original spelling contexts retained but genuine third clothing role added; hinerimashita one verb, visible-stateている and result短くて reviewed. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "japanese": "足首を捻りました。 / 足首をひねりました。 / 靴下が短くて、足首が見えています。",
+        "romanization": "Headword ashikubi; Ashikubi o hinerimashita. / Ashikubi o hinerimashita. / Kutsushita ga mijikakute, ashikubi ga miete imasu.. Modified Hepburn checked across all retained/new contexts, including macrons and conventional mizuumi.",
+        "translation": "Ich habe mir den Knöchel verstaucht. / Ich habe mir den Knöchel verstaucht. / Die Socken sind kurz, sodass die Knöchel sichtbar sind.",
+        "contexts": [
+          "Ein Umknicken am Knöchel mit Kanji 捻る beschreiben.",
+          "Dasselbe Umknicken mit Kana ひねる beschreiben.",
+          "Wegen kurzer Socken sichtbare Knöchel beschreiben: Kleidung und Sichtbarkeit statt Verletzung."
+        ],
+        "lexical": "Exact 足首/あしくび, JMdict 1404840, senses 1: ankle. Spelling, reading and restrictions inspected. Exact ankle noun1, common row a2,3 retains2/adds3. Duplicate original spelling contexts retained but genuine third clothing role added; hinerimashita one verb, visible-stateている and result短くて reviewed. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "register": "Neutral modern everyday usage. Polite requests, everyday cooking, feelings, school and transport contexts individually inspected; cultural sequence scoped and idiomatic German reviewed.",
+        "transitivity": "Exact ankle noun1, common row a2,3 retains2/adds3. Duplicate original spelling contexts retained but genuine third clothing role added; hinerimashita one verb, visible-stateている and result短くて reviewed.",
+        "conjugation": "Exact ankle noun1, common row a2,3 retains2/adds3. Duplicate original spelling contexts retained but genuine third clothing role added; hinerimashita one verb, visible-stateている and result短くて reviewed.",
+        "level": "Existing N5 retained. Familiar actions, feelings and transport with concise German guidance; useful everyday meanings taught without identity or level migration.",
+        "carriedOver": "Everything except level is copied unchanged from 067c-full-n5-685; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "af5283e2e19d274057720c9070f7045245c6d79c66e83c46606a085cc5a4ee7b",
+        "approvalHash": "50e5924e84df990052e2abdf4f6d19b416cfd1a7f2bd0b53303b11126e8241ab"
+      }
+    },
+    {
+      "id": "vocab-n5:706",
+      "revisionId": "cleanup-2026-11-vocab-n5-706",
+      "state": "accepted",
+      "predecessorHash": "46d119f78ac1a3660de498743a3a01a9f4ce9e1adf26040eef6010198d478fde",
+      "originalHash": "46d119f78ac1a3660de498743a3a01a9f4ce9e1adf26040eef6010198d478fde",
+      "predecessorRevisionHash": "906fd05cf3f555d1e6408aa03193518c08842ab84bc0cf6b7c519addf657fb6c",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): 若者 is a more formal word for young people, listed around N3 in JLPT materials. Changed: level. Every other field is unchanged from 069a-full-n5-706; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N3), no source places this word: 若者 is a more formal word for young people, listed around N3 in JLPT materials.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:706 若者/わかもの (N5, level basis estimate)",
+          "finding": "若者 is a more formal word for young people, listed around N3 in JLPT materials."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:706",
+          "finding": "若者 is a more formal word for young people, listed around N3 in JLPT materials."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@281129104: 若者/ワカモノ, Lemma 若者, 名詞/普通名詞/一般/*, */*, aType 0. 1324350/1 young person/people, no fixed singular/plural. Exact common-noun0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@281129104",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exakte Form 若者/ワカモノ, 名詞/普通名詞/一般/*, */*, aType 0. 1324350/1 young person/people, no fixed singular/plural. Exact common-noun0.",
+            "match": {
+              "word": "若者",
+              "reading": "わかもの",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "若者 als junge Leute"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "junge Leute — 1324350/1 young person/people, no fixed singular/plural. Exact common-noun0.",
+        "japanese": "若者に人気があります。 / 若者が公園でスポーツをしています。 — に audience of popularity versus が subject/で activity location/を sport object; している ongoing. kōen/supōtsu checked.",
+        "romanization": "Wakamono ni ninki ga arimasu. / Wakamono ga kōen de supōtsu o shite imasu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "Es ist bei jungen Leuten beliebt. / Junge Leute machen im Park Sport. — に audience of popularity versus が subject/で activity location/を sport object; している ongoing. kōen/supōtsu checked.",
+        "contexts": [
+          "Zielgruppe einer Beliebtheit",
+          "Sportliche Aktivität im Park"
+        ],
+        "lexical": "1324350/1 young person/people, no fixed singular/plural. Exact common-noun0.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. に audience of popularity versus が subject/で activity location/を sport object; している ongoing. kōen/supōtsu checked.",
+        "transitivity": "に audience of popularity versus が subject/で activity location/を sport object; している ongoing. kōen/supōtsu checked.",
+        "conjugation": "Vorhandene Kartenwortart erhalten; nominale Rollen und begleitende Verb-/Adjektivformen einzeln geprüft. に audience of popularity versus が subject/で activity location/を sport object; している ongoing. kōen/supōtsu checked.",
+        "level": "N5 unverändert; konkrete alltägliche Aussagefunktionen: Zielgruppe einer Beliebtheit / Sportliche Aktivität im Park",
+        "carriedOver": "Everything except level is copied unchanged from 069a-full-n5-706; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "3f5dfac8ca8d585683babdfce7947510fa9d29561264434822756f848298ad1c",
+        "approvalHash": "cd3462dc7280d8e31fc91d5f87dbbcd6d3fc9814c8fd35d9133875ad8796288a"
+      }
+    },
+    {
+      "id": "vocab-n5:714",
+      "revisionId": "cleanup-2026-11-vocab-n5-714",
+      "state": "accepted",
+      "predecessorHash": "77f5d5596df98b002fcf476bbe85a096d8b59c883371ba81b2ddedf659a6a25f",
+      "originalHash": "77f5d5596df98b002fcf476bbe85a096d8b59c883371ba81b2ddedf659a6a25f",
+      "predecessorRevisionHash": "a17f596f02dcb839d83da7493bca06763ab14ebdcbc944a680c8c63f6952dc45",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): 警察官 is a longer formal occupation word beyond the N5 core; N4 fits. Changed: level. Every other field is unchanged from 069a-full-n5-714; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: 警察官 is a longer formal occupation word beyond the N5 core; N4 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:714 警察官/けいさつかん (N5, level basis estimate)",
+          "finding": "警察官 is a longer formal occupation word beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:714",
+          "finding": "警察官 is a longer formal occupation word beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Saved OJAD exact 警察官 cell け/い/さ/つ/か/ん has accent_top on fourth mora つ: whole noun4, correcting old0.",
+        "evidence": [
+          {
+            "source": "OJAD — University of Tokyo",
+            "version": "Saved whole-form UTF-8 HTML SHA256 25e091bcdcf2c673581462af159f1b767414afedac3f67040f1b840173d790bb",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E8%AD%A6%E5%AF%9F%E5%AE%98#dictionary-form",
+            "attribution": "OJAD, University of Tokyo; accent facts cited without copying audio",
+            "patterns": [
+              4
+            ],
+            "finding": "Saved OJAD exact 警察官 cell け/い/さ/つ/か/ん has accent_top on fourth mora つ: whole noun4, correcting old0.",
+            "match": {
+              "word": "警察官",
+              "reading": "けいさつかん",
+              "grammaticalForm": "Nomen; exact complete dictionary form",
+              "sense": "警察官 als Polizist"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Polizist — 1252400/1 police officer; unrestricted complete 警察官. OJAD six-mora noun accent fourth つ =4, old0 rejected.",
+        "japanese": "駅の前に警察官が立っています。 / 警察官に道を聞きました。 — 前に place/が animate standing state 立っている; に addressee versus 道を content asked, 聞きました past. keisatsukan preserves conventional ei.",
+        "romanization": "Eki no mae ni keisatsukan ga tatte imasu. / Keisatsukan ni michi o kikimashita. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "Vor dem Bahnhof steht ein Polizist. / Ich habe bei einem Polizisten nach dem Weg gefragt. — 前に place/が animate standing state 立っている; に addressee versus 道を content asked, 聞きました past. keisatsukan preserves conventional ei.",
+        "contexts": [
+          "Standort eines Polizisten",
+          "Polizei nach dem Weg fragen"
+        ],
+        "lexical": "1252400/1 police officer; unrestricted complete 警察官. OJAD six-mora noun accent fourth つ =4, old0 rejected.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. 前に place/が animate standing state 立っている; に addressee versus 道を content asked, 聞きました past. keisatsukan preserves conventional ei.",
+        "transitivity": "前に place/が animate standing state 立っている; に addressee versus 道を content asked, 聞きました past. keisatsukan preserves conventional ei.",
+        "conjugation": "Vorhandene Kartenwortart erhalten; nominale Rollen und begleitende Verb-/Adjektivformen einzeln geprüft. 前に place/が animate standing state 立っている; に addressee versus 道を content asked, 聞きました past. keisatsukan preserves conventional ei.",
+        "level": "N5 unverändert; konkrete alltägliche Aussagefunktionen: Standort eines Polizisten / Polizei nach dem Weg fragen",
+        "carriedOver": "Everything except level is copied unchanged from 069a-full-n5-714; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "92595102b7864bc2f07d9cfc07ed65bef8f756b2d6c55901f80c6822e96c6bae",
+        "approvalHash": "49d0ac6139df3b5f5a20b2fd51f7df80d57ebc25f5b0383da9c197014ec7d96b"
+      }
+    },
+    {
+      "id": "vocab-n5:715",
+      "revisionId": "cleanup-2026-11-vocab-n5-715",
+      "state": "accepted",
+      "predecessorHash": "382bcf8965f1300078cdc615bf01d71e2afd5b58d6d693dc59f9b63ffa5bfd82",
+      "originalHash": "382bcf8965f1300078cdc615bf01d71e2afd5b58d6d693dc59f9b63ffa5bfd82",
+      "predecessorRevisionHash": "c47eafabc1322dd61266fbe704f1c4f1789deb9c4dba7b1a696fcd07edd9f917",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Firefighter is a less basic occupation word than teacher or doctor, so N4 fits. Changed: level. Every other field is unchanged from 069a-full-n5-715; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: Firefighter is a less basic occupation word than teacher or doctor, so N4 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:715 消防士/しょうぼうし (N5, level basis estimate)",
+          "finding": "Firefighter is a less basic occupation word than teacher or doctor, so N4 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:715",
+          "finding": "Firefighter is a less basic occupation word than teacher or doctor, so N4 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Saved OJAD exact 消防士 cell しょ/う/ぼ/う/し has accent_top on third mora ぼ: whole noun3.",
+        "evidence": [
+          {
+            "source": "OJAD — University of Tokyo",
+            "version": "Saved whole-form UTF-8 HTML SHA256 40bb9da1e4a9978dc4ec31fcdd9999a0a6ca04b94d5c0bff314ccc1019984011",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E6%B6%88%E9%98%B2%E5%A3%AB#dictionary-form",
+            "attribution": "OJAD, University of Tokyo; accent facts cited without copying audio",
+            "patterns": [
+              3
+            ],
+            "finding": "Saved OJAD exact 消防士 cell しょ/う/ぼ/う/し has accent_top on third mora ぼ: whole noun3.",
+            "match": {
+              "word": "消防士",
+              "reading": "しょうぼうし",
+              "grammaticalForm": "Nomen; exact complete dictionary form",
+              "sense": "消防士 als Feuerwehrmann"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Feuerwehrmann — 1350350/1 firefighter; no male-only Japanese restriction, German plural Feuerwehrleute preserves generic occupational scope. Exact OJAD full five-mora noun3.",
+        "japanese": "消防士が助けてくれました。 / 消防士になりたい子供が多いです。 — が helper/助けてくれる benefit to speaker; になりたい modifies 子供, 多い describes many such children. shōbōshi/ōi long vowels checked.",
+        "romanization": "Shōbōshi ga tasukete kuremashita. / Shōbōshi ni naritai kodomo ga ōi desu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft. Kopfwort shōbōshi ebenfalls geprüft.",
+        "translation": "Ein Feuerwehrmann hat mir geholfen. / Viele Kinder möchten Feuerwehrleute werden. — が helper/助けてくれる benefit to speaker; になりたい modifies 子供, 多い describes many such children. shōbōshi/ōi long vowels checked.",
+        "contexts": [
+          "Erhaltene Hilfe durch Feuerwehr",
+          "Berufswünsche vieler Kinder"
+        ],
+        "lexical": "1350350/1 firefighter; no male-only Japanese restriction, German plural Feuerwehrleute preserves generic occupational scope. Exact OJAD full five-mora noun3.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. が helper/助けてくれる benefit to speaker; になりたい modifies 子供, 多い describes many such children. shōbōshi/ōi long vowels checked.",
+        "transitivity": "が helper/助けてくれる benefit to speaker; になりたい modifies 子供, 多い describes many such children. shōbōshi/ōi long vowels checked.",
+        "conjugation": "Vorhandene Kartenwortart erhalten; nominale Rollen und begleitende Verb-/Adjektivformen einzeln geprüft. が helper/助けてくれる benefit to speaker; になりたい modifies 子供, 多い describes many such children. shōbōshi/ōi long vowels checked.",
+        "level": "N5 unverändert; konkrete alltägliche Aussagefunktionen: Erhaltene Hilfe durch Feuerwehr / Berufswünsche vieler Kinder",
+        "carriedOver": "Everything except level is copied unchanged from 069a-full-n5-715; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "3c30bc5d3174893cf47e6f4ab3ef673772858d024c22eb90310082b5829d5cc6",
+        "approvalHash": "123f7d9118f24ea1d6b96d32a78f6f9b800a1313b949665bc08cbdff9d921e97"
+      }
+    },
+    {
+      "id": "vocab-n5:736",
+      "revisionId": "cleanup-2026-11-vocab-n5-736",
+      "state": "accepted",
+      "predecessorHash": "f19b07fe1e04681e028948cc00b17c6c4d0aa1e8f4e1db561bf3c55c6760cf75",
+      "originalHash": "f19b07fe1e04681e028948cc00b17c6c4d0aa1e8f4e1db561bf3c55c6760cf75",
+      "predecessorRevisionHash": "fcc69c41a03021875f0165f7757de896e66ba6525b7035e8b3ae9c76cdbb3c90",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Application form is administrative vocabulary beyond beginner level. Changed: level. Every other field is unchanged from 069b-full-n5-736; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N3), no source places this word: Application form is administrative vocabulary beyond beginner level.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:736 申込書/もうしこみしょ (N5, level basis estimate)",
+          "finding": "Application form is administrative vocabulary beyond beginner level."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:736",
+          "finding": "Application form is administrative vocabulary beyond beginner level."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Saved OJAD exact 申込書 has two complete cells も/う/し/こ/み/しょ: first peaks finalしょ6, second has no accent_top flat0. Both whole-form6 and0 attested.",
+        "evidence": [
+          {
+            "source": "OJAD — University of Tokyo",
+            "version": "Saved whole-form UTF-8 HTML SHA256 44aa1b8b8085614c4a8e6f09765f17fa1528fe6d0baada34727368f14d7805df",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E7%94%B3%E8%BE%BC%E6%9B%B8#dictionary-form",
+            "attribution": "OJAD, University of Tokyo; accent facts cited without copying audio",
+            "patterns": [
+              6,
+              0
+            ],
+            "finding": "Saved OJAD exact 申込書 has two complete cells も/う/し/こ/み/しょ: first peaks finalしょ6, second has no accent_top flat0. Both whole-form6 and0 attested.",
+            "match": {
+              "word": "申込書",
+              "reading": "もうしこみしょ",
+              "grammaticalForm": "Nomen; exact complete dictionary form",
+              "sense": "申込書 als Antragsformular"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Antragsformular — 1605150/1 written application/form unrestricted. Exact OJAD complete six-mora noun variants6 and0, no 申込 base inference.",
+        "japanese": "申込書に記入してください。 / 申込書は受付にあります。 — に receiving written entries with 記入する request versus は forms/受付に location/あります existence. mōshikomisho/kinyū long vowels corrected; form count contextual.",
+        "romanization": "Mōshikomisho ni kinyū shite kudasai. / Mōshikomisho wa uketsuke ni arimasu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft. Kopfwort mōshikomisho ebenfalls geprüft.",
+        "translation": "Bitte füllen Sie das Antragsformular aus. / Die Antragsformulare sind am Empfang. — に receiving written entries with 記入する request versus は forms/受付に location/あります existence. mōshikomisho/kinyū long vowels corrected; form count contextual.",
+        "contexts": [
+          "Formular ausfüllen lassen",
+          "Formular am Empfang finden"
+        ],
+        "lexical": "1605150/1 written application/form unrestricted. Exact OJAD complete six-mora noun variants6 and0, no 申込 base inference.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. に receiving written entries with 記入する request versus は forms/受付に location/あります existence. mōshikomisho/kinyū long vowels corrected; form count contextual.",
+        "transitivity": "に receiving written entries with 記入する request versus は forms/受付に location/あります existence. mōshikomisho/kinyū long vowels corrected; form count contextual.",
+        "conjugation": "Vorhandene Kartenwortart erhalten; nominale Rollen und begleitende Verb-/Adjektivformen einzeln geprüft. に receiving written entries with 記入する request versus は forms/受付に location/あります existence. mōshikomisho/kinyū long vowels corrected; form count contextual.",
+        "level": "N5 unverändert; konkrete alltägliche Aussagefunktionen: Formular ausfüllen lassen / Formular am Empfang finden",
+        "carriedOver": "Everything except level is copied unchanged from 069b-full-n5-736; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "217e4d8e976da108ec95585a5880d93bb405019186226a073c8f8a97b2d56e22",
+        "approvalHash": "696ccc54647b621d009528e4fafb0ec22fd3af0a63d9b26db2ce701445358622"
+      }
+    },
+    {
+      "id": "vocab-n5:764",
+      "revisionId": "cleanup-2026-11-vocab-n5-764",
+      "state": "accepted",
+      "predecessorHash": "2e8f0f19c42e498131a29723395f3a19a2f66688d6dc34bfda93676e17218cd0",
+      "originalHash": "2e8f0f19c42e498131a29723395f3a19a2f66688d6dc34bfda93676e17218cd0",
+      "predecessorRevisionHash": "29cf14427f17631772452c9b4a2219433693cef31f2cc37085c62655c546cdd1",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Daikon is everyday food vocabulary but beyond the N5 core; N4 fits. Changed: level. Every other field is unchanged from 069c-full-n5-764; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: Daikon is everyday food vocabulary but beyond the N5 core; N4 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:764 大根/だいこん (N5, level basis estimate)",
+          "finding": "Daikon is everyday food vocabulary but beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:764",
+          "finding": "Daikon is everyday food vocabulary but beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@166779797: 大根/ダイコン, Lemma 大根, 名詞/普通名詞/一般/*, */*, aType 0. 1413730/1 daikon plant/vegetable; bad-actor abbreviated2 excluded. Plain 大根0 source not compound accent extrapolation.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@166779797",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "Exakte Form 大根/ダイコン, 名詞/普通名詞/一般/*, */*, aType 0. 1413730/1 daikon plant/vegetable; bad-actor abbreviated2 excluded. Plain 大根0 source not compound accent extrapolation.",
+            "match": {
+              "word": "大根",
+              "reading": "だいこん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "大根 als Rettich"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Rettich — 1413730/1 daikon plant/vegetable; bad-actor abbreviated2 excluded. Plain 大根0 source not compound accent extrapolation.",
+        "japanese": "大根おろしを作ります。 / 大根を一本買いました。 — Compound 大根おろし created object versus standalone 大根を purchase object/一本 ippon counter. tsukuru/kau polite forms and ippon doubled p faithful.",
+        "romanization": "Daikon oroshi o tsukurimasu. / Daikon o ippon kaimashita. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "Ich mache geriebenen Rettich. / Ich habe einen Daikon-Rettich gekauft. — Compound 大根おろし created object versus standalone 大根を purchase object/一本 ippon counter. tsukuru/kau polite forms and ippon doubled p faithful.",
+        "contexts": [
+          "Geriebener Daikon",
+          "Einen Rettich einkaufen"
+        ],
+        "lexical": "1413730/1 daikon plant/vegetable; bad-actor abbreviated2 excluded. Plain 大根0 source not compound accent extrapolation.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. Compound 大根おろし created object versus standalone 大根を purchase object/一本 ippon counter. tsukuru/kau polite forms and ippon doubled p faithful.",
+        "transitivity": "Compound 大根おろし created object versus standalone 大根を purchase object/一本 ippon counter. tsukuru/kau polite forms and ippon doubled p faithful.",
+        "conjugation": "Vorhandene Kartenwortart erhalten; nominale Rollen und begleitende Verb-/Adjektivformen einzeln geprüft. Compound 大根おろし created object versus standalone 大根を purchase object/一本 ippon counter. tsukuru/kau polite forms and ippon doubled p faithful.",
+        "level": "N5 unverändert; konkrete alltägliche Aussagefunktionen: Geriebener Daikon / Einen Rettich einkaufen",
+        "carriedOver": "Everything except level is copied unchanged from 069c-full-n5-764; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "d47996d81bd7ec30d74528ce129f71628feadb279a41b5768c36895d9ec618c2",
+        "approvalHash": "64910ba9df29ea991b45dd8113c09a6bb75a9d67ccaee0c272734710304b7163"
+      }
+    },
+    {
+      "id": "vocab-n5:765",
+      "revisionId": "cleanup-2026-11-vocab-n5-765",
+      "state": "accepted",
+      "predecessorHash": "e35b6e813ff9f1237caba043c4a147e47e25f3dd749b298b9a60a6a7d54c8151",
+      "originalHash": "e35b6e813ff9f1237caba043c4a147e47e25f3dd749b298b9a60a6a7d54c8151",
+      "predecessorRevisionHash": "f63f085af7bb19c8a1b69a697d6919ec8e4f4f48a4a6cd4db48769992495ed3a",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Aubergine is everyday food vocabulary but beyond the N5 core; N4 fits. Changed: level. Every other field is unchanged from kana-2026-11-vocab-n5-765; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: Aubergine is everyday food vocabulary but beyond the N5 core; N4 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:765 なす/なす (N5, level basis estimate)",
+          "finding": "Aubergine is everyday food vocabulary but beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:765",
+          "finding": "Aubergine is everyday food vocabulary but beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@196832263: 茄子/ナス, Lemma 茄子, 名詞/普通名詞/一般/*, */*, aType 1. 1195240/1 eggplant/aubergine usually kana. Exact common noun1 corrects old0.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@196832263",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "Exakte Form 茄子/ナス, 名詞/普通名詞/一般/*, */*, aType 1. 1195240/1 eggplant/aubergine usually kana. Exact common noun1 corrects old0. Restated for the headword なす (Kana-first headwords, November 2026): same word and reading, spelled in kana.",
+            "match": {
+              "word": "なす",
+              "reading": "なす",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "茄子 als Aubergine"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Aubergine — 1195240/1 eggplant/aubergine usually kana. Exact common noun1 corrects old0.",
+        "japanese": "なすを焼きます。 / なすの天ぷらが好きです。 — を grilled object versus の tempura ingredient/が preferred dish with 好き. Modified Hepburn tenpura n retained, German conventional Tempura preserved.",
+        "romanization": "Nasu o yakimasu. / Nasu no tenpura ga suki desu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "Ich grille die Aubergine. / Ich mag Auberginen-Tempura. — を grilled object versus の tempura ingredient/が preferred dish with 好き. Modified Hepburn tenpura n retained, German conventional Tempura preserved.",
+        "contexts": [
+          "Aubergine grillen",
+          "Vorliebe für Auberginen-Tempura"
+        ],
+        "lexical": "1195240/1 eggplant/aubergine usually kana. Exact common noun1 corrects old0. Eggplant is usually written なす (or ナス); no kana card exists.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. を grilled object versus の tempura ingredient/が preferred dish with 好き. Modified Hepburn tenpura n retained, German conventional Tempura preserved.",
+        "transitivity": "を grilled object versus の tempura ingredient/が preferred dish with 好き. Modified Hepburn tenpura n retained, German conventional Tempura preserved.",
+        "conjugation": "Vorhandene Kartenwortart erhalten; nominale Rollen und begleitende Verb-/Adjektivformen einzeln geprüft. を grilled object versus の tempura ingredient/が preferred dish with 好き. Modified Hepburn tenpura n retained, German conventional Tempura preserved.",
+        "level": "N5 unverändert; konkrete alltägliche Aussagefunktionen: Aubergine grillen / Vorliebe für Auberginen-Tempura",
+        "carriedOver": "Everything except level is copied unchanged from kana-2026-11-vocab-n5-765; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "b9f1abb014fbcd31df1f20d45e6cf1b18f1d59b5a61d53973572f79bf1125996",
+        "approvalHash": "6de18e5651388e960b2bb0e21d9e865e0a199b12a807ff606121f12707f533c0"
+      }
+    },
+    {
+      "id": "vocab-n5:767",
+      "revisionId": "cleanup-2026-11-vocab-n5-767",
+      "state": "accepted",
+      "predecessorHash": "0e5ecd50ceeb56da9465399c7d03ec58bf6b112a52ac3eb5e67aaae8b511f039",
+      "originalHash": "0e5ecd50ceeb56da9465399c7d03ec58bf6b112a52ac3eb5e67aaae8b511f039",
+      "predecessorRevisionHash": "58ac83444306f3737cf8db2d02337af1124ae09c4db999ef464d11e1c45c51d2",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Tofu is common food vocabulary but not part of the N5 core, so N4 fits. Changed: level. Every other field is unchanged from 069c-full-n5-767; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: Tofu is common food vocabulary but not part of the N5 core, so N4 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:767 豆腐/とうふ (N5, level basis estimate)",
+          "finding": "Tofu is common food vocabulary but not part of the N5 core, so N4 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:767",
+          "finding": "Tofu is common food vocabulary but not part of the N5 core, so N4 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@183596898: 豆腐/トウフ, Lemma 豆腐, 名詞/普通名詞/一般/*, */*, aType 0,3. 1450070/1 tofu/beancurd unrestricted. Exact complete noun0,3 both attested.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@183596898",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0,
+              3
+            ],
+            "finding": "Exakte Form 豆腐/トウフ, 名詞/普通名詞/一般/*, */*, aType 0,3. 1450070/1 tofu/beancurd unrestricted. Exact complete noun0,3 both attested.",
+            "match": {
+              "word": "豆腐",
+              "reading": "とうふ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "豆腐 als Tofu"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Tofu — 1450070/1 tofu/beancurd unrestricted. Exact complete noun0,3 both attested.",
+        "japanese": "豆腐を買います。 / 味噌汁に豆腐を入れます。 — を purchased/inserted tofu, 買う present versus 味噌汁に receiving dish with transitive 入れる. tōfu macro verified, no nutritional claim.",
+        "romanization": "Tōfu o kaimasu. / Misoshiru ni tōfu o iremasu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft. Kopfwort tōfu ebenfalls geprüft.",
+        "translation": "Ich kaufe Tofu. / Ich gebe Tofu in die Misosuppe. — を purchased/inserted tofu, 買う present versus 味噌汁に receiving dish with transitive 入れる. tōfu macro verified, no nutritional claim.",
+        "contexts": [
+          "Tofu einkaufen",
+          "Tofu in Misosuppe geben"
+        ],
+        "lexical": "1450070/1 tofu/beancurd unrestricted. Exact complete noun0,3 both attested.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. を purchased/inserted tofu, 買う present versus 味噌汁に receiving dish with transitive 入れる. tōfu macro verified, no nutritional claim.",
+        "transitivity": "を purchased/inserted tofu, 買う present versus 味噌汁に receiving dish with transitive 入れる. tōfu macro verified, no nutritional claim.",
+        "conjugation": "Vorhandene Kartenwortart erhalten; nominale Rollen und begleitende Verb-/Adjektivformen einzeln geprüft. を purchased/inserted tofu, 買う present versus 味噌汁に receiving dish with transitive 入れる. tōfu macro verified, no nutritional claim.",
+        "level": "N5 unverändert; konkrete alltägliche Aussagefunktionen: Tofu einkaufen / Tofu in Misosuppe geben",
+        "carriedOver": "Everything except level is copied unchanged from 069c-full-n5-767; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "3b47bf87c04f49cbc65140859a697ddedc9e01a683cfbfe932f378c561390248",
+        "approvalHash": "10ccde9457f4b210f51f8693af1c48e9352ea629a3e3bf5745d76defdc219fad"
+      }
+    },
+    {
+      "id": "vocab-n5:768",
+      "revisionId": "cleanup-2026-11-vocab-n5-768",
+      "state": "accepted",
+      "predecessorHash": "ab27b924d7c31673934cacd50d04690faffe225a6a09c45de33e392426d9c228",
+      "originalHash": "ab27b924d7c31673934cacd50d04690faffe225a6a09c45de33e392426d9c228",
+      "predecessorRevisionHash": "94083ddb6a3773a1aba979497843755533c252fdb73ef1a0bafd57d95402b72f",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Nori is common food vocabulary but not part of the N5 core, so N4 fits. Changed: level. Every other field is unchanged from kana-2026-11-vocab-n5-768; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: Nori is common food vocabulary but not part of the N5 core, so N4 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:768 のり/のり (N5, level basis estimate)",
+          "finding": "Nori is common food vocabulary but not part of the N5 core, so N4 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:768",
+          "finding": "Nori is common food vocabulary but not part of the N5 core, so N4 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@209786300: 海苔/ノリ, Lemma 海苔, 名詞/普通名詞/一般/*, */*, aType 2. 1201620/1 edible nori/laver commonly sheet-dried; old broad Seetang clarified. Exact noun2, no glue homophone sense added.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@209786300",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "Exakte Form 海苔/ノリ, 名詞/普通名詞/一般/*, */*, aType 2. 1201620/1 edible nori/laver commonly sheet-dried; old broad Seetang clarified. Exact noun2, no glue homophone sense added. Restated for the headword のり (Kana-first headwords, November 2026): same word and reading, spelled in kana.",
+            "match": {
+              "word": "のり",
+              "reading": "のり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "海苔 als Nori (essbarer Seetang)"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Nori (essbarer Seetang) — 1201620/1 edible nori/laver commonly sheet-dried; old broad Seetang clarified. Exact noun2, no glue homophone sense added.",
+        "japanese": "のりでおにぎりを包みます。 / のりを細く切りました。 — で wrapping material/おにぎりを wrapped object versus 海苔を cut object/細く adjective adverb, 切る polite past. tsutsumimasu and hosoku actual readings.",
+        "romanization": "Nori de onigiri o tsutsumimasu. / Nori o hosoku kirimashita. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "Ich wickle das Onigiri in Nori. / Ich habe Nori in dünne Streifen geschnitten. — で wrapping material/おにぎりを wrapped object versus 海苔を cut object/細く adjective adverb, 切る polite past. tsutsumimasu and hosoku actual readings.",
+        "contexts": [
+          "Onigiri mit Nori umwickeln",
+          "Nori in Streifen schneiden"
+        ],
+        "lexical": "1201620/1 edible nori/laver commonly sheet-dried; old broad Seetang clarified. Exact noun2, no glue homophone sense added. Nori is commonly written のり in kana (newspaper style too); no kana card exists.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. で wrapping material/おにぎりを wrapped object versus 海苔を cut object/細く adjective adverb, 切る polite past. tsutsumimasu and hosoku actual readings.",
+        "transitivity": "で wrapping material/おにぎりを wrapped object versus 海苔を cut object/細く adjective adverb, 切る polite past. tsutsumimasu and hosoku actual readings.",
+        "conjugation": "Vorhandene Kartenwortart erhalten; nominale Rollen und begleitende Verb-/Adjektivformen einzeln geprüft. で wrapping material/おにぎりを wrapped object versus 海苔を cut object/細く adjective adverb, 切る polite past. tsutsumimasu and hosoku actual readings.",
+        "level": "N5 unverändert; konkrete alltägliche Aussagefunktionen: Onigiri mit Nori umwickeln / Nori in Streifen schneiden",
+        "carriedOver": "Everything except level is copied unchanged from kana-2026-11-vocab-n5-768; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "8e1039c8889166204772fefa0a69761c6bf22ebc3e6c31bbcd133142dc399591",
+        "approvalHash": "de6dd7c03e1bd3f4266d513ebe7b837839c2d99371d5c890641d95b5cc9cd435"
+      }
+    },
+    {
+      "id": "vocab-n5:770",
+      "revisionId": "cleanup-2026-11-vocab-n5-770",
+      "state": "accepted",
+      "predecessorHash": "970b1c09f3e1914e4d9ef6a842b73ec6439db4c3aa9c1ab81f8de2d7de909f5b",
+      "originalHash": "970b1c09f3e1914e4d9ef6a842b73ec6439db4c3aa9c1ab81f8de2d7de909f5b",
+      "predecessorRevisionHash": "f99538126accb5534987854bebb72078ceae76efbf0da33589bdd97ac7410515",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Chinese cabbage is everyday food vocabulary but beyond the N5 core; N4 fits. Changed: level. Every other field is unchanged from 069c-full-n5-770; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: Chinese cabbage is everyday food vocabulary but beyond the N5 core; N4 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:770 白菜/はくさい (N5, level basis estimate)",
+          "finding": "Chinese cabbage is everyday food vocabulary but beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:770",
+          "finding": "Chinese cabbage is everyday food vocabulary but beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@213104379: 白菜/ハクサイ, Lemma 白菜, 名詞/普通名詞/一般/*, */*, aType 3,0. 1475170/1 napa/Chinese cabbage unrestricted. Exact whole noun3,0 all variants retained, old primary0 still attested.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@213104379",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0,
+              3
+            ],
+            "finding": "Exakte Form 白菜/ハクサイ, 名詞/普通名詞/一般/*, */*, aType 3,0. 1475170/1 napa/Chinese cabbage unrestricted. Exact whole noun3,0 all variants retained, old primary0 still attested.",
+            "match": {
+              "word": "白菜",
+              "reading": "はくさい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "白菜 als Chinakohl"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Chinakohl — 1475170/1 napa/Chinese cabbage unrestricted. Exact whole noun3,0 all variants retained, old primary0 still attested.",
+        "japanese": "白菜を鍋に入れます。 / 白菜は冷蔵庫にあります。 — を inserted cabbage/鍋に destination with 入れる versus は stored vegetable/冷蔵庫に place with ある. reizōko macro verified, word-order-only duplicate replaced.",
+        "romanization": "Hakusai o nabe ni iremasu. / Hakusai wa reizōko ni arimasu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "Ich gebe Chinakohl in den Topf. / Der Chinakohl ist im Kühlschrank. — を inserted cabbage/鍋に destination with 入れる versus は stored vegetable/冷蔵庫に place with ある. reizōko macro verified, word-order-only duplicate replaced.",
+        "contexts": [
+          "Chinakohl in Topf geben",
+          "Chinakohl im Kühlschrank finden"
+        ],
+        "lexical": "1475170/1 napa/Chinese cabbage unrestricted. Exact whole noun3,0 all variants retained, old primary0 still attested.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. を inserted cabbage/鍋に destination with 入れる versus は stored vegetable/冷蔵庫に place with ある. reizōko macro verified, word-order-only duplicate replaced.",
+        "transitivity": "を inserted cabbage/鍋に destination with 入れる versus は stored vegetable/冷蔵庫に place with ある. reizōko macro verified, word-order-only duplicate replaced.",
+        "conjugation": "Vorhandene Kartenwortart erhalten; nominale Rollen und begleitende Verb-/Adjektivformen einzeln geprüft. を inserted cabbage/鍋に destination with 入れる versus は stored vegetable/冷蔵庫に place with ある. reizōko macro verified, word-order-only duplicate replaced.",
+        "level": "N5 unverändert; konkrete alltägliche Aussagefunktionen: Chinakohl in Topf geben / Chinakohl im Kühlschrank finden",
+        "carriedOver": "Everything except level is copied unchanged from 069c-full-n5-770; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "1c1928c0d1441d1391a5527ec223681eedca1271de64030a818c230ea28be977",
+        "approvalHash": "4dc92d5971803999004cd4767d7b4c3e61b1012bb201c23431144e60b2a9ebb8"
+      }
+    },
+    {
+      "id": "vocab-n5:777",
+      "revisionId": "cleanup-2026-11-vocab-n5-777",
+      "state": "accepted",
+      "predecessorHash": "6a38e3f8f1de09f2559c0bac9ca1fe0e15cf447327ce1639fca216f61351acdc",
+      "originalHash": "6a38e3f8f1de09f2559c0bac9ca1fe0e15cf447327ce1639fca216f61351acdc",
+      "predecessorRevisionHash": "4062061ea5b9b7cfcf7bd847d5ea25feaac9e7e291570c1a0315620ce5e161f1",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Cutting board is kitchen vocabulary beyond the N5 core; N4 fits. Changed: level. Every other field is unchanged from 069c-full-n5-777; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: Cutting board is kitchen vocabulary beyond the N5 core; N4 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:777 まな板/まないた (N5, level basis estimate)",
+          "finding": "Cutting board is kitchen vocabulary beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:777",
+          "finding": "Cutting board is kitchen vocabulary beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Genaue Gesamtform sys.dic@251572350: まな板/マナイタ, Lemma 俎板, 名詞/普通名詞/一般/*, */*, aType 0,3,4. 1604140/1 cutting board, vulgar flat-chest slang2 excluded. Exact mixed spellingまな板 lemma俎板 all variants0,3,4.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@251572350",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0,
+              3,
+              4
+            ],
+            "finding": "Exakte Form まな板/マナイタ, 名詞/普通名詞/一般/*, */*, aType 0,3,4. 1604140/1 cutting board, vulgar flat-chest slang2 excluded. Exact mixed spellingまな板 lemma俎板 all variants0,3,4.",
+            "match": {
+              "word": "まな板",
+              "reading": "まないた",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "まな板 als Schneidebrett"
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Schneidebrett — 1604140/1 cutting board, vulgar flat-chest slang2 excluded. Exact mixed spellingまな板 lemma俎板 all variants0,3,4.",
+        "japanese": "まな板を買いました。 / まな板の上で野菜を切ります。 — を purchased tool versus の上で cutting surface/野菜を cut object, 買う past and 切る present. manaita hiatus no unnecessary n apostrophe (な is full na mora), complete source variants verified.",
+        "romanization": "Manaita o kaimashita. / Manaita no ue de yasai o kirimasu. — Modified Hepburn: tatsächliche Lesungen, Makronen, sokuon, moraisches n und Partikeln wa/o/e einzeln geprüft.",
+        "translation": "Ich habe ein Schneidebrett gekauft. / Ich schneide Gemüse auf dem Schneidebrett. — を purchased tool versus の上で cutting surface/野菜を cut object, 買う past and 切る present. manaita hiatus no unnecessary n apostrophe (な is full na mora), complete source variants verified.",
+        "contexts": [
+          "Schneidebrett kaufen",
+          "Gemüse auf Brett schneiden"
+        ],
+        "lexical": "1604140/1 cutting board, vulgar flat-chest slang2 excluded. Exact mixed spellingまな板 lemma俎板 all variants0,3,4.",
+        "register": "Neutraler Alltagsgebrauch mit höflichen Aussagen, Fragen oder Bitten. を purchased tool versus の上で cutting surface/野菜を cut object, 買う past and 切る present. manaita hiatus no unnecessary n apostrophe (な is full na mora), complete source variants verified.",
+        "transitivity": "を purchased tool versus の上で cutting surface/野菜を cut object, 買う past and 切る present. manaita hiatus no unnecessary n apostrophe (な is full na mora), complete source variants verified.",
+        "conjugation": "Vorhandene Kartenwortart erhalten; nominale Rollen und begleitende Verb-/Adjektivformen einzeln geprüft. を purchased tool versus の上で cutting surface/野菜を cut object, 買う past and 切る present. manaita hiatus no unnecessary n apostrophe (な is full na mora), complete source variants verified.",
+        "level": "N5 unverändert; konkrete alltägliche Aussagefunktionen: Schneidebrett kaufen / Gemüse auf Brett schneiden",
+        "carriedOver": "Everything except level is copied unchanged from 069c-full-n5-777; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "0f64fce07a04fd361384d0f22af799ef116bcf79fb64b351d85d1a3eac5556ae",
+        "approvalHash": "f2db4340f3e45471ddc5e6803ec0fa40453dce78d04344bd64b7ea1eb494dd6d"
+      }
+    },
+    {
+      "id": "vocab-n5:787",
+      "revisionId": "cleanup-2026-11-vocab-n5-787",
+      "state": "accepted",
+      "predecessorHash": "12d47cf922f288716880320d72a48a6098241ae456df2e9bdf8c59476871f75a",
+      "originalHash": "12d47cf922f288716880320d72a48a6098241ae456df2e9bdf8c59476871f75a",
+      "predecessorRevisionHash": "12119d928d7df050b4c9ee5d5af43923f95c9339f00541cb70f862bb0a818a22",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Microwave is household vocabulary typically taught after the N5 core; N4 fits. Changed: level. Every other field is unchanged from 070a-full-n5-787; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: Microwave is household vocabulary typically taught after the N5 core; N4 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:787 電子レンジ/でんしレンジ (N5, level basis estimate)",
+          "finding": "Microwave is household vocabulary typically taught after the N5 core; N4 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:787",
+          "finding": "Microwave is household vocabulary typically taught after the N5 core; N4 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Actual primary OJAD complete 電子レンジ/でんしれんじ, dictionary-form word8958, 6 morae; accent_top on mora4, whole pattern4. Full row inspected without prefix/component/inflected inference. Exact microwave1443380 sense1 actual OJAD8958 fullでんしれんじ6mora accent_top4れ attests4, compatible mixed readingでんしレンジ via kana normalization. Place/toolで versus interiorの中に, noレンジ component inference.",
+        "evidence": [
+          {
+            "source": "OJAD, Online Japanese Accent Dictionary, University of Tokyo",
+            "version": "Actual primary dictionary-form row inspected 2026-10-04",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E9%9B%BB%E5%AD%90%E3%83%AC%E3%83%B3%E3%82%B8#word_8958",
+            "attribution": "University of Tokyo, Minematsu/Saito Laboratory; OJAD",
+            "patterns": [
+              4
+            ],
+            "finding": "Actual primary OJAD complete 電子レンジ/でんしれんじ, dictionary-form word8958, 6 morae; accent_top on mora4, whole pattern4. Full row inspected without prefix/component/inflected inference. Exact 電子レンジ/でんしレンジ, JMdict 1443380, senses 1: microwave oven. Spelling, reading and restrictions inspected. Exact microwave1443380 sense1 actual OJAD8958 fullでんしれんじ6mora accent_top4れ attests4, compatible mixed readingでんしレンジ via kana normalization. Place/toolで versus interiorの中に, noレンジ component inference. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+            "match": {
+              "word": "電子レンジ",
+              "reading": "でんしレンジ",
+              "grammaticalForm": "Complete common noun dictionary form",
+              "sense": "Exact 電子レンジ/でんしレンジ, JMdict 1443380, senses 1: microwave oven. Spelling, reading and restrictions inspected. Exact microwave1443380 sense1 actual OJAD8958 fullでんしれんじ6mora accent_top4れ attests4, compatible mixed readingでんしレンジ via kana normalization. Place/toolで versus interiorの中に, noレンジ component inference. All retained/new Japanese contexts, Hepburn, German and guidance reviewed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Mikrowelle. Exact 電子レンジ/でんしレンジ, JMdict 1443380, senses 1: microwave oven. Spelling, reading and restrictions inspected. Exact microwave1443380 sense1 actual OJAD8958 fullでんしれんじ6mora accent_top4れ attests4, compatible mixed readingでんしレンジ via kana normalization. Place/toolで versus interiorの中に, noレンジ component inference. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "japanese": "電子レンジで温めます。 / 電子レンジで温めてください。 / 電子レンジの中に、お皿を忘れました。",
+        "romanization": "Headword denshi renji; Denshi renji de atatamemasu. / Denshi renji de atatamete kudasai. / Denshi renji no naka ni, osara o wasuremashita.. Modified Hepburn checked across all retained/new contexts, including macrons and conventional mizuumi.",
+        "translation": "Ich wärme es in der Mikrowelle. / Bitte wärmen Sie es in der Mikrowelle auf. / Ich habe einen Teller in der Mikrowelle vergessen.",
+        "contexts": [
+          "Etwas im Mikrowellengerät erwärmen.",
+          "Eine andere Person zum Erwärmen im Gerät auffordern.",
+          "Einen im Gerät vergessenen Teller melden: Innenraum und versehentlicher Rest statt Erwärmung."
+        ],
+        "lexical": "Exact 電子レンジ/でんしレンジ, JMdict 1443380, senses 1: microwave oven. Spelling, reading and restrictions inspected. Exact microwave1443380 sense1 actual OJAD8958 fullでんしれんじ6mora accent_top4れ attests4, compatible mixed readingでんしレンジ via kana normalization. Place/toolで versus interiorの中に, noレンジ component inference. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "register": "Neutral modern everyday usage. Everyday household tools, appliances, furnishing and literary contexts individually inspected; polite requests and ordinary narrative register natural.",
+        "transitivity": "Exact microwave1443380 sense1 actual OJAD8958 fullでんしれんじ6mora accent_top4れ attests4, compatible mixed readingでんしレンジ via kana normalization. Place/toolで versus interiorの中に, noレンジ component inference.",
+        "conjugation": "Exact microwave1443380 sense1 actual OJAD8958 fullでんしれんじ6mora accent_top4れ attests4, compatible mixed readingでんしレンジ via kana normalization. Place/toolで versus interiorの中に, noレンジ component inference.",
+        "level": "Existing N5 retained. Familiar household objects and reading activities with concise German guidance; useful everyday meanings taught without identity or level migration.",
+        "carriedOver": "Everything except level is copied unchanged from 070a-full-n5-787; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "92aae68fb6244786c6c8c5a224ae2eec5fda3c3d44f2682912921c2a70663ce7",
+        "approvalHash": "fd0c06c32cb96565c5156ec71c836e42330a26912940ea7f2929bfc4d3fc9e86"
+      }
+    },
+    {
+      "id": "vocab-n5:791",
+      "revisionId": "cleanup-2026-11-vocab-n5-791",
+      "state": "accepted",
+      "predecessorHash": "4dc68f0d4f76838846ab1c8356753b16d78c72bf20d259adea88633433aeb36c",
+      "originalHash": "4dc68f0d4f76838846ab1c8356753b16d78c72bf20d259adea88633433aeb36c",
+      "predecessorRevisionHash": "088024bf9529db577079066511b53287de2c087a66fdd815e2e5340fc0c9700e",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): 浴槽 is a formal word; beginners say お風呂 or 湯船. Changed: level. Every other field is unchanged from 070a-full-n5-791; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N3), no source places this word: 浴槽 is a formal word; beginners say お風呂 or 湯船.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:791 浴槽/よくそう (N5, level basis estimate)",
+          "finding": "浴槽 is a formal word; beginners say お風呂 or 湯船."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:791",
+          "finding": "浴槽 is a formal word; beginners say お風呂 or 湯船."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@273286675: exact 浴槽/ヨクソウ, lemma 浴槽, 名詞/普通名詞/一般/*; *; *; aType 0. Exact bathtub1547480 sense1 common0, warmoyu retained inGerman correction; targetに versus wash action, pastformたほうがいい adviceconstruction. Yokusō/hō macrons reviewed.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@273286675",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "sys.dic@273286675: 浴槽/ヨクソウ, lemma 浴槽, 名詞/普通名詞/一般/*; *; *; aType 0. Exact bathtub1547480 sense1 common0, warmoyu retained inGerman correction; targetに versus wash action, pastformたほうがいい adviceconstruction. Yokusō/hō macrons reviewed. Whole-form scope reviewed.",
+            "match": {
+              "word": "浴槽",
+              "reading": "よくそう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Exact 浴槽/よくそう, JMdict 1547480, senses 1: bathtub. Spelling, reading and restrictions inspected. Exact bathtub1547480 sense1 common0, warmoyu retained inGerman correction; targetに versus wash action, pastformたほうがいい adviceconstruction. Yokusō/hō macrons reviewed. All retained/new Japanese contexts, Hepburn, German and guidance reviewed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Badewanne. Exact 浴槽/よくそう, JMdict 1547480, senses 1: bathtub. Spelling, reading and restrictions inspected. Exact bathtub1547480 sense1 common0, warmoyu retained inGerman correction; targetに versus wash action, pastformたほうがいい adviceconstruction. Yokusō/hō macrons reviewed. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "japanese": "浴槽にお湯を入れます。 / 浴槽は毎日洗ったほうがいいです。",
+        "romanization": "Headword yokusō; Yokusō ni oyu o iremasu. / Yokusō wa mainichi aratta hō ga ii desu.. Modified Hepburn checked across all retained/new contexts, including macrons and conventional mizuumi.",
+        "translation": "Ich lasse warmes Wasser in die Badewanne. / Man sollte die Badewanne jeden Tag putzen.",
+        "contexts": [
+          "Warmes Wasser in die Badewanne füllen: Behälter als Ziel.",
+          "Die tägliche Reinigung der Wanne empfehlen: Bewertung einer Handlung."
+        ],
+        "lexical": "Exact 浴槽/よくそう, JMdict 1547480, senses 1: bathtub. Spelling, reading and restrictions inspected. Exact bathtub1547480 sense1 common0, warmoyu retained inGerman correction; targetに versus wash action, pastformたほうがいい adviceconstruction. Yokusō/hō macrons reviewed. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "register": "Neutral modern everyday usage. Everyday household tools, appliances, furnishing and literary contexts individually inspected; polite requests and ordinary narrative register natural.",
+        "transitivity": "Exact bathtub1547480 sense1 common0, warmoyu retained inGerman correction; targetに versus wash action, pastformたほうがいい adviceconstruction. Yokusō/hō macrons reviewed.",
+        "conjugation": "Exact bathtub1547480 sense1 common0, warmoyu retained inGerman correction; targetに versus wash action, pastformたほうがいい adviceconstruction. Yokusō/hō macrons reviewed.",
+        "level": "Existing N5 retained. Familiar household objects and reading activities with concise German guidance; useful everyday meanings taught without identity or level migration.",
+        "carriedOver": "Everything except level is copied unchanged from 070a-full-n5-791; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "ce61c827812b9a6243891b025ec583856e9531f1ee13c1d4cce408fc682f86b4",
+        "approvalHash": "f79145c75bdddf86ba3dc74853aa38f058fe6c6d07a02cfb374e777bb9a0afca"
+      }
+    },
+    {
+      "id": "vocab-n5:792",
+      "revisionId": "cleanup-2026-11-vocab-n5-792",
+      "state": "accepted",
+      "predecessorHash": "cefaa7f9542ccab270ef9cb334aeba856e059bd45480b5a04c756494649b2883",
+      "originalHash": "cefaa7f9542ccab270ef9cb334aeba856e059bd45480b5a04c756494649b2883",
+      "predecessorRevisionHash": "4d79b6aacabda26e60e584ded7490ff24d76471ed416ca2a2bcc8c4288ed6660",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Toilet bowl is a specific technical household word not expected at beginner level. Changed: level. Every other field is unchanged from 070a-full-n5-792; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N3), no source places this word: Toilet bowl is a specific technical household word not expected at beginner level.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:792 便器/べんき (N5, level basis estimate)",
+          "finding": "Toilet bowl is a specific technical household word not expected at beginner level."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:792",
+          "finding": "Toilet bowl is a specific technical household word not expected at beginner level."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@242125606: exact 便器/ベンキ, lemma 便器, 名詞/普通名詞/一般/*; *; *; aType 1. Exact toiletbowl1512470 sense1 common1. German object now precise, sōji normalized; のふた part relation and閉める correct. Broader source urinal/bedpan unforced in teaching.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@242125606",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              1
+            ],
+            "finding": "sys.dic@242125606: 便器/ベンキ, lemma 便器, 名詞/普通名詞/一般/*; *; *; aType 1. Exact toiletbowl1512470 sense1 common1. German object now precise, sōji normalized; のふた part relation and閉める correct. Broader source urinal/bedpan unforced in teaching. Whole-form scope reviewed.",
+            "match": {
+              "word": "便器",
+              "reading": "べんき",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Exact 便器/べんき, JMdict 1512470, senses 1: toilet bowl, urinal, chamber pot, bedpan. Spelling, reading and restrictions inspected. Exact toiletbowl1512470 sense1 common1. German object now precise, sōji normalized; のふた part relation and閉める correct. Broader source urinal/bedpan unforced in teaching. All retained/new Japanese contexts, Hepburn, German and guidance reviewed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Toilettenschüssel. Exact 便器/べんき, JMdict 1512470, senses 1: toilet bowl, urinal, chamber pot, bedpan. Spelling, reading and restrictions inspected. Exact toiletbowl1512470 sense1 common1. German object now precise, sōji normalized; のふた part relation and閉める correct. Broader source urinal/bedpan unforced in teaching. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "japanese": "便器を掃除します。 / トイレの便器を掃除しました。 / 便器のふたを閉めてください。",
+        "romanization": "Headword benki; Benki o sōji shimasu. / Toire no benki o sōji shimashita. / Benki no futa o shimete kudasai.. Modified Hepburn checked across all retained/new contexts, including macrons and conventional mizuumi.",
+        "translation": "Ich putze die Toilettenschüssel. / Ich habe die Toilettenschüssel geputzt. / Bitte schließen Sie den Toilettendeckel.",
+        "contexts": [
+          "Die Toilettenschüssel reinigen: Tätigkeit.",
+          "Von der gereinigten Toilettenschüssel berichten.",
+          "Den Deckel der Toilettenschüssel schließen lassen: Teilbeziehung und Bedienung statt Reinigung."
+        ],
+        "lexical": "Exact 便器/べんき, JMdict 1512470, senses 1: toilet bowl, urinal, chamber pot, bedpan. Spelling, reading and restrictions inspected. Exact toiletbowl1512470 sense1 common1. German object now precise, sōji normalized; のふた part relation and閉める correct. Broader source urinal/bedpan unforced in teaching. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "register": "Neutral modern everyday usage. Everyday household tools, appliances, furnishing and literary contexts individually inspected; polite requests and ordinary narrative register natural.",
+        "transitivity": "Exact toiletbowl1512470 sense1 common1. German object now precise, sōji normalized; のふた part relation and閉める correct. Broader source urinal/bedpan unforced in teaching.",
+        "conjugation": "Exact toiletbowl1512470 sense1 common1. German object now precise, sōji normalized; のふた part relation and閉める correct. Broader source urinal/bedpan unforced in teaching.",
+        "level": "Existing N5 retained. Familiar household objects and reading activities with concise German guidance; useful everyday meanings taught without identity or level migration.",
+        "carriedOver": "Everything except level is copied unchanged from 070a-full-n5-792; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "3e07a9f152d238ceaa9473eafc17d469420a5a878d48475b727f7568cf860a0d",
+        "approvalHash": "f0b939c67b5b5b3e5967134fd001d70d1fdc96515235aa0e453f658c33c3c3db"
+      }
+    },
+    {
+      "id": "vocab-n5:793",
+      "revisionId": "cleanup-2026-11-vocab-n5-793",
+      "state": "accepted",
+      "predecessorHash": "4b3dc11ed19db18acf7898c4670dad7b96025c66522b7ba21fc860f3a61eddff",
+      "originalHash": "4b3dc11ed19db18acf7898c4670dad7b96025c66522b7ba21fc860f3a61eddff",
+      "predecessorRevisionHash": "fa8f3f8d7d99856a51838082c68252d6ee623b840a54d1e2eb8a42f5e51d3bef",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Balcony is everyday housing vocabulary but beyond the N5 core; N4 fits. Changed: level. Every other field is unchanged from 070a-full-n5-793; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: Balcony is everyday housing vocabulary but beyond the N5 core; N4 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:793 ベランダ/ベランダ (N5, level basis estimate)",
+          "finding": "Balcony is everyday housing vocabulary but beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:793",
+          "finding": "Balcony is everyday housing vocabulary but beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@242002400: exact ベランダ/ベランダ, lemma ベランダ-veranda, 名詞/普通名詞/一般/*; *; *; aType 0. Balcony1119940 sense1 exact common0; source veranda2 noted as broaderlexical possibility not forced new example. German züchten genetic implication removed, plants and laundry truly different everydayroles.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@242002400",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "sys.dic@242002400: ベランダ/ベランダ, lemma ベランダ-veranda, 名詞/普通名詞/一般/*; *; *; aType 0. Balcony1119940 sense1 exact common0; source veranda2 noted as broaderlexical possibility not forced new example. German züchten genetic implication removed, plants and laundry truly different everydayroles. Whole-form scope reviewed.",
+            "match": {
+              "word": "ベランダ",
+              "reading": "ベランダ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Exact ベランダ/ベランダ, JMdict 1119940, senses 1: balcony. Spelling, reading and restrictions inspected. Balcony1119940 sense1 exact common0; source veranda2 noted as broaderlexical possibility not forced new example. German züchten genetic implication removed, plants and laundry truly different everydayroles. All retained/new Japanese contexts, Hepburn, German and guidance reviewed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Balkon. Exact ベランダ/ベランダ, JMdict 1119940, senses 1: balcony. Spelling, reading and restrictions inspected. Balcony1119940 sense1 exact common0; source veranda2 noted as broaderlexical possibility not forced new example. German züchten genetic implication removed, plants and laundry truly different everydayroles. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "japanese": "ベランダで花を育てます。 / ベランダで洗濯物を干します。",
+        "romanization": "Headword beranda; Beranda de hana o sodatemasu. / Beranda de sentakumono o hoshimasu.. Modified Hepburn checked across all retained/new contexts, including macrons and conventional mizuumi.",
+        "translation": "Ich ziehe Blumen auf dem Balkon. / Ich hänge die Wäsche auf dem Balkon auf.",
+        "contexts": [
+          "Blumen auf dem Balkon pflegen beziehungsweise aufziehen.",
+          "Wäsche auf dem Balkon zum Trocknen aufhängen: Haushalt statt Pflanzenpflege."
+        ],
+        "lexical": "Exact ベランダ/ベランダ, JMdict 1119940, senses 1: balcony. Spelling, reading and restrictions inspected. Balcony1119940 sense1 exact common0; source veranda2 noted as broaderlexical possibility not forced new example. German züchten genetic implication removed, plants and laundry truly different everydayroles. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "register": "Neutral modern everyday usage. Everyday household tools, appliances, furnishing and literary contexts individually inspected; polite requests and ordinary narrative register natural.",
+        "transitivity": "Balcony1119940 sense1 exact common0; source veranda2 noted as broaderlexical possibility not forced new example. German züchten genetic implication removed, plants and laundry truly different everydayroles.",
+        "conjugation": "Balcony1119940 sense1 exact common0; source veranda2 noted as broaderlexical possibility not forced new example. German züchten genetic implication removed, plants and laundry truly different everydayroles.",
+        "level": "Existing N5 retained. Familiar household objects and reading activities with concise German guidance; useful everyday meanings taught without identity or level migration.",
+        "carriedOver": "Everything except level is copied unchanged from 070a-full-n5-793; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "249d5081c6ddea0e9ec6dbd4adef9bd9635b3c5ecd849985ac0b5b05afc7e69a",
+        "approvalHash": "779391f9687e5316901a00df9889236855ef2e97fbd46f8ef6c386291cd12654"
+      }
+    },
+    {
+      "id": "vocab-n5:807",
+      "revisionId": "cleanup-2026-11-vocab-n5-807",
+      "state": "accepted",
+      "predecessorHash": "6e9bbc8dccd118f0d827f40389acd0578b6d379597d59c4fc525c0d93edd1f52",
+      "originalHash": "6e9bbc8dccd118f0d827f40389acd0578b6d379597d59c4fc525c0d93edd1f52",
+      "predecessorRevisionHash": "154cbaecfb67cd1c37643088475baa9629a7142a8c4653d3ce3904d825d8bdfc",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Amulet is cultural vocabulary beyond the N5 core; N4 fits. Changed: level. Every other field is unchanged from 070b-full-n5-807; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: Amulet is cultural vocabulary beyond the N5 core; N4 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:807 お守り/おまもり (N5, level basis estimate)",
+          "finding": "Amulet is cultural vocabulary beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:807",
+          "finding": "Amulet is cultural vocabulary beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "Actual primary OJAD complete お守り/おまもり, dictionary-form word12025, 4 morae; no accent_top, whole flat0. Full row inspected without prefix/component/inflected inference. Exact amulet1002060 sense1 actual OJAD12025 completeおまもり4mora flat0. Habit持ち歩いています and ryokō faithful; belief purpose not empirical efficacyclaim, no prefix守り inference.",
+        "evidence": [
+          {
+            "source": "OJAD, Online Japanese Accent Dictionary, University of Tokyo",
+            "version": "Actual primary dictionary-form row inspected 2026-10-04",
+            "locator": "https://www.gavo.t.u-tokyo.ac.jp/ojad/search/index/word:%E3%81%8A%E5%AE%88%E3%82%8A#word_12025",
+            "attribution": "University of Tokyo, Minematsu/Saito Laboratory; OJAD",
+            "patterns": [
+              0
+            ],
+            "finding": "Actual primary OJAD complete お守り/おまもり, dictionary-form word12025, 4 morae; no accent_top, whole flat0. Full row inspected without prefix/component/inflected inference. Exact お守り/おまもり, JMdict 1002060, senses 1: charm, amulet, talisman. Spelling, reading and restrictions inspected. Exact amulet1002060 sense1 actual OJAD12025 completeおまもり4mora flat0. Habit持ち歩いています and ryokō faithful; belief purpose not empirical efficacyclaim, no prefix守り inference. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+            "match": {
+              "word": "お守り",
+              "reading": "おまもり",
+              "grammaticalForm": "Complete common noun dictionary form",
+              "sense": "Exact お守り/おまもり, JMdict 1002060, senses 1: charm, amulet, talisman. Spelling, reading and restrictions inspected. Exact amulet1002060 sense1 actual OJAD12025 completeおまもり4mora flat0. Habit持ち歩いています and ryokō faithful; belief purpose not empirical efficacyclaim, no prefix守り inference. All retained/new Japanese contexts, Hepburn, German and guidance reviewed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Glücksbringer. Exact お守り/おまもり, JMdict 1002060, senses 1: charm, amulet, talisman. Spelling, reading and restrictions inspected. Exact amulet1002060 sense1 actual OJAD12025 completeおまもり4mora flat0. Habit持ち歩いています and ryokō faithful; belief purpose not empirical efficacyclaim, no prefix守り inference. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "japanese": "お守りを買いました。 / 神社でお守りを買いました。 / 旅行のときは、このお守りを持ち歩いています。",
+        "romanization": "Headword omamori; Omamori o kaimashita. / Jinja de omamori o kaimashita. / Ryokō no toki wa, kono omamori o mochiaruite imasu.. Modified Hepburn checked across all retained/new contexts, including macrons and conventional mizuumi.",
+        "translation": "Ich habe einen Glücksbringer gekauft. / Ich habe am Schrein einen Glücksbringer gekauft. / Auf Reisen trage ich diesen Glücksbringer bei mir.",
+        "contexts": [
+          "Einen Glücksbringer gekauft haben.",
+          "Den Schrein als Ort des Kaufs nennen.",
+          "Den Glücksbringer auf Reisen regelmäßig bei sich tragen: Verwendung statt Erwerb."
+        ],
+        "lexical": "Exact お守り/おまもり, JMdict 1002060, senses 1: charm, amulet, talisman. Spelling, reading and restrictions inspected. Exact amulet1002060 sense1 actual OJAD12025 completeおまもり4mora flat0. Habit持ち歩いています and ryokō faithful; belief purpose not empirical efficacyclaim, no prefix守り inference. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "register": "Neutral modern everyday usage. Everyday postal, money, direction and calendar vocabulary inspected, including informal versus polite speech, counter notation and proper-name mixed spelling.",
+        "transitivity": "Exact amulet1002060 sense1 actual OJAD12025 completeおまもり4mora flat0. Habit持ち歩いています and ryokō faithful; belief purpose not empirical efficacyclaim, no prefix守り inference.",
+        "conjugation": "Exact amulet1002060 sense1 actual OJAD12025 completeおまもり4mora flat0. Habit持ち歩いています and ryokō faithful; belief purpose not empirical efficacyclaim, no prefix守り inference.",
+        "level": "Existing N5 retained. Familiar transactions, directions, calendar expressions and counters with concise German guidance; useful everyday meanings taught without identity or level migration.",
+        "carriedOver": "Everything except level is copied unchanged from 070b-full-n5-807; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "2da65caa29052aea1c5484cc08c50e83fbbf1c981fc08de4da5e0672ec07c83d",
+        "approvalHash": "2ea0c08609bb550fd479dcdd9738c1481eba9a2ec4da8e440b156b6d13a908f5"
+      }
+    },
+    {
+      "id": "vocab-n5:830",
+      "revisionId": "cleanup-2026-11-vocab-n5-830",
+      "state": "accepted",
+      "predecessorHash": "59f91640fa26a39dafb8eef693002dadbdbb3ed664e64ff042ab272f56d0800f",
+      "originalHash": "59f91640fa26a39dafb8eef693002dadbdbb3ed664e64ff042ab272f56d0800f",
+      "predecessorRevisionHash": "aa8894034df7343fe792a4072cb70f7e94e97c4857c1a3be0e7594608f33ca86",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N4"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): Puppy is a 子-compound beyond the N5 core; N4 fits. Changed: level. Every other field is unchanged from 070c-full-n5-830; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N4), no source places this word: Puppy is a 子-compound beyond the N5 core; N4 fits.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:830 子犬/こいぬ (N5, level basis estimate)",
+          "finding": "Puppy is a 子-compound beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:830",
+          "finding": "Puppy is a 子-compound beyond the N5 core; N4 fits."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@119694253: exact 子犬/コイヌ, lemma 子犬, 名詞/普通名詞/一般/*; *; *; aType 0. Exact puppy1592900 sense1 common1196942530 correctold2; smalladultdog2 notselected. Recipientに and sequenceてから natural, separatevowelskoinu, newcarecontextdistinct.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@119694253",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "sys.dic@119694253: 子犬/コイヌ, lemma 子犬, 名詞/普通名詞/一般/*; *; *; aType 0. Exact puppy1592900 sense1 common1196942530 correctold2; smalladultdog2 notselected. Recipientに and sequenceてから natural, separatevowelskoinu, newcarecontextdistinct. Whole-form scope reviewed.",
+            "match": {
+              "word": "子犬",
+              "reading": "こいぬ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Exact 子犬/こいぬ, JMdict 1592900, senses 1: puppy. Spelling, reading and restrictions inspected. Exact puppy1592900 sense1 common1196942530 correctold2; smalladultdog2 notselected. Recipientに and sequenceてから natural, separatevowelskoinu, newcarecontextdistinct. All retained/new Japanese contexts, Hepburn, German and guidance reviewed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Welpe. Exact 子犬/こいぬ, JMdict 1592900, senses 1: puppy. Spelling, reading and restrictions inspected. Exact puppy1592900 sense1 common1196942530 correctold2; smalladultdog2 notselected. Recipientに and sequenceてから natural, separatevowelskoinu, newcarecontextdistinct. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "japanese": "【削除された例文 f5b8fa60cb】 / かわいい子犬ですね。 / 子犬に水をあげてから、散歩に行きました。",
+        "romanization": "Headword koinu; [removed example d6f21a7340] / Kawaii koinu desu ne. / Koinu ni mizu o agete kara, sanpo ni ikimashita.. Modified Hepburn checked across all retained/new contexts, including macrons and conventional mizuumi.",
+        "translation": "[entfernter Beispielsatz 16baa8313e] / Ein süßer Welpe, nicht wahr? / Ich habe dem Welpen erst Wasser gegeben und bin dann spazieren gegangen.",
+        "contexts": [
+          "Einen Welpen vertraut als süß beschreiben.",
+          "Einen süßen Welpen im höflichen Gespräch bewerten.",
+          "Einem Welpen vor einem Spaziergang Wasser geben: Versorgung und Ablauf statt Eigenschaft."
+        ],
+        "lexical": "Exact 子犬/こいぬ, JMdict 1592900, senses 1: puppy. Spelling, reading and restrictions inspected. Exact puppy1592900 sense1 common1196942530 correctold2; smalladultdog2 notselected. Recipientに and sequenceてから natural, separatevowelskoinu, newcarecontextdistinct. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "register": "Modern everyday uses inspected individually: calendar months, animals, nationality, institutions and objects; 外人 explicitly marked sensitive, 友人 more formal, おはよう familiar with a polite extension. Existing source-supported restrictions preserved.",
+        "transitivity": "Exact puppy1592900 sense1 common1196942530 correctold2; smalladultdog2 notselected. Recipientに and sequenceてから natural, separatevowelskoinu, newcarecontextdistinct.",
+        "conjugation": "Exact puppy1592900 sense1 common1196942530 correctold2; smalladultdog2 notselected. Recipientに and sequenceてから natural, separatevowelskoinu, newcarecontextdistinct.",
+        "level": "Existing N5 retained. Familiar months, people, household objects and directions with concise German guidance; useful meanings taught without identity or level migration.",
+        "carriedOver": "Everything except level is copied unchanged from 070c-full-n5-830; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "cd1fedad24a7005116e89e93ced75deaf268ed6ea15c6c22be6b8059778b2c95",
+        "approvalHash": "340f8d473cc4930cdea0f39c2e0afeab2d1cbfbd1050299265a2faa1edffb352"
+      }
+    },
+    {
+      "id": "vocab-n5:836",
+      "revisionId": "cleanup-2026-11-vocab-n5-836",
+      "state": "accepted",
+      "predecessorHash": "7b80a9f49d2dfe626d41725f957dd5c3c4a5b965a02ec5f8364be2c66d1d9aa9",
+      "originalHash": "7b80a9f49d2dfe626d41725f957dd5c3c4a5b965a02ec5f8364be2c66d1d9aa9",
+      "predecessorRevisionHash": "93fe8b26692edfc7ad0e888b007287af8f7c6d2c05a3029ed2bf51acdfe9f096",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N2"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): 正す is a formal verb for correcting or straightening, listed around N2. Changed: level. Every other field is unchanged from 070c-full-n5-836; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N2), no source places this word: 正す is a formal verb for correcting or straightening, listed around N2.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:836 正す/ただす (N5, level basis estimate)",
+          "finding": "正す is a formal verb for correcting or straightening, listed around N2."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:836",
+          "finding": "正す is a formal verb for correcting or straightening, listed around N2."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@161709697: exact 正す/タダス, lemma 正す, 動詞/一般/*/*; 五段-サ行; 終止形-一般; aType 2. Correct1376630 sense1/postureadjust2, exact Godanサ行 terminal2. Reject ask1320660 and verify1610220 homographs; erā normalized, postureを and temporal前に accurate. German aufgerichtet preserves posture adjustment without adding an unattested sitting position.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@161709697",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              2
+            ],
+            "finding": "sys.dic@161709697: 正す/タダス, lemma 正す, 動詞/一般/*/*; 五段-サ行; 終止形-一般; aType 2. Correct1376630 sense1/postureadjust2, exact Godanサ行 terminal2. Reject ask1320660 and verify1610220 homographs; erā normalized, postureを and temporal前に accurate. German aufgerichtet preserves posture adjustment without adding an unattested sitting position. Whole-form scope reviewed.",
+            "match": {
+              "word": "正す",
+              "reading": "ただす",
+              "grammaticalForm": "動詞/一般/*/*; 五段-サ行; 終止形-一般",
+              "sense": "Exact 正す/ただす, JMdict 1376630, senses 1, 2: to correct, to rectify, to reform, to amend, to redress; to straighten (one's posture, collar, etc.), to adjust. Spelling, reading and restrictions inspected. Correct1376630 sense1/postureadjust2, exact Godanサ行 terminal2. Reject ask1320660 and verify1610220 homographs; erā normalized, postureを and temporal前に accurate. German aufgerichtet preserves posture adjustment without adding an unattested sitting position. All retained/new Japanese contexts, Hepburn, German and guidance reviewed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "korrigieren. Exact 正す/ただす, JMdict 1376630, senses 1, 2: to correct, to rectify, to reform, to amend, to redress; to straighten (one's posture, collar, etc.), to adjust. Spelling, reading and restrictions inspected. Correct1376630 sense1/postureadjust2, exact Godanサ行 terminal2. Reject ask1320660 and verify1610220 homographs; erā normalized, postureを and temporal前に accurate. German aufgerichtet preserves posture adjustment without adding an unattested sitting position. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "japanese": "【削除された例文 a144c0f57f】 / 間違いを正しました。 / 先生の話を聞く前に、姿勢を正しました。",
+        "romanization": "Headword tadasu; [removed example a1ffdbc2ed] / Machigai o tadashimashita. / Sensei no hanashi o kiku mae ni, shisei o tadashimashita.. Modified Hepburn checked across all retained/new contexts, including macrons and conventional mizuumi.",
+        "translation": "[entfernter Beispielsatz 975334ffd7] / Ich habe den Fehler korrigiert. / Bevor ich der Lehrkraft zuhörte, habe ich mich aufgerichtet.",
+        "contexts": [
+          "Das Korrigieren von Systemfehlern als Aufgabe nennen.",
+          "Einen korrigierten Fehler melden.",
+          "Vor dem Zuhören die Haltung aufrichten: Körperhaltung statt Fehlerberichtigung."
+        ],
+        "lexical": "Exact 正す/ただす, JMdict 1376630, senses 1, 2: to correct, to rectify, to reform, to amend, to redress; to straighten (one's posture, collar, etc.), to adjust. Spelling, reading and restrictions inspected. Correct1376630 sense1/postureadjust2, exact Godanサ行 terminal2. Reject ask1320660 and verify1610220 homographs; erā normalized, postureを and temporal前に accurate. German aufgerichtet preserves posture adjustment without adding an unattested sitting position. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "register": "Modern everyday uses inspected individually: calendar months, animals, nationality, institutions and objects; 外人 explicitly marked sensitive, 友人 more formal, おはよう familiar with a polite extension. Existing source-supported restrictions preserved.",
+        "transitivity": "Correct1376630 sense1/postureadjust2, exact Godanサ行 terminal2. Reject ask1320660 and verify1610220 homographs; erā normalized, postureを and temporal前に accurate. German aufgerichtet preserves posture adjustment without adding an unattested sitting position.",
+        "conjugation": "Correct1376630 sense1/postureadjust2, exact Godanサ行 terminal2. Reject ask1320660 and verify1610220 homographs; erā normalized, postureを and temporal前に accurate. German aufgerichtet preserves posture adjustment without adding an unattested sitting position.",
+        "level": "Existing N5 retained. Familiar months, people, household objects and directions with concise German guidance; useful meanings taught without identity or level migration.",
+        "carriedOver": "Everything except level is copied unchanged from 070c-full-n5-836; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "39960feadc9050210901a0035437196c1065bd89634b50f6215cd700308ce711",
+        "approvalHash": "600852b09b939954e3207a6fecb929265ed45e8a72af11ff93d4be9e2a6f4332"
+      }
+    },
+    {
+      "id": "vocab-n5:839",
+      "revisionId": "cleanup-2026-11-vocab-n5-839",
+      "state": "accepted",
+      "predecessorHash": "b3611499effa44246308ac804037a78313db19f4d3a95dcff68bb77c26a24538",
+      "originalHash": "b3611499effa44246308ac804037a78313db19f4d3a95dcff68bb77c26a24538",
+      "predecessorRevisionHash": "bfe7046abeb628d10e91f1edf1263a34282529845020103c23d24591182a0443",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): 白人 is a sensitive ethnicity term not taught at beginner level. Changed: level. Every other field is unchanged from 070c-full-n5-839; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N3), no source places this word: 白人 is a sensitive ethnicity term not taught at beginner level.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:839 白人/はくじん (N5, level basis estimate)",
+          "finding": "白人 is a sensitive ethnicity term not taught at beginner level."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:839",
+          "finding": "白人 is a sensitive ethnicity term not taught at beginner level."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@213121358: exact 白人/ハクジン, lemma 白人, 名詞/普通名詞/一般/*; *; *; aType 0. Modernwhiteperson1475250 sense1 exactcommon0, exclude archaic amateur2/prostitute3. Japaneseくらしてます contractednaturalform retained, Nihon/pātonā normalized, secondexplicit女性 fixesGermangenderalignment. Nationalitynotinferredfromskinclassification.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@213121358",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              0
+            ],
+            "finding": "sys.dic@213121358: 白人/ハクジン, lemma 白人, 名詞/普通名詞/一般/*; *; *; aType 0. Modernwhiteperson1475250 sense1 exactcommon0, exclude archaic amateur2/prostitute3. Japaneseくらしてます contractednaturalform retained, Nihon/pātonā normalized, secondexplicit女性 fixesGermangenderalignment. Nationalitynotinferredfromskinclassification. Whole-form scope reviewed.",
+            "match": {
+              "word": "白人",
+              "reading": "はくじん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Exact 白人/はくじん, JMdict 1475250, senses 1: white person, Caucasian. Spelling, reading and restrictions inspected. Modernwhiteperson1475250 sense1 exactcommon0, exclude archaic amateur2/prostitute3. Japaneseくらしてます contractednaturalform retained, Nihon/pātonā normalized, secondexplicit女性 fixesGermangenderalignment. Nationalitynotinferredfromskinclassification. All retained/new Japanese contexts, Hepburn, German and guidance reviewed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "weiße Person. Exact 白人/はくじん, JMdict 1475250, senses 1: white person, Caucasian. Spelling, reading and restrictions inspected. Modernwhiteperson1475250 sense1 exactcommon0, exclude archaic amateur2/prostitute3. Japaneseくらしてます contractednaturalform retained, Nihon/pātonā normalized, secondexplicit女性 fixesGermangenderalignment. Nationalitynotinferredfromskinclassification. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "japanese": "【削除された例文 6af93c103a】 / あの白人の女性はアメリカ人です。",
+        "romanization": "Headword hakujin; [removed example e2b267c3d6] / Ano hakujin no josei wa Amerikajin desu.. Modified Hepburn checked across all retained/new contexts, including macrons and conventional mizuumi.",
+        "translation": "[entfernter Beispielsatz c75b945823] / Die weiße Frau dort ist US-Amerikanerin.",
+        "contexts": [
+          "Mit einem weißen Partner in Japan leben: persönliche Lebenssituation.",
+          "Eine bestimmte weiße Frau als US-Amerikanerin identifizieren: getrennte Kategorie und Nationalität."
+        ],
+        "lexical": "Exact 白人/はくじん, JMdict 1475250, senses 1: white person, Caucasian. Spelling, reading and restrictions inspected. Modernwhiteperson1475250 sense1 exactcommon0, exclude archaic amateur2/prostitute3. Japaneseくらしてます contractednaturalform retained, Nihon/pātonā normalized, secondexplicit女性 fixesGermangenderalignment. Nationalitynotinferredfromskinclassification. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "register": "Modern everyday uses inspected individually: calendar months, animals, nationality, institutions and objects; 外人 explicitly marked sensitive, 友人 more formal, おはよう familiar with a polite extension. Existing source-supported restrictions preserved.",
+        "transitivity": "Modernwhiteperson1475250 sense1 exactcommon0, exclude archaic amateur2/prostitute3. Japaneseくらしてます contractednaturalform retained, Nihon/pātonā normalized, secondexplicit女性 fixesGermangenderalignment. Nationalitynotinferredfromskinclassification.",
+        "conjugation": "Modernwhiteperson1475250 sense1 exactcommon0, exclude archaic amateur2/prostitute3. Japaneseくらしてます contractednaturalform retained, Nihon/pātonā normalized, secondexplicit女性 fixesGermangenderalignment. Nationalitynotinferredfromskinclassification.",
+        "level": "Existing N5 retained. Familiar months, people, household objects and directions with concise German guidance; useful meanings taught without identity or level migration.",
+        "carriedOver": "Everything except level is copied unchanged from 070c-full-n5-839; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "3c3210a65e6c6c382ddabcf9db0635e72fc13ff3175a965f7eaeb3d0a874de6f",
+        "approvalHash": "3370306585cc18cb390abdf34b8066a4a2a906a1a9b832422d53a5aa27faabdf"
+      }
+    },
+    {
+      "id": "vocab-n5:840",
+      "revisionId": "cleanup-2026-11-vocab-n5-840",
+      "state": "accepted",
+      "predecessorHash": "f969e1930fc421550e4184fb403ead36bdd7f5c84235771104de1440df488e4a",
+      "originalHash": "f969e1930fc421550e4184fb403ead36bdd7f5c84235771104de1440df488e4a",
+      "predecessorRevisionHash": "df9f0e40f2291ee4f446c9c49aa381325aa4b75aa298f7511b19120d7a25823a",
+      "original": {
+        "level": "N5"
+      },
+      "replacement": {
+        "level": "N3"
+      },
+      "rationale": "Vocabulary level and card cleanup, November 2026 (editorial-level): 目玉 with its figurative sense of main attraction is intermediate vocabulary. Changed: level. Every other field is unchanged from 070c-full-n5-840; its review and pitch investigation are carried over verbatim and were not re-reviewed here.",
+      "levelBasis": "Editorial level (N5 → N3), no source places this word: 目玉 with its figurative sense of main attraction is intermediate vocabulary.",
+      "evidence": [
+        {
+          "source": "Nihongo Explorer vocabulary library",
+          "version": "GitHub main, 2026-11-28",
+          "locator": "vocab-n5:840 目玉/めだま (N5, level basis estimate)",
+          "finding": "目玉 with its figurative sense of main attraction is intermediate vocabulary."
+        },
+        {
+          "source": "Editorial level review, November 2026",
+          "version": "2026-11-28",
+          "locator": "scripts/vocabulary-levels/editorial.json#vocab-n5:840",
+          "finding": "目玉 with its figurative sense of main attraction is intermediate vocabulary."
+        },
+        {
+          "source": "User decision",
+          "version": "2026-11-28",
+          "locator": "Chat instruction \"go on then\" after the plan to clean up estimated N5/N4 levels and cards that are no words of their own",
+          "finding": "The user asked to continue with the cleanup of estimated beginner levels and of cards that are no words of their own, on the author's judgment."
+        }
+      ],
+      "pitch": {
+        "status": "verified",
+        "rationale": "sys.dic@261438274: exact 目玉/メダマ, lemma 目玉, 名詞/普通名詞/一般/*; *; *; aType 3. Eye1535370sense1 and specialfeature2 exactcommon3. Compound目玉焼き retains valid teaching but does not evidence an abbreviated standalone fried-egg sense and does not claim the full compound accent. The festival example directly teaches the headword feature sense. Sāmon and oishii desu normalized; German highlight is faithful.",
+        "evidence": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@261438274",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "patterns": [
+              3
+            ],
+            "finding": "sys.dic@261438274: 目玉/メダマ, lemma 目玉, 名詞/普通名詞/一般/*; *; *; aType 3. Eye1535370sense1 and specialfeature2 exactcommon3. Compound目玉焼き retains valid teaching but does not evidence an abbreviated standalone fried-egg sense and does not claim the full compound accent. The festival example directly teaches the headword feature sense. Sāmon and oishii desu normalized; German highlight is faithful. Whole-form scope reviewed.",
+            "match": {
+              "word": "目玉",
+              "reading": "めだま",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "Exact 目玉/めだま, JMdict 1535370, senses 1, 2: eyeball; special feature, centerpiece, showpiece, drawcard. Spelling, reading and restrictions inspected. Eye1535370sense1 and specialfeature2 exactcommon3. Compound目玉焼き retains valid teaching but does not evidence an abbreviated standalone fried-egg sense and does not claim the full compound accent. The festival example directly teaches the headword feature sense. Sāmon and oishii desu normalized; German highlight is faithful. All retained/new Japanese contexts, Hepburn, German and guidance reviewed."
+            }
+          }
+        ]
+      },
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "level-correction"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false,
+        "approvalBinding": "entry-identity-v1"
+      },
+      "review": {
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "reviewedDistinctContexts": true,
+        "meaning": "Augapfel; Hauptattraktion. Exact 目玉/めだま, JMdict 1535370, senses 1, 2: eyeball; special feature, centerpiece, showpiece, drawcard. Spelling, reading and restrictions inspected. Eye1535370sense1 and specialfeature2 exactcommon3. Compound目玉焼き retains valid teaching but does not evidence an abbreviated standalone fried-egg sense and does not claim the full compound accent. The festival example directly teaches the headword feature sense. Sāmon and oishii desu normalized; German highlight is faithful. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "japanese": "【削除された例文 1c9617481b】 / 目玉焼きを作りました。 / このお祭りの目玉は、夜の花火です。",
+        "romanization": "Headword medama; [removed example 6c3096f8bc] / Medamayaki o tsukurimashita. / Kono omatsuri no medama wa, yoru no hanabi desu.. Modified Hepburn checked across all retained/new contexts, including macrons and conventional mizuumi.",
+        "translation": "[entfernter Beispielsatz 99b42a7863] / Ich habe ein Spiegelei gemacht. / Die Hauptattraktion dieses Festes ist das Feuerwerk am Abend.",
+        "contexts": [
+          "Die Augen eines Lachses ebenfalls als lecker beurteilen: wörtlicher Körperteil im Essenskontext.",
+          "Ein Spiegelei als 目玉焼き zubereiten: feste Speisenbezeichnung.",
+          "Das Feuerwerk als Hauptattraktion eines Festes nennen: übertragener Veranstaltungsgebrauch."
+        ],
+        "lexical": "Exact 目玉/めだま, JMdict 1535370, senses 1, 2: eyeball; special feature, centerpiece, showpiece, drawcard. Spelling, reading and restrictions inspected. Eye1535370sense1 and specialfeature2 exactcommon3. Compound目玉焼き retains valid teaching but does not evidence an abbreviated standalone fried-egg sense and does not claim the full compound accent. The festival example directly teaches the headword feature sense. Sāmon and oishii desu normalized; German highlight is faithful. All retained/new Japanese contexts, Hepburn, German and guidance reviewed.",
+        "register": "Modern everyday uses inspected individually: calendar months, animals, nationality, institutions and objects; 外人 explicitly marked sensitive, 友人 more formal, おはよう familiar with a polite extension. Existing source-supported restrictions preserved.",
+        "transitivity": "Eye1535370sense1 and specialfeature2 exactcommon3. Compound目玉焼き retains valid teaching but does not evidence an abbreviated standalone fried-egg sense and does not claim the full compound accent. The festival example directly teaches the headword feature sense. Sāmon and oishii desu normalized; German highlight is faithful.",
+        "conjugation": "Eye1535370sense1 and specialfeature2 exactcommon3. Compound目玉焼き retains valid teaching but does not evidence an abbreviated standalone fried-egg sense and does not claim the full compound accent. The festival example directly teaches the headword feature sense. Sāmon and oishii desu normalized; German highlight is faithful.",
+        "level": "Existing N5 retained. Familiar months, people, household objects and directions with concise German guidance; useful meanings taught without identity or level migration.",
+        "carriedOver": "Everything except level is copied unchanged from 070c-full-n5-840; this revision checked only the corrected fields and did not re-review the rest."
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "vocabulary-cleanup-2026-11",
+        "finding": "Checked the level against the card's meaning, register and the other cards of that level; no textbook, word list, compound rule or frequency data places this word, so the reviewed editorial level is recorded in scripts/vocabulary-levels/editorial.json. Checked independently in a second editorial pass. Content carried over from the predecessor was not re-reviewed.",
+        "contentHash": "e53435f479eb77c7ea1a6840fb6f7f3607cdf5ca5924b405851ddb3b4c8cdbfd",
+        "approvalHash": "0a8a732f99dc2d82ee3ef287041175140102420a9b24599e6df3c4a054463b84"
+      }
+    }
+  ],
+  "merges": []
+}

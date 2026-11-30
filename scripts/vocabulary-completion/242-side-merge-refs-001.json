@@ -1,0 +1,61 @@
+{
+  "version": 3,
+  "reviews": [],
+  "decisions": [
+    {
+      "key": "ごらんになる|ごらんになる",
+      "referenceIndex": 0,
+      "referenceHash": "0dfb7587fb8ae9464dec2b204efa37df5ed7634970648a13423eb378651447dd",
+      "revisionId": "side-merge-2026-11-reference-ごらんになる|ごらんになる-0",
+      "state": "accepted",
+      "predecessorHash": "4a532466f1af7a2c935cc29b0fd89aed07857a4f45f0610f67e406733b8a97e4",
+      "predecessorRevisionHash": "674c0fe92e4b4c4b1871de1587387329169030e41576fcdd7c01110439a9eb89",
+      "disposition": "verified-spelling-variant",
+      "targets": [
+        "vocab-n3:230"
+      ],
+      "targetHashes": {
+        "vocab-n3:230": "032953c0a59401bf0910dd3199813045d5896d98fbc92cf8ea080827a6b8b06b"
+      },
+      "reason": "Renewed for Duplicate card ご覧になる／御覧になる merged, November 2026 (batch 242): only the spellings of the target card changed: it now lists the kanji spelling of a duplicate card that is retired into it (vocab-n3:230). Original reason: Kana spelling of the honorific expression ご覧になる. JMdict 2217040 ご覧になる/御覧になる 【ごらんになる】 'to see (hon)'. The reviewed N4 card vocab-n3:230 ご覧になる/ごらんになる teaches it with an identical reading; the kana form is added as alias (vocab-n2:1586 御覧になる is an unreviewed duplicate spelling).",
+      "evidence": [
+        {
+          "source": "Frozen original publisher reference (tanos N4)",
+          "version": "Frozen candidate reference SHA256 0dfb7587fb8ae9464dec2b204efa37df5ed7634970648a13423eb378651447dd",
+          "locator": "https://www.tanos.co.uk/jlpt/jlpt4/vocab/VocabList.N4.pdf#page=12",
+          "finding": "ごらんになる/ごらんになる glossed \"(respectful) to see\"; row read as frozen in the candidate manifest."
+        },
+        {
+          "source": "JMdict_e, complete original entry individually inspected",
+          "version": "Gzip SHA256 19990edcbac569575e9a555ce1d2e900c95c81bdb7096e3cc44c1b3970d7b6b5",
+          "attribution": "JMdict, EDRDG, CC BY-SA 4.0; https://www.edrdg.org/jmdict/j_jmdict.html",
+          "locator": "https://www.edrdg.org/jmdict/j_jmdict.html#ent_seq=2217040; ご覧になる/ごらんになる",
+          "finding": "exp,v5r hon: to see; to look; to watch"
+        },
+        {
+          "source": "Duplicate card ご覧になる／御覧になる merged, November 2026 (batch 242) (scripts/vocabulary-text-corrections/2026-11-side-findings-merge.json)",
+          "version": "correction list SHA256 79a5ab61cfee9f7896bdfb0dd86c3a84cb055b8a3646bf34c8cf55e0240c816f",
+          "locator": "scripts/vocabulary-text-corrections/2026-11-side-findings-merge.json#vocab-n3:230",
+          "finding": "Only the spellings of the target card changed: it now lists the kanji spelling of a duplicate card that is retired into it (vocab-n3:230); reading, meaning, disposition and targets are unchanged."
+        }
+      ],
+      "policy": {
+        "id": "author-only-v1",
+        "risk": "consequential",
+        "reasons": [
+          "candidate-coverage",
+          "target-renewal"
+        ],
+        "enrichmentRequired": true,
+        "sampled": false
+      },
+      "firstPass": {
+        "decision": "accepted",
+        "reviewer": "side-findings-242",
+        "finding": "Checked the renewal: same frozen reference, disposition and targets; only the spellings of the target card changed: it now lists the kanji spelling of a duplicate card that is retired into it, as recorded in the correction list.",
+        "contentHash": "8fe3977723558da4486edf12068c497329e1c0e7825abcab401f87601d064ff6",
+        "approvalHash": "8fe3977723558da4486edf12068c497329e1c0e7825abcab401f87601d064ff6"
+      }
+    }
+  ]
+}
