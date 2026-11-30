@@ -722,6 +722,14 @@
     });
   });
   var startHash = location.hash || '#home', startState = history.state && history.state.workspace || session;
+  // Opening the site starts on the start page, also when the address still names a section
+  // (a bookmark or a browser suggestion such as #kana). A reload, Back/Forward and a link to
+  // an entry (#vocab/…), a unit or a search keep their view.
+  var navigation = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  if (navigation && navigation.type === 'navigate' && /^#[a-z]+$/.test(startHash) && startHash !== '#home') {
+    startHash = '#home';
+    startState = null;
+  }
   // Opened at #search/<text>: restore the last view (or the start page), then global-search.js opens
   // the dialog with the text once app.workspace.restored settles.
   var startSearch = searchRoute(startHash);
