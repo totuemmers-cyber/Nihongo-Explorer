@@ -41,7 +41,6 @@
     'Rō': 'Rō',
     'Sprache': 'Language',
     '文A': '文A',
-    'In deinem Tempo. Jeden Tag ein Stück.': 'At your own pace. A little every day.',
     '↗ Zufall': '↗ Random',
     'JLPT N5–N1': 'JLPT N5–N1',
     'N5': 'N5', 'N4': 'N4', 'N3': 'N3', 'N2': 'N2', 'N1': 'N1',
