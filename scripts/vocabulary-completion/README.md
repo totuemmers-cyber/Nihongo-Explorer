@@ -985,6 +985,10 @@ files and were removed on 23 September 2026. Keep such files in `.content-cache/
   under author-only-v1, one author, no independent second review; see
   [the coverage note](../../VOCABULARY-COVERAGE.md). Kit (gitignored): `.content-cache/additions-243`
   (`spec/NN.txt`, `parse.cjs`, `lint.cjs`, `author.cjs`, `after.cjs`, `levels.cjs`).
+- **244 (23 December 2026, research in [maintenance-244](maintenance-244/research-supplement.json)):** 406
+  additions, the everyday words of the same theme lists that were left after 243 and common words in Latin
+  letters, 17 packets `244-additions-everyday-*` under author-only-v1, one author, no independent second
+  review; see [the coverage note](../../VOCABULARY-COVERAGE.md). Kit (gitignored): `.content-cache/additions-244`.
 
 - **Re-sealing of 30 November 2026.** On the user's instruction the example sentences of the WaniKani
   import and their later forms were removed from the base files and from every batch of this record,

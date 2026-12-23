@@ -40563,5 +40563,201 @@ window.VOCAB_N5 = [
       }
     ],
     "correctionId": "vocab-n5:correction:hoomushikku"
+  },
+  {
+    "word": "トレーナー",
+    "reading": "トレーナー",
+    "romaji": "torēnā",
+    "meaning": "Sweatshirt; Trainer(in)",
+    "type": "Nomen",
+    "category": "Alltag",
+    "level": "N5",
+    "notes": "Als Kleidung ein japanisches Eigenwort. Mit Kapuze heißt es パーカー.",
+    "examples": [
+      {
+        "japanese": "家ではいつもトレーナーを着ている。",
+        "romaji": "Ie de wa itsumo torēnā o kite iru.",
+        "german": "Zu Hause trage ich immer ein Sweatshirt."
+      },
+      {
+        "japanese": "ジムのトレーナーに、正しい姿勢を教えてもらった。",
+        "romaji": "Jimu no torēnā ni, tadashii shisei o oshiete moratta.",
+        "german": "Der Trainer im Fitnessstudio hat mir die richtige Haltung gezeigt."
+      }
+    ],
+    "pitch": 2,
+    "pitchVariants": [
+      0
+    ],
+    "pitchProvenance": [
+      {
+        "source": "現代書き言葉UniDic",
+        "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+        "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+        "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@192018525",
+        "patterns": [
+          2,
+          0
+        ],
+        "finding": "トレーナー / トレーナー; 名詞/普通名詞/一般/*; *; *; lemma トレーナー-trainer; aType 2,0. Exact written-form/kana row for the taught lexeme.",
+        "match": {
+          "word": "トレーナー",
+          "reading": "トレーナー",
+          "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+          "sense": "トレーナー as \"Sweatshirt; Trainer(in)\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n5:correction:toreenaa"
+  },
+  {
+    "word": "電気屋",
+    "reading": "でんきや",
+    "romaji": "denkiya",
+    "meaning": "Elektrogeschäft; Elektriker",
+    "type": "Nomen",
+    "category": "Handel",
+    "level": "N5",
+    "notes": "Oft mit さん: 電気屋さん.",
+    "examples": [
+      {
+        "japanese": "電気屋で、新しい電球を買った。",
+        "romaji": "Denkiya de, atarashii denkyū o katta.",
+        "german": "Ich habe im Elektrogeschäft eine neue Glühbirne gekauft."
+      },
+      {
+        "japanese": "エアコンが壊れたので、電気屋さんに来てもらった。",
+        "romaji": "Eakon ga kowareta node, denkiya-san ni kite moratta.",
+        "german": "Die Klimaanlage war kaputt, also kam der Elektriker."
+      }
+    ],
+    "pitch": null,
+    "correctionId": "vocab-n5:correction:denkiya"
+  },
+  {
+    "word": "セロテープ",
+    "reading": "セロテープ",
+    "romaji": "sero tēpu",
+    "meaning": "Tesafilm, Klebestreifen",
+    "type": "Nomen",
+    "category": "Alltag",
+    "level": "N5",
+    "notes": "Eigentlich ein Markenname. Braunes Paketband ist ガムテープ.",
+    "examples": [
+      {
+        "japanese": "破れた紙をセロテープで貼った。",
+        "romaji": "Yabureta kami o sero tēpu de hatta.",
+        "german": "Ich habe das zerrissene Papier mit Tesafilm geklebt."
+      },
+      {
+        "japanese": "セロテープとはさみを貸してください。",
+        "romaji": "Sero tēpu to hasami o kashite kudasai.",
+        "german": "Leihen Sie mir bitte Tesafilm und eine Schere."
+      }
+    ],
+    "pitch": 3,
+    "pitchProvenance": [
+      {
+        "source": "現代書き言葉UniDic",
+        "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+        "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+        "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@154218622",
+        "patterns": [
+          3
+        ],
+        "finding": "セロテープ / セロテープ; 名詞/普通名詞/一般/*; *; *; lemma セロテープ; aType 3. Exact written-form/kana row for the taught lexeme.",
+        "match": {
+          "word": "セロテープ",
+          "reading": "セロテープ",
+          "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+          "sense": "セロテープ as \"Tesafilm, Klebestreifen\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n5:correction:seroteepu"
+  },
+  {
+    "word": "CD",
+    "reading": "シーディー",
+    "romaji": "shīdī",
+    "meaning": "CD",
+    "type": "Nomen",
+    "category": "Musik",
+    "level": "N5",
+    "notes": "Gezählt mit 〜枚: 一枚, 二枚.",
+    "examples": [
+      {
+        "japanese": "好きな歌手のCDを買いました。",
+        "romaji": "Suki na kashu no shīdī o kaimashita.",
+        "german": "Ich habe eine CD meiner Lieblingssängerin gekauft."
+      },
+      {
+        "japanese": "図書館でCDを三枚借りた。",
+        "romaji": "Toshokan de shīdī o sanmai karita.",
+        "german": "Ich habe in der Bibliothek drei CDs ausgeliehen."
+      }
+    ],
+    "pitch": 3,
+    "pitchProvenance": [
+      {
+        "source": "現代書き言葉UniDic",
+        "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+        "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+        "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@143247052",
+        "patterns": [
+          3
+        ],
+        "finding": "ＣＤ / シーディー; 名詞/普通名詞/一般/*; *; *; lemma ＣＤ; aType 3. Exact written-form/kana row for the taught lexeme.",
+        "match": {
+          "word": "CD",
+          "reading": "シーディー",
+          "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+          "sense": "CD as \"CD\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n5:correction:shiidii"
+  },
+  {
+    "word": "JR",
+    "reading": "ジェーアール",
+    "romaji": "jēāru",
+    "meaning": "JR, Japan Railways (japanische Eisenbahngesellschaften)",
+    "type": "Nomen",
+    "category": "Verkehr",
+    "level": "N5",
+    "notes": "1987 aus der Staatsbahn 国鉄 entstanden. Andere Linien sind 私鉄 oder 地下鉄.",
+    "examples": [
+      {
+        "japanese": "JRの駅は、どこですか。",
+        "romaji": "Jēāru no eki wa, doko desu ka?",
+        "german": "Wo ist der JR-Bahnhof?"
+      },
+      {
+        "japanese": "新宿でJRに乗り換えてください。",
+        "romaji": "Shinjuku de jēāru ni norikaete kudasai.",
+        "german": "Steigen Sie in Shinjuku bitte in die JR um."
+      }
+    ],
+    "pitch": 3,
+    "pitchProvenance": [
+      {
+        "source": "現代書き言葉UniDic",
+        "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+        "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+        "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@143425097",
+        "patterns": [
+          3
+        ],
+        "finding": "ＪＲ / ジェーアール; 名詞/固有名詞/一般/*; *; *; lemma ＪＲ; aType 3. Exact written-form/kana row for the taught lexeme.",
+        "match": {
+          "word": "JR",
+          "reading": "ジェーアール",
+          "grammaticalForm": "名詞/固有名詞/一般/*; *; *",
+          "sense": "JR as \"JR, Japan Railways (japanische Eisenbahngesellschaften)\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n5:correction:jeeaaru"
   }
 ];

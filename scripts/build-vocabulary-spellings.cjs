@@ -17,6 +17,7 @@
 //             the katakana fallback of the lookup (ネコ as ねこ) does not count as found; a demonstrative
 //             with 言う (そう言う) is left out: in a sentence it is the verb
 //   left out phrases (Yojijukugo, Redewendung, Sprichwort), forms with digits or Latin letters
+//             except the ones in LATIN_FORMS (FAX for ファックス), which are written in half width
 //   shown     forms without a JMdict tag, and old (oK), rare (rK), ateji, gikun and irregular-
 //             okurigana (io) forms, appear on the card as "Also written"; search-only (sK, sk),
 //             irregular (iK, ik), outdated kana (ok) and rare kana (rk) forms only find the card
@@ -34,6 +35,11 @@ const JMDICT = path.join(ROOT, '.content-cache/JMdict_e.gz');
 const SEARCH_ONLY = new Set(['sK', 'sk', 'iK', 'ik', 'ok', 'rk']);
 const PHRASE_TYPES = new Set(['Yojijukugo', 'Redewendung', 'Sprichwort']);
 const KANJI = /[㐀-䶿一-鿿豈-﫿々〆]/;
+// Spellings in Latin letters that signs, shops and messages use. Others JMdict lists are left out, because
+// in running text they are mostly something else (OUT, VAN, x) or rare (QQ車, 準V).
+const LATIN_FORMS = new Set(['FAX', 'PETボトル', 'BBQ', 'NEET', 'UNESCO', 'Gパン', 'OFF']);
+// Forms of a cited entry that belong to another of its senses: 榎 and 朴 are the tree, the card is the mushroom.
+const OTHER_SENSE = { 'えのき': ['榎', '朴'] };
 
 const read = file => fs.readFileSync(path.join(ROOT, file), 'utf8');
 const bare = text => String(text || '').replace(/[〜～~]/g, '');
@@ -112,8 +118,9 @@ function build() {
       }
     }
     const shown = [], search = [];
-    for (const [form, tags] of forms) {
-      if (own.includes(form) || /[0-9０-９A-Za-zＡ-Ｚａ-ｚ]/.test(form) || found(form)) continue;
+    for (const [listed, tags] of forms) {
+      const latin = LATIN_FORMS.has(listed.normalize('NFKC')), form = latin ? listed.normalize('NFKC') : listed;
+      if (own.includes(form) || (OTHER_SENSE[item.word] || []).includes(form) || (!latin && /[0-9０-９A-Za-zＡ-Ｚａ-ｚ]/.test(form)) || found(form)) continue;
       (tags.some(t => SEARCH_ONLY.has(t)) ? search : shown).push(form);
     }
     if (!shown.length && !search.length) continue;

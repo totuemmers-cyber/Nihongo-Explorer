@@ -130,9 +130,20 @@ UniDic rows, 38 from English Wiktionary entries that cite a dictionary (fetched 
 `unresolved.json`. The research rows are in
 [maintenance-243](scripts/vocabulary-completion/maintenance-243/research-supplement.json). Of 624 English
 everyday words, none now finds nothing (before: 11), of 763 German ones 5 (before: 15; four search words
-in `curated.json` helped). Not covered: words in Latin
-letters (ATM, Wi-Fi, as before SNS, DNA) are found by the search but not when tapped in a sentence. The
-runtime now has **18,085 entries**, 15,122 of them with a verified pitch; 2,220 are listed in `unresolved.json`.
+in `curated.json` helped). The runtime then had 18,085 entries, 15,122 of them with a verified pitch.
+
+Batches 244-additions-everyday-01 to -17 (23 December 2026) add the rest: **406 words** of the same lists that
+still had no card (パプリカ, 宅急便, 電気ケトル), and common words in Latin letters (PDF, AI, USBメモリ, A4, 3D,
+ICカード). Same procedure as batch 243: a German meaning within the cited JMdict senses, a usage note, two
+examples, romaji and an English translation, written and re-read by one author; **there was no independent
+second review**. Levels: 14 words carry textbook or list evidence, the other 392 are editorial estimates (in all
+N5 5, N4 12, N3 56, N2 151, N1 182). Pitch: 181 from exact UniDic rows, 39 from English Wiktionary entries that
+cite a dictionary (fetched 2026-12-23), 186 listed in `unresolved.json`. The research rows are in
+[maintenance-244](scripts/vocabulary-completion/maintenance-244/research-supplement.json). Of 1,581 everyday
+words looked up as they would be tapped, 2 are now unknown (before: 179: ダサ alone, 電子ケトル) and 32 are answered
+by their parts (before: 236), mostly polite forms and phrases (お医者さん, 鍵をかける) and a few names and
+abbreviations (iPhone, PIN, CO2). The runtime now has **18,491 entries**, 15,342 of them with a verified pitch;
+2,406 are listed in `unresolved.json`.
 
 ## History
 

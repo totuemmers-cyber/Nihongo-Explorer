@@ -45566,5 +45566,428 @@ window.VOCAB_N4 = [
       }
     ],
     "correctionId": "vocab-n4:correction:kagakusha"
+  },
+  {
+    "word": "カレーライス",
+    "reading": "カレーライス",
+    "romaji": "karēraisu",
+    "meaning": "Curry mit Reis",
+    "type": "Nomen",
+    "category": "Essen",
+    "level": "N4",
+    "notes": "Japanisches Curry ist dick und mild. Im Alltag sagt man meist nur カレー.",
+    "examples": [
+      {
+        "japanese": "昼ご飯は食堂のカレーライスにした。",
+        "romaji": "Hirugohan wa shokudō no karēraisu ni shita.",
+        "german": "Zu Mittag habe ich in der Kantine Curry mit Reis genommen."
+      },
+      {
+        "japanese": "母のカレーライスは、野菜がたっぷり入っている。",
+        "romaji": "Haha no karēraisu wa, yasai ga tappuri haitte iru.",
+        "german": "Im Curry meiner Mutter ist reichlich Gemüse."
+      }
+    ],
+    "pitch": 4,
+    "pitchProvenance": [
+      {
+        "source": "English Wiktionary",
+        "version": "revision 92541546 of カレーライス, fetched 2026-12-23",
+        "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%AB%E3%83%AC%E3%83%BC%E3%83%A9%E3%82%A4%E3%82%B9&oldid=92541546#Japanese",
+        "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+        "patterns": [
+          4
+        ],
+        "finding": "Japanese section: {{ja-pron}} for カレーライス gives 4 cited from NHK.",
+        "match": {
+          "word": "カレーライス",
+          "reading": "カレーライス",
+          "grammaticalForm": "Noun",
+          "sense": "カレーライス as \"Curry mit Reis\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n4:correction:kareeraisu"
+  },
+  {
+    "word": "スパゲッティ",
+    "reading": "スパゲッティ",
+    "romaji": "supagetti",
+    "meaning": "Spaghetti",
+    "type": "Nomen",
+    "category": "Essen",
+    "level": "N4",
+    "notes": "Auch スパゲティ geschrieben. Der Oberbegriff ist パスタ.",
+    "examples": [
+      {
+        "japanese": "スパゲッティは八分ゆでてください。",
+        "romaji": "Supagetti wa happun yudete kudasai.",
+        "german": "Kochen Sie die Spaghetti bitte acht Minuten."
+      },
+      {
+        "japanese": "子供たちにスパゲッティを作ってあげた。",
+        "romaji": "Kodomotachi ni supagetti o tsukutte ageta.",
+        "german": "Ich habe den Kindern Spaghetti gekocht."
+      }
+    ],
+    "aliases": [
+      "スパゲティ"
+    ],
+    "pitch": 3,
+    "pitchProvenance": [
+      {
+        "source": "現代書き言葉UniDic",
+        "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+        "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+        "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@148927846",
+        "patterns": [
+          3
+        ],
+        "finding": "スパゲッティ / スパゲッティ; 名詞/普通名詞/一般/*; *; *; lemma スパゲッティ-spaghetti; aType 3. Exact written-form/kana row for the taught lexeme.",
+        "match": {
+          "word": "スパゲッティ",
+          "reading": "スパゲッティ",
+          "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+          "sense": "スパゲッティ as \"Spaghetti\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n4:correction:supagetti"
+  },
+  {
+    "word": "缶切り",
+    "reading": "かんきり",
+    "romaji": "kankiri",
+    "meaning": "Dosenöffner",
+    "type": "Nomen",
+    "category": "Wohnen",
+    "level": "N4",
+    "notes": "Viele Dosen haben heute einen Ring zum Aufziehen und brauchen keinen 缶切り.",
+    "examples": [
+      {
+        "japanese": "缶切りがないと、この缶詰は開けられない。",
+        "romaji": "Kankiri ga nai to, kono kanzume wa akerarenai.",
+        "german": "Ohne Dosenöffner bekommt man diese Dose nicht auf."
+      },
+      {
+        "japanese": "キャンプに缶切りを持っていくのを忘れた。",
+        "romaji": "Kyanpu ni kankiri o motte iku no o wasureta.",
+        "german": "Ich habe vergessen, einen Dosenöffner zum Zelten mitzunehmen."
+      }
+    ],
+    "pitch": 3,
+    "pitchVariants": [
+      4,
+      1
+    ],
+    "pitchProvenance": [
+      {
+        "source": "現代書き言葉UniDic",
+        "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+        "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+        "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@100298626",
+        "patterns": [
+          3,
+          4,
+          1
+        ],
+        "finding": "缶切り / カンキリ; 名詞/普通名詞/一般/*; *; *; lemma 缶切り; aType 3,4,1. Exact written-form/kana row for the taught lexeme.",
+        "match": {
+          "word": "缶切り",
+          "reading": "かんきり",
+          "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+          "sense": "缶切り as \"Dosenöffner\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n4:correction:kankiri"
+  },
+  {
+    "word": "ハイヒール",
+    "reading": "ハイヒール",
+    "romaji": "haihīru",
+    "meaning": "Schuhe mit hohem Absatz, High Heels",
+    "type": "Nomen",
+    "category": "Alltag",
+    "level": "N4",
+    "notes": "Kurz ヒール. Flache Schuhe heißen ぺたんこ靴 oder フラットシューズ.",
+    "examples": [
+      {
+        "japanese": "ハイヒールで一日歩いたら、足が痛くなった。",
+        "romaji": "Haihīru de ichinichi aruitara, ashi ga itaku natta.",
+        "german": "Nach einem Tag auf hohen Absätzen taten mir die Füße weh."
+      },
+      {
+        "japanese": "姉は仕事のときだけハイヒールを履く。",
+        "romaji": "Ane wa shigoto no toki dake haihīru o haku.",
+        "german": "Meine Schwester trägt nur bei der Arbeit hohe Absätze."
+      }
+    ],
+    "pitch": 3,
+    "pitchProvenance": [
+      {
+        "source": "English Wiktionary",
+        "version": "revision 92245896 of ハイヒール, fetched 2026-12-23",
+        "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%8F%E3%82%A4%E3%83%92%E3%83%BC%E3%83%AB&oldid=92245896#Japanese",
+        "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), Shin Meikai Kokugo Jiten 5th ed. (SMK5), NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+        "patterns": [
+          3
+        ],
+        "finding": "Japanese section: {{ja-pron}} for ハイヒール gives 3 cited from DJR, SMK5, NHK.",
+        "match": {
+          "word": "ハイヒール",
+          "reading": "ハイヒール",
+          "grammaticalForm": "Noun",
+          "sense": "ハイヒール as \"Schuhe mit hohem Absatz, High Heels\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n4:correction:haihiiru"
+  },
+  {
+    "word": "駐車違反",
+    "reading": "ちゅうしゃいはん",
+    "romaji": "chūsha ihan",
+    "meaning": "Falschparken, Parkverstoß",
+    "type": "Nomen",
+    "category": "Verkehr",
+    "level": "N4",
+    "notes": "Die Strafe heißt 罰金 oder amtlich 反則金.",
+    "examples": [
+      {
+        "japanese": "駐車違反で、一万五千円払った。",
+        "romaji": "Chūsha ihan de, ichiman gosen'en haratta.",
+        "german": "Ich habe wegen Falschparkens fünfzehntausend Yen gezahlt."
+      },
+      {
+        "japanese": "ここに車を止めると、駐車違反になりますよ。",
+        "romaji": "Koko ni kuruma o tomeru to, chūsha ihan ni narimasu yo.",
+        "german": "Hier parken Sie verbotswidrig."
+      }
+    ],
+    "pitch": null,
+    "correctionId": "vocab-n4:correction:chuushaihan"
+  },
+  {
+    "word": "使用中",
+    "reading": "しようちゅう",
+    "romaji": "shiyōchū",
+    "meaning": "besetzt, in Benutzung",
+    "type": "Nomen",
+    "category": "Alltag",
+    "level": "N4",
+    "notes": "Steht an Toilettentüren und Besprechungsräumen. Frei heißt 空き.",
+    "examples": [
+      {
+        "japanese": "トイレは全部使用中だった。",
+        "romaji": "Toire wa zenbu shiyōchū datta.",
+        "german": "Alle Toiletten waren besetzt."
+      },
+      {
+        "japanese": "この会議室は、三時まで使用中です。",
+        "romaji": "Kono kaigishitsu wa, sanji made shiyōchū desu.",
+        "german": "Der Besprechungsraum ist bis drei Uhr belegt."
+      }
+    ],
+    "pitch": null,
+    "correctionId": "vocab-n4:correction:shiyouchuu"
+  },
+  {
+    "word": "どこにも",
+    "reading": "どこにも",
+    "romaji": "doko ni mo",
+    "meaning": "nirgends, nirgendwo (mit Verneinung)",
+    "type": "Adverb",
+    "category": "Ort",
+    "level": "N4",
+    "notes": "Immer mit Verneinung. Bei Bewegung auch どこへも.",
+    "examples": [
+      {
+        "japanese": "鍵がどこにもない。",
+        "romaji": "Kagi ga doko ni mo nai.",
+        "german": "Der Schlüssel ist nirgends."
+      },
+      {
+        "japanese": "休みの間、どこにも行かなかった。",
+        "romaji": "Yasumi no aida, doko ni mo ikanakatta.",
+        "german": "In den Ferien bin ich nirgendwohin gefahren."
+      }
+    ],
+    "pitch": null,
+    "correctionId": "vocab-n4:correction:dokonimo"
+  },
+  {
+    "word": "どこでも",
+    "reading": "どこでも",
+    "romaji": "doko demo",
+    "meaning": "überall, egal wo",
+    "type": "Adverb",
+    "category": "Ort",
+    "level": "N4",
+    "notes": "Mit Bejahung. Verneint sagt man どこにも.",
+    "examples": [
+      {
+        "japanese": "この切手は、どこでも買えます。",
+        "romaji": "Kono kitte wa, doko demo kaemasu.",
+        "german": "Diese Briefmarken bekommt man überall."
+      },
+      {
+        "japanese": "待ち合わせは、どこでもいいよ。",
+        "romaji": "Machiawase wa, doko demo ii yo.",
+        "german": "Treffen können wir uns egal wo."
+      }
+    ],
+    "pitch": null,
+    "correctionId": "vocab-n4:correction:dokodemo"
+  },
+  {
+    "word": "インスタントラーメン",
+    "reading": "インスタントラーメン",
+    "romaji": "insutanto rāmen",
+    "meaning": "Instant-Ramen, Instantnudeln",
+    "type": "Nomen",
+    "category": "Essen",
+    "level": "N4",
+    "notes": "1958 von 安藤百福 erfunden. Im Becher heißt es カップ麺 oder カップラーメン.",
+    "examples": [
+      {
+        "japanese": "夜中に、インスタントラーメンを作って食べた。",
+        "romaji": "Yonaka ni, insutanto rāmen o tsukutte tabeta.",
+        "german": "Mitten in der Nacht habe ich mir Instant-Ramen gemacht."
+      },
+      {
+        "japanese": "インスタントラーメンに卵を入れるとおいしい。",
+        "romaji": "Insutanto rāmen ni tamago o ireru to oishii.",
+        "german": "Mit einem Ei schmecken Instant-Ramen besser."
+      }
+    ],
+    "pitch": 7,
+    "pitchProvenance": [
+      {
+        "source": "English Wiktionary",
+        "version": "revision 92295034 of インスタントラーメン, fetched 2026-12-23",
+        "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%A4%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%88%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3&oldid=92295034#Japanese",
+        "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin 4th ed. (DJR4)",
+        "patterns": [
+          7
+        ],
+        "finding": "Japanese section: {{ja-pron}} for インスタントラーメン gives 7 cited from DJR4.",
+        "match": {
+          "word": "インスタントラーメン",
+          "reading": "インスタントラーメン",
+          "grammaticalForm": "Noun",
+          "sense": "インスタントラーメン as \"Instant-Ramen, Instantnudeln\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n4:correction:insutantoraamen"
+  },
+  {
+    "word": "DVD",
+    "reading": "ディーブイディー",
+    "romaji": "dībuidī",
+    "meaning": "DVD",
+    "type": "Nomen",
+    "category": "Medien",
+    "level": "N4",
+    "notes": "Die höher auflösende Scheibe heißt ブルーレイ.",
+    "examples": [
+      {
+        "japanese": "週末は家でDVDを見ます。",
+        "romaji": "Shūmatsu wa ie de dībuidī o mimasu.",
+        "german": "Am Wochenende sehe ich zu Hause DVDs."
+      },
+      {
+        "japanese": "このDVDは、日本語の字幕がついています。",
+        "romaji": "Kono dībuidī wa, Nihongo no jimaku ga tsuite imasu.",
+        "german": "Diese DVD hat japanische Untertitel."
+      }
+    ],
+    "pitch": 5,
+    "pitchProvenance": [
+      {
+        "source": "現代書き言葉UniDic",
+        "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+        "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+        "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@181932441",
+        "patterns": [
+          5
+        ],
+        "finding": "ＤＶＤ / ディーブイディー; 名詞/普通名詞/一般/*; *; *; lemma ＤＶＤ; aType 5. Exact written-form/kana row for the taught lexeme.",
+        "match": {
+          "word": "DVD",
+          "reading": "ディーブイディー",
+          "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+          "sense": "DVD as \"DVD\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n4:correction:diibuidii"
+  },
+  {
+    "word": "NHK",
+    "reading": "エヌエイチケー",
+    "romaji": "enueichikē",
+    "meaning": "NHK (öffentlich-rechtlicher Rundfunk Japans)",
+    "type": "Nomen",
+    "category": "Medien",
+    "level": "N4",
+    "notes": "Von 日本放送協会 (Nippon Hōsō Kyōkai). Die Gebühr heißt 受信料.",
+    "examples": [
+      {
+        "japanese": "毎朝、NHKのニュースを見ます。",
+        "romaji": "Maiasa, enueichikē no nyūsu o mimasu.",
+        "german": "Ich sehe jeden Morgen die Nachrichten auf NHK."
+      },
+      {
+        "japanese": "NHKの番組には、広告がない。",
+        "romaji": "Enueichikē no bangumi ni wa, kōkoku ga nai.",
+        "german": "In den Sendungen von NHK gibt es keine Werbung."
+      }
+    ],
+    "pitch": 6,
+    "pitchProvenance": [
+      {
+        "source": "現代書き言葉UniDic",
+        "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+        "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+        "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@70754590",
+        "patterns": [
+          6
+        ],
+        "finding": "ＮＨＫ / エヌエイチケー; 名詞/固有名詞/一般/*; *; *; lemma ＮＨＫ; aType 6. Exact written-form/kana row for the taught lexeme.",
+        "match": {
+          "word": "NHK",
+          "reading": "エヌエイチケー",
+          "grammaticalForm": "名詞/固有名詞/一般/*; *; *",
+          "sense": "NHK as \"NHK (öffentlich-rechtlicher Rundfunk Japans)\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n4:correction:enueichikee"
+  },
+  {
+    "word": "iPS細胞",
+    "reading": "アイピーエスさいぼう",
+    "romaji": "aipīesu saibō",
+    "meaning": "iPS-Zelle (künstlich erzeugte Stammzelle)",
+    "type": "Nomen",
+    "category": "Wissenschaft",
+    "level": "N4",
+    "notes": "2006 von 山中伸弥 vorgestellt, der dafür 2012 den Nobelpreis bekam.",
+    "examples": [
+      {
+        "japanese": "iPS細胞で、病気を治す研究が進んでいる。",
+        "romaji": "Aipīesu saibō de, byōki o naosu kenkyū ga susunde iru.",
+        "german": "Die Forschung, Krankheiten mit iPS-Zellen zu heilen, macht Fortschritte."
+      },
+      {
+        "japanese": "皮膚からiPS細胞を作ることができる。",
+        "romaji": "Hifu kara aipīesu saibō o tsukuru koto ga dekiru.",
+        "german": "Aus Haut lassen sich iPS-Zellen herstellen."
+      }
+    ],
+    "pitch": null,
+    "correctionId": "vocab-n4:correction:aipiiesusaibou"
   }
 ];
