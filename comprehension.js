@@ -17,6 +17,7 @@
   function formatLabel(u) { return u.format ? ' · ' + tr(FORMAT_LABELS[u.format]) : ''; }
   // Content files in the active language (i18n.js); untranslated units stay German.
   function contentSrc(src) { return window.NIHONGO_I18N ? window.NIHONGO_I18N.contentSrc(src) : src; }
+  function contentUrl(src) { return window.NIHONGO_I18N ? window.NIHONGO_I18N.fileUrl(contentSrc(src)) : src; }
   var contentLocalized = contentSrc('comprehension-data.js') !== 'comprehension-data.js';
   function el(tag, text, cls) { var n = document.createElement(tag); if (text != null) n.textContent = text; if (cls) n.className = cls; return n; }
   function button(text, fn) { var b = el('button', text); b.type = 'button'; b.onclick = fn; return b; }
@@ -48,7 +49,7 @@
     if (units) return Promise.resolve(units);
     if (pending) return pending;
     pending = new Promise(function (resolve, reject) {
-      var script = document.createElement('script'); script.src = contentSrc('comprehension-data.js');
+      var script = document.createElement('script'); script.src = contentUrl('comprehension-data.js');
       script.onload = function () { units = window.COMPREHENSION_UNITS; if (Array.isArray(units)) resolve(units); else { pending = null; script.remove(); reject(new Error('Missing units')); } };
       script.onerror = function () { pending = null; script.remove(); reject(new Error('Content load failed')); };
       document.head.appendChild(script);
@@ -59,7 +60,7 @@
     if (linksPending) return linksPending;
     // Optional: without the link file the passages simply render without lookups.
     linksPending = new Promise(function (resolve) {
-      var script = document.createElement('script'); script.src = contentSrc('comprehension-links.js');
+      var script = document.createElement('script'); script.src = contentUrl('comprehension-links.js');
       script.onload = function () { links = window.COMPREHENSION_LINKS || null; resolve(links); };
       script.onerror = function () { linksPending = null; script.remove(); resolve(null); };
       document.head.appendChild(script);

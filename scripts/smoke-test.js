@@ -130,7 +130,7 @@ async function run() {
     return document.getElementById('vocab-grid').children.length > 0;
   }, { description: 'vocab section load' });
   ['vocab-correction-rules.js', 'vocab-romaji-hepburn.js', 'vocab-n5.js', 'vocab-n1.js', 'idioms-data.js'].forEach(function (src) {
-    assert(!document.querySelector('script[src="' + src + '"]'), 'Vocabulary tab loaded authoring source ' + src);
+    assert(!document.querySelector('script[src^="' + src + '"]'), 'Vocabulary tab loaded authoring source ' + src);
   });
   assert(window.app.vocabDetailsLoaded === false, 'Blocked vocabulary details reported as loaded');
   click(document.querySelector('#vocab-grid .vocab-card'), window);

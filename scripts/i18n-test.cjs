@@ -248,6 +248,11 @@ async function run() {
   const leftovers = germanIn(d, ['.compact-header', '.sidebar', '#topbar', '#filter-summaries', '#kanji-parts', '#help-overlay', '.kanji-page', '.detail-nav', '.reader-actions']);
   assert.deepEqual(leftovers, [], 'German interface text in English mode');
   const runtimeMissing = Array.from(w.NIHONGO_I18N.missing()).filter(k => /[A-Za-zÄÖÜäöüß]/.test(k) && !/^N[1-5]$/.test(k));
+  // By now most sections are loaded. Every file of the page carries the version of its content, else a
+  // reload such as the language switch mixes new and stored old files (scripts/build-versions.cjs).
+  const local = [...d.querySelectorAll('script[src], link[rel="stylesheet"]')].map(el => el.getAttribute('src') || el.getAttribute('href')).filter(src => !/^https:/.test(src));
+  assert(local.some(src => src.startsWith('en/vocab-runtime.js')), 'The vocabulary was loaded: ' + local.length);
+  assert.deepEqual(local.filter(src => !/\?v=[0-9a-f]{8}$/.test(src)), [], 'Files without a version');
   assert.deepEqual(runtimeMissing, [], 'tr() keys without English at runtime: ' + JSON.stringify(runtimeMissing));
   assert.deepEqual(errors.map(e => e.message).filter(e => !/Could not load script|Not implemented/.test(e)), [], 'Errors in English mode');
 

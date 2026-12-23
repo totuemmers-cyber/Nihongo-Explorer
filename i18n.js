@@ -81,6 +81,12 @@
     return manifest && Object.prototype.hasOwnProperty.call(manifest, src) ? manifest[src] : src;
   }
 
+  // The address of a file loaded after the page, with the version of its content (scripts/build-versions.cjs).
+  function fileUrl(src) {
+    var versions = window.NIHONGO_FILE_VERSIONS;
+    return versions && Object.prototype.hasOwnProperty.call(versions, src) ? src + '?v=' + versions[src] : src;
+  }
+
   function setLanguage(next) {
     if (!LANGS[next] || next === lang) return;
     if (store) store.set(KEY, next);
@@ -103,6 +109,7 @@
     format: format,
     localizeDocument: localizeDocument,
     contentSrc: contentSrc,
+    fileUrl: fileUrl,
     setLanguage: setLanguage,
     register: function (code, dict) { dictionaries[code] = dict; },
     reload: function () { window.location.reload(); },

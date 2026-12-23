@@ -473,7 +473,7 @@
 
     scriptState.pending[src] = new Promise(function (resolve, reject) {
       var script = document.createElement('script');
-      script.src = src;
+      script.src = window.NIHONGO_I18N.fileUrl(src);
       script.async = false;
       script.onload = function () {
         scriptState.loaded[src] = true;

@@ -30,6 +30,7 @@ const REGISTRY = Object.freeze([
   ['test:romaji', 'regular', 1],
   ['test:kanji-readings', 'regular', 2],
   ['test:stroke-player', 'regular', 3],
+  ['audit:versions', 'regular', 0.3],
   ['test:furigana', 'regular', 0.3],
   ['test:i18n', 'regular', 7],
   ['test:vocabulary-workflow', 'regular', 0.7, 'vocabulary-completion'],
