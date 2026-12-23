@@ -16,11 +16,11 @@ const light = tokens(css.match(/:root\s*\{([^}]+)\}/)[1]);
 const dark = Object.assign({}, light, tokens(css.match(/\[data-theme='dark'\]\s*\{([^}]+)\}/)[1]));
 const rows = [];
 for (const [name, theme] of Object.entries({ light, dark })) {
-  for (const [fg, bg] of [['text', 'bg'], ['text', 'bg-card'], ['text-secondary', 'bg'], ['text-secondary', 'bg-card'], ['text-secondary', 'bg-subtle'], ['accent', 'accent-bg'], ['accent', 'bg-card'], ['bg-card', 'accent'], ...[1, 2, 3, 4, 5].map(n => ['n' + n, 'n' + n + '-bg'])]) {
+  for (const [fg, bg] of [['text', 'bg'], ['text', 'bg-card'], ['text-secondary', 'bg'], ['text-secondary', 'bg-card'], ['text-secondary', 'bg-subtle'], ['accent', 'accent-bg'], ['accent', 'bg'], ['accent', 'bg-card'], ['bg-card', 'accent'], ['band-text', 'band'], ['band-dim', 'band'], ['good', 'good-bg'], ['bad', 'bad-bg'], ...[1, 2, 3, 4, 5].map(n => ['n' + n, 'n' + n + '-bg'])]) {
     const contrast = ratio(theme[fg], theme[bg]);
     assert(contrast >= 4.5, `${name}: ${fg}/${bg} fails at ${contrast.toFixed(2)}:1`);
     rows.push({ theme: name, pair: fg + '/' + bg, ratio: contrast.toFixed(2) + ':1' });
   }
 }
 console.table(rows);
-console.log('All 26 text/background pairs meet 4.5:1. This checks declared colors, not rendered screenshots.');
+console.log('All ' + rows.length + ' text/background pairs meet 4.5:1. This checks declared colors, not rendered screenshots.');

@@ -8367,6 +8367,7 @@
     index.querySelectorAll('[data-lesson]').forEach(function (card) { card.classList.toggle('hidden', !visible.some(function (lesson) { return lesson.id === card.dataset.lesson; })); });
     document.getElementById('gl-no-results').classList.toggle('hidden', !!visible.length);
     document.getElementById('gl-count').textContent = tr('{count} Lektionen', { count: visible.length });
+    document.getElementById('gl-reset').hidden = document.getElementById('gl-count').hidden = !query && level === 'all';
     controls.querySelectorAll('.gl-level').forEach(function (btn) { var active = btn.dataset.gllevel === level; btn.classList.toggle('active', active); btn.setAttribute('aria-pressed', String(active)); });
     controls.querySelector('.lesson-filter-summary').textContent = (query ? tr('„{query}“', { query: query }) + ' · ' : '') + (level === 'all' ? tr('Alle Level') : level);
     if (api.view === 'lessons') window.app.updateCount();
@@ -8422,6 +8423,7 @@
     api.view = view;
     var lessons = view === 'lessons';
     document.getElementById('grammar-controls').classList.toggle('grammar-lessons-view', lessons);
+    document.querySelector('.workspace').classList.toggle('lessons-open', lessons);
     document.getElementById('grammar-grid').classList.toggle('hidden', lessons);
     document.getElementById('grammar-no-results').classList.toggle('hidden', lessons || !!window.app.sections.grammar.filteredItems.length);
     controls.classList.toggle('hidden', !lessons);

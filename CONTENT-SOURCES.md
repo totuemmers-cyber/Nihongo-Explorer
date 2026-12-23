@@ -452,6 +452,17 @@ choice is stored on each entry. Script variants are mapped to the app's inventor
 The inventory errors at Kangxi numbers 54, 96 and 162 were corrected to 廴, 玉 and
 辵, with the corresponding stroke counts corrected where necessary.
 
+On the kanji page, `stroke-player.js` redraws the paths of both kinds of diagram in the
+app's own colors; the line below the components names the source and license of the
+diagram shown. The files in `stroke-order/` are unchanged.
+
+## Fonts
+
+Zen Kaku Gothic New (weights 500, 700, 900; Latin and Latin Extended subsets as served by
+Google Fonts, `fonts/*.woff2`), copyright 2022 The Zen Kaku Gothic Project Authors, SIL Open Font
+License 1.1, full text in `fonts/ZEN-KAKU-GOTHIC-NEW-OFL.txt`. Japanese text uses Noto
+Sans JP, loaded from Google Fonts.
+
 ## KANJIDIC2 and Jōyō coverage
 
 `scripts/joyo-kanji.json` lists the 2,136 Jōyō kanji (KANJIDIC2 grades 1–6 and 8)

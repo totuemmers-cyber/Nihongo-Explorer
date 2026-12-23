@@ -727,7 +727,7 @@
       itemCountEl.textContent = quizDataLoaded || sectionErrorState.quiz ? 'Quiz' : tr('Lädt…');
     } else if (app.sections[tab]) {
       var sec = app.sections[tab];
-      itemCountEl.textContent = sec.isLoaded ? tr(sec.config.countLabel, { count: sec.filteredItems.length }) : (sec.isLoading ? tr('Lädt…') : tr('Noch nicht geladen'));
+      itemCountEl.textContent = sec.isLoaded ? entryCountLabel(sec) : (sec.isLoading ? tr('Lädt…') : tr('Noch nicht geladen'));
     }
   }
 
@@ -905,10 +905,11 @@
       var sec = app.sections[sectionNames[i]];
       if (sec.isOverlayOpen()) {
         if (e.key === 'Escape') sec.closeDetail();
-        if (e.key === 'ArrowLeft' && !focused.matches('button, a, input, select, textarea')) sec.navigateDetail(-1);
-        if (e.key === 'ArrowRight' && !focused.matches('button, a, input, select, textarea')) sec.navigateDetail(1);
-        // A modal detail keeps the keyboard; the wide-screen side pane leaves the global shortcuts active.
-        if (e.key === 'Escape' || e.key === 'ArrowLeft' || e.key === 'ArrowRight' || !sec.dom.overlay.classList.contains('as-pane')) return;
+        // Also from a button: opening an entry puts the focus on one. Fields have returned above.
+        if (e.key === 'ArrowLeft') sec.navigateDetail(-1);
+        if (e.key === 'ArrowRight') sec.navigateDetail(1);
+        // A modal detail keeps the keyboard; the side pane and the kanji page leave the global shortcuts active.
+        if (e.key === 'Escape' || e.key === 'ArrowLeft' || e.key === 'ArrowRight' || !sec.dom.overlay.matches('.as-pane, .as-page')) return;
         break;
       }
     }
@@ -987,17 +988,13 @@
     table.appendChild(thead);
 
     var tbody = document.createElement('tbody');
-    var colors = window.KANA_DATA.rowColors;
-    var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
 
     rows.forEach(function (rowData) {
       var row = document.createElement('tr');
-      var rowColor = colors[rowData.row] || colors['vowel'];
 
       var tdLabel = document.createElement('td');
       tdLabel.className = 'kana-row-label';
       tdLabel.textContent = rowData.label;
-      tdLabel.style.borderLeft = '3px solid ' + rowColor.color;
       row.appendChild(tdLabel);
 
       rowData.chars.forEach(function (ch) {

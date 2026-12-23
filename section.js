@@ -97,6 +97,7 @@ Section.prototype.applyFilters = function () {
   if (this._searchPager) this._searchPager.remove();
   this._searchPager = null;
   this.renderedCount = 0;
+  this._groupEntries();
   if (this.dom.grid) this.dom.grid.innerHTML = '';
   this.render();
   if (selectedItem) this.currentDetailIndex = this.filteredItems.indexOf(selectedItem);
@@ -129,6 +130,35 @@ Section.prototype.sort = function () {
   }
 };
 
+// A sorted list has a heading before each level, category or stroke count. The best matches of a
+// search come first instead, without headings.
+Section.prototype._groupEntries = function () {
+  var self = this, groupOf = this.config.groupOf;
+  var searching = this.dom.search && normalizeQuery(this.dom.search.value);
+  this._groups = groupOf && !searching ? this.filteredItems.map(function (item) { return groupOf(item, self.currentSort); }) : [];
+  this._groupSizes = Object.create(null);
+  this._groups.forEach(function (label) { if (label) self._groupSizes[label] = (self._groupSizes[label] || 0) + 1; });
+  // The heading names the level, so the rows need not repeat it (styles.css).
+  if (this.dom.grid) {
+    this.dom.grid.classList.toggle('by-level', /^N[1-5]$/.test(this._groups[0] || ''));
+    this.dom.grid.classList.toggle('grouped', !!this._groups[0]);
+  }
+};
+
+Section.prototype._appendCard = function (fragment, index) {
+  var label = this._groups[index];
+  if (label && label !== this._groups[index - 1]) {
+    var heading = document.createElement('h2');
+    heading.className = 'list-group';
+    heading.textContent = label + ' ';
+    var size = document.createElement('span');
+    size.textContent = this._groupSizes[label].toLocaleString(window.NIHONGO_I18N.locale);
+    heading.appendChild(size);
+    fragment.appendChild(heading);
+  }
+  fragment.appendChild(this.config.createCard(this.filteredItems[index], index, this));
+};
+
 Section.prototype.render = function () {
   if (this.batchSize > 0) {
     this.renderBatch();
@@ -143,7 +173,7 @@ Section.prototype._renderAll = function () {
   grid.innerHTML = '';
   var fragment = document.createDocumentFragment();
   for (var i = 0; i < this.filteredItems.length; i++) {
-    fragment.appendChild(this.config.createCard(this.filteredItems[i], i, this));
+    this._appendCard(fragment, i);
   }
   grid.appendChild(fragment);
   if (this.dom.noResults) {
@@ -162,7 +192,7 @@ Section.prototype.renderBatch = function () {
   var fragment = document.createDocumentFragment();
 
   for (var i = this.renderedCount; i < end; i++) {
-    fragment.appendChild(this.config.createCard(this.filteredItems[i], i, this));
+    this._appendCard(fragment, i);
   }
 
   this.dom.grid.appendChild(fragment);

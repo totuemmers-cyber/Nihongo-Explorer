@@ -30,10 +30,12 @@
   var lastHash = '';
   var returnTargets = {};
   var priorSnapshot = null;
-  var selectionContext = document.createElement('div');
-  selectionContext.className = 'selection-context hidden';
-  selectionContext.setAttribute('aria-label', tr('Ausgewählter Eintrag'));
-  document.getElementById('main-content').prepend(selectionContext);
+  var topbar = document.getElementById('topbar');
+  var summaries = document.getElementById('filter-summaries');
+  var moreToggle = document.getElementById('more-toggle');
+  var morePanel = document.getElementById('more-panel');
+  // From this width the bar has room for every filter; below it they are in a menu.
+  var WIDE_BAR = 1400;
 
   function idOf(sec, item) {
     if (!item) return null;
@@ -153,7 +155,7 @@
   }
   function visibleFocusable(host) {
     return Array.from(host.querySelectorAll('button:not(:disabled), a[href], input:not(:disabled), select:not(:disabled), summary, [tabindex="0"]')).filter(function (el) {
-      return !el.closest('.hidden, [hidden], [inert], .stroke-order-body.collapsed, .conjugation-body.collapsed, .counters-numbers-body.collapsed') && !el.closest('details:not([open]) > :not(summary)');
+      return !el.closest('.hidden, [hidden], [inert], .conjugation-body.collapsed, .counters-numbers-body.collapsed') && !el.closest('details:not([open]) > :not(summary)');
     });
   }
   function trap(event, host) {
@@ -167,28 +169,37 @@
     }
   }
   function searchOpen() { return !!(app.globalSearch && app.globalSearch.isOpen()); }
+  // How an open entry is shown: a kanji as a 'page' beside the rail, the others as a 'pane' beside
+  // their list; where there is no room for that, as a 'dialog' over everything.
+  function detailMode(sec) {
+    if (sec.name === 'kanji' && window.innerWidth >= 1024) return 'page';
+    return window.innerWidth >= 1280 ? 'pane' : 'dialog';
+  }
   function setInert() {
     // The help and the global search are modal over everything, including an open detail.
     var help = !document.getElementById('help-overlay').classList.contains('hidden') || searchOpen();
     var drawer = sidebar.classList.contains('open') && window.innerWidth < 1024;
-    var modal = current && window.innerWidth < 1280;
-    workspace.inert = !!(help || drawer || modal);
-    sidebar.inert = !!(help || modal);
-    document.querySelector('.compact-header').inert = !!(help || drawer || modal);
+    var mode = current ? detailMode(current) : null;
+    // A page covers the list but not the rail.
+    workspace.inert = !!(help || drawer || mode === 'dialog' || mode === 'page');
+    sidebar.inert = !!(help || mode === 'dialog');
+    document.querySelector('.compact-header').inert = !!(help || drawer || mode === 'dialog');
     Object.keys(sections).forEach(function (name) { sections[name].dom.overlay.inert = !!help; });
-    document.body.style.overflow = help || drawer || modal ? 'hidden' : '';
+    document.body.style.overflow = help || drawer || mode === 'dialog' || mode === 'page' ? 'hidden' : '';
+    document.documentElement.classList.toggle('page-open', mode === 'page');
   }
   function adaptDetail() {
-    var pane = window.innerWidth >= 1280;
-    workspace.classList.toggle('with-detail', !!current && pane);
-    selectionContext.classList.toggle('hidden', !current || !pane);
+    var mode = current ? detailMode(current) : null;
+    workspace.classList.toggle('with-detail', mode === 'pane');
     if (current) {
       var panel = current.dom.overlay.querySelector('.detail-panel');
-      current.dom.overlay.classList.toggle('as-pane', pane);
-      panel.setAttribute('role', pane ? 'complementary' : 'dialog');
-      if (pane) panel.removeAttribute('aria-modal');
-      else panel.setAttribute('aria-modal', 'true');
-      if (!pane && !panel.contains(document.activeElement)) current.dom.closeBtn.focus({ preventScroll: true });
+      current.dom.overlay.classList.toggle('as-pane', mode === 'pane');
+      current.dom.overlay.classList.toggle('as-page', mode === 'page');
+      panel.setAttribute('role', mode === 'pane' ? 'complementary' : mode === 'page' ? 'region' : 'dialog');
+      if (mode === 'dialog') panel.setAttribute('aria-modal', 'true');
+      else panel.removeAttribute('aria-modal');
+      var covered = mode === 'dialog' ? !panel.contains(document.activeElement) : mode === 'page' && workspace.contains(document.activeElement);
+      if (covered) current.dom.closeBtn.focus({ preventScroll: true });
     }
     setInert();
   }
@@ -196,7 +207,6 @@
     if (!current) return;
     current.dom.overlay.classList.add('hidden');
     current = null;
-    selectionContext.classList.add('hidden');
     workspace.classList.remove('with-detail');
     setInert();
   }
@@ -223,16 +233,9 @@
     var back = sec.dom.overlay.querySelector('.detail-back');
     back.hidden = !relatedBack;
     back.textContent = window.Lessons && window.Lessons.view === 'lessons' ? tr('← Zurück zur Lektion') : tr('← Zurück');
+    // The kanji page has one way out, named by where it leads.
+    if (sec.name === 'kanji') sec.dom.closeBtn.textContent = relatedBack ? back.textContent : tr('← Alle Kanji');
     markSelection(sec);
-    selectionContext.textContent = '';
-    var label = document.createElement('span'); label.className = 'selection-label'; label.textContent = tr('Ausgewählt');
-    var word = document.createElement('span'); word.className = 'selection-word';
-    word.textContent = sec.selectedItem.kanji || sec.selectedItem.radical || sec.selectedItem.word || sec.selectedItem.pattern;
-    var meaning = document.createElement('span'); meaning.className = 'selection-meaning';
-    meaning.textContent = sec.selectedItem.meaning || (sec.selectedItem.meanings || []).join(', ');
-    var read = document.createElement('button'); read.textContent = tr('Zum Detail →');
-    read.onclick = function () { sec.dom.overlay.querySelector('.reader-label').focus(); };
-    selectionContext.append(label, word, meaning, read);
   }
   function present(sec, item, options) {
     options = options || {};
@@ -312,7 +315,7 @@
     });
     var bm = sec.dom.controls.querySelector('.bm-toggle');
     bm.dataset.bm = sec.filters.bookmarks || 'all';
-    bm.textContent = tr('Nur Lesezeichen');
+    bm.textContent = sec.filters.bookmarks === 'starred' ? '★' : '☆';
     bm.classList.toggle('active', sec.filters.bookmarks === 'starred');
     bm.setAttribute('aria-pressed', String(sec.filters.bookmarks === 'starred'));
     if (sec.dom.sort) sec.dom.sort.value = sec.currentSort;
@@ -361,17 +364,20 @@
     var filters = Object.keys(sec.filters).filter(function (key) { return sec.filters[key] && sec.filters[key] !== 'all'; }).map(function (key) {
       if (key === 'bookmarks') return tr('Nur Lesezeichen');
       if (key === 'evidence') return sec.filters[key] === 'backed' ? tr('Belegte Level') : tr('Geschätzte Level');
-      if (key === 'strokes') return tr('{count} Striche', { count: sec.filters[key] });
+      if (key === 'strokes') return strokeCountLabel(sec.filters[key]);
       if (key === 'parts') return tr('Teile: {parts}', { parts: Array.from(sec.filters[key]).join(' ') });
       // Filter values are German data keys (levels, categories, word types).
       return /^N[1-5]$|^\d+$/.test(sec.filters[key]) ? sec.filters[key] : tr(sec.filters[key]);
     });
     if (sec.dom.search.value) filters.unshift(tr('„{query}“', { query: sec.dom.search.value }));
     if (sec.name === 'kanji' && app.activeRadical) filters.push(tr('Radikal {radical}', { radical: app.activeRadical }));
-    var summary = sec.dom.controls.querySelector('.filter-summary-text');
-    if (summary) summary.textContent = filters.length ? filters.join(' · ') : tr('Alle Einträge');
-    var resetBtn = sec.dom.controls.querySelector('.filter-reset');
-    if (resetBtn) resetBtn.hidden = !filters.length && sec.currentSort === (sec.config.defaultSort || null);
+    // One line under the bar, only while something is filtered.
+    sec.dom.summary.hidden = !filters.length;
+    sec.dom.summary.querySelector('.filter-summary-text').textContent = filters.join(' · ');
+    sec.dom.summary.querySelector('.filter-summary-count').textContent = sec.isLoaded ? entryCountLabel(sec) : '';
+    // The filter menu shows that one of its choices is active.
+    var menu = sec.dom.controls.querySelector('.secondary-filters');
+    if (menu) menu.classList.toggle('has-active', ['type', 'evidence', 'category', 'strokes'].some(function (key) { return sec.filters[key] && sec.filters[key] !== 'all'; }) || sec.currentSort !== (sec.config.defaultSort || null));
     if (sec.dom.noResults) {
       sec.dom.noResults.querySelector('p').textContent = sec.filters.bookmarks === 'starred' && !getBookmarks(sec.name).length
         ? tr('Noch keine Lesezeichen. Mit dem Stern kannst du Einträge für später speichern.')
@@ -387,6 +393,8 @@
     revision++;
     if (app.activeTab === 'quiz' && tab !== 'quiz' && !window.QuizModule.requestExit()) return false;
     save();
+    // Choosing the section that is already open leads from an entry back to its list.
+    if (current && tab === app.activeTab) dismiss();
     window.Comprehension.stop();
     savedScroll[app.activeTab] = window.scrollY;
     hideDetail();
@@ -396,18 +404,31 @@
   function afterSwitch(tab) {
     document.getElementById('page-title').textContent = tr(titles[tab]);
     document.getElementById('page-description').textContent = tr(descriptions[tab]);
-    document.getElementById('page-eyebrow').textContent = tr(tab === 'home' ? 'Übersicht' : ['kana', 'radicals', 'counters'].includes(tab) ? 'Grundlagen' : ['quiz', 'reading', 'listening'].includes(tab) ? 'Üben' : 'Nachschlagen') + ' · 日本語';
+    workspace.dataset.tab = tab;
+    document.getElementById('kana-controls').classList.toggle('hidden', tab !== 'kana');
+    Array.from(summaries.children).forEach(function (row) { row.classList.toggle('hidden', row.dataset.section !== tab); });
     document.querySelectorAll('.tab-btn').forEach(function (btn) {
       if (btn.dataset.tab === tab) btn.setAttribute('aria-current', 'page');
       else btn.removeAttribute('aria-current');
     });
+    // The bottom bar has the three most used sections; the others are behind "Mehr".
+    var direct = false;
+    document.querySelectorAll('[data-go]').forEach(function (btn) {
+      if (btn.dataset.go === tab) { btn.setAttribute('aria-current', 'page'); direct = true; }
+      else btn.removeAttribute('aria-current');
+    });
+    document.getElementById('nav-toggle').classList.toggle('current', !direct);
+    closeMenus();
+    setMore(false);
     setDrawer(false);
     message('');
     ['reading', 'listening'].forEach(function (skill) { document.getElementById(skill + '-tab').classList.toggle('hidden', tab !== skill); });
     if (!restoring) {
       if (tab === 'reading' || tab === 'listening') window.Comprehension.activate(tab).catch(function () {});
       var sec = sections[tab];
-      if (sec && sec.selectedItem) present(sec, sec.selectedItem, { noFocus: true, skipSave: true });
+      // Beside its list the last entry opens again; where it would cover the list, the list comes first.
+      if (sec && sec.selectedItem && detailMode(sec) === 'pane') present(sec, sec.selectedItem, { noFocus: true, skipSave: true });
+      else if (sec) { sec.selectedItem = null; sec.currentDetailIndex = -1; markSelection(sec); }
       commit();
       document.getElementById('page-title').focus({ preventScroll: true });
       window.scrollTo(0, savedScroll[tab] || 0);
@@ -533,6 +554,14 @@
     if (open) sidebar.querySelector('[aria-current="page"]').focus();
     setInert();
   }
+  // Language and settings beside the rail; on narrow screens they are part of the sheet.
+  function setMore(open) {
+    morePanel.classList.toggle('open', open);
+    moreToggle.setAttribute('aria-expanded', String(open));
+  }
+  function moreOpen() { return morePanel.classList.contains('open') && window.innerWidth >= 1024; }
+  function openMenu() { return window.innerWidth < WIDE_BAR ? topbar.querySelector('.secondary-filters[open]') : null; }
+  function closeMenus() { if (window.innerWidth < WIDE_BAR) topbar.querySelectorAll('.secondary-filters[open]').forEach(function (menu) { menu.open = false; }); }
   function toggleHelp() {
     var overlay = document.getElementById('help-overlay');
     var opening = overlay.classList.contains('hidden');
@@ -544,11 +573,11 @@
   }
   function accessibleContent(host) {
     host.querySelectorAll('button[title]:not([aria-label])').forEach(function (btn) { btn.setAttribute('aria-label', btn.title); });
-    host.querySelectorAll('.stroke-order-header, .conjugation-header, .component-tag, .radical-link').forEach(function (el) {
+    host.querySelectorAll('.conjugation-header, .component-tag, .radical-link').forEach(function (el) {
       if (el.tagName === 'BUTTON' || el._keyboardReady) return;
       el._keyboardReady = true; el.tabIndex = 0; el.setAttribute('role', 'button');
       el.addEventListener('keydown', function (e) { if (e.target === el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); el.click(); } });
-      if (el.matches('.stroke-order-header, .conjugation-header')) {
+      if (el.matches('.conjugation-header')) {
         var body = el.nextElementSibling;
         el.setAttribute('aria-controls', body.id);
         el.setAttribute('aria-expanded', String(!body.classList.contains('collapsed')));
@@ -562,6 +591,7 @@
   function setCounterView(view, silent) {
     if (!silent) { save(); dismiss(); }
     counterView = view;
+    workspace.classList.toggle('numbers-open', view === 'numbers');
     document.getElementById('counters-tab').classList.toggle('numbers-view', view === 'numbers');
     document.getElementById('counters-controls').classList.toggle('numbers-view', view === 'numbers');
     document.querySelectorAll('[data-counter-view]').forEach(function (btn) { btn.classList.toggle('active', btn.dataset.counterView === view); btn.setAttribute('aria-pressed', String(btn.dataset.counterView === view)); });
@@ -616,8 +646,10 @@
       select.before(label); label.appendChild(text); label.appendChild(select);
     });
     var filters = controls.querySelector('.filters');
-    var secondary = document.createElement('details'); secondary.className = 'secondary-filters'; secondary.open = window.innerWidth >= 768;
-    var summary = document.createElement('summary'); summary.textContent = tr('Weitere Filter & Sortierung'); secondary.appendChild(summary);
+    var secondary = document.createElement('details'); secondary.className = 'secondary-filters'; secondary.open = window.innerWidth >= WIDE_BAR;
+    var summary = document.createElement('summary'); summary.title = tr('Weitere Filter & Sortierung'); summary.setAttribute('aria-label', summary.title);
+    summary.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.5"/><circle cx="8" cy="17" r="2.5"/></svg><span>' + tr('Filter') + '</span>';
+    var menu = document.createElement('div'); menu.className = 'filter-menu'; secondary.append(summary, menu);
     Array.from(filters.children).forEach(function (el, index) {
       if (el.classList.contains('level-filters')) {
         var primary = index === 0;
@@ -627,13 +659,16 @@
         label.id = name + (primary ? '-primary-filter-label' : '-category-filter-label');
         el.setAttribute('role', 'group'); el.setAttribute('aria-labelledby', label.id);
         el.before(field); field.append(label, el);
-        if (!primary) secondary.appendChild(field);
-      } else secondary.appendChild(el);
+        if (!primary) { field.classList.add('category-field'); menu.appendChild(field); }
+      } else menu.appendChild(el);
     });
-    if (secondary.children.length > 1) filters.appendChild(secondary);
-    var summaryRow = document.createElement('div'); summaryRow.className = 'filter-summary';
-    summaryRow.innerHTML = '<span class="filter-summary-text">' + tr('Alle Einträge') + '</span><button class="filter-reset" hidden>' + tr('Filter zurücksetzen') + '</button>';
-    controls.appendChild(summaryRow);
+    if (menu.children.length) filters.appendChild(secondary);
+    var bookmarks = controls.querySelector('.bm-toggle');
+    bookmarks.title = tr('Nur Lesezeichen'); bookmarks.setAttribute('aria-label', bookmarks.title);
+    var summaryRow = document.createElement('div'); summaryRow.className = 'filter-summary hidden'; summaryRow.dataset.section = name; summaryRow.hidden = true;
+    summaryRow.innerHTML = '<span class="filter-summary-count" aria-hidden="true"></span><span class="filter-summary-text"></span><button type="button" class="filter-reset">' + tr('Filter zurücksetzen') + '</button>';
+    summaries.appendChild(summaryRow);
+    sec.dom.summary = summaryRow;
     summaryRow.querySelector('button').onclick = function () { reset(sec); sec.dom.search.focus(); };
     var recovery = document.createElement('button'); recovery.textContent = tr('Filter zurücksetzen'); recovery.onclick = function () { reset(sec); sec.dom.search.focus(); }; sec.dom.noResults.appendChild(recovery);
     sec.dom.noResults.setAttribute('role', 'status');
@@ -644,7 +679,7 @@
     var nav = panel.querySelector('.detail-nav');
     var back = document.createElement('button'); back.className = 'detail-back'; back.textContent = tr('← Zurück'); back.hidden = true; back.onclick = function () { history.back(); }; nav.prepend(back);
     var position = document.createElement('span'); position.className = 'detail-position'; nav.appendChild(position);
-    sec.dom.overlay.addEventListener('keydown', function (e) { if (window.innerWidth < 1280) trap(e, panel); });
+    sec.dom.overlay.addEventListener('keydown', function (e) { if (detailMode(sec) === 'dialog') trap(e, panel); });
     syncFilters(sec);
   });
   var counterToggle = document.createElement('div'); counterToggle.className = 'gl-view-toggle counter-view-toggle'; counterToggle.innerHTML = '<button class="active" data-counter-view="counters" aria-pressed="true">' + tr('Zählwörter') + '</button><button data-counter-view="numbers" aria-pressed="false">' + tr('Grundzahlen') + '</button>';
@@ -661,19 +696,38 @@
     jumps.appendChild(button);
   });
   document.querySelector('.kana-toggle').after(jumps);
-  var kanaNote = document.createElement('p'); kanaNote.className = 'kana-note'; kanaNote.textContent = tr('Wähle ein Zeichen, um die Aussprache zu hören.'); jumps.after(kanaNote);
+  var kanaNote = document.createElement('p'); kanaNote.className = 'kana-note'; kanaNote.textContent = tr('Wähle ein Zeichen, um die Aussprache zu hören.'); document.getElementById('kana-content').before(kanaNote);
+  // "Schließen" is the text of the kanji page's button (updateNavigation), not a name beside it.
+  sections.kanji.dom.closeBtn.removeAttribute('title');
   var helpPanel = document.querySelector('.help-panel'); helpPanel.setAttribute('role', 'dialog'); helpPanel.setAttribute('aria-modal', 'true'); helpPanel.querySelector('h2').id = 'help-title'; helpPanel.setAttribute('aria-labelledby', 'help-title');
   helpPanel.addEventListener('keydown', function (e) { trap(e, helpPanel); });
-  document.getElementById('help-open').onclick = toggleHelp;
+  document.getElementById('help-open').onclick = function () {
+    // The panel closes; the focus returns to its button after the help.
+    if (moreOpen()) { setMore(false); moreToggle.focus(); }
+    toggleHelp();
+  };
+  moreToggle.onclick = function () { setMore(!morePanel.classList.contains('open')); };
+  document.querySelectorAll('[data-go]').forEach(function (btn) { btn.onclick = function () { app.switchTab(btn.dataset.go); }; });
+  // A click beside an open menu closes it.
+  document.addEventListener('pointerdown', function (e) {
+    if (moreOpen() && !e.target.closest('#more-panel, #more-toggle')) setMore(false);
+    if (openMenu() && !e.target.closest('.secondary-filters')) closeMenus();
+  });
   document.getElementById('nav-toggle').onclick = function () { setDrawer(!sidebar.classList.contains('open')); };
   document.getElementById('nav-backdrop').onclick = function () { setDrawer(false); document.getElementById('nav-toggle').focus(); };
-  var drawerClose = document.createElement('button'); drawerClose.id = 'nav-close'; drawerClose.textContent = tr('Navigation schließen') + ' ×'; drawerClose.onclick = function () { setDrawer(false); document.getElementById('nav-toggle').focus(); }; sidebar.prepend(drawerClose);
+  var drawerClose = document.createElement('button'); drawerClose.id = 'nav-close'; drawerClose.className = 'btn-close'; drawerClose.textContent = '×'; drawerClose.title = tr('Navigation schließen'); drawerClose.onclick = function () { setDrawer(false); document.getElementById('nav-toggle').focus(); }; sidebar.prepend(drawerClose);
   document.querySelector('.skip-link').onclick = function (e) { e.preventDefault(); var main = document.getElementById('main-content'); main.focus(); main.scrollIntoView(); };
   document.addEventListener('keydown', function (e) {
     if (!document.getElementById('help-overlay').classList.contains('hidden') && e.key === 'Escape') {
       toggleHelp(); e.preventDefault(); e.stopImmediatePropagation(); return;
     }
     if (searchOpen()) return;
+    var menu = openMenu();
+    if (e.key === 'Escape' && (moreOpen() || menu)) {
+      if (moreOpen()) { setMore(false); moreToggle.focus(); }
+      else { closeMenus(); menu.querySelector('summary').focus(); }
+      e.preventDefault(); e.stopImmediatePropagation(); return;
+    }
     if (sidebar.classList.contains('open') && window.innerWidth < 1024) {
       if (e.key === 'Escape') { setDrawer(false); document.getElementById('nav-toggle').focus(); e.preventDefault(); e.stopImmediatePropagation(); }
       else trap(e, sidebar);
@@ -688,11 +742,16 @@
   document.getElementById('theme-toggle').addEventListener('click', preferences);
   document.getElementById('sound-toggle').addEventListener('click', preferences);
   preferences(); accessibleContent(document);
-  var wideFilters = window.innerWidth >= 768;
+  var wideFilters = window.innerWidth >= WIDE_BAR;
+  // The bar's height, for what starts below it: the detail pane and jump targets (styles.css).
+  function measureBar() { document.documentElement.style.setProperty('--bar', topbar.offsetHeight + 'px'); }
+  if (window.ResizeObserver) new ResizeObserver(measureBar).observe(topbar);
+  measureBar();
   window.addEventListener('resize', function () {
     if (window.innerWidth >= 1024) setDrawer(false);
-    if ((window.innerWidth >= 768) !== wideFilters) {
-      wideFilters = window.innerWidth >= 768;
+    else setMore(false);
+    if ((window.innerWidth >= WIDE_BAR) !== wideFilters) {
+      wideFilters = window.innerWidth >= WIDE_BAR;
       document.querySelectorAll('.secondary-filters').forEach(function (details) { details.open = wideFilters; });
     }
     adaptDetail();

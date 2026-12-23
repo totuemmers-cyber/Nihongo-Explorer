@@ -559,6 +559,13 @@ function createSpeakButton(headerSelector, config) {
   header.appendChild(speakBtn);
 }
 
+// The number of entries a section shows, as in '1 Vokabel' or '18.491 Vokabeln'.
+function entryCountLabel(sec) {
+  var n = sec.filteredItems.length;
+  return n === 1 ? tr(sec.config.countOne) : tr(sec.config.countLabel, { count: n.toLocaleString(window.NIHONGO_I18N.locale) });
+}
+function strokeCountLabel(count) { return Number(count) === 1 ? tr('1 Strich') : tr('{count} Striche', { count: count }); }
+
 // === Pitch Accent Utilities ===
 
 // Split reading into morae (compound kana like きゃ = 1 mora)
@@ -708,12 +715,19 @@ function renderPitchSVG(reading, pitchNum) {
     dots + labels + '</svg>';
 }
 
-// Render compact pitch badge for cards
-function renderPitchBadge(reading, pitchNum) {
-  if (pitchNum === undefined || pitchNum === null || pitchNum < 0) return '';
-  var morae = getPitchMorae(reading);
-  var label = getPitchLabel(pitchNum, morae.length);
-  return ' <span class="pitch-badge">' + label + '</span>';
+// A reading in a list row. With an accent, a line runs over the high morae and ends in a hook where
+// the pitch drops, as in Japanese dictionaries; the label names the pattern on hover.
+function appendReading(parent, className, reading, pitchNum) {
+  var el = appendElement(parent, 'div', className);
+  el.lang = 'ja';
+  if (pitchNum === undefined || pitchNum === null || pitchNum < 0) { el.textContent = reading; return el; }
+  var morae = getPitchMorae(reading), pattern = getPitchPattern(morae.length, pitchNum);
+  var line = appendElement(el, 'span', 'pitch-line');
+  line.title = tr('Tonhöhe') + ': ' + getPitchLabel(pitchNum, morae.length);
+  morae.forEach(function (mora, i) {
+    appendElement(line, 'span', (pattern[i] ? 'high' : 'low') + (pitchNum === i + 1 ? ' drop' : ''), mora);
+  });
+  return el;
 }
 
 function createDetailBookmark(headerSelector, sectionName, itemId) {
@@ -736,7 +750,7 @@ function initBookmarkToggles() {
     btn.addEventListener('click', function () {
       var isActive = btn.getAttribute('data-bm') === 'starred';
       btn.setAttribute('data-bm', isActive ? 'all' : 'starred');
-      btn.textContent = tr('Nur Lesezeichen');
+      btn.textContent = isActive ? '☆' : '★';
       btn.setAttribute('aria-pressed', String(!isActive));
       btn.classList.toggle('active', !isActive);
       // Find which section this belongs to and update
@@ -1271,7 +1285,10 @@ SECTION_CONFIGS.kanji = {
     }
   ],
   countLabel: '{count} Kanji',
+  countOne: '1 Kanji',
   defaultSort: 'jlpt',
+  // The heading an entry stands under in the sorted list (section.js), or null for no headings.
+  groupOf: function (k, sort) { return sort === 'jlpt' ? k.jlpt : sort === 'strokes' ? strokeCountLabel(k.strokes) : null; },
   batchSize: 80,
   searchPageSize: 24,
 
@@ -1365,10 +1382,10 @@ SECTION_CONFIGS.kanji = {
     var jlptEl = document.getElementById('detail-jlpt');
     jlptEl.textContent = k.jlpt;
     jlptEl.className = 'detail-jlpt-badge ' + k.jlpt;
-    createDetailBookmark('.detail-kanji-display', 'kanji', k.kanji);
+    createDetailBookmark('.kanji-top', 'kanji', k.kanji);
 
     document.getElementById('detail-meanings').textContent = k.meanings.join(', ');
-    document.getElementById('detail-strokes').textContent = tr('{count} Striche', { count: k.strokes });
+    document.getElementById('detail-strokes').textContent = strokeCountLabel(k.strokes);
 
     // Speak button SVG (reused for readings)
     var speakSvg = getSpeakSvgHtml(14);
@@ -1460,46 +1477,8 @@ SECTION_CONFIGS.kanji = {
     }
     renderKanjiVocabulary(k, section);
 
-    // Stroke order — reset to collapsed, clear previous SVG
-    var soHeader = document.getElementById('stroke-order-header');
-    var soBody = document.getElementById('stroke-order-body');
-    var soContainer = document.getElementById('stroke-order-container');
-    var soIcon = soHeader.querySelector('.toggle-icon');
-    soBody.classList.add('collapsed');
-    soIcon.classList.add('collapsed');
-    soContainer.innerHTML = '';
-
-    var codepoint = k.kanji.codePointAt(0);
-
-    // Remove old listener by replacing node
-    var newHeader = soHeader.cloneNode(true);
-    soHeader.parentNode.replaceChild(newHeader, soHeader);
-    soIcon = newHeader.querySelector('.toggle-icon');
-
-    newHeader.addEventListener('click', function () {
-      if (window.app) window.app.playTick();
-      soBody.classList.toggle('collapsed');
-      soIcon.classList.toggle('collapsed');
-
-      // Load SVG on first expand via <object> (works with file:// protocol)
-      if (!soBody.classList.contains('collapsed') && !soContainer.querySelector('.stroke-order-svg')) {
-        var obj = document.createElement('object');
-        obj.data = 'stroke-order/' + codepoint + '.svg';
-        obj.type = 'image/svg+xml';
-        obj.className = 'stroke-order-svg';
-
-        var replayBtn = document.createElement('button');
-        replayBtn.className = 'btn btn-pill stroke-order-replay';
-        replayBtn.textContent = tr('Nochmal abspielen');
-        replayBtn.addEventListener('click', function () {
-          if (window.app) window.app.playTick();
-          obj.data = 'stroke-order/' + codepoint + '.svg';
-        });
-
-        soContainer.appendChild(obj);
-        soContainer.appendChild(replayBtn);
-      }
-    });
+    // The strokes draw themselves (stroke-player.js).
+    window.StrokePlayer.open(k.kanji);
   }
 };
 
@@ -1540,8 +1519,10 @@ SECTION_CONFIGS.grammar = {
       defaultValue: 'all'
     }
   ],
-  countLabel: '{count} Grammatik',
+  countLabel: '{count} Grammatikpunkte',
+  countOne: '1 Grammatikpunkt',
   defaultSort: 'category',
+  groupOf: function (g, sort) { return sort === 'level' ? g.level : sort === 'category' ? tr(g.category) : null; },
   batchSize: 0,
 
   filterFn: function (g, query, filters) {
@@ -1584,21 +1565,11 @@ SECTION_CONFIGS.grammar = {
   },
 
   createCard: function (g, index, section) {
-    var exampleText = '';
-    if (g.examples && g.examples.length > 0) {
-      exampleText = g.examples[0].japanese;
-    }
-
-    var card = createBaseCard('grammar-card', function (root) {
-      var header = appendElement(root, 'div', 'grammar-card-header');
-      appendElement(header, 'span', 'grammar-card-pattern', g.pattern);
-      var badges = appendElement(header, 'div', 'grammar-card-badges');
-      appendElement(badges, 'span', 'card-level ' + g.level, g.level);
-      appendElement(badges, 'span', 'grammar-card-category ' + g.category, tr(g.category));
+    return createBaseCard('grammar-card', function (root) {
+      appendElement(root, 'div', 'grammar-card-pattern', g.pattern);
       appendElement(root, 'div', 'grammar-card-meaning', g.meaning);
-      if (exampleText) appendElement(root, 'div', 'grammar-card-example', exampleText);
+      appendElement(root, 'span', 'card-level ' + g.level, g.level);
     }, index, section, g.id);
-    return card;
   },
 
   openDetail: function (g, dom, section) {
@@ -1691,6 +1662,9 @@ var VOCAB_LEVEL_BASIS_LABELS = {
   phrase: 'Wie die längere Form'
 };
 
+// Prefixes and suffixes are written with a wave: 〜たち, 超〜.
+function isAffix(v) { return /^[〜～~]|[〜～~]$/.test(v.word) ? 1 : 0; }
+
 function isEstimatedVocabLevel(v) {
   // An editorial level is reviewed but rests on no source, so it counts with the estimates.
   return !v.levelBasis || v.levelBasis === 'estimate' || v.levelBasis === 'editorial';
@@ -1752,7 +1726,9 @@ SECTION_CONFIGS.vocab = {
     }
   ],
   countLabel: '{count} Vokabeln',
+  countOne: '1 Vokabel',
   defaultSort: 'level',
+  groupOf: function (v, sort) { return sort === 'level' ? v.level : sort === 'type' ? tr(v.type) : sort === 'category' ? tr(v.category || '') || null : null; },
   batchSize: 100,
   searchPageSize: 32,
 
@@ -1826,13 +1802,14 @@ SECTION_CONFIGS.vocab = {
         var la = LEVEL_ORDER[a.level] !== undefined ? LEVEL_ORDER[a.level] : 9;
         var lb = LEVEL_ORDER[b.level] !== undefined ? LEVEL_ORDER[b.level] : 9;
         if (la !== lb) return la - lb;
-        return a.word.localeCompare(b.word, 'ja');
+        // Prefixes and suffixes (〜たち) follow the whole words of their level.
+        return (isAffix(a) - isAffix(b)) || a.word.localeCompare(b.word, 'ja');
       }
       if (sortKey === 'type') {
         var ta = typeOrder[a.type] !== undefined ? typeOrder[a.type] : 9;
         var tb = typeOrder[b.type] !== undefined ? typeOrder[b.type] : 9;
         if (ta !== tb) return ta - tb;
-        return a.word.localeCompare(b.word, 'ja');
+        return (isAffix(a) - isAffix(b)) || a.word.localeCompare(b.word, 'ja');
       }
       if (sortKey === 'category') {
         var ca = tr(a.category || '').localeCompare(tr(b.category || ''), window.NIHONGO_I18N.locale);
@@ -1848,19 +1825,11 @@ SECTION_CONFIGS.vocab = {
 
   createCard: function (v, index, section) {
     return createBaseCard('vocab-card', function (root) {
-      var header = appendElement(root, 'div', 'vocab-card-header');
-      appendElement(header, 'span', 'vocab-card-word', v.word);
-      var badges = appendElement(header, 'div', 'vocab-card-badges');
-      var level = appendElement(badges, 'span', 'card-level ' + v.level + (isEstimatedVocabLevel(v) ? ' estimated' : ''), v.level);
-      if (isEstimatedVocabLevel(v)) level.title = tr('Geschätztes Level');
-      appendElement(badges, 'span', 'vocab-type-badge ' + v.type, tr(v.type));
-
-      var reading = appendElement(root, 'div', 'vocab-card-reading', v.reading || '');
-      if (getVocabularyPitchConfidence(v).verified) {
-        appendElement(reading, 'span', 'pitch-badge', getPitchLabel(v.pitch, getPitchMorae(v.reading || '').length));
-      }
-
+      appendElement(root, 'div', 'vocab-card-word', v.word).lang = 'ja';
+      appendReading(root, 'vocab-card-reading', v.reading || '', getVocabularyPitchConfidence(v).verified ? v.pitch : null);
       appendElement(root, 'div', 'vocab-card-meaning', v.meaning);
+      var level = appendElement(root, 'span', 'card-level ' + v.level + (isEstimatedVocabLevel(v) ? ' estimated' : ''), v.level);
+      if (isEstimatedVocabLevel(v)) level.title = tr('Geschätztes Level');
     }, index, section, getItemId(v, v.word + '|' + (v.reading || '')));
   },
 
@@ -2080,6 +2049,7 @@ SECTION_CONFIGS.counters = {
     }
   ],
   countLabel: '{count} Zählwörter',
+  countOne: '1 Zählwort',
   defaultSort: null,
   batchSize: 0,
 
@@ -2114,20 +2084,10 @@ SECTION_CONFIGS.counters = {
 
   createCard: function (c, index, section) {
     return createBaseCard('counter-card', function (root) {
-      var header = appendElement(root, 'div', 'counter-card-header');
-      appendElement(header, 'span', 'counter-card-kanji', c.kanji);
-      appendElement(header, 'span', 'counter-card-badge ' + c.category, tr(c.category));
+      appendElement(root, 'div', 'counter-card-kanji', c.kanji).lang = 'ja';
       appendElement(root, 'div', 'counter-card-reading', c.reading + ' (' + c.romaji + ')');
       appendElement(root, 'div', 'counter-card-meaning', c.meaning);
-
-      if (c.counts) {
-        var preview = appendElement(root, 'div', 'counter-card-preview');
-        var previews = c.counts.slice(0, 5);
-        for (var i = 0; i < previews.length; i++) {
-          var cls = previews[i].shift ? 'counter-card-preview-item has-shift' : 'counter-card-preview-item';
-          appendElement(preview, 'span', cls, previews[i].kanji);
-        }
-      }
+      appendElement(root, 'span', 'card-level ' + c.level, c.level);
     }, index, section, c.id);
   },
 
@@ -2231,7 +2191,9 @@ SECTION_CONFIGS.radicals = {
     }
   ],
   countLabel: '{count} Radikale',
+  countOne: '1 Radikal',
   defaultSort: null,
+  groupOf: function (r) { return strokeCountLabel(r.strokes); },
   batchSize: 0,
 
   filterFn: function (r, query, filters) {
@@ -2273,7 +2235,7 @@ SECTION_CONFIGS.radicals = {
     document.getElementById('radical-detail-meaning').textContent = r.meaning;
     document.getElementById('radical-detail-reading').innerHTML =
       r.reading + '<span class="romaji"> (' + r.romaji + ')</span>';
-    document.getElementById('radical-detail-strokes').textContent = tr('{count} Striche', { count: r.strokes });
+    document.getElementById('radical-detail-strokes').textContent = strokeCountLabel(r.strokes);
 
     // Explanation
     var explanationEl = document.getElementById('radical-detail-explanation');
@@ -2355,7 +2317,9 @@ SECTION_CONFIGS.onomatopoeia = {
     },
   ],
   countLabel: '{count} Lautmalerei',
+  countOne: '1 Lautmalerei',
   defaultSort: 'category',
+  groupOf: function (o, sort) { return sort === 'category' ? tr(o.category) : sort === 'pattern' ? tr(o.pattern || '') || null : null; },
   batchSize: 0,
 
   filterFn: function (o, query, filters) {
@@ -2405,19 +2369,10 @@ SECTION_CONFIGS.onomatopoeia = {
 
   createCard: function (o, index, section) {
     return createBaseCard('ono-card', function (root) {
-      var header = appendElement(root, 'div', 'ono-card-header');
-      appendElement(header, 'span', 'ono-card-word', o.word);
-      var badges = appendElement(header, 'div', 'ono-card-badges');
-      appendElement(badges, 'span', 'ono-category-badge ' + o.category, tr(o.category));
-      if (o.pattern) appendElement(badges, 'span', 'ono-pattern-badge-sm', tr(o.pattern));
-
-      var reading = appendElement(root, 'div', 'ono-card-reading', o.reading || '');
-      if (o.pitch !== undefined && o.pitch !== null && o.pitch >= 0) {
-        appendElement(reading, 'span', 'pitch-badge', getPitchLabel(o.pitch, getPitchMorae(o.reading || '').length));
-      }
-
+      appendElement(root, 'div', 'ono-card-word', o.word).lang = 'ja';
+      appendReading(root, 'ono-card-reading', o.reading || '', o.pitch);
       appendElement(root, 'div', 'ono-card-meaning', o.meaning);
-      if (o.tags && o.tags.length) appendElement(root, 'div', 'ono-card-reading', o.tags.map(function (tag) { return tr(tag); }).join(' · '));
+      if (o.level) appendElement(root, 'span', 'card-level ' + o.level, o.level);
     }, index, section, getItemId(o, o.word));
   },
 

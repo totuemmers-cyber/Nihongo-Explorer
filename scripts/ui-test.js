@@ -47,23 +47,34 @@ async function run() {
     assert.equal(firstStar.getAttribute('aria-pressed'), 'true');
     activate(w, firstOpen);
     assert(sec.isOverlayOpen());
-    assert.equal(sec.dom.overlay.querySelector('.detail-panel').getAttribute('role'), 'complementary');
-    assert.equal(d.querySelector('.workspace').inert, false);
+    // A kanji opens as a page beside the navigation: the list behind it is out of reach, the navigation is not.
+    assert.equal(sec.dom.overlay.querySelector('.detail-panel').getAttribute('role'), 'region');
+    assert(sec.dom.overlay.classList.contains('as-page') && d.documentElement.classList.contains('page-open'));
+    assert.equal(d.querySelector('.workspace').inert, true);
+    assert(!d.getElementById('sidebar').inert);
     const firstId = sec.selectedItem.kanji;
     assert.equal(decodeURIComponent(w.location.hash), '#kanji/' + firstId);
     d.querySelector('#detail-overlay .detail-bookmark-btn').click();
     assert.equal(firstStar.getAttribute('aria-pressed'), 'false', 'Detail bookmark did not update original result');
+    // The arrow keys step through the list, also from the button that has the focus after opening.
+    sec.dom.closeBtn.focus();
+    key(w, sec.dom.closeBtn, 'ArrowRight');
+    assert.equal(sec.selectedItem, sec.filteredItems[1], 'ArrowRight did not open the next entry');
+    key(w, d.activeElement, 'ArrowLeft');
+    assert.equal(sec.selectedItem.kanji, firstId);
+    d.querySelector('.stroke-slider').focus();
+    key(w, d.activeElement, 'ArrowRight');
+    assert.equal(sec.selectedItem.kanji, firstId, 'The slider keeps its arrow keys');
     sec.dom.nextBtn.focus(); sec.dom.nextBtn.click();
     assert.notEqual(sec.selectedItem.kanji, firstId);
     sec.closeDetail();
+    assert.equal(d.querySelector('.workspace').inert, false);
     assert.equal(d.activeElement, firstOpen, 'Next/close lost original focus target');
     for (let i = 0; i < 2; i++) {
       sec.openDetail(i);
-      const stroke = d.getElementById('stroke-order-header');
-      activate(w, stroke);
-      assert.equal(stroke.getAttribute('aria-expanded'), 'true', 'Recreated stroke disclosure lost keyboard support');
-      activate(w, stroke);
-      assert.equal(stroke.getAttribute('aria-expanded'), 'false');
+      // The stroke player itself: scripts/stroke-player-test.cjs
+      assert.equal(d.getElementById('stroke-sheet').getAttribute('aria-label'), sec.selectedItem.kanji);
+      assert.equal(d.querySelectorAll('#detail-overlay .stroke-play').length, 1, 'Reopening repeats the stroke controls');
       sec.closeDetail();
     }
 
@@ -216,7 +227,7 @@ async function run() {
     assert(vocab.dom.noResults.textContent.includes('Noch keine Lesezeichen'));
     assert(vocab.isOverlayOpen()); vocab.closeDetail();
     assert.equal(d.activeElement, vocab.dom.search);
-    vocab.dom.controls.querySelector('.filter-reset').click();
+    vocab.dom.summary.querySelector('.filter-reset').click();
 
     app.switchTab('grammar'); await app.ensureSectionLoaded('grammar'); await app.ensureGrammarLessonsLoaded();
     w.Lessons.setView('lessons');
@@ -322,7 +333,7 @@ async function run() {
       assert.equal(container.textContent.includes('Tonhöhenakzent nicht verifiziert.'), unverified);
       assert.equal(container.classList.contains('hidden'), hidden);
       assert.equal(container.querySelectorAll('.pitch-alternative').length, diagrams - (badge ? 1 : 0));
-      assert.equal(!!vocab.config.createCard(item, 0, vocab).querySelector('.pitch-badge'), badge);
+      assert.equal(!!vocab.config.createCard(item, 0, vocab).querySelector('.pitch-line'), badge);
     }
     // Cards without a pitch of their own (scripts/vocabulary-pitch/notes.json): a note for bound pieces, the
     // labelled base-word accent for X+する; a verified pitch of the card itself still wins.
@@ -371,7 +382,7 @@ async function run() {
     assert.equal(evidenceSelect.closest('label').querySelector('span').textContent,'Level-Beleg');
     evidenceSelect.value='estimate';evidenceSelect.dispatchEvent(new w.Event('change',{bubbles:true}));
     assert(vocab.filteredItems.includes(roe) && !vocab.filteredItems.includes(price),'Separate level evidence was collapsed');
-    assert(d.querySelector('#vocab-controls .filter-summary-text').textContent.includes('Geschätzte Level'));
+    assert(d.querySelector('.filter-summary[data-section="vocab"] .filter-summary-text').textContent.includes('Geschätzte Level'));
     evidenceSelect.value='backed';evidenceSelect.dispatchEvent(new w.Event('change',{bubbles:true}));
     assert(!vocab.filteredItems.includes(roe) && vocab.filteredItems.includes(price),'Backed-level filter is wrong');
     evidenceSelect.value='all';evidenceSelect.dispatchEvent(new w.Event('change',{bubbles:true}));
@@ -465,7 +476,7 @@ async function run() {
     assert.equal(intervals.size, 0);
     assert.equal(w.localStorage.getItem('nihongo-quiz-v1'), null, 'A test ended early is not saved; practice stores nothing');
 
-    // The JLPT sort starts at N5; number keys follow the sidebar, also beside the open detail pane.
+    // The JLPT sort starts at N5; number keys follow the sidebar, also beside the open kanji page.
     const kanjiSection = app.sections.kanji;
     app.switchTab('kanji'); await app.ensureSectionLoaded('kanji');
     Object.keys(kanjiSection.filters).forEach(name => { kanjiSection.filters[name] = 'all'; });
@@ -473,7 +484,7 @@ async function run() {
     assert(kanjiSection.filteredItems.some(k => k.jlpt === 'N1'), 'Sort check needs every level');
     assert.equal(kanjiSection.filteredItems[0].jlpt, 'N5', 'JLPT sort must start with N5');
     kanjiSection.dom.grid.querySelector('.entry-open').click();
-    assert(kanjiSection.isOverlayOpen() && kanjiSection.dom.overlay.classList.contains('as-pane'));
+    assert(kanjiSection.isOverlayOpen() && kanjiSection.dom.overlay.classList.contains('as-page'));
     key(w, d.body, '3'); assert.equal(app.activeTab, 'counters');
     key(w, d.body, '8'); assert.equal(app.activeTab, 'reading');
     key(w, d.body, '0'); assert.equal(app.activeTab, 'quiz');

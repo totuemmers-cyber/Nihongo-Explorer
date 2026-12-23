@@ -245,7 +245,7 @@ async function run() {
   d.querySelector('.quiz-btn-reveal').click();
   assert.match(d.querySelector('.quiz-feedback').textContent, /^Answer revealed\. Correct answer: /);
 
-  const leftovers = germanIn(d, ['.sidebar', '.page-header', '.toolbars', '#help-overlay', '.selection-context', '.detail-nav', '.reader-actions']);
+  const leftovers = germanIn(d, ['.compact-header', '.sidebar', '#topbar', '#filter-summaries', '#kanji-parts', '#help-overlay', '.kanji-page', '.detail-nav', '.reader-actions']);
   assert.deepEqual(leftovers, [], 'German interface text in English mode');
   const runtimeMissing = Array.from(w.NIHONGO_I18N.missing()).filter(k => /[A-Za-zÄÖÜäöüß]/.test(k) && !/^N[1-5]$/.test(k));
   assert.deepEqual(runtimeMissing, [], 'tr() keys without English at runtime: ' + JSON.stringify(runtimeMissing));

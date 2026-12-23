@@ -213,7 +213,7 @@
   function renderUnit(u) {
     var p = attempt(u); persist();
     if (views[active].from) host.appendChild(button(tr('← Zurück'), function () { history.back(); })).className = 'comprehension-from';
-    host.appendChild(button(tr('← Zurück zu {section}', { section: tr(active === 'reading' ? 'Lesen' : 'Hören') }), back));
+    host.appendChild(button(tr('← Zurück zu {section}', { section: tr(active === 'reading' ? 'Lesen' : 'Hören') }), back)).className = 'comprehension-back';
     var article = el('article', null, 'comprehension-unit'); host.appendChild(article);
     article.appendChild(el('p', u.level + ' · ' + tr('Einheit {number}', { number: u.order }) + ' · ' + tr('ca. {minutes} Min.', { minutes: u.minutes }) + formatLabel(u), 'comprehension-meta'));
     article.appendChild(el('h2', u.title)); article.appendChild(el('p', tr('Lernziel') + ': ' + u.objective)); article.appendChild(el('p', u.introduction));

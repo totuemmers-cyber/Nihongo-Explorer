@@ -55,17 +55,15 @@ async function fresh() {
     assert.equal(w.location.hash, '#home');
     assert.equal(w.app.activeTab, 'home');
     assert.equal(d.getElementById('page-title').textContent, 'Start');
-    assert.equal(d.getElementById('page-eyebrow').textContent, 'Overview · 日本語');
     assert.equal(d.getElementById('item-count').textContent, 'No entries yet');
     assert(!d.getElementById('home-tab').classList.contains('hidden') && d.getElementById('kana-tab').classList.contains('hidden'));
     const start = d.querySelector('.tab-btn[data-tab="home"]');
     assert(start.classList.contains('active') && start.getAttribute('aria-current') === 'page');
-    assert.equal(d.querySelector('.brand').getAttribute('href'), '#home');
     assert.equal(d.querySelector('.home-empty').textContent, 'Nothing here yet: what you open, bookmark or practise appears on this page.');
     assert(!d.querySelector('.home-grid') && !d.querySelector('#home-content .gs-result'));
     assert.deepEqual([...d.querySelectorAll('.home-actions button')].map(b => b.textContent), ['Export', 'Import']);
     assert(Object.values(w.app.sections).every(sec => !sec.isLoaded) && !w.COMPREHENSION_UNITS, 'An empty start page loads no data');
-    // The search field of narrow screens opens the one search.
+    // The start page's search field opens the one search.
     d.querySelector('.home-search').click();
     assert(w.app.globalSearch.isOpen());
     w.app.globalSearch.close();

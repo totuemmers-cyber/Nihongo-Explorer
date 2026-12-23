@@ -11,7 +11,7 @@ const { JSDOM } = require('jsdom');
 
 const ROOT = path.resolve(__dirname, '..');
 const RUNTIME_SCRIPTS = ['app.js', 'section.js', 'section-configs.js', 'quiz.js', 'workspace.js', 'comprehension.js',
-  'storage.js', 'grammar-lessons.js', 'global-search.js', 'sentence-lookup.js', 'start.js', 'kanji-parts.js'];
+  'storage.js', 'grammar-lessons.js', 'global-search.js', 'sentence-lookup.js', 'start.js', 'kanji-parts.js', 'stroke-player.js'];
 const ATTRIBUTES = ['title', 'placeholder', 'aria-label', 'data-label', 'alt'];
 const LETTER = /[A-Za-zÄÖÜäöüß]/;
 
@@ -87,7 +87,7 @@ function indirectKeys() {
   const app = read('app.js'), configs = read('section-configs.js'), quiz = read('quiz.js'), workspace = read('workspace.js');
   const comprehension = read('comprehension.js');
   for (const m of app.matchAll(/^\s+(?:message|error): '([^']+)'/gm)) keys.push(m[1]);
-  for (const m of configs.matchAll(/countLabel: '([^']+)'/g)) keys.push(m[1]);
+  for (const m of configs.matchAll(/count(?:Label|One): '([^']+)'/g)) keys.push(m[1]);
   keys.push(...objectValues(configs, 'var VOCAB_LEVEL_BASIS_LABELS'));
   keys.push(...objectValues(quiz, 'var QUESTION_TYPES', ['group', 'label']));
   for (const m of quiz.matchAll(/\{ name: '([^']+)'/g)) keys.push(m[1]);

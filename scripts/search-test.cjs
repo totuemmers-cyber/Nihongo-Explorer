@@ -282,7 +282,7 @@ async function english() {
     part('氵').click();
     part('毎').click();
     assert(kanji.filteredItems.length > 0 && kanji.filteredItems.every(k => k.strokes === 2));
-    d.querySelector('#kanji-controls .filter-summary button').click();
+    d.querySelector('.filter-summary[data-section="kanji"] .filter-reset').click();
     assert.equal(kanji.filters.strokes, 'all');
     assert.equal(kanji.filters.parts, 'all');
     assert.equal(strokeSelect.value, 'all');

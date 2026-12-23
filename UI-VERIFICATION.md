@@ -16,7 +16,7 @@ After the 2026-09-05 content expansion, the library provides ten reading and ten
 
 Implementation date: 2026-09-05.
 
-The static application now uses a grouped sidebar, section toolbars, character grids and reference rows. `workspace.js` owns hash navigation, history/session restoration, detail presentation, drawer/Help focus, and shared filter feedback. `Section` retains data loading, ranked filtering, sorting, and pagination. Content schemas and existing bookmark keys remain unchanged.
+At that time, the static application used a grouped sidebar, section toolbars, character grids and reference rows. `workspace.js` owns hash navigation, history/session restoration, detail presentation, drawer/Help focus, and shared filter feedback. `Section` retains data loading, ranked filtering, sorting, and pagination. Content schemas and existing bookmark keys remain unchanged.
 
 `styles.css` is a consolidated stylesheet organized into tokens, shared controls, shell, collections, readers, study screens, and responsive layouts. There is no appended legacy override layer.
 
@@ -34,9 +34,31 @@ The static application now uses a grouped sidebar, section toolbars, character g
 - `npm run test:lookup`: `japanese-lookup.js` on the real data, without a browser. Fixed inflected forms with their reasons, guards against false matches (さかな is not 坂 + な), the search score, every form the conjugation tables show on a verb card leading back to that card (at least 99.8%; the remaining gaps are ない/なかった, which have their own entry, and rare classical forms), sentence splits (particles after kanji, kana-only text, suffixes after numbers, numbers with counters, unknown words marked instead of guessed, names before an honorific, rare reading-only words losing to common ones, one-kanji verb stems, alternatives, which of the words that sound the same comes first (汗をかいた is 掻く, 手紙をかいた 書く; `same-sound-data.js` names only words that have a card), word-plus-particle spellings, Latin text) and the time to split the 300-character maximum.
 
 The search accepts Japanese as it is written. `japanese-lookup.js` reduces an inflected form step by step with ending rules (about 250, generated from the godan table plus ichidan, する, 来る, い- and な-adjective and auxiliary rules) and accepts a result only when a vocabulary entry of the matching kind carries it, so 食べられなかった → 食べる (potential or passive · negative · past). Over the inflected verb and adjective forms that MeCab finds in the app's 184 reading and listening units, it finds the right card for 95.6% (the plain substring search found 6.6%). A pasted sentence is split by the cheapest path through the text: headwords cost least, then inflected headwords, then words found by their kana reading; after a kanji or katakana word, は, が, を, に … are particles, and particles and the copula link to their grammar points. A single kanji without a word links to its kanji card. Splitting takes at most the first 300 characters. `#search/<text>` (spaces may be written as `+`) opens the dialog with that text; the help shows the full address with `%s` for the browser's search-engine setting.
-- `npm run test:contrast`: all 26 declared text/background combinations exceed 4.5:1 in both themes. N5/N4 are 6.22:1/6.19:1 in light mode and 7.42:1/7.34:1 in dark mode. The minimum tested combination is 5.22:1.
+- `npm run test:stroke-player`: the large kanji on its page (`stroke-player.js`). Splits all 2,836 stroke diagrams (AnimCJK and KanjiVG format) and compares the number of strokes with the card; then in the page: slider, play button, credit line, a missing file (the character stays) and a page without `fetch`, as when opened from disk (the diagram is embedded with its own animation).
+- `npm run test:contrast`: all 36 declared text/background combinations exceed 4.5:1 in both themes, the text on the indigo cloth and the colors for right and wrong answers included.
 
 The DOM tests simulate native button default activation because jsdom does not generate it. They verify responsive state and semantics, not rendered layout or browser Tab order. Contrast tests verify declared colors, not screenshots.
+
+## Indigo look (23 December 2026)
+
+The app has a new look and a layout that puts the content first. It replaces the sidebar, page header and card layout described further below where the two differ.
+
+- **Look:** indigo cloth with a faint wave pattern (`--band`, `--wave`) on the navigation, the start page's head and the kanji page; white or dark blue pages; one pale red (`--hot`) only for the stroke being drawn. Latin text is set in Zen Kaku Gothic New (`fonts/`, Latin glyphs only, 34 KB), Japanese always in Noto Sans JP, whose き and さ have separate strokes as in handwriting.
+- **Navigation:** a 92 px rail from 1024 px, with "Mehr" for language, help, theme, sound and reading aids. Below that a bar at the bottom (Start, Kanji, Vocabulary, Search, More); "More" opens a sheet with every section and the settings.
+- **One bar per section:** title and count, view switch, search, levels, filters, bookmarks and a random entry in one line that stays at the top. Below 1400 px the select boxes move into a "Filter" menu; on the phone the title is only read out and the view switch scrolls away. Active filters appear in one line above the list.
+- **Lists** are rows (word, reading with its pitch line, meaning) under sticky headings with the number of entries. Kanji and radicals are tiles. Word pieces such as 〜たち come after the words of their level.
+- **An entry** opens beside its list from 1280 px (400 px, 460 px from 1680 px), else as a dialog, full-screen on the phone. **A kanji** opens as a page of its own from 1024 px: the strokes draw themselves and a slider steps through them. The list behind it is inert, the rail is not. With reduced motion the finished kanji shows at once.
+- Choosing the section that is already open returns to its list.
+
+Measured in headless Edge, position of the first entry and entries fully visible:
+
+| | before | now |
+| --- | --- | --- |
+| Vocabulary 1440 × 900 | 461 px, 3 | 117 px, 13 |
+| Vocabulary 390 × 844 | 644 px, 1 | 135 px, 8 |
+| Kanji 390 × 844 | 706 px, 0 | 143 px, 12 |
+
+Every section, an open entry of each, a lesson, a reading unit, a quiz question and the help were swept at 360, 390, 768, 1024, 1180, 1280, 1440 and 1920 px, each width in one or two combinations of language and theme, not in all four: no horizontal overflow, no console errors, rendered text at least 4.5:1 (3:1 for large text), controls at least 44 px high or with a touch area of that height. Not tested on a real phone or with a screen reader.
 
 ## Start page (30 November 2026)
 
@@ -68,11 +90,11 @@ Capture and inspect these states:
 
 | Viewport | Required review |
 | --- | --- |
-| 1440px | Every section in light and dark themes; vocabulary and Kanji with the 440px nonmodal reader; grammar index and lesson article; both number subviews; practice and timed quiz |
+| 1440px | Every section in light and dark themes; vocabulary with the nonmodal reader, Kanji as a page; grammar index and lesson article; both number subviews; practice and timed quiz |
 | 1920px | Dense Kanji/radical grids, long vocabulary rows, long reference and lesson content |
-| 1024px | Sidebar and centered modal details; labeled filters; long tables |
-| 768px | Navigation drawer and centered modal details; long German and Japanese content |
-| 390px, 320px | Navigation drawer, fullscreen details, Kana tables, reference rows, lesson tables, counters and quiz choices |
+| 1024px | Navigation rail and centered modal details; labeled filters; long tables |
+| 768px | Bottom bar and centered modal details; long German and Japanese content |
+| 390px, 320px | Bottom bar, fullscreen details, Kana tables, reference rows, lesson tables, counters and quiz choices |
 
 For every viewport check visible keyboard focus, actual Tab order, 44px targets, no page-level horizontal overflow, locally scrolling labeled tables, selected-result visibility, scroll preservation, and theme readability. Repeat with reduced motion. Inspect the empty-bookmark state, no matches, failed lazy loading and retry, and next/previous at collection boundaries. Save actual screenshots before declaring the visual gate complete.
 

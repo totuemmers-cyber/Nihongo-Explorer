@@ -79,7 +79,7 @@
         var label = group.appendChild(document.createElement('span'));
         label.className = 'parts-strokes';
         label.textContent = key ? String(key) : tr('Weitere Teile');
-        if (key) label.title = tr('{count} Striche', { count: key });
+        if (key) label.title = strokeCountLabel(key);
       }
       var btn = group.appendChild(document.createElement('button'));
       btn.type = 'button';
@@ -133,7 +133,7 @@
   for (var n = 1; n <= MAX_STROKES; n++) {
     var option = strokesSelect.appendChild(document.createElement('option'));
     option.value = String(n);
-    option.textContent = tr('{count} Striche', { count: n });
+    option.textContent = strokeCountLabel(n);
   }
   var many = strokesSelect.appendChild(document.createElement('option'));
   many.value = '25+';
