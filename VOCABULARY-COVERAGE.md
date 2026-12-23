@@ -114,8 +114,25 @@ Levels are editorial estimates (N5 1, N4 42, N3 276, N2 411, N1 230). Pitch: 661
 73 from English Wiktionary entries that cite a dictionary (fetched 2026-11-30, each checked in a sense
 review; batches 240-pitch-wikt-*), 226 listed in `unresolved.json`. The research rows are in
 [maintenance-239](scripts/vocabulary-completion/maintenance-239/research-supplement.json). Over the same 47,659 sentences, the parts the lookup cannot place fell from 9,537
-(in 16.8% of the sentences) to 6,004 (10.9%). The runtime now has **17,836 entries**, 14,958 of them with a verified pitch;
-2,134 are listed in `unresolved.json`.
+(in 16.8% of the sentences) to 6,004 (10.9%). The runtime then had 17,836 entries, 14,958 of them with a verified pitch.
+
+Batches 243-additions-everyday-01 to -10 (23 December 2026) add **250 everyday words**. About 1,580 words
+of daily-life themes (kitchen, clothes, health, shopping, travel, paperwork, work, phone, colloquial
+speech, relationships) were looked up; 598 had no card, and 250 of them were chosen, among
+them the words a lookup test in both languages had missed (にんにく garlic, ヘッドホン headphones, 電話番号
+phone number, 日焼け止め sunscreen) and words the sentence lookup had guessed at (しんどい as 震度 + いる).
+Each card has a German meaning within the cited JMdict senses, a usage note, two examples in different
+situations, romaji (aligned with the Japanese by `scripts/furigana.cjs`) and an English translation. They
+were written and re-read by one author; **there was no independent second review**, unlike batches 237 and
+239. Levels: 12 words are in Genki or Minna no Nihongo and 2 in Waller's N1 list and carry that evidence;
+the other 236 are editorial estimates (in all N5 5, N4 18, N3 95, N2 106, N1 26). Pitch: 126 from exact
+UniDic rows, 38 from English Wiktionary entries that cite a dictionary (fetched 2026-12-23), 86 listed in
+`unresolved.json`. The research rows are in
+[maintenance-243](scripts/vocabulary-completion/maintenance-243/research-supplement.json). Of 624 English
+everyday words, none now finds nothing (before: 11), of 763 German ones 5 (before: 15; four search words
+in `curated.json` helped). Not covered: words in Latin
+letters (ATM, Wi-Fi, as before SNS, DNA) are found by the search but not when tapped in a sentence. The
+runtime now has **18,085 entries**, 15,122 of them with a verified pitch; 2,220 are listed in `unresolved.json`.
 
 ## History
 

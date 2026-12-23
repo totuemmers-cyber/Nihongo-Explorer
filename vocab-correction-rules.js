@@ -216519,6 +216519,854 @@ window.VOCAB_CORRECTION_RULES = {
           }
         ],
         "pitch": null
+      },
+      "5775": {
+        "word": "ふきん",
+        "reading": "ふきん",
+        "romaji": "fukin",
+        "meaning": "Geschirrtuch, Küchentuch",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N1",
+        "notes": "Kanji 布巾. Für Geschirr und Tisch; der Lappen für den Boden ist 雑巾.",
+        "examples": [
+          {
+            "japanese": "洗ったお皿をふきんで拭く。",
+            "romaji": "Aratta osara o fukin de fuku.",
+            "german": "Ich trockne die gespülten Teller mit dem Geschirrtuch ab."
+          },
+          {
+            "japanese": "ふきんは毎日取り替えたほうがいい。",
+            "romaji": "Fukin wa mainichi torikaeta hō ga ii.",
+            "german": "Man sollte das Küchentuch jeden Tag wechseln."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@232684223",
+            "patterns": [
+              2
+            ],
+            "finding": "ふきん / フキン; 名詞/普通名詞/一般/*; *; *; lemma 布巾; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ふきん",
+              "reading": "ふきん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ふきん as \"Geschirrtuch, Küchentuch\"."
+            }
+          }
+        ]
+      },
+      "5776": {
+        "word": "蕁麻疹",
+        "reading": "じんましん",
+        "romaji": "jinmashin",
+        "meaning": "Nesselsucht, Quaddeln",
+        "type": "Nomen",
+        "category": "Medizin",
+        "level": "N1",
+        "notes": "Oft じんましん oder じん麻疹 geschrieben. じんましんが出る: Ausschlag mit Quaddeln bekommen.",
+        "examples": [
+          {
+            "japanese": "エビを食べると、蕁麻疹が出ます。",
+            "romaji": "Ebi o taberu to, jinmashin ga demasu.",
+            "german": "Wenn ich Garnelen esse, bekomme ich Quaddeln."
+          },
+          {
+            "japanese": "子どもの体に急に蕁麻疹が出て、びっくりした。",
+            "romaji": "Kodomo no karada ni kyū ni jinmashin ga dete, bikkuri shita.",
+            "german": "Ich habe mich erschrocken, als mein Kind plötzlich Quaddeln am Körper hatte."
+          }
+        ],
+        "pitch": null
+      },
+      "5777": {
+        "word": "あざ",
+        "reading": "あざ",
+        "romaji": "aza",
+        "meaning": "blauer Fleck; Muttermal",
+        "type": "Nomen",
+        "category": "Körper",
+        "level": "N1",
+        "notes": "Kanji 痣. Blauer Fleck nach einem Stoß auch 青あざ. あざになる: einen blauen Fleck geben.",
+        "examples": [
+          {
+            "japanese": "机にぶつかって、足に青いあざができた。",
+            "romaji": "Tsukue ni butsukatte, ashi ni aoi aza ga dekita.",
+            "german": "Ich bin gegen den Tisch gestoßen und habe jetzt einen blauen Fleck am Bein."
+          },
+          {
+            "japanese": "この子は生まれたときから背中にあざがある。",
+            "romaji": "Kono ko wa umareta toki kara senaka ni aza ga aru.",
+            "german": "Dieses Kind hat seit der Geburt ein Muttermal am Rücken."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@42686912",
+            "patterns": [
+              2
+            ],
+            "finding": "あざ / アザ; 名詞/普通名詞/一般/*; *; *; lemma 痣; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "あざ",
+              "reading": "あざ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "あざ as \"blauer Fleck; Muttermal\"."
+            }
+          }
+        ]
+      },
+      "5778": {
+        "word": "住民税",
+        "reading": "じゅうみんぜい",
+        "romaji": "jūminzei",
+        "meaning": "Einwohnersteuer (an Stadt und Präfektur)",
+        "type": "Nomen",
+        "category": "Finanzen",
+        "level": "N1",
+        "notes": "Etwa 10 % des steuerpflichtigen Einkommens vom Vorjahr. Weil sie erst im Folgejahr fällig wird, überrascht sie viele im zweiten Arbeitsjahr.",
+        "examples": [
+          {
+            "japanese": "二年目から住民税が引かれて、手取りが減った。",
+            "romaji": "Ninenme kara jūminzei ga hikarete, tedori ga hetta.",
+            "german": "Ab dem zweiten Jahr wird die Einwohnersteuer abgezogen, und netto blieb weniger übrig."
+          },
+          {
+            "japanese": "住民税はコンビニでも払えます。",
+            "romaji": "Jūminzei wa konbini demo haraemasu.",
+            "german": "Die Einwohnersteuer kann man auch im Konbini bezahlen."
+          }
+        ],
+        "pitch": null
+      },
+      "5779": {
+        "word": "年末調整",
+        "reading": "ねんまつちょうせい",
+        "romaji": "nenmatsu chōsei",
+        "meaning": "Lohnsteuerausgleich zum Jahresende (durch die Firma)",
+        "type": "Nomen",
+        "category": "Finanzen",
+        "level": "N1",
+        "notes": "Die Firma verrechnet zu viel gezahlte Lohnsteuer; die meisten Angestellten brauchen deshalb keine eigene Steuererklärung (確定申告).",
+        "examples": [
+          {
+            "japanese": "年末調整の書類を、今週中に出してください。",
+            "romaji": "Nenmatsu chōsei no shorui o, konshūchū ni dashite kudasai.",
+            "german": "Geben Sie die Unterlagen für den Steuerausgleich bitte noch diese Woche ab."
+          },
+          {
+            "japanese": "年末調整で二万円戻ってきた。",
+            "romaji": "Nenmatsu chōsei de niman'en modotte kita.",
+            "german": "Beim Steuerausgleich habe ich zwanzigtausend Yen zurückbekommen."
+          }
+        ],
+        "pitch": null
+      },
+      "5780": {
+        "word": "ふるさと納税",
+        "reading": "ふるさとのうぜい",
+        "romaji": "furusato nōzei",
+        "meaning": "Heimatsteuer (Spende an eine Gemeinde mit Steuerabzug)",
+        "type": "Nomen",
+        "category": "Finanzen",
+        "level": "N1",
+        "notes": "Trotz des Namens eine Spende: Bis auf 2.000 Yen wird sie von der Steuer abgezogen, bis zu einer Obergrenze. Zum Dank kommen oft regionale Waren (返礼品).",
+        "examples": [
+          {
+            "japanese": "ふるさと納税で、北海道のカニをもらった。",
+            "romaji": "Furusato nōzei de, Hokkaidō no kani o moratta.",
+            "german": "Über die Heimatsteuer habe ich Krabben aus Hokkaido bekommen."
+          },
+          {
+            "japanese": "生まれた町に、ふるさと納税をしている。",
+            "romaji": "Umareta machi ni, furusato nōzei o shite iru.",
+            "german": "Ich spende über die Heimatsteuer an meinen Geburtsort."
+          }
+        ],
+        "pitch": null
+      },
+      "5781": {
+        "word": "更新料",
+        "reading": "こうしんりょう",
+        "romaji": "kōshinryō",
+        "meaning": "Verlängerungsgebühr (für den Mietvertrag)",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N1",
+        "notes": "Vor allem in Tokio üblich: alle zwei Jahre etwa eine Monatsmiete.",
+        "examples": [
+          {
+            "japanese": "二年ごとに、家賃一か月分の更新料がかかる。",
+            "romaji": "Ninen goto ni, yachin ikkagetsubun no kōshinryō ga kakaru.",
+            "german": "Alle zwei Jahre fällt eine Verlängerungsgebühr von einer Monatsmiete an."
+          },
+          {
+            "japanese": "更新料を払うくらいなら、引っ越そうかな。",
+            "romaji": "Kōshinryō o harau kurai nara, hikkosō ka na.",
+            "german": "Statt die Verlängerungsgebühr zu zahlen, ziehe ich vielleicht lieber um."
+          }
+        ],
+        "pitch": null
+      },
+      "5782": {
+        "word": "公共料金",
+        "reading": "こうきょうりょうきん",
+        "romaji": "kōkyō ryōkin",
+        "meaning": "Gebühren für Strom, Gas, Wasser usw.",
+        "type": "Nomen",
+        "category": "Finanzen",
+        "level": "N1",
+        "notes": "Umfasst 電気代, ガス代, 水道代, im weiteren Sinn auch Fahrpreise und Post.",
+        "examples": [
+          {
+            "japanese": "公共料金は、毎月口座から引き落とされます。",
+            "romaji": "Kōkyō ryōkin wa, maitsuki kōza kara hikiotosaremasu.",
+            "german": "Strom, Gas und Wasser werden monatlich vom Konto abgebucht."
+          },
+          {
+            "japanese": "公共料金の値上がりが、家計を苦しめている。",
+            "romaji": "Kōkyō ryōkin no neagari ga, kakei o kurushimete iru.",
+            "german": "Die steigenden Kosten für Strom, Gas und Wasser belasten die Haushalte."
+          }
+        ],
+        "pitch": null
+      },
+      "5783": {
+        "word": "手取り",
+        "reading": "てどり",
+        "romaji": "tedori",
+        "meaning": "Nettolohn, was netto übrig bleibt",
+        "type": "Nomen",
+        "category": "Arbeit",
+        "level": "N1",
+        "notes": "Was nach Steuern und Versicherungen bleibt, meist 75 bis 80 % des Bruttolohns (額面).",
+        "examples": [
+          {
+            "japanese": "月給は二十五万円ですが、手取りは二十万円ぐらいです。",
+            "romaji": "Gekkyū wa nijūgoman'en desu ga, tedori wa nijūman'en gurai desu.",
+            "german": "Ich verdiene 250.000 Yen im Monat, netto sind es etwa 200.000."
+          },
+          {
+            "japanese": "手取りの三分の一が家賃に消える。",
+            "romaji": "Tedori no sanbun no ichi ga yachin ni kieru.",
+            "german": "Ein Drittel meines Nettolohns geht für die Miete drauf."
+          }
+        ],
+        "pitch": 0,
+        "pitchVariants": [
+          3
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@180605833",
+            "patterns": [
+              0,
+              3
+            ],
+            "finding": "手取り / テドリ; 名詞/普通名詞/一般/*; *; *; lemma 手取り; aType 0,3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "手取り",
+              "reading": "てどり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "手取り as \"Nettolohn, was netto übrig bleibt\"."
+            }
+          }
+        ]
+      },
+      "5784": {
+        "word": "既読スルー",
+        "reading": "きどくスルー",
+        "romaji": "kidoku surū",
+        "meaning": "Gelesenes nicht beantworten",
+        "type": "Nomen",
+        "category": "Kommunikation",
+        "level": "N1",
+        "notes": "既読 ist der Lesevermerk in LINE. Ungelesen lassen heißt 未読スルー.",
+        "examples": [
+          {
+            "japanese": "彼に既読スルーされて、三日になる。",
+            "romaji": "Kare ni kidoku surū sarete, mikka ni naru.",
+            "german": "Vor drei Tagen hat er meine Nachricht gelesen und nicht geantwortet."
+          },
+          {
+            "japanese": "忙しくて、友達のメッセージを既読スルーしてしまった。",
+            "romaji": "Isogashikute, tomodachi no messēji o kidoku surū shite shimatta.",
+            "german": "Vor lauter Arbeit habe ich die Nachricht eines Freundes gelesen, aber nicht beantwortet."
+          }
+        ],
+        "pitch": null
+      },
+      "5785": {
+        "word": "エモい",
+        "reading": "エモい",
+        "romaji": "emoi",
+        "meaning": "berührend, stimmungsvoll, nostalgisch",
+        "type": "Adjektiv",
+        "category": "Gefühle",
+        "level": "N1",
+        "notes": "Jugendsprache, aus englisch „emotional“. Für Lieder, Fotos, Abendstimmungen.",
+        "examples": [
+          {
+            "japanese": "この曲、歌詞がエモくて泣ける。",
+            "romaji": "Kono kyoku, kashi ga emokute nakeru.",
+            "german": "Der Text dieses Liedes ist so berührend, dass mir die Tränen kommen."
+          },
+          {
+            "japanese": "夕方の海の写真がエモい。",
+            "romaji": "Yūgata no umi no shashin ga emoi.",
+            "german": "Das Foto vom Meer am Abend ist richtig stimmungsvoll."
+          }
+        ],
+        "pitch": null
+      },
+      "5786": {
+        "word": "ワンチャン",
+        "reading": "ワンチャン",
+        "romaji": "wanchan",
+        "meaning": "vielleicht, mit etwas Glück; eine Chance",
+        "type": "Ausdruck",
+        "category": "Kommunikation",
+        "level": "N1",
+        "notes": "Jugendsprache, von englisch „one chance“. Genauso klingt ワンちゃん (Hündchen).",
+        "examples": [
+          {
+            "japanese": "今から走れば、ワンチャン間に合うかも。",
+            "romaji": "Ima kara hashireba, wanchan maniau kamo.",
+            "german": "Wenn wir jetzt rennen, schaffen wir es vielleicht noch."
+          },
+          {
+            "japanese": "まだワンチャンあるから、諦めないで。",
+            "romaji": "Mada wanchan aru kara, akiramenaide.",
+            "german": "Du hast noch eine Chance, gib nicht auf."
+          }
+        ],
+        "pitch": null
+      },
+      "5787": {
+        "word": "ドン引き",
+        "reading": "ドンびき",
+        "romaji": "donbiki",
+        "meaning": "Befremden, Fremdscham",
+        "type": "Nomen",
+        "category": "Gefühle",
+        "level": "N1",
+        "notes": "ドン引きする: befremdet oder entsetzt sein. Von 引く (zurückweichen).",
+        "examples": [
+          {
+            "japanese": "彼の冗談に、みんなドン引きした。",
+            "romaji": "Kare no jōdan ni, minna donbiki shita.",
+            "german": "Über seinen Witz waren alle entsetzt."
+          },
+          {
+            "japanese": "値段を聞いて、正直ドン引きだった。",
+            "romaji": "Nedan o kiite, shōjiki donbiki datta.",
+            "german": "Als ich den Preis hörte, war ich ehrlich gesagt entsetzt."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@193419902",
+            "patterns": [
+              0
+            ],
+            "finding": "ドン引き / ドンビキ; 名詞/普通名詞/サ変可能/*; *; *; lemma どん引き; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ドン引き",
+              "reading": "ドンびき",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "ドン引き as \"Befremden, Fremdscham\"."
+            }
+          }
+        ]
+      },
+      "5788": {
+        "word": "ぶっちゃけ",
+        "reading": "ぶっちゃけ",
+        "romaji": "butchake",
+        "meaning": "ehrlich gesagt, mal ganz offen",
+        "type": "Adverb",
+        "category": "Kommunikation",
+        "level": "N1",
+        "notes": "Umgangssprachlich, nicht gegenüber Vorgesetzten. Neutral: 正直に言うと.",
+        "examples": [
+          {
+            "japanese": "ぶっちゃけ、あの映画はつまらなかった。",
+            "romaji": "Butchake, ano eiga wa tsumaranakatta.",
+            "german": "Ehrlich gesagt war der Film langweilig."
+          },
+          {
+            "japanese": "給料は、ぶっちゃけいくらもらっているの？",
+            "romaji": "Kyūryō wa, butchake ikura moratte iru no?",
+            "german": "Mal ganz offen: Wie viel verdienst du?"
+          }
+        ],
+        "pitch": null
+      },
+      "5789": {
+        "word": "ドタキャン",
+        "reading": "ドタキャン",
+        "romaji": "dotakyan",
+        "meaning": "Absage in letzter Minute",
+        "type": "Nomen",
+        "category": "Kommunikation",
+        "level": "N1",
+        "notes": "Aus 土壇場 (letzter Moment) und キャンセル. Mit する.",
+        "examples": [
+          {
+            "japanese": "友達に飲み会をドタキャンされた。",
+            "romaji": "Tomodachi ni nomikai o dotakyan sareta.",
+            "german": "Ein Freund hat mir das Trinken in letzter Minute abgesagt."
+          },
+          {
+            "japanese": "体調が悪くて、デートをドタキャンしてしまった。",
+            "romaji": "Taichō ga warukute, dēto o dotakyan shite shimatta.",
+            "german": "Mir ging es nicht gut, und ich habe das Date kurzfristig abgesagt."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@192770115",
+            "patterns": [
+              0
+            ],
+            "finding": "ドタキャン / ドタキャン; 名詞/普通名詞/サ変可能/*; *; *; lemma どたキャン; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ドタキャン",
+              "reading": "ドタキャン",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "ドタキャン as \"Absage in letzter Minute\"."
+            }
+          }
+        ]
+      },
+      "5790": {
+        "word": "婚活",
+        "reading": "こんかつ",
+        "romaji": "konkatsu",
+        "meaning": "Partnersuche mit Heiratsabsicht",
+        "type": "Nomen",
+        "category": "Beziehungen",
+        "level": "N1",
+        "notes": "Kurz für 結婚活動, gebildet wie 就活 (Jobsuche). Mit する.",
+        "examples": [
+          {
+            "japanese": "三十歳になってから、婚活を始めた。",
+            "romaji": "Sanjussai ni natte kara, konkatsu o hajimeta.",
+            "german": "Mit dreißig habe ich angefangen, gezielt nach einem Ehepartner zu suchen."
+          },
+          {
+            "japanese": "婚活アプリで知り合った人と、来月会う予定だ。",
+            "romaji": "Konkatsu apuri de shiriatta hito to, raigetsu au yotei da.",
+            "german": "Nächsten Monat treffe ich jemanden, den ich über eine Heirats-App kennengelernt habe."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@125797771",
+            "patterns": [
+              0
+            ],
+            "finding": "婚活 / コンカツ; 名詞/普通名詞/一般/*; *; *; lemma 婚活; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "婚活",
+              "reading": "こんかつ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "婚活 as \"Partnersuche mit Heiratsabsicht\"."
+            }
+          }
+        ]
+      },
+      "5791": {
+        "word": "バツイチ",
+        "reading": "バツイチ",
+        "romaji": "batsuichi",
+        "meaning": "(einmal) geschieden",
+        "type": "Nomen",
+        "category": "Beziehungen",
+        "level": "N1",
+        "notes": "Nach dem Kreuz (バツ), mit dem früher im Familienregister der Name durchgestrichen wurde. Über andere gesagt kann es unhöflich wirken.",
+        "examples": [
+          {
+            "japanese": "彼はバツイチで、子どもが一人いる。",
+            "romaji": "Kare wa batsuichi de, kodomo ga hitori iru.",
+            "german": "Er ist geschieden und hat ein Kind."
+          },
+          {
+            "japanese": "私、実はバツイチなんです。",
+            "romaji": "Watashi, jitsu wa batsuichi na n desu.",
+            "german": "Ich bin übrigens geschieden."
+          }
+        ],
+        "pitch": 2,
+        "pitchVariants": [
+          4
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@220578447",
+            "patterns": [
+              2,
+              4
+            ],
+            "finding": "バツイチ / バツイチ; 名詞/普通名詞/一般/*; *; *; lemma ばつ一; aType 2,4. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "バツイチ",
+              "reading": "バツイチ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "バツイチ as \"(einmal) geschieden\"."
+            }
+          }
+        ]
+      },
+      "5792": {
+        "word": "推し活",
+        "reading": "おしかつ",
+        "romaji": "oshikatsu",
+        "meaning": "Fan-Aktivitäten für den Lieblingsstar",
+        "type": "Nomen",
+        "category": "Freizeit",
+        "level": "N1",
+        "notes": "推し ist der Liebling: ein Idol, Schauspieler oder eine Figur. Dazu gehören Konzerte, Fanartikel und Reisen.",
+        "examples": [
+          {
+            "japanese": "給料の半分は推し活に使っている。",
+            "romaji": "Kyūryō no hanbun wa oshikatsu ni tsukatte iru.",
+            "german": "Die Hälfte meines Gehalts gebe ich für meinen Lieblingsstar aus."
+          },
+          {
+            "japanese": "推し活の仲間と一緒に、コンサートへ行った。",
+            "romaji": "Oshikatsu no nakama to issho ni, konsāto e itta.",
+            "german": "Ich bin mit anderen Fans ins Konzert gegangen."
+          }
+        ],
+        "pitch": null
+      },
+      "5793": {
+        "word": "ぼっち",
+        "reading": "ぼっち",
+        "romaji": "botchi",
+        "meaning": "jemand ohne Anschluss, allein",
+        "type": "Nomen",
+        "category": "Gesellschaft",
+        "level": "N1",
+        "notes": "Kurz für 一人ぼっち. Jugendsprache, oft über sich selbst.",
+        "examples": [
+          {
+            "japanese": "昼休みは、いつもぼっちだ。",
+            "romaji": "Hiruyasumi wa, itsumo botchi da.",
+            "german": "In der Mittagspause bin ich immer allein."
+          },
+          {
+            "japanese": "クリスマスにぼっちなのは、私だけじゃない。",
+            "romaji": "Kurisumasu ni botchi na no wa, watashi dake ja nai.",
+            "german": "Ich bin nicht die Einzige, die an Weihnachten allein ist."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@246327471",
+            "patterns": [
+              1
+            ],
+            "finding": "ぼっち / ボッチ; 名詞/普通名詞/一般/*; *; *; lemma ぼっち; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ぼっち",
+              "reading": "ぼっち",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ぼっち as \"jemand ohne Anschluss, allein\"."
+            }
+          }
+        ]
+      },
+      "5794": {
+        "word": "パクる",
+        "reading": "パクる",
+        "romaji": "pakuru",
+        "meaning": "klauen; abkupfern",
+        "type": "Verb",
+        "category": "Handlung",
+        "level": "N1",
+        "notes": "Umgangssprachlich; neutral 盗む und 真似する. Das Plagiat heißt パクリ.",
+        "examples": [
+          {
+            "japanese": "この曲は、昔の歌をパクっただけだ。",
+            "romaji": "Kono kyoku wa, mukashi no uta o pakutta dake da.",
+            "german": "Dieses Stück ist nur von einem alten Lied abgekupfert."
+          },
+          {
+            "japanese": "誰かに傘をパクられた。",
+            "romaji": "Dareka ni kasa o pakurareta.",
+            "german": "Irgendjemand hat mir den Schirm geklaut."
+          }
+        ],
+        "pitch": 2,
+        "verbGroup": "godan",
+        "conjugation": {
+          "verbGroup": "godan",
+          "conjugationReading": "パクる",
+          "conjugationKind": "verb"
+        },
+        "conjugationKind": "verb",
+        "conjugationReading": "パクる",
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@221297449",
+            "patterns": [
+              2
+            ],
+            "finding": "パクる / パクル; 動詞/一般/*/*; 五段-ラ行; 終止形-一般; lemma ぱくる; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "パクる",
+              "reading": "パクる",
+              "grammaticalForm": "動詞/一般/*/*; 五段-ラ行; 終止形-一般",
+              "sense": "パクる as \"klauen; abkupfern\"."
+            }
+          }
+        ]
+      },
+      "5795": {
+        "word": "ガチ",
+        "reading": "ガチ",
+        "romaji": "gachi",
+        "meaning": "ernst gemeint, echt, richtig",
+        "type": "Adjektiv",
+        "category": "Eigenschaften",
+        "level": "N1",
+        "notes": "Jugendsprache, von ガチンコ (im Sumo ein nicht abgesprochener Kampf). ガチで: im Ernst, echt.",
+        "examples": [
+          {
+            "japanese": "ガチで怖かった。もう二度と行かない。",
+            "romaji": "Gachi de kowakatta. Mō nido to ikanai.",
+            "german": "Das war echt gruselig. Da gehe ich nie wieder hin."
+          },
+          {
+            "japanese": "彼は料理のことになるとガチだ。",
+            "romaji": "Kare wa ryōri no koto ni naru to gachi da.",
+            "german": "Wenn es ums Kochen geht, meint er es ernst."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@101423281",
+            "patterns": [
+              1
+            ],
+            "finding": "ガチ / ガチ; 名詞/普通名詞/一般/*; *; *; lemma がち; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ガチ",
+              "reading": "ガチ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ガチ as \"ernst gemeint, echt, richtig\"."
+            }
+          }
+        ]
+      },
+      "5796": {
+        "word": "爆睡",
+        "reading": "ばくすい",
+        "romaji": "bakusui",
+        "meaning": "Schlafen wie ein Stein",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N1",
+        "notes": "Umgangssprachlich, mit する. Neutral: ぐっすり眠る.",
+        "examples": [
+          {
+            "japanese": "疲れていたので、十時間も爆睡した。",
+            "romaji": "Tsukarete ita node, jūjikan mo bakusui shita.",
+            "german": "Ich war so müde, dass ich zehn Stunden wie ein Stein geschlafen habe."
+          },
+          {
+            "japanese": "子どもたちは、車の中で爆睡している。",
+            "romaji": "Kodomotachi wa, kuruma no naka de bakusui shite iru.",
+            "german": "Die Kinder schlafen im Auto tief und fest."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@220249049",
+            "patterns": [
+              0
+            ],
+            "finding": "爆睡 / バクスイ; 名詞/普通名詞/サ変可能/*; *; *; lemma 爆睡; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "爆睡",
+              "reading": "ばくすい",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "爆睡 as \"Schlafen wie ein Stein\"."
+            }
+          }
+        ]
+      },
+      "5797": {
+        "word": "ぼったくり",
+        "reading": "ぼったくり",
+        "romaji": "bottakuri",
+        "meaning": "Wucher, Abzocke",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N1",
+        "notes": "Umgangssprachlich. ぼったくりバー: Bar, die ihre Gäste abzockt.",
+        "examples": [
+          {
+            "japanese": "水が一本千円なんて、ぼったくりだ。",
+            "romaji": "Mizu ga ippon sen'en nante, bottakuri da.",
+            "german": "Tausend Yen für eine Flasche Wasser, das ist Wucher."
+          },
+          {
+            "japanese": "知らない人についていくと、ぼったくりにあうよ。",
+            "romaji": "Shiranai hito ni tsuite iku to, bottakuri ni au yo.",
+            "german": "Wenn du mit Fremden mitgehst, wirst du abgezockt."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@246313900",
+            "patterns": [
+              0
+            ],
+            "finding": "ぼったくり / ボッタクリ; 名詞/普通名詞/一般/*; *; *; lemma ぼったくり; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ぼったくり",
+              "reading": "ぼったくり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ぼったくり as \"Wucher, Abzocke\"."
+            }
+          }
+        ]
+      },
+      "5798": {
+        "word": "みぞれ",
+        "reading": "みぞれ",
+        "romaji": "mizore",
+        "meaning": "Schneeregen",
+        "type": "Nomen",
+        "category": "Wetter",
+        "level": "N1",
+        "notes": "Kanji 霙. In der Küche heißt so auch geriebener Rettich, etwa in みぞれ鍋.",
+        "examples": [
+          {
+            "japanese": "雨がみぞれに変わって、とても寒い。",
+            "romaji": "Ame ga mizore ni kawatte, totemo samui.",
+            "german": "Der Regen ist in Schneeregen übergegangen, und es ist sehr kalt."
+          },
+          {
+            "japanese": "今夜は、みぞれか雪が降るそうだ。",
+            "romaji": "Kon'ya wa, mizore ka yuki ga furu sō da.",
+            "german": "Heute Nacht soll es Schneeregen oder Schnee geben."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@255119953",
+            "patterns": [
+              0
+            ],
+            "finding": "みぞれ / ミゾレ; 名詞/普通名詞/一般/*; *; *; lemma 霙; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "みぞれ",
+              "reading": "みぞれ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "みぞれ as \"Schneeregen\"."
+            }
+          }
+        ]
+      },
+      "5799": {
+        "word": "ゲリラ豪雨",
+        "reading": "ゲリラごうう",
+        "romaji": "gerira gōu",
+        "meaning": "plötzlicher örtlicher Starkregen",
+        "type": "Nomen",
+        "category": "Wetter",
+        "level": "N1",
+        "notes": "Medienwort für kaum vorhersagbaren Starkregen im Sommer. Die Wetterbehörde sagt 局地的大雨.",
+        "examples": [
+          {
+            "japanese": "ゲリラ豪雨で、電車が止まってしまった。",
+            "romaji": "Gerira gōu de, densha ga tomatte shimatta.",
+            "german": "Wegen des plötzlichen Starkregens fuhren keine Züge mehr."
+          },
+          {
+            "japanese": "夏の夕方は、ゲリラ豪雨に気をつけてください。",
+            "romaji": "Natsu no yūgata wa, gerira gōu ni ki o tsukete kudasai.",
+            "german": "Achten Sie an Sommerabenden auf plötzlichen Starkregen."
+          }
+        ],
+        "pitch": null
+      },
+      "5800": {
+        "word": "熱帯夜",
+        "reading": "ねったいや",
+        "romaji": "nettaiya",
+        "meaning": "Tropennacht",
+        "type": "Nomen",
+        "category": "Wetter",
+        "level": "N1",
+        "notes": "In Japan eine Nacht mit mindestens 25 Grad; in Europa liegt die Grenze meist bei 20 Grad.",
+        "examples": [
+          {
+            "japanese": "昨夜も熱帯夜で、エアコンをつけたまま寝た。",
+            "romaji": "Sakuya mo nettaiya de, eakon o tsuketa mama neta.",
+            "german": "Auch letzte Nacht war es so heiß, dass ich mit Klimaanlage geschlafen habe."
+          },
+          {
+            "japanese": "東京では、熱帯夜が十日も続いている。",
+            "romaji": "Tōkyō de wa, nettaiya ga tōka mo tsuzuite iru.",
+            "german": "In Tokio gibt es seit zehn Tagen nur Tropennächte."
+          }
+        ],
+        "pitch": null
       }
     },
     "vocab-n5": {
@@ -273746,6 +274594,211 @@ window.VOCAB_CORRECTION_RULES = {
           "私達"
         ],
         "pitch": null
+      },
+      "1583": {
+        "word": "すき焼き",
+        "reading": "すきやき",
+        "romaji": "sukiyaki",
+        "meaning": "Sukiyaki (Rindfleisch und Gemüse in süßer Sojasoße)",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N5",
+        "notes": "Wird am Tisch in einem flachen Eisentopf gekocht und in rohes Ei getunkt. Gilt als Festessen.",
+        "examples": [
+          {
+            "japanese": "今日はお祝いだから、すき焼きにしよう。",
+            "romaji": "Kyō wa oiwai da kara, sukiyaki ni shiyō.",
+            "german": "Heute feiern wir, machen wir Sukiyaki."
+          },
+          {
+            "japanese": "すき焼きの肉は、生卵につけて食べます。",
+            "romaji": "Sukiyaki no niku wa, namatamago ni tsukete tabemasu.",
+            "german": "Das Fleisch beim Sukiyaki tunkt man in rohes Ei."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@146666482",
+            "patterns": [
+              0
+            ],
+            "finding": "すき焼き / スキヤキ; 名詞/普通名詞/一般/*; *; *; lemma すき焼き; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "すき焼き",
+              "reading": "すきやき",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "すき焼き as \"Sukiyaki (Rindfleisch und Gemüse in süßer Sojasoße)\"."
+            }
+          }
+        ]
+      },
+      "1584": {
+        "word": "Tシャツ",
+        "reading": "ティーシャツ",
+        "romaji": "tīshatsu",
+        "meaning": "T-Shirt",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N5",
+        "notes": "Langärmelig heißt es 長袖Tシャツ oder kurz ロンT.",
+        "examples": [
+          {
+            "japanese": "暑いから、Tシャツ一枚で十分だ。",
+            "romaji": "Atsui kara, tīshatsu ichimai de jūbun da.",
+            "german": "Es ist so warm, dass ein T-Shirt reicht."
+          },
+          {
+            "japanese": "このTシャツのMサイズはありますか。",
+            "romaji": "Kono tīshatsu no emu saizu wa arimasu ka?",
+            "german": "Haben Sie dieses T-Shirt in Größe M?"
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92244033 of Tシャツ, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=T%E3%82%B7%E3%83%A3%E3%83%84&oldid=92244033#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for ティーシャツ gives 0 cited from DJR.",
+            "match": {
+              "word": "Tシャツ",
+              "reading": "ティーシャツ",
+              "grammaticalForm": "Noun",
+              "sense": "Tシャツ as \"T-Shirt\"."
+            }
+          }
+        ]
+      },
+      "1585": {
+        "word": "ATM",
+        "reading": "エーティーエム",
+        "romaji": "ētīemu",
+        "meaning": "Geldautomat",
+        "type": "Nomen",
+        "category": "Finanzen",
+        "level": "N5",
+        "notes": "Steht in Banken und Konbinis; außerhalb der Bankzeiten kostet das Abheben oft eine Gebühr. Ausländische Karten nehmen vor allem die Automaten von セブン銀行 und der Post.",
+        "examples": [
+          {
+            "japanese": "この近くにATMはありますか。",
+            "romaji": "Kono chikaku ni ētīemu wa arimasu ka?",
+            "german": "Gibt es hier in der Nähe einen Geldautomaten?"
+          },
+          {
+            "japanese": "コンビニのATMでお金を下ろした。",
+            "romaji": "Konbini no ētīemu de okane o oroshita.",
+            "german": "Ich habe am Automaten im Konbini Geld abgehoben."
+          }
+        ],
+        "pitch": 5,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 93740088 of ATM, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=ATM&oldid=93740088#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              5
+            ],
+            "finding": "Japanese section: {{ja-pron}} for エーティーエム gives 5 cited from DJR.",
+            "match": {
+              "word": "ATM",
+              "reading": "エーティーエム",
+              "grammaticalForm": "Noun",
+              "sense": "ATM as \"Geldautomat\"."
+            }
+          }
+        ]
+      },
+      "1586": {
+        "word": "市役所",
+        "reading": "しやくしょ",
+        "romaji": "shiyakusho",
+        "meaning": "Rathaus, Stadtverwaltung",
+        "type": "Nomen",
+        "category": "Verwaltung",
+        "level": "N5",
+        "notes": "In den Tokioter Bezirken 区役所. Hier meldet man seine Adresse und den Umzug.",
+        "examples": [
+          {
+            "japanese": "引っ越したら、市役所で手続きをしなければなりません。",
+            "romaji": "Hikkoshitara, shiyakusho de tetsuzuki o shinakereba narimasen.",
+            "german": "Nach einem Umzug muss man sich bei der Stadtverwaltung ummelden."
+          },
+          {
+            "japanese": "市役所は土日が休みだ。",
+            "romaji": "Shiyakusho wa donichi ga yasumi da.",
+            "german": "Das Rathaus ist am Wochenende geschlossen."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92161034 of 市役所, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E5%B8%82%E5%BD%B9%E6%89%80&oldid=92161034#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+            "patterns": [
+              2
+            ],
+            "finding": "Japanese section: {{ja-pron}} for しやくしょ gives 2 cited from NHK.",
+            "match": {
+              "word": "市役所",
+              "reading": "しやくしょ",
+              "grammaticalForm": "Noun",
+              "sense": "市役所 as \"Rathaus, Stadtverwaltung\"."
+            }
+          }
+        ]
+      },
+      "1587": {
+        "word": "ホームシック",
+        "reading": "ホームシック",
+        "romaji": "hōmu shikku",
+        "meaning": "Heimweh",
+        "type": "Nomen",
+        "category": "Gefühle",
+        "level": "N5",
+        "notes": "ホームシックになる: Heimweh bekommen.",
+        "examples": [
+          {
+            "japanese": "留学して一か月で、ホームシックになった。",
+            "romaji": "Ryūgaku shite ikkagetsu de, hōmu shikku ni natta.",
+            "german": "Nach einem Monat im Auslandsstudium bekam ich Heimweh."
+          },
+          {
+            "japanese": "母の声を聞くと、ホームシックになりそうだ。",
+            "romaji": "Haha no koe o kiku to, hōmu shikku ni narisō da.",
+            "german": "Wenn ich die Stimme meiner Mutter höre, bekomme ich fast Heimweh."
+          }
+        ],
+        "pitch": 4,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@245886754",
+            "patterns": [
+              4
+            ],
+            "finding": "ホームシック / ホームシック; 名詞/普通名詞/一般/*; *; *; lemma ホームシック-homesick; aType 4. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ホームシック",
+              "reading": "ホームシック",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ホームシック as \"Heimweh\"."
+            }
+          }
+        ]
       }
     },
     "vocab-n4": {
@@ -337618,6 +338671,660 @@ window.VOCAB_CORRECTION_RULES = {
               "reading": "チューリップ",
               "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
               "sense": "チューリップ as \"Tulpe\"."
+            }
+          }
+        ]
+      },
+      "1682": {
+        "word": "にんにく",
+        "reading": "にんにく",
+        "romaji": "ninniku",
+        "meaning": "Knoblauch",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N4",
+        "notes": "Oft in Katakana: ニンニク. Eine Zehe heißt 一片（ひとかけ）, auf Speisekarten steht auch ガーリック (ガーリックトースト).",
+        "examples": [
+          {
+            "japanese": "にんにくを細かく切って、油で炒めます。",
+            "romaji": "Ninniku o komakaku kitte, abura de itamemasu.",
+            "german": "Knoblauch fein hacken und in Öl anbraten."
+          },
+          {
+            "japanese": "すみません、にんにく抜きでお願いします。",
+            "romaji": "Sumimasen, ninniku nuki de onegai shimasu.",
+            "german": "Entschuldigung, bitte ohne Knoblauch."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@202897330",
+            "patterns": [
+              0
+            ],
+            "finding": "にんにく / ニンニク; 名詞/普通名詞/一般/*; *; *; lemma 大蒜; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "にんにく",
+              "reading": "にんにく",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "にんにく as \"Knoblauch\"."
+            }
+          }
+        ]
+      },
+      "1683": {
+        "word": "メロン",
+        "reading": "メロン",
+        "romaji": "meron",
+        "meaning": "Melone (Zucker- oder Netzmelone)",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N4",
+        "notes": "Meint nie die Wassermelone, die すいか heißt. Edle Netzmelonen sind ein teures Geschenk. メロンパン hat seinen Namen vom Aussehen, nicht vom Geschmack.",
+        "examples": [
+          {
+            "japanese": "お見舞いに高いメロンをもらった。",
+            "romaji": "Omimai ni takai meron o moratta.",
+            "german": "Zum Krankenbesuch habe ich eine teure Melone bekommen."
+          },
+          {
+            "japanese": "デザートはメロンとアイスクリーム、どちらにしますか。",
+            "romaji": "Dezāto wa meron to aisukurīmu, dochira ni shimasu ka?",
+            "german": "Was nehmen Sie als Nachtisch, Melone oder Eis?"
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@261930502",
+            "patterns": [
+              1
+            ],
+            "finding": "メロン / メロン; 名詞/普通名詞/一般/*; *; *; lemma メロン-melon; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "メロン",
+              "reading": "メロン",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "メロン as \"Melone (Zucker- oder Netzmelone)\"."
+            }
+          }
+        ]
+      },
+      "1684": {
+        "word": "ソーセージ",
+        "reading": "ソーセージ",
+        "romaji": "sōsēji",
+        "meaning": "Wurst, Würstchen",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N4",
+        "notes": "Kleine Würstchen heißen oft ウインナー, lange フランクフルト.",
+        "examples": [
+          {
+            "japanese": "ドイツはソーセージとビールで有名です。",
+            "romaji": "Doitsu wa sōsēji to bīru de yūmei desu.",
+            "german": "Deutschland ist für Wurst und Bier bekannt."
+          },
+          {
+            "japanese": "朝ご飯に卵とソーセージを焼いた。",
+            "romaji": "Asagohan ni tamago to sōsēji o yaita.",
+            "german": "Zum Frühstück habe ich Eier und Würstchen gebraten."
+          }
+        ],
+        "pitch": 1,
+        "pitchVariants": [
+          3
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@157664923",
+            "patterns": [
+              1,
+              3
+            ],
+            "finding": "ソーセージ / ソーセージ; 名詞/普通名詞/一般/*; *; *; lemma ソーセージ-sausage; aType 1,3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ソーセージ",
+              "reading": "ソーセージ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ソーセージ as \"Wurst, Würstchen\"."
+            }
+          }
+        ]
+      },
+      "1685": {
+        "word": "食パン",
+        "reading": "しょくパン",
+        "romaji": "shokupan",
+        "meaning": "Toastbrot, Kastenweißbrot",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N4",
+        "notes": "Wird nach Scheiben pro Laib verkauft: 六枚切り (sechs Scheiben) ist dünner als 四枚切り. Das ganze Kastenbrot zählt man mit 斤.",
+        "examples": [
+          {
+            "japanese": "毎朝、食パンを二枚焼いて食べます。",
+            "romaji": "Maiasa, shokupan o nimai yaite tabemasu.",
+            "german": "Jeden Morgen toaste ich zwei Scheiben Brot."
+          },
+          {
+            "japanese": "この食パンは、そのまま食べても柔らかい。",
+            "romaji": "Kono shokupan wa, sono mama tabete mo yawarakai.",
+            "german": "Dieses Toastbrot ist auch ungetoastet weich."
+          }
+        ],
+        "pitch": 0,
+        "pitchVariants": [
+          3
+        ],
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 96077689 of 食パン, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E9%A3%9F%E3%83%91%E3%83%B3&oldid=96077689#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+            "patterns": [
+              0,
+              3
+            ],
+            "finding": "Japanese section: {{ja-pron}} for しょくパン gives 0 cited from DJR, NHK; 3 cited from DJR.",
+            "match": {
+              "word": "食パン",
+              "reading": "しょくパン",
+              "grammaticalForm": "Noun",
+              "sense": "食パン as \"Toastbrot, Kastenweißbrot\"."
+            }
+          }
+        ]
+      },
+      "1686": {
+        "word": "コーラ",
+        "reading": "コーラ",
+        "romaji": "kōra",
+        "meaning": "Cola",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N4",
+        "notes": "Bekannte Marken: コカ・コーラ und ペプシ.",
+        "examples": [
+          {
+            "japanese": "ハンバーガーとコーラを注文しました。",
+            "romaji": "Hanbāgā to kōra o chūmon shimashita.",
+            "german": "Ich habe einen Hamburger und eine Cola bestellt."
+          },
+          {
+            "japanese": "寝る前にコーラを飲むと、眠れなくなるよ。",
+            "romaji": "Neru mae ni kōra o nomu to, nemurenaku naru yo.",
+            "german": "Wenn du vor dem Schlafen Cola trinkst, kannst du nicht einschlafen."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@126198505",
+            "patterns": [
+              1
+            ],
+            "finding": "コーラ / コーラ; 名詞/普通名詞/一般/*; *; *; lemma コーラ-cola; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "コーラ",
+              "reading": "コーラ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "コーラ as \"Cola\"."
+            }
+          }
+        ]
+      },
+      "1687": {
+        "word": "パン屋",
+        "reading": "パンや",
+        "romaji": "pan'ya",
+        "meaning": "Bäckerei; Bäcker",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N4",
+        "notes": "Man nimmt ein Tablett und eine Zange und bedient sich selbst. Höflich oder freundlich パン屋さん.",
+        "examples": [
+          {
+            "japanese": "駅前のパン屋は、朝六時から開いています。",
+            "romaji": "Ekimae no pan'ya wa, asa rokuji kara aite imasu.",
+            "german": "Die Bäckerei vor dem Bahnhof hat ab sechs Uhr morgens geöffnet."
+          },
+          {
+            "japanese": "妹は将来、パン屋になりたいと言っている。",
+            "romaji": "Imōto wa shōrai, pan'ya ni naritai to itte iru.",
+            "german": "Meine kleine Schwester sagt, sie möchte später Bäckerin werden."
+          }
+        ],
+        "pitch": null
+      },
+      "1688": {
+        "word": "リュック",
+        "reading": "リュック",
+        "romaji": "ryukku",
+        "meaning": "Rucksack",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N4",
+        "notes": "Kurz für リュックサック, vom deutschen Wort „Rucksack“. In vollen Zügen trägt man ihn vor dem Bauch oder in der Hand.",
+        "examples": [
+          {
+            "japanese": "リュックに水とお弁当を入れて、山に登った。",
+            "romaji": "Ryukku ni mizu to obentō o irete, yama ni nobotta.",
+            "german": "Mit Wasser und Bento im Rucksack bin ich auf den Berg gestiegen."
+          },
+          {
+            "japanese": "電車の中では、リュックを前に持ってください。",
+            "romaji": "Densha no naka de wa, ryukku o mae ni motte kudasai.",
+            "german": "Bitte tragen Sie Rucksäcke im Zug vor dem Körper."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@278815211",
+            "patterns": [
+              1
+            ],
+            "finding": "リュック / リュック; 名詞/普通名詞/一般/*; *; *; lemma リュック-rucksack; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "リュック",
+              "reading": "リュック",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "リュック as \"Rucksack\"."
+            }
+          }
+        ]
+      },
+      "1689": {
+        "word": "洗濯物",
+        "reading": "せんたくもの",
+        "romaji": "sentakumono",
+        "meaning": "Wäsche (zum Waschen oder Trocknen)",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N4",
+        "notes": "Meint die Kleidungsstücke; der Vorgang ist 洗濯. 洗濯物を干す: Wäsche aufhängen, 洗濯物をたたむ: Wäsche zusammenlegen.",
+        "examples": [
+          {
+            "japanese": "雨が降りそうだから、洗濯物を中に入れて。",
+            "romaji": "Ame ga furisō da kara, sentakumono o naka ni irete.",
+            "german": "Es sieht nach Regen aus, hol die Wäsche rein."
+          },
+          {
+            "japanese": "一人暮らしでも、洗濯物はけっこうたまる。",
+            "romaji": "Hitorigurashi demo, sentakumono wa kekkō tamaru.",
+            "german": "Auch wenn man allein wohnt, sammelt sich einiges an Wäsche an."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 95847706 of 洗濯物, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E6%B4%97%E6%BF%AF%E7%89%A9&oldid=95847706#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin 4th ed. (DJR4), NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16), Shin Meikai Kokugo Jiten 8th ed. (SMK8)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for せんたくもの gives 0 cited from DJR4, NHK16, SMK8.",
+            "match": {
+              "word": "洗濯物",
+              "reading": "せんたくもの",
+              "grammaticalForm": "Noun",
+              "sense": "洗濯物 as \"Wäsche (zum Waschen oder Trocknen)\"."
+            }
+          }
+        ]
+      },
+      "1690": {
+        "word": "ぬいぐるみ",
+        "reading": "ぬいぐるみ",
+        "romaji": "nuigurumi",
+        "meaning": "Stofftier, Kuscheltier",
+        "type": "Nomen",
+        "category": "Freizeit",
+        "level": "N4",
+        "notes": "Von 縫う (nähen) und くるむ (einhüllen). Das große Kostüm eines Maskottchens heißt meist 着ぐるみ.",
+        "examples": [
+          {
+            "japanese": "娘はクマのぬいぐるみと一緒に寝ている。",
+            "romaji": "Musume wa kuma no nuigurumi to issho ni nete iru.",
+            "german": "Meine Tochter schläft mit ihrem Teddybären."
+          },
+          {
+            "japanese": "ゲームセンターで大きなぬいぐるみを取った。",
+            "romaji": "Gēmu sentā de ōkina nuigurumi o totta.",
+            "german": "In der Spielhalle habe ich ein großes Stofftier gewonnen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@203049719",
+            "patterns": [
+              0
+            ],
+            "finding": "ぬいぐるみ / ヌイグルミ; 名詞/普通名詞/一般/*; *; *; lemma 縫い包み; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ぬいぐるみ",
+              "reading": "ぬいぐるみ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ぬいぐるみ as \"Stofftier, Kuscheltier\"."
+            }
+          }
+        ]
+      },
+      "1691": {
+        "word": "スニーカー",
+        "reading": "スニーカー",
+        "romaji": "sunīkā",
+        "meaning": "Turnschuhe, Sneaker",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N4",
+        "notes": "Für die Straße. Schuhe speziell für den Sport heißen 運動靴 oder ランニングシューズ.",
+        "examples": [
+          {
+            "japanese": "たくさん歩くから、スニーカーを履いてきて。",
+            "romaji": "Takusan aruku kara, sunīkā o haite kite.",
+            "german": "Wir laufen viel, zieh also Turnschuhe an."
+          },
+          {
+            "japanese": "白いスニーカーはすぐに汚れる。",
+            "romaji": "Shiroi sunīkā wa sugu ni yogoreru.",
+            "german": "Weiße Sneaker werden schnell schmutzig."
+          }
+        ],
+        "pitch": 2,
+        "pitchVariants": [
+          0
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@148799049",
+            "patterns": [
+              2,
+              0
+            ],
+            "finding": "スニーカー / スニーカー; 名詞/普通名詞/一般/*; *; *; lemma スニーカー-sneaker; aType 2,0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "スニーカー",
+              "reading": "スニーカー",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "スニーカー as \"Turnschuhe, Sneaker\"."
+            }
+          }
+        ]
+      },
+      "1692": {
+        "word": "化粧品",
+        "reading": "けしょうひん",
+        "romaji": "keshōhin",
+        "meaning": "Kosmetik, Schminke",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N4",
+        "notes": "Die Produkte. Das Schminken selbst ist 化粧 oder メイク.",
+        "examples": [
+          {
+            "japanese": "化粧品売り場はデパートの一階にあります。",
+            "romaji": "Keshōhin uriba wa depāto no ikkai ni arimasu.",
+            "german": "Die Kosmetikabteilung ist im Erdgeschoss des Kaufhauses."
+          },
+          {
+            "japanese": "韓国の化粧品は、安くて人気がある。",
+            "romaji": "Kankoku no keshōhin wa, yasukute ninki ga aru.",
+            "german": "Koreanische Kosmetik ist günstig und beliebt."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 95950319 of 化粧品, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E5%8C%96%E7%B2%A7%E5%93%81&oldid=95950319#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for けしょうひん gives 0 cited from DJR, NHK.",
+            "match": {
+              "word": "化粧品",
+              "reading": "けしょうひん",
+              "grammaticalForm": "Noun",
+              "sense": "化粧品 as \"Kosmetik, Schminke\"."
+            }
+          }
+        ]
+      },
+      "1693": {
+        "word": "乗り遅れる",
+        "reading": "のりおくれる",
+        "romaji": "noriokureru",
+        "meaning": "(Zug, Bus, Flug) verpassen; den Anschluss verlieren",
+        "type": "Verb",
+        "category": "Verkehr",
+        "level": "N4",
+        "notes": "Mit に: バスに乗り遅れる. Übertragen: 時代に乗り遅れる (nicht mit der Zeit gehen).",
+        "examples": [
+          {
+            "japanese": "急がないと、終電に乗り遅れるよ。",
+            "romaji": "Isoganai to, shūden ni noriokureru yo.",
+            "german": "Wenn wir uns nicht beeilen, verpassen wir die letzte Bahn."
+          },
+          {
+            "japanese": "あの会社は、スマホの流行に乗り遅れた。",
+            "romaji": "Ano kaisha wa, sumaho no ryūkō ni noriokureta.",
+            "german": "Diese Firma hat den Smartphone-Trend verschlafen."
+          }
+        ],
+        "pitch": null,
+        "verbGroup": "ichidan",
+        "conjugation": {
+          "verbGroup": "ichidan",
+          "conjugationReading": "のりおくれる",
+          "conjugationKind": "verb"
+        },
+        "conjugationKind": "verb",
+        "conjugationReading": "のりおくれる"
+      },
+      "1694": {
+        "word": "電話番号",
+        "reading": "でんわばんごう",
+        "romaji": "denwa bangō",
+        "meaning": "Telefonnummer",
+        "type": "Nomen",
+        "category": "Kommunikation",
+        "level": "N4",
+        "notes": "Man liest Ziffer für Ziffer und spricht den Bindestrich als の: 03の1234の5678.",
+        "examples": [
+          {
+            "japanese": "電話番号を教えていただけますか。",
+            "romaji": "Denwa bangō o oshiete itadakemasu ka?",
+            "german": "Könnten Sie mir Ihre Telefonnummer geben?"
+          },
+          {
+            "japanese": "ここに名前と電話番号を書いてください。",
+            "romaji": "Koko ni namae to denwa bangō o kaite kudasai.",
+            "german": "Schreiben Sie hier bitte Ihren Namen und Ihre Telefonnummer hin."
+          }
+        ],
+        "pitch": 4,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92267464 of 電話番号, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7&oldid=92267464#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16)",
+            "patterns": [
+              4
+            ],
+            "finding": "Japanese section: {{ja-pron}} for でんわばんごう gives 4 cited from DJR, NHK16.",
+            "match": {
+              "word": "電話番号",
+              "reading": "でんわばんごう",
+              "grammaticalForm": "Noun",
+              "sense": "電話番号 as \"Telefonnummer\"."
+            }
+          }
+        ]
+      },
+      "1695": {
+        "word": "じゃあね",
+        "reading": "じゃあね",
+        "romaji": "jā ne",
+        "meaning": "Tschüss, bis dann",
+        "type": "Ausdruck",
+        "category": "Kommunikation",
+        "level": "N4",
+        "notes": "Unter Freunden und in der Familie. Im Büro sagt man お先に失礼します.",
+        "examples": [
+          {
+            "japanese": "じゃあね、また明日。",
+            "romaji": "Jā ne, mata ashita.",
+            "german": "Tschüss, bis morgen!"
+          },
+          {
+            "japanese": "もう電車が来たから、行くね。じゃあね。",
+            "romaji": "Mō densha ga kita kara, iku ne. Jā ne.",
+            "german": "Meine Bahn ist da, ich muss los. Tschüss!"
+          }
+        ],
+        "pitch": null
+      },
+      "1696": {
+        "word": "またね",
+        "reading": "またね",
+        "romaji": "mata ne",
+        "meaning": "Bis bald, bis dann",
+        "type": "Ausdruck",
+        "category": "Kommunikation",
+        "level": "N4",
+        "notes": "Unter Freunden und in der Familie. Etwas förmlicher: では、また.",
+        "examples": [
+          {
+            "japanese": "今日は楽しかった！またね。",
+            "romaji": "Kyō wa tanoshikatta! Mata ne.",
+            "german": "Das war schön heute! Bis bald."
+          },
+          {
+            "japanese": "またね。家に着いたら連絡して。",
+            "romaji": "Mata ne. Ie ni tsuitara renraku shite.",
+            "german": "Bis dann. Melde dich, wenn du zu Hause bist."
+          }
+        ],
+        "pitch": null
+      },
+      "1697": {
+        "word": "誰でも",
+        "reading": "だれでも",
+        "romaji": "dare demo",
+        "meaning": "jeder (egal wer)",
+        "type": "Ausdruck",
+        "category": "Menschen",
+        "level": "N4",
+        "notes": "Bejaht. „Niemand“ ist 誰も mit Verneinung: 誰もいない.",
+        "examples": [
+          {
+            "japanese": "このイベントは、誰でも参加できます。",
+            "romaji": "Kono ibento wa, dare demo sanka dekimasu.",
+            "german": "An dieser Veranstaltung kann jeder teilnehmen."
+          },
+          {
+            "japanese": "失敗は誰でもするものだ。",
+            "romaji": "Shippai wa dare demo suru mono da.",
+            "german": "Fehler macht jeder."
+          }
+        ],
+        "pitch": null
+      },
+      "1698": {
+        "word": "誰も",
+        "reading": "だれも",
+        "romaji": "dare mo",
+        "meaning": "niemand (mit Verneinung)",
+        "type": "Ausdruck",
+        "category": "Menschen",
+        "level": "N4",
+        "notes": "Das Verb ist immer verneint. Dagegen heißt 誰もが „alle“.",
+        "examples": [
+          {
+            "japanese": "教室には誰もいなかった。",
+            "romaji": "Kyōshitsu ni wa dare mo inakatta.",
+            "german": "Im Klassenzimmer war niemand."
+          },
+          {
+            "japanese": "その話は、誰も信じてくれない。",
+            "romaji": "Sono hanashi wa, dare mo shinjite kurenai.",
+            "german": "Diese Geschichte glaubt mir niemand."
+          }
+        ],
+        "pitch": null
+      },
+      "1699": {
+        "word": "科学者",
+        "reading": "かがくしゃ",
+        "romaji": "kagakusha",
+        "meaning": "Naturwissenschaftler, Wissenschaftler",
+        "type": "Nomen",
+        "category": "Beruf",
+        "level": "N4",
+        "notes": "Klingt genauso wie 化学者 (Chemiker). Forschende aller Fächer: 研究者.",
+        "examples": [
+          {
+            "japanese": "子どものころの夢は、科学者になることだった。",
+            "romaji": "Kodomo no koro no yume wa, kagakusha ni naru koto datta.",
+            "german": "Als Kind träumte ich davon, Wissenschaftler zu werden."
+          },
+          {
+            "japanese": "世界中の科学者が、この問題を研究している。",
+            "romaji": "Sekaijū no kagakusha ga, kono mondai o kenkyū shite iru.",
+            "german": "Wissenschaftler auf der ganzen Welt erforschen dieses Problem."
+          }
+        ],
+        "pitch": 2,
+        "pitchVariants": [
+          3
+        ],
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92249461 of 科学者, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E7%A7%91%E5%AD%A6%E8%80%85&oldid=92249461#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK), Shin Meikai Kokugo Jiten 5th ed. (SMK5)",
+            "patterns": [
+              2,
+              3
+            ],
+            "finding": "Japanese section: {{ja-pron}} for かがくしゃ gives 2 cited from DJR, NHK; 3 cited from DJR, SMK5.",
+            "match": {
+              "word": "科学者",
+              "reading": "かがくしゃ",
+              "grammaticalForm": "Noun",
+              "sense": "科学者 as \"Naturwissenschaftler, Wissenschaftler\"."
             }
           }
         ]
@@ -518439,6 +520146,3427 @@ window.VOCAB_CORRECTION_RULES = {
           }
         ],
         "pitch": null
+      },
+      "4646": {
+        "word": "もやし",
+        "reading": "もやし",
+        "romaji": "moyashi",
+        "meaning": "Sojasprossen, Mungbohnensprossen",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Preiswertes Alltagsgemüse, typisch in Ramen und Pfannengerichten.",
+        "examples": [
+          {
+            "japanese": "もやしは安くて、いろいろな料理に使える。",
+            "romaji": "Moyashi wa yasukute, iroiro na ryōri ni tsukaeru.",
+            "german": "Sojasprossen sind billig und lassen sich für viele Gerichte verwenden."
+          },
+          {
+            "japanese": "ラーメンにもやしをたくさん入れてもらった。",
+            "romaji": "Rāmen ni moyashi o takusan irete moratta.",
+            "german": "Ich habe mir viele Sojasprossen in die Ramen tun lassen."
+          }
+        ],
+        "pitch": 3,
+        "pitchVariants": [
+          0
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@266172853",
+            "patterns": [
+              3,
+              0
+            ],
+            "finding": "もやし / モヤシ; 名詞/普通名詞/一般/*; *; *; lemma 萌やし; aType 3,0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "もやし",
+              "reading": "もやし",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "もやし as \"Sojasprossen, Mungbohnensprossen\"."
+            }
+          }
+        ]
+      },
+      "4647": {
+        "word": "ピーマン",
+        "reading": "ピーマン",
+        "romaji": "pīman",
+        "meaning": "grüne Paprika",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Meint die kleine grüne Sorte. Die großen roten und gelben heißen パプリカ. Gilt als typisches Gemüse, das Kinder nicht mögen.",
+        "examples": [
+          {
+            "japanese": "うちの子はピーマンが嫌いで、いつも残します。",
+            "romaji": "Uchi no ko wa pīman ga kirai de, itsumo nokoshimasu.",
+            "german": "Unser Kind mag keine grüne Paprika und lässt sie immer liegen."
+          },
+          {
+            "japanese": "ピーマンの種を取って、半分に切ってください。",
+            "romaji": "Pīman no tane o totte, hanbun ni kitte kudasai.",
+            "german": "Bitte entfernen Sie die Kerne der Paprika und halbieren Sie sie."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@230272857",
+            "patterns": [
+              1
+            ],
+            "finding": "ピーマン / ピーマン; 名詞/普通名詞/一般/*; *; *; lemma ピーマン-piment; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ピーマン",
+              "reading": "ピーマン",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ピーマン as \"grüne Paprika\"."
+            }
+          }
+        ]
+      },
+      "4648": {
+        "word": "ほうれん草",
+        "reading": "ほうれんそう",
+        "romaji": "hōrensō",
+        "meaning": "Spinat",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Klingt genauso wie die Merkformel 報・連・相 (ほうれんそう) aus dem Büro: 報告, 連絡, 相談 (berichten, informieren, sich absprechen).",
+        "examples": [
+          {
+            "japanese": "ほうれん草は鉄分が多いと言われている。",
+            "romaji": "Hōrensō wa tetsubun ga ōi to iwarete iru.",
+            "german": "Man sagt, Spinat enthalte viel Eisen."
+          },
+          {
+            "japanese": "ゆでたほうれん草に、しょうゆを少しかけて食べた。",
+            "romaji": "Yudeta hōrensō ni, shōyu o sukoshi kakete tabeta.",
+            "german": "Ich habe gekochten Spinat mit etwas Sojasoße gegessen."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92248001 of 菠薐草, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E8%8F%A0%E8%96%90%E8%8D%89&oldid=92248001#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              3
+            ],
+            "finding": "Japanese section: {{ja-pron}} for ほうれんそう gives 3 cited from DJR.",
+            "match": {
+              "word": "ほうれん草",
+              "reading": "ほうれんそう",
+              "grammaticalForm": "Noun",
+              "sense": "ほうれん草 as \"Spinat\"."
+            }
+          }
+        ]
+      },
+      "4649": {
+        "word": "ブロッコリー",
+        "reading": "ブロッコリー",
+        "romaji": "burokkorī",
+        "meaning": "Brokkoli",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Zählt man mit 株 (ein ganzer Kopf) oder 房 (ein Röschen).",
+        "examples": [
+          {
+            "japanese": "ブロッコリーは三分ぐらいゆでるとおいしいです。",
+            "romaji": "Burokkorī wa sanpun gurai yuderu to oishii desu.",
+            "german": "Brokkoli schmeckt gut, wenn man ihn etwa drei Minuten kocht."
+          },
+          {
+            "japanese": "お弁当の緑色は、だいたいブロッコリーだ。",
+            "romaji": "Obentō no midoriiro wa, daitai burokkorī da.",
+            "german": "Das Grün im Bento ist meistens Brokkoli."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@240000593",
+            "patterns": [
+              2
+            ],
+            "finding": "ブロッコリー / ブロッコリー; 名詞/普通名詞/一般/*; *; *; lemma ブロッコリー-broccoli; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ブロッコリー",
+              "reading": "ブロッコリー",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ブロッコリー as \"Brokkoli\"."
+            }
+          }
+        ]
+      },
+      "4650": {
+        "word": "アボカド",
+        "reading": "アボカド",
+        "romaji": "abokado",
+        "meaning": "Avocado",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Oft als アボガド mit ガ gesprochen und geschrieben; richtig ist アボカド.",
+        "examples": [
+          {
+            "japanese": "このアボカドはまだ硬いから、明日食べよう。",
+            "romaji": "Kono abokado wa mada katai kara, ashita tabeyō.",
+            "german": "Diese Avocado ist noch hart, essen wir sie morgen."
+          },
+          {
+            "japanese": "サーモンとアボカドの丼を注文した。",
+            "romaji": "Sāmon to abokado no donburi o chūmon shita.",
+            "german": "Ich habe eine Reisschale mit Lachs und Avocado bestellt."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@46074410",
+            "patterns": [
+              0
+            ],
+            "finding": "アボカド / アボカド; 名詞/普通名詞/一般/*; *; *; lemma アボカド-avocado; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "アボカド",
+              "reading": "アボカド",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "アボカド as \"Avocado\"."
+            }
+          }
+        ]
+      },
+      "4651": {
+        "word": "さつまいも",
+        "reading": "さつまいも",
+        "romaji": "satsumaimo",
+        "meaning": "Süßkartoffel",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Benannt nach 薩摩, dem alten Namen der Gegend um Kagoshima. Im Ofen oder auf heißen Steinen gebacken heißt sie 焼き芋.",
+        "examples": [
+          {
+            "japanese": "秋になると、さつまいものお菓子が増える。",
+            "romaji": "Aki ni naru to, satsumaimo no okashi ga fueru.",
+            "german": "Im Herbst gibt es mehr Süßigkeiten aus Süßkartoffeln."
+          },
+          {
+            "japanese": "幼稚園の遠足で、さつまいもを掘った。",
+            "romaji": "Yōchien no ensoku de, satsumaimo o hotta.",
+            "german": "Beim Kindergartenausflug haben wir Süßkartoffeln ausgegraben."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92273272 of 薩摩芋, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E8%96%A9%E6%91%A9%E8%8A%8B&oldid=92273272#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for さつまいも gives 0 cited from DJR.",
+            "match": {
+              "word": "さつまいも",
+              "reading": "さつまいも",
+              "grammaticalForm": "Noun",
+              "sense": "さつまいも as \"Süßkartoffel\"."
+            }
+          }
+        ]
+      },
+      "4652": {
+        "word": "キウイ",
+        "reading": "キウイ",
+        "romaji": "kiui",
+        "meaning": "Kiwi (Frucht)",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Kurz für キウイフルーツ. Der Vogel heißt ebenfalls キウイ.",
+        "examples": [
+          {
+            "japanese": "キウイを半分に切って、スプーンで食べます。",
+            "romaji": "Kiui o hanbun ni kitte, supūn de tabemasu.",
+            "german": "Man halbiert die Kiwi und isst sie mit dem Löffel."
+          },
+          {
+            "japanese": "朝はヨーグルトにキウイを入れています。",
+            "romaji": "Asa wa yōguruto ni kiui o irete imasu.",
+            "german": "Morgens tue ich Kiwi in meinen Joghurt."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@102019526",
+            "patterns": [
+              1
+            ],
+            "finding": "キウイ / キウイ; 名詞/普通名詞/一般/*; *; *; lemma キウイ-kiwi; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "キウイ",
+              "reading": "キウイ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "キウイ as \"Kiwi (Frucht)\"."
+            }
+          }
+        ]
+      },
+      "4653": {
+        "word": "パイナップル",
+        "reading": "パイナップル",
+        "romaji": "painappuru",
+        "meaning": "Ananas",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Kurz パイン, vor allem bei Saft und Dosenfrüchten.",
+        "examples": [
+          {
+            "japanese": "沖縄で食べたパイナップルは、とても甘かった。",
+            "romaji": "Okinawa de tabeta painappuru wa, totemo amakatta.",
+            "german": "Die Ananas, die ich in Okinawa gegessen habe, war sehr süß."
+          },
+          {
+            "japanese": "酢豚にパイナップルを入れるかどうかで、意見が分かれる。",
+            "romaji": "Subuta ni painappuru o ireru ka dō ka de, iken ga wakareru.",
+            "german": "Ob Ananas in Schweinefleisch süß-sauer gehört, darüber gehen die Meinungen auseinander."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@221225714",
+            "patterns": [
+              3
+            ],
+            "finding": "パイナップル / パイナップル; 名詞/普通名詞/一般/*; *; *; lemma パイナップル-pineapple; aType 3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "パイナップル",
+              "reading": "パイナップル",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "パイナップル as \"Ananas\"."
+            }
+          }
+        ]
+      },
+      "4654": {
+        "word": "柿",
+        "reading": "かき",
+        "romaji": "kaki",
+        "meaning": "Kaki (Frucht)",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Herbstfrucht. Betonung unterscheidet: 柿 ist flach, カキ (Auster) wird auf か betont. Getrocknet heißt sie 干し柿.",
+        "examples": [
+          {
+            "japanese": "祖母の家の庭に、大きな柿の木がある。",
+            "romaji": "Sobo no ie no niwa ni, ōkina kaki no ki ga aru.",
+            "german": "Im Garten meiner Großmutter steht ein großer Kakibaum."
+          },
+          {
+            "japanese": "隣の人から柿をたくさんいただきました。",
+            "romaji": "Tonari no hito kara kaki o takusan itadakimashita.",
+            "german": "Von den Nachbarn haben wir viele Kakis bekommen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@87943313",
+            "patterns": [
+              0
+            ],
+            "finding": "柿 / カキ; 名詞/普通名詞/一般/*; *; *; lemma 柿; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "柿",
+              "reading": "かき",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "柿 as \"Kaki (Frucht)\"."
+            }
+          }
+        ]
+      },
+      "4655": {
+        "word": "栗",
+        "reading": "くり",
+        "romaji": "kuri",
+        "meaning": "Kastanie, Marone",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Meint die essbare Kastanie. Typisch im Herbst: 栗ご飯 (Reis mit Maronen) und モンブラン (Kuchen mit Maronencreme).",
+        "examples": [
+          {
+            "japanese": "山で拾った栗で、栗ご飯を作った。",
+            "romaji": "Yama de hirotta kuri de, kurigohan o tsukutta.",
+            "german": "Aus Kastanien, die ich in den Bergen gesammelt habe, habe ich Kastanienreis gekocht."
+          },
+          {
+            "japanese": "このケーキには栗が丸ごと一つ入っています。",
+            "romaji": "Kono kēki ni wa kuri ga marugoto hitotsu haitte imasu.",
+            "german": "In diesem Kuchen steckt eine ganze Marone."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@114286299",
+            "patterns": [
+              2
+            ],
+            "finding": "栗 / クリ; 名詞/普通名詞/一般/*; *; *; lemma 栗; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "栗",
+              "reading": "くり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "栗 as \"Kastanie, Marone\"."
+            }
+          }
+        ]
+      },
+      "4656": {
+        "word": "シーフード",
+        "reading": "シーフード",
+        "romaji": "shīfūdo",
+        "meaning": "Meeresfrüchte, Fisch und Meeresfrüchte",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Vor allem bei westlichen Gerichten: シーフードピザ, シーフードカレー. Bei japanischen und chinesischen Gerichten sagt man eher 海鮮 (海鮮丼).",
+        "examples": [
+          {
+            "japanese": "シーフードのパスタを一つください。",
+            "romaji": "Shīfūdo no pasuta o hitotsu kudasai.",
+            "german": "Einmal die Pasta mit Meeresfrüchten, bitte."
+          },
+          {
+            "japanese": "シーフードにアレルギーがある方は、お知らせください。",
+            "romaji": "Shīfūdo ni arerugī ga aru kata wa, oshirase kudasai.",
+            "german": "Bitte sagen Sie uns Bescheid, wenn Sie gegen Meeresfrüchte allergisch sind."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@143266600",
+            "patterns": [
+              3
+            ],
+            "finding": "シーフード / シーフード; 名詞/普通名詞/一般/*; *; *; lemma シーフード-seafood; aType 3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "シーフード",
+              "reading": "シーフード",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "シーフード as \"Meeresfrüchte, Fisch und Meeresfrüchte\"."
+            }
+          }
+        ]
+      },
+      "4657": {
+        "word": "サバ",
+        "reading": "サバ",
+        "romaji": "saba",
+        "meaning": "Makrele",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Kanji 鯖. Häufig als Mittagsmenü: サバの塩焼き定食 (gegrillt mit Salz), サバの味噌煮 (in Miso geschmort). Im Netz auch kurz für サーバー (Server).",
+        "examples": [
+          {
+            "japanese": "昼はいつもサバの塩焼き定食を食べる。",
+            "romaji": "Hiru wa itsumo saba no shioyaki teishoku o taberu.",
+            "german": "Mittags esse ich immer das Menü mit salzgegrillter Makrele."
+          },
+          {
+            "japanese": "サバは新鮮でないと、すぐに味が落ちる。",
+            "romaji": "Saba wa shinsen de nai to, sugu ni aji ga ochiru.",
+            "german": "Wenn Makrele nicht frisch ist, schmeckt sie schnell nicht mehr."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@131697499",
+            "patterns": [
+              0
+            ],
+            "finding": "サバ / サバ; 名詞/普通名詞/一般/*; *; *; lemma 鯖; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "サバ",
+              "reading": "サバ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "サバ as \"Makrele\"."
+            }
+          }
+        ]
+      },
+      "4658": {
+        "word": "ひき肉",
+        "reading": "ひきにく",
+        "romaji": "hikiniku",
+        "meaning": "Hackfleisch",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Von 挽く (mahlen). Im Supermarkt: 豚ひき肉 (Schwein), 牛ひき肉 (Rind), 合いびき肉 (gemischt).",
+        "examples": [
+          {
+            "japanese": "ひき肉と玉ねぎでハンバーグを作ろう。",
+            "romaji": "Hikiniku to tamanegi de hanbāgu o tsukurō.",
+            "german": "Machen wir Hacksteaks aus Hackfleisch und Zwiebeln."
+          },
+          {
+            "japanese": "ひき肉は傷みやすいので、早めに使ってください。",
+            "romaji": "Hikiniku wa itamiyasui node, hayame ni tsukatte kudasai.",
+            "german": "Hackfleisch verdirbt leicht, verbrauchen Sie es bitte bald."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@224296680",
+            "patterns": [
+              0
+            ],
+            "finding": "ひき肉 / ヒキニク; 名詞/普通名詞/一般/*; *; *; lemma 挽き肉; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ひき肉",
+              "reading": "ひきにく",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ひき肉 as \"Hackfleisch\"."
+            }
+          }
+        ]
+      },
+      "4659": {
+        "word": "目玉焼き",
+        "reading": "めだまやき",
+        "romaji": "medamayaki",
+        "meaning": "Spiegelei",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Wörtlich „gebratener Augapfel“. Ob man Sojasoße, Soße oder Salz dazu nimmt, ist ein beliebtes Streitthema.",
+        "examples": [
+          {
+            "japanese": "目玉焼きには、しょうゆをかけますか、塩をかけますか。",
+            "romaji": "Medamayaki ni wa, shōyu o kakemasu ka, shio o kakemasu ka?",
+            "german": "Essen Sie Spiegelei mit Sojasoße oder mit Salz?"
+          },
+          {
+            "japanese": "ハンバーグの上に目玉焼きをのせた。",
+            "romaji": "Hanbāgu no ue ni medamayaki o noseta.",
+            "german": "Ich habe ein Spiegelei auf das Hacksteak gelegt."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92270896 of 目玉焼き, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E7%9B%AE%E7%8E%89%E7%84%BC%E3%81%8D&oldid=92270896#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16), Shin Meikai Kokugo Jiten 8th ed. (SMK8)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for めだまやき gives 0 cited from DJR, NHK16, SMK8.",
+            "match": {
+              "word": "目玉焼き",
+              "reading": "めだまやき",
+              "grammaticalForm": "Noun",
+              "sense": "目玉焼き as \"Spiegelei\"."
+            }
+          }
+        ]
+      },
+      "4660": {
+        "word": "卵焼き",
+        "reading": "たまごやき",
+        "romaji": "tamagoyaki",
+        "meaning": "japanisches Rollomelett",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Aus dünnen Eischichten gerollt, klassisch im Bento. Im Osten eher süß, in Kansai mit Dashi (だし巻き卵). Auch 玉子焼き geschrieben.",
+        "examples": [
+          {
+            "japanese": "母の卵焼きは少し甘い。",
+            "romaji": "Haha no tamagoyaki wa sukoshi amai.",
+            "german": "Das Rollomelett meiner Mutter ist etwas süß."
+          },
+          {
+            "japanese": "お弁当に卵焼きが入っていないと、寂しい。",
+            "romaji": "Obentō ni tamagoyaki ga haitte inai to, sabishii.",
+            "german": "Ohne Rollomelett fehlt mir im Bento etwas."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@165446438",
+            "patterns": [
+              0
+            ],
+            "finding": "卵焼き / タマゴヤキ; 名詞/普通名詞/一般/*; *; *; lemma 卵焼き; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "卵焼き",
+              "reading": "たまごやき",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "卵焼き as \"japanisches Rollomelett\"."
+            }
+          }
+        ]
+      },
+      "4661": {
+        "word": "お好み焼き",
+        "reading": "おこのみやき",
+        "romaji": "okonomiyaki",
+        "meaning": "Okonomiyaki (herzhafter Pfannkuchen mit Kohl)",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "お好み heißt „nach Belieben“. In Osaka mischt man alles in den Teig, in Hiroshima schichtet man es mit Nudeln.",
+        "examples": [
+          {
+            "japanese": "大阪に行ったら、お好み焼きを食べてみたい。",
+            "romaji": "Ōsaka ni ittara, okonomiyaki o tabete mitai.",
+            "german": "Wenn ich nach Osaka fahre, möchte ich Okonomiyaki probieren."
+          },
+          {
+            "japanese": "この店では、自分でお好み焼きを焼きます。",
+            "romaji": "Kono mise de wa, jibun de okonomiyaki o yakimasu.",
+            "german": "In diesem Lokal brät man sein Okonomiyaki selbst."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@75727135",
+            "patterns": [
+              0
+            ],
+            "finding": "お好み焼き / オコノミヤキ; 名詞/普通名詞/一般/*; *; *; lemma お好み焼き; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "お好み焼き",
+              "reading": "おこのみやき",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "お好み焼き as \"Okonomiyaki (herzhafter Pfannkuchen mit Kohl)\"."
+            }
+          }
+        ]
+      },
+      "4662": {
+        "word": "コロッケ",
+        "reading": "コロッケ",
+        "romaji": "korokke",
+        "meaning": "Krokette (meist mit Kartoffeln und Hackfleisch)",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Aus französisch „croquette“. Größer und flacher als deutsche Kroketten; günstiger Imbiss vom Metzger oder Supermarkt.",
+        "examples": [
+          {
+            "japanese": "肉屋のコロッケは一個百円だった。",
+            "romaji": "Nikuya no korokke wa ikko hyakuen datta.",
+            "german": "Die Kroketten beim Metzger kosteten hundert Yen das Stück."
+          },
+          {
+            "japanese": "揚げたてのコロッケは、熱くておいしい。",
+            "romaji": "Agetate no korokke wa, atsukute oishii.",
+            "german": "Frisch frittierte Kroketten sind heiß und lecker."
+          }
+        ],
+        "pitch": 1,
+        "pitchVariants": [
+          2
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@125486011",
+            "patterns": [
+              1,
+              2
+            ],
+            "finding": "コロッケ / コロッケ; 名詞/普通名詞/一般/*; *; *; lemma コロッケ-croquette; aType 1,2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "コロッケ",
+              "reading": "コロッケ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "コロッケ as \"Krokette (meist mit Kartoffeln und Hackfleisch)\"."
+            }
+          }
+        ]
+      },
+      "4663": {
+        "word": "フライドポテト",
+        "reading": "フライドポテト",
+        "romaji": "furaido poteto",
+        "meaning": "Pommes frites",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "In Fast-Food-Läden kurz ポテト: ポテトのM (mittlere Pommes). フライド kommt von „fried“.",
+        "examples": [
+          {
+            "japanese": "ハンバーガーとフライドポテトをください。",
+            "romaji": "Hanbāgā to furaido poteto o kudasai.",
+            "german": "Einen Hamburger und Pommes, bitte."
+          },
+          {
+            "japanese": "冷めたフライドポテトはあまりおいしくない。",
+            "romaji": "Sameta furaido poteto wa amari oishikunai.",
+            "german": "Kalte Pommes schmecken nicht besonders."
+          }
+        ],
+        "pitch": 5,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92293224 of フライドポテト, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%95%E3%83%A9%E3%82%A4%E3%83%89%E3%83%9D%E3%83%86%E3%83%88&oldid=92293224#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              5
+            ],
+            "finding": "Japanese section: {{ja-pron}} for フライドポテト gives 5 cited from DJR.",
+            "match": {
+              "word": "フライドポテト",
+              "reading": "フライドポテト",
+              "grammaticalForm": "Noun",
+              "sense": "フライドポテト as \"Pommes frites\"."
+            }
+          }
+        ]
+      },
+      "4664": {
+        "word": "マヨネーズ",
+        "reading": "マヨネーズ",
+        "romaji": "mayonēzu",
+        "meaning": "Mayonnaise",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Umgangssprachlich マヨ, etwa ツナマヨ (Thunfisch mit Mayonnaise, eine beliebte Onigiri-Füllung).",
+        "examples": [
+          {
+            "japanese": "たこ焼きにソースとマヨネーズをかける。",
+            "romaji": "Takoyaki ni sōsu to mayonēzu o kakeru.",
+            "german": "Auf Takoyaki gibt man Soße und Mayonnaise."
+          },
+          {
+            "japanese": "マヨネーズがなくなったから、買ってきて。",
+            "romaji": "Mayonēzu ga nakunatta kara, katte kite.",
+            "german": "Die Mayonnaise ist alle, bring bitte welche mit."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@252377964",
+            "patterns": [
+              3
+            ],
+            "finding": "マヨネーズ / マヨネーズ; 名詞/普通名詞/一般/*; *; *; lemma マヨネーズ-mayonnaise; aType 3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "マヨネーズ",
+              "reading": "マヨネーズ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "マヨネーズ as \"Mayonnaise\"."
+            }
+          }
+        ]
+      },
+      "4665": {
+        "word": "麦茶",
+        "reading": "むぎちゃ",
+        "romaji": "mugicha",
+        "meaning": "Gerstentee",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Aus gerösteter Gerste, ohne Koffein; im Sommer kalt aus dem Kühlschrank.",
+        "examples": [
+          {
+            "japanese": "夏は冷たい麦茶が一番だ。",
+            "romaji": "Natsu wa tsumetai mugicha ga ichiban da.",
+            "german": "Im Sommer geht nichts über kalten Gerstentee."
+          },
+          {
+            "japanese": "麦茶にはカフェインが入っていないので、子どもも飲めます。",
+            "romaji": "Mugicha ni wa kafein ga haitte inai node, kodomo mo nomemasu.",
+            "german": "Gerstentee enthält kein Koffein, deshalb können ihn auch Kinder trinken."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@258230905",
+            "patterns": [
+              2
+            ],
+            "finding": "麦茶 / ムギチャ; 名詞/普通名詞/一般/*; *; *; lemma 麦茶; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "麦茶",
+              "reading": "むぎちゃ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "麦茶 as \"Gerstentee\"."
+            }
+          }
+        ]
+      },
+      "4666": {
+        "word": "豆乳",
+        "reading": "とうにゅう",
+        "romaji": "tōnyū",
+        "meaning": "Sojamilch, Sojadrink",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "無調整 (ohne Zusätze) schmeckt nach Bohnen, 調製豆乳 ist leicht gesüßt.",
+        "examples": [
+          {
+            "japanese": "牛乳が飲めないので、豆乳を飲んでいます。",
+            "romaji": "Gyūnyū ga nomenai node, tōnyū o nonde imasu.",
+            "german": "Ich vertrage keine Milch, deshalb trinke ich Sojamilch."
+          },
+          {
+            "japanese": "ラテのミルクを豆乳に変えられますか。",
+            "romaji": "Rate no miruku o tōnyū ni kaeraremasu ka?",
+            "german": "Kann ich den Latte auch mit Sojamilch haben?"
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@183564422",
+            "patterns": [
+              0
+            ],
+            "finding": "豆乳 / トウニュウ; 名詞/普通名詞/一般/*; *; *; lemma 豆乳; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "豆乳",
+              "reading": "とうにゅう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "豆乳 as \"Sojamilch, Sojadrink\"."
+            }
+          }
+        ]
+      },
+      "4667": {
+        "word": "炭酸水",
+        "reading": "たんさんすい",
+        "romaji": "tansansui",
+        "meaning": "Mineralwasser mit Kohlensäure, Sprudel",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Wasser ist in Japan sonst immer still. 炭酸 allein meint auch süße Limonade: 炭酸が飲みたい.",
+        "examples": [
+          {
+            "japanese": "普通の水ではなく、炭酸水をください。",
+            "romaji": "Futsū no mizu de wa naku, tansansui o kudasai.",
+            "german": "Bitte kein stilles Wasser, sondern Wasser mit Kohlensäure."
+          },
+          {
+            "japanese": "ウイスキーを炭酸水で割る。",
+            "romaji": "Uisukī o tansansui de waru.",
+            "german": "Man mischt den Whisky mit Sodawasser."
+          }
+        ],
+        "pitch": null
+      },
+      "4668": {
+        "word": "おつまみ",
+        "reading": "おつまみ",
+        "romaji": "otsumami",
+        "meaning": "Snack zum Alkohol, Häppchen",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Von つまむ (mit den Fingern greifen). Typisch: 枝豆, ナッツ, チーズ. Knabberzeug ohne Alkohol heißt eher お菓子.",
+        "examples": [
+          {
+            "japanese": "ビールのおつまみに枝豆を頼んだ。",
+            "romaji": "Bīru no otsumami ni edamame o tanonda.",
+            "german": "Zum Bier haben wir Edamame bestellt."
+          },
+          {
+            "japanese": "コンビニでお酒とおつまみを買って帰ろう。",
+            "romaji": "Konbini de osake to otsumami o katte kaerō.",
+            "german": "Kaufen wir auf dem Heimweg im Konbini etwas zu trinken und Snacks."
+          }
+        ],
+        "pitch": null
+      },
+      "4669": {
+        "word": "冷凍食品",
+        "reading": "れいとうしょくひん",
+        "romaji": "reitō shokuhin",
+        "meaning": "Tiefkühlkost",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Kurz 冷食（れいしょく）. Im Laden steht die Abteilung als 冷凍食品コーナー angeschrieben.",
+        "examples": [
+          {
+            "japanese": "忙しい日は冷凍食品に頼っている。",
+            "romaji": "Isogashii hi wa reitō shokuhin ni tayotte iru.",
+            "german": "An stressigen Tagen greife ich auf Tiefkühlkost zurück."
+          },
+          {
+            "japanese": "冷凍食品は最後にかごに入れましょう。",
+            "romaji": "Reitō shokuhin wa saigo ni kago ni iremashō.",
+            "german": "Tiefkühlkost legt man am besten zuletzt in den Korb."
+          }
+        ],
+        "pitch": null
+      },
+      "4670": {
+        "word": "カップ麺",
+        "reading": "カップめん",
+        "romaji": "kappumen",
+        "meaning": "Instantnudeln im Becher",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Heißes Wasser aufgießen, drei Minuten warten. カップラーメン meint dasselbe; カップヌードル ist ein Markenname.",
+        "examples": [
+          {
+            "japanese": "お湯を入れて三分待てば、カップ麺ができる。",
+            "romaji": "Oyu o irete sanpun mateba, kappumen ga dekiru.",
+            "german": "Heißes Wasser drauf, drei Minuten warten, und die Instantnudeln sind fertig."
+          },
+          {
+            "japanese": "給料日前は、カップ麺ばかり食べている。",
+            "romaji": "Kyūryōbi mae wa, kappumen bakari tabete iru.",
+            "german": "Vor dem Zahltag esse ich nur Instantnudeln."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92295033 of カップ麺, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%AB%E3%83%83%E3%83%97%E9%BA%BA&oldid=92295033#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              3
+            ],
+            "finding": "Japanese section: {{ja-pron}} for カップめん gives 3 cited from DJR.",
+            "match": {
+              "word": "カップ麺",
+              "reading": "カップめん",
+              "grammaticalForm": "Noun",
+              "sense": "カップ麺 as \"Instantnudeln im Becher\"."
+            }
+          }
+        ]
+      },
+      "4671": {
+        "word": "残り物",
+        "reading": "のこりもの",
+        "romaji": "nokorimono",
+        "meaning": "Reste (vom Essen), Übriggebliebenes",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Meist Essensreste. Sprichwort: 残り物には福がある (wer zuletzt nimmt, hat Glück).",
+        "examples": [
+          {
+            "japanese": "昨日の残り物で昼ご飯を済ませた。",
+            "romaji": "Kinō no nokorimono de hirugohan o sumaseta.",
+            "german": "Zu Mittag habe ich einfach die Reste von gestern gegessen."
+          },
+          {
+            "japanese": "パーティーの残り物を持って帰ってもいいですか。",
+            "romaji": "Pātī no nokorimono o motte kaette mo ii desu ka?",
+            "german": "Darf ich die Reste von der Party mitnehmen?"
+          }
+        ],
+        "pitch": 0,
+        "pitchVariants": [
+          5
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@207571102",
+            "patterns": [
+              0,
+              5
+            ],
+            "finding": "残り物 / ノコリモノ; 名詞/普通名詞/一般/*; *; *; lemma 残り物; aType 0,5. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "残り物",
+              "reading": "のこりもの",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "残り物 as \"Reste (vom Essen), Übriggebliebenes\"."
+            }
+          }
+        ]
+      },
+      "4672": {
+        "word": "大盛り",
+        "reading": "おおもり",
+        "romaji": "ōmori",
+        "meaning": "große Portion",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Beim Bestellen von Reis und Nudeln: 普通 oder 並盛り (normal), 大盛り (groß), 特盛り (extragroß). 大盛り無料: große Portion ohne Aufpreis.",
+        "examples": [
+          {
+            "japanese": "ご飯は大盛りにできますか。",
+            "romaji": "Gohan wa ōmori ni dekimasu ka?",
+            "german": "Kann ich eine große Portion Reis bekommen?"
+          },
+          {
+            "japanese": "若いころは、いつもラーメンの大盛りを食べていた。",
+            "romaji": "Wakai koro wa, itsumo rāmen no ōmori o tabete ita.",
+            "german": "Als ich jung war, habe ich immer eine große Portion Ramen gegessen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@74369729",
+            "patterns": [
+              0
+            ],
+            "finding": "大盛り / オオモリ; 名詞/普通名詞/一般/*; *; *; lemma 大盛り; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "大盛り",
+              "reading": "おおもり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "大盛り as \"große Portion\"."
+            }
+          }
+        ]
+      },
+      "4673": {
+        "word": "日替わり",
+        "reading": "ひがわり",
+        "romaji": "higawari",
+        "meaning": "täglich wechselnd; Tagesgericht",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Meist als 日替わり定食 oder 日替わりランチ (Tagesmenü). Ähnlich: 週替わり (wöchentlich wechselnd).",
+        "examples": [
+          {
+            "japanese": "今日の日替わりは何ですか。",
+            "romaji": "Kyō no higawari wa nan desu ka?",
+            "german": "Was ist heute das Tagesgericht?"
+          },
+          {
+            "japanese": "このホテルの朝食は日替わりだ。",
+            "romaji": "Kono hoteru no chōshoku wa higawari da.",
+            "german": "Das Frühstück in diesem Hotel wechselt täglich."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@222228036",
+            "patterns": [
+              0
+            ],
+            "finding": "日替わり / ヒガワリ; 名詞/普通名詞/一般/*; *; *; lemma 日替わり; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "日替わり",
+              "reading": "ひがわり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "日替わり as \"täglich wechselnd; Tagesgericht\"."
+            }
+          }
+        ]
+      },
+      "4674": {
+        "word": "味見",
+        "reading": "あじみ",
+        "romaji": "ajimi",
+        "meaning": "Probieren, Abschmecken",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Mit する: 味見する. Man prüft den Geschmack beim Kochen. Kostproben im Laden heißen 試食.",
+        "examples": [
+          {
+            "japanese": "塩を入れる前に、味見をしてください。",
+            "romaji": "Shio o ireru mae ni, ajimi o shite kudasai.",
+            "german": "Probieren Sie bitte, bevor Sie Salz dazugeben."
+          },
+          {
+            "japanese": "ちょっと味見させて。おいしそう！",
+            "romaji": "Chotto ajimi sasete. Oishisō!",
+            "german": "Lass mich mal probieren. Das sieht lecker aus!"
+          }
+        ],
+        "pitch": 0,
+        "pitchVariants": [
+          3
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@43061455",
+            "patterns": [
+              0,
+              3
+            ],
+            "finding": "味見 / アジミ; 名詞/普通名詞/サ変可能/*; *; *; lemma 味見; aType 0,3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "味見",
+              "reading": "あじみ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "味見 as \"Probieren, Abschmecken\"."
+            }
+          }
+        ]
+      },
+      "4675": {
+        "word": "おしぼり",
+        "reading": "おしぼり",
+        "romaji": "oshibori",
+        "meaning": "feuchtes Tuch für die Hände (im Restaurant)",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Von 絞る (auswringen). Wird vor dem Essen gereicht, im Winter heiß, im Sommer kalt. Man wischt damit nur die Hände ab.",
+        "examples": [
+          {
+            "japanese": "席に着くと、店員が温かいおしぼりを持ってきた。",
+            "romaji": "Seki ni tsuku to, ten'in ga atatakai oshibori o motte kita.",
+            "german": "Als wir uns setzten, brachte die Bedienung warme Tücher für die Hände."
+          },
+          {
+            "japanese": "すみません、おしぼりをもう一つもらえますか。",
+            "romaji": "Sumimasen, oshibori o mō hitotsu moraemasu ka?",
+            "german": "Entschuldigung, könnte ich noch ein feuchtes Tuch bekommen?"
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@78132667",
+            "patterns": [
+              2
+            ],
+            "finding": "おしぼり / オシボリ; 名詞/普通名詞/一般/*; *; *; lemma 御絞り; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "おしぼり",
+              "reading": "おしぼり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "おしぼり as \"feuchtes Tuch für die Hände (im Restaurant)\"."
+            }
+          }
+        ]
+      },
+      "4676": {
+        "word": "食券",
+        "reading": "しょっけん",
+        "romaji": "shokken",
+        "meaning": "Essensmarke, Essensbon",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "In vielen Ramen-Läden und Kantinen kauft man sie zuerst am Automaten (券売機) und gibt sie dann der Bedienung.",
+        "examples": [
+          {
+            "japanese": "先に食券を買ってから、席にお座りください。",
+            "romaji": "Saki ni shokken o katte kara, seki ni osuwari kudasai.",
+            "german": "Bitte kaufen Sie zuerst einen Essensbon und setzen Sie sich dann."
+          },
+          {
+            "japanese": "食券を渡すと、五分でラーメンが出てきた。",
+            "romaji": "Shokken o watasu to, gofun de rāmen ga dete kita.",
+            "german": "Ich gab den Bon ab, und nach fünf Minuten kamen die Ramen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@141514073",
+            "patterns": [
+              0
+            ],
+            "finding": "食券 / ショッケン; 名詞/普通名詞/一般/*; *; *; lemma 食券; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "食券",
+              "reading": "しょっけん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "食券 as \"Essensmarke, Essensbon\"."
+            }
+          }
+        ]
+      },
+      "4677": {
+        "word": "持ち帰り",
+        "reading": "もちかえり",
+        "romaji": "mochikaeri",
+        "meaning": "zum Mitnehmen (Essen)",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Höflich お持ち帰り. An der Kasse hört man 店内でお召し上がりですか、お持ち帰りですか (Hier essen oder mitnehmen?).",
+        "examples": [
+          {
+            "japanese": "持ち帰りで、コーヒーを二つお願いします。",
+            "romaji": "Mochikaeri de, kōhī o futatsu onegai shimasu.",
+            "german": "Zwei Kaffee zum Mitnehmen, bitte."
+          },
+          {
+            "japanese": "あのすし屋は持ち帰りもできるそうだ。",
+            "romaji": "Ano sushiya wa mochikaeri mo dekiru sō da.",
+            "german": "In dem Sushi-Laden soll es auch etwas zum Mitnehmen geben."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@264091387",
+            "patterns": [
+              0
+            ],
+            "finding": "持ち帰り / モチカエリ; 名詞/普通名詞/一般/*; *; *; lemma 持ち帰り; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "持ち帰り",
+              "reading": "もちかえり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "持ち帰り as \"zum Mitnehmen (Essen)\"."
+            }
+          }
+        ]
+      },
+      "4678": {
+        "word": "テイクアウト",
+        "reading": "テイクアウト",
+        "romaji": "teiku auto",
+        "meaning": "Essen zum Mitnehmen, Take-away",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Gleichbedeutend mit 持ち帰り; auf Schildern von Cafés und Restaurants häufig. Mit する: テイクアウトする. Gegenstück: イートイン (vor Ort essen).",
+        "examples": [
+          {
+            "japanese": "テイクアウトなら、十パーセント安くなります。",
+            "romaji": "Teiku auto nara, juppāsento yasuku narimasu.",
+            "german": "Zum Mitnehmen ist es zehn Prozent billiger."
+          },
+          {
+            "japanese": "雨だったので、カレーをテイクアウトして家で食べた。",
+            "romaji": "Ame datta node, karē o teiku auto shite ie de tabeta.",
+            "german": "Weil es regnete, haben wir uns Curry geholt und zu Hause gegessen."
+          }
+        ],
+        "pitch": 4,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@181582936",
+            "patterns": [
+              4
+            ],
+            "finding": "テイクアウト / テイクアウト; 名詞/普通名詞/サ変可能/*; *; *; lemma テークアウト-take-out; aType 4. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "テイクアウト",
+              "reading": "テイクアウト",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "テイクアウト as \"Essen zum Mitnehmen, Take-away\"."
+            }
+          }
+        ]
+      },
+      "4679": {
+        "word": "出前",
+        "reading": "でまえ",
+        "romaji": "demae",
+        "meaning": "Essenslieferung (vom Restaurant nach Hause)",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Klassisch für Sushi, Soba oder Pizza: 出前を取る (Essen kommen lassen). Bei Liefer-Apps sagt man eher デリバリー.",
+        "examples": [
+          {
+            "japanese": "今日は料理したくないから、出前を取ろう。",
+            "romaji": "Kyō wa ryōri shitakunai kara, demae o torō.",
+            "german": "Ich habe heute keine Lust zu kochen, lassen wir uns etwas liefern."
+          },
+          {
+            "japanese": "お客さんが来たので、すしの出前を頼んだ。",
+            "romaji": "Okyakusan ga kita node, sushi no demae o tanonda.",
+            "german": "Weil Besuch kam, haben wir Sushi liefern lassen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@182607867",
+            "patterns": [
+              0
+            ],
+            "finding": "出前 / デマエ; 名詞/普通名詞/一般/*; *; *; lemma 出前; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "出前",
+              "reading": "でまえ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "出前 as \"Essenslieferung (vom Restaurant nach Hause)\"."
+            }
+          }
+        ]
+      },
+      "4680": {
+        "word": "お会計",
+        "reading": "おかいけい",
+        "romaji": "okaikei",
+        "meaning": "Rechnung, Bezahlen (im Lokal)",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Höfliche Form von 会計. Beim Gehen sagt man お会計お願いします. お勘定 bedeutet dasselbe. Bezahlt wird meist an der Kasse, nicht am Tisch.",
+        "examples": [
+          {
+            "japanese": "すみません、お会計をお願いします。",
+            "romaji": "Sumimasen, okaikei o onegai shimasu.",
+            "german": "Entschuldigung, die Rechnung bitte."
+          },
+          {
+            "japanese": "お会計は別々にできますか。",
+            "romaji": "Okaikei wa betsubetsu ni dekimasu ka?",
+            "german": "Können wir getrennt bezahlen?"
+          }
+        ],
+        "pitch": null
+      },
+      "4681": {
+        "word": "夜食",
+        "reading": "やしょく",
+        "romaji": "yashoku",
+        "meaning": "Nachtimbiss, Mitternachtssnack",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Nach dem Abendessen, spät in der Nacht; nicht das Abendessen selbst (夕食).",
+        "examples": [
+          {
+            "japanese": "母が夜食におにぎりを作ってくれた。",
+            "romaji": "Haha ga yashoku ni onigiri o tsukutte kureta.",
+            "german": "Meine Mutter hat mir als Nachtimbiss Reisbällchen gemacht."
+          },
+          {
+            "japanese": "夜食をやめたら、二キロやせた。",
+            "romaji": "Yashoku o yametara, nikiro yaseta.",
+            "german": "Seit ich nachts nichts mehr esse, habe ich zwei Kilo abgenommen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@268206869",
+            "patterns": [
+              0
+            ],
+            "finding": "夜食 / ヤショク; 名詞/普通名詞/一般/*; *; *; lemma 夜食; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "夜食",
+              "reading": "やしょく",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "夜食 as \"Nachtimbiss, Mitternachtssnack\"."
+            }
+          }
+        ]
+      },
+      "4682": {
+        "word": "海鮮",
+        "reading": "かいせん",
+        "romaji": "kaisen",
+        "meaning": "Meeresfrüchte, frischer Fisch",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N3",
+        "notes": "Fast nur in Zusammensetzungen: 海鮮丼 (Reisschale mit rohem Fisch), 海鮮料理. シーフード klingt westlich.",
+        "examples": [
+          {
+            "japanese": "市場で新鮮な海鮮丼を食べた。",
+            "romaji": "Ichiba de shinsen na kaisendon o tabeta.",
+            "german": "Auf dem Markt habe ich eine Reisschale mit frischem Fisch gegessen."
+          },
+          {
+            "japanese": "北海道は海鮮がおいしいことで知られている。",
+            "romaji": "Hokkaidō wa kaisen ga oishii koto de shirarete iru.",
+            "german": "Hokkaido ist für gute Meeresfrüchte bekannt."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@86086146",
+            "patterns": [
+              0
+            ],
+            "finding": "海鮮 / カイセン; 名詞/普通名詞/一般/*; *; *; lemma 海鮮; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "海鮮",
+              "reading": "かいせん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "海鮮 as \"Meeresfrüchte, frischer Fisch\"."
+            }
+          }
+        ]
+      },
+      "4683": {
+        "word": "イヤホン",
+        "reading": "イヤホン",
+        "romaji": "iyahon",
+        "meaning": "Ohrhörer, Kopfhörer (im Ohr)",
+        "type": "Nomen",
+        "category": "Technik",
+        "level": "N3",
+        "notes": "Steckt im Ohr; mit Bügel heißt er ヘッドホン. Kabellos: ワイヤレスイヤホン.",
+        "examples": [
+          {
+            "japanese": "電車の中では、イヤホンで音楽を聞いています。",
+            "romaji": "Densha no naka de wa, iyahon de ongaku o kiite imasu.",
+            "german": "In der Bahn höre ich Musik über Ohrhörer."
+          },
+          {
+            "japanese": "イヤホンの右だけ、音が出なくなった。",
+            "romaji": "Iyahon no migi dake, oto ga denaku natta.",
+            "german": "Aus dem rechten Ohrhörer kommt kein Ton mehr."
+          }
+        ],
+        "pitch": 2,
+        "pitchVariants": [
+          3
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@57921274",
+            "patterns": [
+              2,
+              3
+            ],
+            "finding": "イヤホン / イヤホン; 名詞/普通名詞/一般/*; *; *; lemma イヤホン-earphone; aType 2,3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "イヤホン",
+              "reading": "イヤホン",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "イヤホン as \"Ohrhörer, Kopfhörer (im Ohr)\"."
+            }
+          }
+        ]
+      },
+      "4684": {
+        "word": "ヘッドホン",
+        "reading": "ヘッドホン",
+        "romaji": "heddohon",
+        "meaning": "Kopfhörer (mit Bügel)",
+        "type": "Nomen",
+        "category": "Technik",
+        "level": "N3",
+        "notes": "Auch ヘッドフォン geschrieben. Für die kleinen im Ohr sagt man イヤホン.",
+        "examples": [
+          {
+            "japanese": "夜は近所の迷惑になるから、ヘッドホンをつけて練習する。",
+            "romaji": "Yoru wa kinjo no meiwaku ni naru kara, heddohon o tsukete renshū suru.",
+            "german": "Nachts übe ich mit Kopfhörern, um die Nachbarn nicht zu stören."
+          },
+          {
+            "japanese": "このヘッドホンは軽くて、長く使っても疲れない。",
+            "romaji": "Kono heddohon wa karukute, nagaku tsukatte mo tsukarenai.",
+            "german": "Diese Kopfhörer sind leicht und auch nach langer Zeit bequem."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@241294996",
+            "patterns": [
+              3
+            ],
+            "finding": "ヘッドホン / ヘッドホン; 名詞/普通名詞/一般/*; *; *; lemma ヘッドホン-headphone; aType 3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ヘッドホン",
+              "reading": "ヘッドホン",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ヘッドホン as \"Kopfhörer (mit Bügel)\"."
+            }
+          }
+        ]
+      },
+      "4685": {
+        "word": "モバイルバッテリー",
+        "reading": "モバイルバッテリー",
+        "romaji": "mobairu batterī",
+        "meaning": "Powerbank, mobiler Akku",
+        "type": "Nomen",
+        "category": "Technik",
+        "level": "N3",
+        "notes": "Im Flugzeug gehört er ins Handgepäck. Im Konbini kann man welche leihen.",
+        "examples": [
+          {
+            "japanese": "スマホの電池が切れそうだ。モバイルバッテリーを貸して。",
+            "romaji": "Sumaho no denchi ga kiresō da. Mobairu batterī o kashite.",
+            "german": "Mein Handyakku ist fast leer. Leih mir mal deine Powerbank."
+          },
+          {
+            "japanese": "モバイルバッテリーは、預ける荷物に入れないでください。",
+            "romaji": "Mobairu batterī wa, azukeru nimotsu ni irenaide kudasai.",
+            "german": "Bitte legen Sie Powerbanks nicht ins aufgegebene Gepäck."
+          }
+        ],
+        "pitch": null
+      },
+      "4686": {
+        "word": "コンロ",
+        "reading": "コンロ",
+        "romaji": "konro",
+        "meaning": "Kochherd, Kochfeld",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N3",
+        "notes": "Meist ガスコンロ. Für Eintöpfe am Tisch nimmt man einen カセットコンロ mit Gaskartusche.",
+        "examples": [
+          {
+            "japanese": "鍋をコンロにかけたまま、忘れてしまった。",
+            "romaji": "Nabe o konro ni kaketa mama, wasurete shimatta.",
+            "german": "Ich habe den Topf auf dem Herd vergessen."
+          },
+          {
+            "japanese": "引っ越したら、新しいコンロを買わなければならない。",
+            "romaji": "Hikkoshitara, atarashii konro o kawanakereba naranai.",
+            "german": "Nach dem Umzug muss ich einen neuen Herd kaufen."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@126134963",
+            "patterns": [
+              1
+            ],
+            "finding": "コンロ / コンロ; 名詞/普通名詞/一般/*; *; *; lemma 焜炉; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "コンロ",
+              "reading": "コンロ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "コンロ as \"Kochherd, Kochfeld\"."
+            }
+          }
+        ]
+      },
+      "4687": {
+        "word": "マグカップ",
+        "reading": "マグカップ",
+        "romaji": "magu kappu",
+        "meaning": "Becher, Kaffeebecher",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N3",
+        "notes": "Mit Henkel. コップ ist ein Trinkglas ohne Henkel, カップ die Tasse zur Untertasse.",
+        "examples": [
+          {
+            "japanese": "誕生日に、名前の入ったマグカップをもらった。",
+            "romaji": "Tanjōbi ni, namae no haitta magu kappu o moratta.",
+            "german": "Zum Geburtstag habe ich einen Becher mit meinem Namen bekommen."
+          },
+          {
+            "japanese": "会社で自分のマグカップを使っています。",
+            "romaji": "Kaisha de jibun no magu kappu o tsukatte imasu.",
+            "german": "In der Firma benutze ich meinen eigenen Becher."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 96567687 of マグカップ, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%9E%E3%82%B0%E3%82%AB%E3%83%83%E3%83%97&oldid=96567687#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin 4th ed. (DJR4), Shin Meikai Kokugo Jiten 8th ed. (SMK8)",
+            "patterns": [
+              3
+            ],
+            "finding": "Japanese section: {{ja-pron}} for マグカップ gives 3 cited from DJR4, SMK8.",
+            "match": {
+              "word": "マグカップ",
+              "reading": "マグカップ",
+              "grammaticalForm": "Noun",
+              "sense": "マグカップ as \"Becher, Kaffeebecher\"."
+            }
+          }
+        ]
+      },
+      "4688": {
+        "word": "スポンジ",
+        "reading": "スポンジ",
+        "romaji": "suponji",
+        "meaning": "Schwamm",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N3",
+        "notes": "Zum Spülen: 食器用スポンジ. Auch der Biskuitboden einer Torte heißt スポンジ.",
+        "examples": [
+          {
+            "japanese": "スポンジに洗剤をつけて、お皿を洗う。",
+            "romaji": "Suponji ni senzai o tsukete, osara o arau.",
+            "german": "Man gibt Spülmittel auf den Schwamm und wäscht das Geschirr."
+          },
+          {
+            "japanese": "台所のスポンジは、月に一度取り替えましょう。",
+            "romaji": "Daidokoro no suponji wa, tsuki ni ichido torikaemashō.",
+            "german": "Den Küchenschwamm sollte man einmal im Monat austauschen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@149387636",
+            "patterns": [
+              0
+            ],
+            "finding": "スポンジ / スポンジ; 名詞/普通名詞/一般/*; *; *; lemma スポンジ-sponge; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "スポンジ",
+              "reading": "スポンジ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "スポンジ as \"Schwamm\"."
+            }
+          }
+        ]
+      },
+      "4689": {
+        "word": "歯磨き粉",
+        "reading": "はみがきこ",
+        "romaji": "hamigakiko",
+        "meaning": "Zahnpasta",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N3",
+        "notes": "粉 heißt „Pulver“, gemeint ist aber heute die Paste aus der Tube.",
+        "examples": [
+          {
+            "japanese": "歯磨き粉がもうすぐなくなりそうだ。",
+            "romaji": "Hamigakiko ga mō sugu nakunarisō da.",
+            "german": "Die Zahnpasta ist bald alle."
+          },
+          {
+            "japanese": "旅行用の小さい歯磨き粉はありますか。",
+            "romaji": "Ryokōyō no chiisai hamigakiko wa arimasu ka?",
+            "german": "Haben Sie kleine Zahnpastatuben für die Reise?"
+          }
+        ],
+        "pitch": 3,
+        "pitchVariants": [
+          0
+        ],
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92222253 of 歯磨き粉, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E6%AD%AF%E7%A3%A8%E3%81%8D%E7%B2%89&oldid=92222253#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+            "patterns": [
+              3,
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for はみがきこ gives 3 cited from NHK; 0 cited from NHK.",
+            "match": {
+              "word": "歯磨き粉",
+              "reading": "はみがきこ",
+              "grammaticalForm": "Noun",
+              "sense": "歯磨き粉 as \"Zahnpasta\"."
+            }
+          }
+        ]
+      },
+      "4690": {
+        "word": "トイレットペーパー",
+        "reading": "トイレットペーパー",
+        "romaji": "toiretto pēpā",
+        "meaning": "Toilettenpapier",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N3",
+        "notes": "Wird in Japan in die Toilette geworfen und heruntergespült. Einlagig heißt シングル, zweilagig ダブル.",
+        "examples": [
+          {
+            "japanese": "トイレットペーパーが切れているので、持ってきてください。",
+            "romaji": "Toiretto pēpā ga kirete iru node, motte kite kudasai.",
+            "german": "Es ist kein Toilettenpapier mehr da, bringen Sie bitte welches."
+          },
+          {
+            "japanese": "セールでトイレットペーパーをまとめて買った。",
+            "romaji": "Sēru de toiretto pēpā o matomete katta.",
+            "german": "Im Angebot habe ich gleich mehrere Packungen Toilettenpapier gekauft."
+          }
+        ],
+        "pitch": null
+      },
+      "4691": {
+        "word": "クローゼット",
+        "reading": "クローゼット",
+        "romaji": "kurōzetto",
+        "meaning": "Einbauschrank, Kleiderschrank",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N3",
+        "notes": "Westlicher Einbauschrank für Kleidung. Der tiefe Wandschrank im japanischen Zimmer heißt 押し入れ.",
+        "examples": [
+          {
+            "japanese": "冬のコートをクローゼットにしまった。",
+            "romaji": "Fuyu no kōto o kurōzetto ni shimatta.",
+            "german": "Ich habe die Wintermäntel in den Schrank geräumt."
+          },
+          {
+            "japanese": "この部屋には大きいクローゼットが付いています。",
+            "romaji": "Kono heya ni wa ōkii kurōzetto ga tsuite imasu.",
+            "german": "Dieses Zimmer hat einen großen Einbauschrank."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@115615843",
+            "patterns": [
+              2
+            ],
+            "finding": "クローゼット / クローゼット; 名詞/普通名詞/一般/*; *; *; lemma クロゼット-closet; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "クローゼット",
+              "reading": "クローゼット",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "クローゼット as \"Einbauschrank, Kleiderschrank\"."
+            }
+          }
+        ]
+      },
+      "4692": {
+        "word": "洗面所",
+        "reading": "せんめんじょ",
+        "romaji": "senmenjo",
+        "meaning": "Waschraum, Waschbereich",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N3",
+        "notes": "Raum mit Waschbecken, oft vor dem Bad und mit der Waschmaschine. In öffentlichen Gebäuden auch höflich für die Toilette.",
+        "examples": [
+          {
+            "japanese": "洗面所で手を洗ってきなさい。",
+            "romaji": "Senmenjo de te o aratte kinasai.",
+            "german": "Geh dir im Bad die Hände waschen."
+          },
+          {
+            "japanese": "朝は家族みんなが洗面所を使うので、混んでいる。",
+            "romaji": "Asa wa kazoku minna ga senmenjo o tsukau node, konde iru.",
+            "german": "Morgens ist das Waschbecken belegt, weil es die ganze Familie benutzt."
+          }
+        ],
+        "pitch": null
+      },
+      "4693": {
+        "word": "生ゴミ",
+        "reading": "なまごみ",
+        "romaji": "namagomi",
+        "meaning": "Küchenabfälle, Biomüll",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N3",
+        "notes": "Gehört in Japan fast überall zum brennbaren Müll (燃えるゴミ), nicht in eine Biotonne.",
+        "examples": [
+          {
+            "japanese": "夏は生ゴミがすぐに臭くなる。",
+            "romaji": "Natsu wa namagomi ga sugu ni kusaku naru.",
+            "german": "Im Sommer fangen Küchenabfälle schnell an zu stinken."
+          },
+          {
+            "japanese": "生ゴミは、水をよく切ってから捨ててください。",
+            "romaji": "Namagomi wa, mizu o yoku kitte kara sutete kudasai.",
+            "german": "Bitte lassen Sie Küchenabfälle gut abtropfen, bevor Sie sie wegwerfen."
+          }
+        ],
+        "pitch": 2,
+        "pitchVariants": [
+          0
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@197852891",
+            "patterns": [
+              2,
+              0
+            ],
+            "finding": "生ゴミ / ナマゴミ; 名詞/普通名詞/一般/*; *; *; lemma 生塵; aType 2,0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "生ゴミ",
+              "reading": "なまごみ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "生ゴミ as \"Küchenabfälle, Biomüll\"."
+            }
+          }
+        ]
+      },
+      "4694": {
+        "word": "洗い物",
+        "reading": "あらいもの",
+        "romaji": "araimono",
+        "meaning": "Abwasch, schmutziges Geschirr",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N3",
+        "notes": "洗い物をする: abwaschen. Kann auch Wäsche meinen, im Alltag aber fast immer das Geschirr.",
+        "examples": [
+          {
+            "japanese": "食事の後の洗い物は、父の仕事です。",
+            "romaji": "Shokuji no ato no araimono wa, chichi no shigoto desu.",
+            "german": "Der Abwasch nach dem Essen ist die Aufgabe meines Vaters."
+          },
+          {
+            "japanese": "洗い物を減らすために、紙のお皿を使った。",
+            "romaji": "Araimono o herasu tame ni, kami no osara o tsukatta.",
+            "german": "Um weniger abwaschen zu müssen, haben wir Pappteller benutzt."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@47626561",
+            "patterns": [
+              0
+            ],
+            "finding": "洗い物 / アライモノ; 名詞/普通名詞/一般/*; *; *; lemma 洗い物; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "洗い物",
+              "reading": "あらいもの",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "洗い物 as \"Abwasch, schmutziges Geschirr\"."
+            }
+          }
+        ]
+      },
+      "4695": {
+        "word": "乾燥機",
+        "reading": "かんそうき",
+        "romaji": "kansōki",
+        "meaning": "Trockner, Wäschetrockner",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N3",
+        "notes": "Zu Hause eher selten; viele trocknen im Waschsalon (コインランドリー). 食器乾燥機 trocknet Geschirr.",
+        "examples": [
+          {
+            "japanese": "梅雨の間は、乾燥機がないと困る。",
+            "romaji": "Tsuyu no aida wa, kansōki ga nai to komaru.",
+            "german": "In der Regenzeit ist man ohne Trockner aufgeschmissen."
+          },
+          {
+            "japanese": "このセーターは乾燥機に入れないでください。",
+            "romaji": "Kono sētā wa kansōki ni irenaide kudasai.",
+            "german": "Diesen Pullover bitte nicht in den Trockner tun."
+          }
+        ],
+        "pitch": null
+      },
+      "4696": {
+        "word": "ガムテープ",
+        "reading": "ガムテープ",
+        "romaji": "gamu tēpu",
+        "meaning": "Paketklebeband",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N3",
+        "notes": "Breites Band aus Papier oder Gewebe. Durchsichtiger Klebefilm heißt セロテープ.",
+        "examples": [
+          {
+            "japanese": "段ボール箱をガムテープでしっかり閉めた。",
+            "romaji": "Danbōrubako o gamu tēpu de shikkari shimeta.",
+            "german": "Ich habe den Karton fest mit Paketband verschlossen."
+          },
+          {
+            "japanese": "壁にガムテープを貼ると、跡が残ることがある。",
+            "romaji": "Kabe ni gamu tēpu o haru to, ato ga nokoru koto ga aru.",
+            "german": "Paketband an der Wand kann Spuren hinterlassen."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92224482 of ガムテープ, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%AC%E3%83%A0%E3%83%86%E3%83%BC%E3%83%97&oldid=92224482#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              3
+            ],
+            "finding": "Japanese section: {{ja-pron}} for ガムテープ gives 3 cited from DJR.",
+            "match": {
+              "word": "ガムテープ",
+              "reading": "ガムテープ",
+              "grammaticalForm": "Noun",
+              "sense": "ガムテープ as \"Paketklebeband\"."
+            }
+          }
+        ]
+      },
+      "4697": {
+        "word": "ハエ",
+        "reading": "ハエ",
+        "romaji": "hae",
+        "meaning": "Fliege",
+        "type": "Nomen",
+        "category": "Natur",
+        "level": "N3",
+        "notes": "Kanji 蠅 oder 蝿. Zählt man mit 匹.",
+        "examples": [
+          {
+            "japanese": "窓を開けていたら、ハエが入ってきた。",
+            "romaji": "Mado o akete itara, hae ga haitte kita.",
+            "german": "Weil das Fenster offen stand, ist eine Fliege hereingekommen."
+          },
+          {
+            "japanese": "食べ物にハエが止まっているよ。",
+            "romaji": "Tabemono ni hae ga tomatte iru yo.",
+            "german": "Auf dem Essen sitzt eine Fliege."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@211770884",
+            "patterns": [
+              0
+            ],
+            "finding": "ハエ / ハエ; 名詞/普通名詞/一般/*; *; *; lemma 蠅; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ハエ",
+              "reading": "ハエ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ハエ as \"Fliege\"."
+            }
+          }
+        ]
+      },
+      "4698": {
+        "word": "ベビーカー",
+        "reading": "ベビーカー",
+        "romaji": "bebī kā",
+        "meaning": "Kinderwagen, Buggy",
+        "type": "Nomen",
+        "category": "Familie",
+        "level": "N3",
+        "notes": "Aus englisch „baby“ und „car“, in Japan gebildet.",
+        "examples": [
+          {
+            "japanese": "ベビーカーを押しながら、公園を散歩した。",
+            "romaji": "Bebī kā o oshinagara, kōen o sanpo shita.",
+            "german": "Mit dem Kinderwagen bin ich durch den Park spaziert."
+          },
+          {
+            "japanese": "この駅はエレベーターがあるから、ベビーカーでも大丈夫だ。",
+            "romaji": "Kono eki wa erebētā ga aru kara, bebī kā demo daijōbu da.",
+            "german": "Dieser Bahnhof hat einen Aufzug, mit dem Kinderwagen ist das kein Problem."
+          }
+        ],
+        "pitch": 2,
+        "pitchVariants": [
+          4
+        ],
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92250712 of ベビーカー, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%99%E3%83%93%E3%83%BC%E3%82%AB%E3%83%BC&oldid=92250712#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK), Daijirin (DJR)",
+            "patterns": [
+              2,
+              4
+            ],
+            "finding": "Japanese section: {{ja-pron}} for ベビーカー gives 2 cited from NHK; 4 cited from DJR.",
+            "match": {
+              "word": "ベビーカー",
+              "reading": "ベビーカー",
+              "grammaticalForm": "Noun",
+              "sense": "ベビーカー as \"Kinderwagen, Buggy\"."
+            }
+          }
+        ]
+      },
+      "4699": {
+        "word": "折りたたみ傘",
+        "reading": "おりたたみがさ",
+        "romaji": "oritatamigasa",
+        "meaning": "Taschenschirm, Faltschirm",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N3",
+        "notes": "Von 折りたたむ (zusammenfalten). Der normale lange Schirm ist 長傘.",
+        "examples": [
+          {
+            "japanese": "かばんにいつも折りたたみ傘を入れている。",
+            "romaji": "Kaban ni itsumo oritatamigasa o irete iru.",
+            "german": "Ich habe immer einen Taschenschirm in der Tasche."
+          },
+          {
+            "japanese": "風が強くて、折りたたみ傘が壊れてしまった。",
+            "romaji": "Kaze ga tsuyokute, oritatamigasa ga kowarete shimatta.",
+            "german": "Der Wind war so stark, dass mein Taschenschirm kaputtgegangen ist."
+          }
+        ],
+        "pitch": null
+      },
+      "4700": {
+        "word": "日焼け止め",
+        "reading": "ひやけどめ",
+        "romaji": "hiyakedome",
+        "meaning": "Sonnencreme, Sonnenschutz",
+        "type": "Nomen",
+        "category": "Gesundheit",
+        "level": "N3",
+        "notes": "日焼け (Sonnenbrand, Bräune) + 止め (Stopp). 日焼け止めを塗る: sich eincremen.",
+        "examples": [
+          {
+            "japanese": "海に行く前に、日焼け止めを塗りましょう。",
+            "romaji": "Umi ni iku mae ni, hiyakedome o nurimashō.",
+            "german": "Cremen wir uns ein, bevor wir ans Meer gehen."
+          },
+          {
+            "japanese": "曇りの日でも、日焼け止めは必要だそうだ。",
+            "romaji": "Kumori no hi demo, hiyakedome wa hitsuyō da sō da.",
+            "german": "Auch an bewölkten Tagen soll man Sonnencreme brauchen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92212821 of ひやけどめ, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E3%81%B2%E3%82%84%E3%81%91%E3%81%A9%E3%82%81&oldid=92212821#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for ひやけどめ gives 0 cited from DJR.",
+            "match": {
+              "word": "日焼け止め",
+              "reading": "ひやけどめ",
+              "grammaticalForm": "Noun",
+              "sense": "日焼け止め as \"Sonnencreme, Sonnenschutz\"."
+            }
+          }
+        ]
+      },
+      "4701": {
+        "word": "試着室",
+        "reading": "しちゃくしつ",
+        "romaji": "shichakushitsu",
+        "meaning": "Umkleidekabine (im Geschäft)",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N3",
+        "notes": "Vor dem Betreten zieht man in Japan oft die Schuhe aus. Umkleideräume im Sport heißen 更衣室.",
+        "examples": [
+          {
+            "japanese": "すみません、試着室はどこですか。",
+            "romaji": "Sumimasen, shichakushitsu wa doko desu ka?",
+            "german": "Entschuldigung, wo ist die Umkleidekabine?"
+          },
+          {
+            "japanese": "試着室に持って入れるのは、三着までです。",
+            "romaji": "Shichakushitsu ni motte haireru no wa, sanchaku made desu.",
+            "german": "In die Umkleidekabine darf man höchstens drei Teile mitnehmen."
+          }
+        ],
+        "pitch": null
+      },
+      "4702": {
+        "word": "普段着",
+        "reading": "ふだんぎ",
+        "romaji": "fudangi",
+        "meaning": "Alltagskleidung",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N3",
+        "notes": "Gegenteil: よそ行き (Ausgehkleidung). Auf Einladungen heißt es manchmal 普段着でお越しください.",
+        "examples": [
+          {
+            "japanese": "パーティーには普段着で来てください。",
+            "romaji": "Pātī ni wa fudangi de kite kudasai.",
+            "german": "Kommen Sie zur Party bitte in Alltagskleidung."
+          },
+          {
+            "japanese": "昔は、着物が普段着だった。",
+            "romaji": "Mukashi wa, kimono ga fudangi datta.",
+            "german": "Früher war der Kimono Alltagskleidung."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92258329 of 普段着, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E6%99%AE%E6%AE%B5%E7%9D%80&oldid=92258329#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              2
+            ],
+            "finding": "Japanese section: {{ja-pron}} for ふだんぎ gives 2 cited from DJR.",
+            "match": {
+              "word": "普段着",
+              "reading": "ふだんぎ",
+              "grammaticalForm": "Noun",
+              "sense": "普段着 as \"Alltagskleidung\"."
+            }
+          }
+        ]
+      },
+      "4703": {
+        "word": "イヤリング",
+        "reading": "イヤリング",
+        "romaji": "iyaringu",
+        "meaning": "Ohrclip, Ohrring (ohne Ohrloch)",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N3",
+        "notes": "Meint in Japan Schmuck zum Anklemmen. Ohrringe für Ohrlöcher heißen ピアス.",
+        "examples": [
+          {
+            "japanese": "イヤリングを片方なくしてしまった。",
+            "romaji": "Iyaringu o katahō nakushite shimatta.",
+            "german": "Ich habe einen meiner Ohrclips verloren."
+          },
+          {
+            "japanese": "耳に穴を開けていないので、イヤリングを探しています。",
+            "romaji": "Mimi ni ana o akete inai node, iyaringu o sagashite imasu.",
+            "german": "Ich habe keine Ohrlöcher und suche deshalb Ohrclips."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@57987627",
+            "patterns": [
+              1
+            ],
+            "finding": "イヤリング / イヤリング; 名詞/普通名詞/一般/*; *; *; lemma イヤリング-earring; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "イヤリング",
+              "reading": "イヤリング",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "イヤリング as \"Ohrclip, Ohrring (ohne Ohrloch)\"."
+            }
+          }
+        ]
+      },
+      "4704": {
+        "word": "チャック",
+        "reading": "チャック",
+        "romaji": "chakku",
+        "meaning": "Reißverschluss",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N3",
+        "notes": "Auch ファスナー. お口にチャック heißt „Mund zu!“ (zu Kindern).",
+        "examples": [
+          {
+            "japanese": "かばんのチャックが開いていますよ。",
+            "romaji": "Kaban no chakku ga aite imasu yo.",
+            "german": "Der Reißverschluss Ihrer Tasche ist offen."
+          },
+          {
+            "japanese": "ジャケットのチャックが壊れて、閉まらない。",
+            "romaji": "Jaketto no chakku ga kowarete, shimaranai.",
+            "german": "Der Reißverschluss der Jacke ist kaputt und geht nicht zu."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@169598653",
+            "patterns": [
+              1
+            ],
+            "finding": "チャック / チャック; 名詞/普通名詞/一般/*; *; *; lemma チャック-chuck; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "チャック",
+              "reading": "チャック",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "チャック as \"Reißverschluss\"."
+            }
+          }
+        ]
+      },
+      "4705": {
+        "word": "目薬",
+        "reading": "めぐすり",
+        "romaji": "megusuri",
+        "meaning": "Augentropfen",
+        "type": "Nomen",
+        "category": "Gesundheit",
+        "level": "N3",
+        "notes": "目薬をさす: Augentropfen nehmen.",
+        "examples": [
+          {
+            "japanese": "目が疲れたら、目薬をさすといいよ。",
+            "romaji": "Me ga tsukaretara, megusuri o sasu to ii yo.",
+            "german": "Wenn deine Augen müde sind, helfen Augentropfen."
+          },
+          {
+            "japanese": "この目薬は一日三回使ってください。",
+            "romaji": "Kono megusuri wa ichinichi sankai tsukatte kudasai.",
+            "german": "Nehmen Sie diese Augentropfen bitte dreimal am Tag."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@260509012",
+            "patterns": [
+              2
+            ],
+            "finding": "目薬 / メグスリ; 名詞/普通名詞/一般/*; *; *; lemma 目薬; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "目薬",
+              "reading": "めぐすり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "目薬 as \"Augentropfen\"."
+            }
+          }
+        ]
+      },
+      "4706": {
+        "word": "鼻水",
+        "reading": "はなみず",
+        "romaji": "hanamizu",
+        "meaning": "laufende Nase, Nasenschleim",
+        "type": "Nomen",
+        "category": "Medizin",
+        "level": "N3",
+        "notes": "鼻水が出る: Die Nase läuft. In Japan zieht man die Nase eher hoch, als sich laut zu schnäuzen.",
+        "examples": [
+          {
+            "japanese": "昨日から鼻水が止まりません。",
+            "romaji": "Kinō kara hanamizu ga tomarimasen.",
+            "german": "Seit gestern läuft mir ständig die Nase."
+          },
+          {
+            "japanese": "春になると、花粉で鼻水が出る。",
+            "romaji": "Haru ni naru to, kafun de hanamizu ga deru.",
+            "german": "Im Frühling läuft mir wegen der Pollen die Nase."
+          }
+        ],
+        "pitch": 0,
+        "pitchVariants": [
+          3,
+          4
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@216452491",
+            "patterns": [
+              0,
+              3,
+              4
+            ],
+            "finding": "鼻水 / ハナミズ; 名詞/普通名詞/一般/*; *; *; lemma 鼻水; aType 0,3,4. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "鼻水",
+              "reading": "はなみず",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "鼻水 as \"laufende Nase, Nasenschleim\"."
+            }
+          }
+        ]
+      },
+      "4707": {
+        "word": "風邪薬",
+        "reading": "かぜぐすり",
+        "romaji": "kazegusuri",
+        "meaning": "Erkältungsmittel, Grippemittel",
+        "type": "Nomen",
+        "category": "Medizin",
+        "level": "N3",
+        "notes": "Rezeptfrei in der Drogerie (ドラッグストア). Macht oft müde.",
+        "examples": [
+          {
+            "japanese": "風邪薬を飲んだら、眠くなった。",
+            "romaji": "Kazegusuri o nondara, nemuku natta.",
+            "german": "Das Erkältungsmittel hat mich müde gemacht."
+          },
+          {
+            "japanese": "風邪薬を買いたいんですが、どれがいいですか。",
+            "romaji": "Kazegusuri o kaitai n desu ga, dore ga ii desu ka?",
+            "german": "Ich möchte ein Mittel gegen Erkältung kaufen. Welches empfehlen Sie?"
+          }
+        ],
+        "pitch": 3,
+        "pitchVariants": [
+          0
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@93961769",
+            "patterns": [
+              3,
+              0
+            ],
+            "finding": "風邪薬 / カゼグスリ; 名詞/普通名詞/一般/*; *; *; lemma 風邪薬; aType 3,0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "風邪薬",
+              "reading": "かぜぐすり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "風邪薬 as \"Erkältungsmittel, Grippemittel\"."
+            }
+          }
+        ]
+      },
+      "4708": {
+        "word": "保険証",
+        "reading": "ほけんしょう",
+        "romaji": "hokenshō",
+        "meaning": "Versicherungskarte (der Krankenversicherung)",
+        "type": "Nomen",
+        "category": "Medizin",
+        "level": "N3",
+        "notes": "Kurz für 健康保険証. Neue Karten werden seit Dezember 2024 nicht mehr ausgegeben; an ihre Stelle tritt die マイナンバーカード.",
+        "examples": [
+          {
+            "japanese": "保険証を持っていますか。",
+            "romaji": "Hokenshō o motte imasu ka?",
+            "german": "Haben Sie Ihre Versicherungskarte dabei?"
+          },
+          {
+            "japanese": "保険証を忘れると、全額払うことになる。",
+            "romaji": "Hokenshō o wasureru to, zengaku harau koto ni naru.",
+            "german": "Wer die Versicherungskarte vergisst, muss den vollen Betrag zahlen."
+          }
+        ],
+        "pitch": null
+      },
+      "4709": {
+        "word": "虫除け",
+        "reading": "むしよけ",
+        "romaji": "mushiyoke",
+        "meaning": "Insektenschutzmittel, Mückenschutz",
+        "type": "Nomen",
+        "category": "Gesundheit",
+        "level": "N3",
+        "notes": "Auch 虫よけ. Meist als 虫除けスプレー.",
+        "examples": [
+          {
+            "japanese": "山に行くなら、虫除けを持っていったほうがいい。",
+            "romaji": "Yama ni iku nara, mushiyoke o motte itta hō ga ii.",
+            "german": "Wenn du in die Berge gehst, nimm besser Mückenschutz mit."
+          },
+          {
+            "japanese": "子どもの腕と足に虫除けをつけた。",
+            "romaji": "Kodomo no ude to ashi ni mushiyoke o tsuketa.",
+            "german": "Ich habe Arme und Beine des Kindes mit Insektenschutz eingerieben."
+          }
+        ],
+        "pitch": 0,
+        "pitchVariants": [
+          4,
+          3
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@258841018",
+            "patterns": [
+              0,
+              4,
+              3
+            ],
+            "finding": "虫除け / ムシヨケ; 名詞/普通名詞/一般/*; *; *; lemma 虫除け; aType 0,4,3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "虫除け",
+              "reading": "むしよけ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "虫除け as \"Insektenschutzmittel, Mückenschutz\"."
+            }
+          }
+        ]
+      },
+      "4710": {
+        "word": "税込み",
+        "reading": "ぜいこみ",
+        "romaji": "zeikomi",
+        "meaning": "inklusive (Mehrwert-)Steuer",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N3",
+        "notes": "Auf Preisschildern auch 税込. Seit 2021 müssen Läden den Endpreis angeben, viele zeigen aber beide Preise. Gegenteil: 税抜き.",
+        "examples": [
+          {
+            "japanese": "この値段は税込みですか。",
+            "romaji": "Kono nedan wa zeikomi desu ka?",
+            "german": "Ist in diesem Preis die Steuer enthalten?"
+          },
+          {
+            "japanese": "税込みで千百円になります。",
+            "romaji": "Zeikomi de senhyakuen ni narimasu.",
+            "german": "Das macht mit Steuer tausendeinhundert Yen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@154703150",
+            "patterns": [
+              0
+            ],
+            "finding": "税込み / ゼイコミ; 名詞/普通名詞/一般/*; *; *; lemma 税込み; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "税込み",
+              "reading": "ぜいこみ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "税込み as \"inklusive (Mehrwert-)Steuer\"."
+            }
+          }
+        ]
+      },
+      "4711": {
+        "word": "営業時間",
+        "reading": "えいぎょうじかん",
+        "romaji": "eigyō jikan",
+        "meaning": "Öffnungszeiten, Geschäftszeiten",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N3",
+        "notes": "Am Eingang steht oft 営業時間 10:00～20:00 und darunter der Ruhetag, 定休日.",
+        "examples": [
+          {
+            "japanese": "営業時間は何時から何時までですか。",
+            "romaji": "Eigyō jikan wa nanji kara nanji made desu ka?",
+            "german": "Von wann bis wann haben Sie geöffnet?"
+          },
+          {
+            "japanese": "年末は営業時間が短くなるので、注意が必要だ。",
+            "romaji": "Nenmatsu wa eigyō jikan ga mijikaku naru node, chūi ga hitsuyō da.",
+            "german": "Zum Jahresende gelten kürzere Öffnungszeiten, darauf muss man achten."
+          }
+        ],
+        "pitch": null
+      },
+      "4712": {
+        "word": "準備中",
+        "reading": "じゅんびちゅう",
+        "romaji": "junbichū",
+        "meaning": "in Vorbereitung; (Laden) noch nicht geöffnet",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N3",
+        "notes": "Steht auf dem Türschild von Restaurants, wenn gerade geschlossen ist. Geöffnet heißt 営業中.",
+        "examples": [
+          {
+            "japanese": "店の前に行ったら、まだ「準備中」だった。",
+            "romaji": "Mise no mae ni ittara, mada \"junbichū\" datta.",
+            "german": "Als ich am Lokal ankam, war es noch geschlossen."
+          },
+          {
+            "japanese": "新しいサイトは現在準備中です。",
+            "romaji": "Atarashii saito wa genzai junbichū desu.",
+            "german": "Die neue Website ist zurzeit in Vorbereitung."
+          }
+        ],
+        "pitch": null
+      },
+      "4713": {
+        "word": "品切れ",
+        "reading": "しなぎれ",
+        "romaji": "shinagire",
+        "meaning": "ausverkauft, nicht vorrätig",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N3",
+        "notes": "Vorübergehend nicht da. Ganz ausverkauft ist 売り切れ oder 完売.",
+        "examples": [
+          {
+            "japanese": "申し訳ありませんが、その商品は品切れです。",
+            "romaji": "Mōshiwake arimasen ga, sono shōhin wa shinagire desu.",
+            "german": "Es tut mir leid, dieser Artikel ist nicht vorrätig."
+          },
+          {
+            "japanese": "人気のゲーム機は、どこでも品切れだった。",
+            "romaji": "Ninki no gēmuki wa, doko demo shinagire datta.",
+            "german": "Die beliebte Spielkonsole war überall ausverkauft."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@136554261",
+            "patterns": [
+              0
+            ],
+            "finding": "品切れ / シナギレ; 名詞/普通名詞/サ変可能/*; *; *; lemma 品切れ; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "品切れ",
+              "reading": "しなぎれ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "品切れ as \"ausverkauft, nicht vorrätig\"."
+            }
+          }
+        ]
+      },
+      "4714": {
+        "word": "お買い得",
+        "reading": "おかいどく",
+        "romaji": "okaidoku",
+        "meaning": "günstig, ein guter Kauf",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N3",
+        "notes": "Werbewort in Läden: お買い得品 (Sonderangebot).",
+        "examples": [
+          {
+            "japanese": "三個で五百円は、お買い得ですよ。",
+            "romaji": "Sanko de gohyakuen wa, okaidoku desu yo.",
+            "german": "Drei Stück für fünfhundert Yen, das ist ein guter Kauf."
+          },
+          {
+            "japanese": "閉店前のスーパーは、お買い得なお弁当が多い。",
+            "romaji": "Heitenmae no sūpā wa, okaidoku na obentō ga ōi.",
+            "german": "Kurz vor Ladenschluss gibt es im Supermarkt viele günstige Bentos."
+          }
+        ],
+        "pitch": null
+      },
+      "4715": {
+        "word": "コインロッカー",
+        "reading": "コインロッカー",
+        "romaji": "koin rokkā",
+        "meaning": "Schließfach",
+        "type": "Nomen",
+        "category": "Reisen",
+        "level": "N3",
+        "notes": "An fast jedem größeren Bahnhof. Neuere lassen sich mit der Bahnkarte (Suica usw.) bezahlen.",
+        "examples": [
+          {
+            "japanese": "荷物を駅のコインロッカーに預けた。",
+            "romaji": "Nimotsu o eki no koin rokkā ni azuketa.",
+            "german": "Ich habe mein Gepäck in einem Schließfach am Bahnhof gelassen."
+          },
+          {
+            "japanese": "大きいコインロッカーは全部使用中だった。",
+            "romaji": "Ōkii koin rokkā wa zenbu shiyōchū datta.",
+            "german": "Alle großen Schließfächer waren belegt."
+          }
+        ],
+        "pitch": 4,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92209721 of コインロッカー, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%B3%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%83%E3%82%AB%E3%83%BC&oldid=92209721#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              4
+            ],
+            "finding": "Japanese section: {{ja-pron}} for コインロッカー gives 4 cited from DJR.",
+            "match": {
+              "word": "コインロッカー",
+              "reading": "コインロッカー",
+              "grammaticalForm": "Noun",
+              "sense": "コインロッカー as \"Schließfach\"."
+            }
+          }
+        ]
+      },
+      "4716": {
+        "word": "値上げ",
+        "reading": "ねあげ",
+        "romaji": "neage",
+        "meaning": "Preiserhöhung",
+        "type": "Nomen",
+        "category": "Wirtschaft",
+        "level": "N3",
+        "notes": "Jemand erhöht den Preis (mit する); steigen Preise von selbst, sagt man 値上がり. Gegenteil: 値下げ.",
+        "examples": [
+          {
+            "japanese": "来月から電気代が値上げされる。",
+            "romaji": "Raigetsu kara denkidai ga neage sareru.",
+            "german": "Ab nächstem Monat wird der Strom teurer."
+          },
+          {
+            "japanese": "ラーメン屋の店長は、値上げするかどうか悩んでいる。",
+            "romaji": "Rāmen'ya no tenchō wa, neage suru ka dō ka nayande iru.",
+            "german": "Der Chef des Ramen-Ladens überlegt, ob er die Preise erhöhen soll."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@204804968",
+            "patterns": [
+              0
+            ],
+            "finding": "値上げ / ネアゲ; 名詞/普通名詞/サ変可能/*; *; *; lemma 値上げ; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "値上げ",
+              "reading": "ねあげ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "値上げ as \"Preiserhöhung\"."
+            }
+          }
+        ]
+      },
+      "4717": {
+        "word": "値下げ",
+        "reading": "ねさげ",
+        "romaji": "nesage",
+        "meaning": "Preissenkung, Preisnachlass",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N3",
+        "notes": "Mit する: 値下げする (den Preis senken). Auf Etiketten im Supermarkt steht 値下げ oder 30%引き.",
+        "examples": [
+          {
+            "japanese": "夜になると、おすしが値下げされる。",
+            "romaji": "Yoru ni naru to, osushi ga nesage sareru.",
+            "german": "Abends wird das Sushi im Preis gesenkt."
+          },
+          {
+            "japanese": "古いモデルなので、もう少し値下げできませんか。",
+            "romaji": "Furui moderu na node, mō sukoshi nesage dekimasen ka?",
+            "german": "Das ist ein altes Modell. Können Sie den Preis noch etwas senken?"
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@205323335",
+            "patterns": [
+              0
+            ],
+            "finding": "値下げ / ネサゲ; 名詞/普通名詞/サ変可能/*; *; *; lemma 値下げ; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "値下げ",
+              "reading": "ねさげ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "値下げ as \"Preissenkung, Preisnachlass\"."
+            }
+          }
+        ]
+      },
+      "4718": {
+        "word": "百均",
+        "reading": "ひゃっきん",
+        "romaji": "hyakkin",
+        "meaning": "100-Yen-Laden",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N3",
+        "notes": "Umgangssprachlich für 百円ショップ. Mit Steuer kosten die Sachen 110 Yen.",
+        "examples": [
+          {
+            "japanese": "このお皿は百均で買ったんだ。",
+            "romaji": "Kono osara wa hyakkin de katta n da.",
+            "german": "Diesen Teller habe ich im 100-Yen-Laden gekauft."
+          },
+          {
+            "japanese": "引っ越したばかりのとき、百均がとても便利だった。",
+            "romaji": "Hikkoshita bakari no toki, hyakkin ga totemo benri datta.",
+            "german": "Als ich gerade umgezogen war, war der 100-Yen-Laden sehr praktisch."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@227647419",
+            "patterns": [
+              0
+            ],
+            "finding": "百均 / ヒャッキン; 名詞/普通名詞/一般/*; *; *; lemma 百均; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "百均",
+              "reading": "ひゃっきん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "百均 as \"100-Yen-Laden\"."
+            }
+          }
+        ]
+      },
+      "4719": {
+        "word": "ホームセンター",
+        "reading": "ホームセンター",
+        "romaji": "hōmu sentā",
+        "meaning": "Baumarkt",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N3",
+        "notes": "Verkauft neben Werkzeug auch Haushaltswaren, Pflanzen und Tierbedarf.",
+        "examples": [
+          {
+            "japanese": "ホームセンターで板とねじを買ってきた。",
+            "romaji": "Hōmu sentā de ita to neji o katte kita.",
+            "german": "Ich habe im Baumarkt Bretter und Schrauben gekauft."
+          },
+          {
+            "japanese": "週末のホームセンターは、家族連れで混んでいる。",
+            "romaji": "Shūmatsu no hōmu sentā wa, kazokuzure de konde iru.",
+            "german": "Am Wochenende ist der Baumarkt voller Familien."
+          }
+        ],
+        "pitch": null
+      },
+      "4720": {
+        "word": "美容師",
+        "reading": "びようし",
+        "romaji": "biyōshi",
+        "meaning": "Friseur (im Friseursalon), Hairstylist",
+        "type": "Nomen",
+        "category": "Beruf",
+        "level": "N3",
+        "notes": "Arbeitet im 美容院; der Herrenfriseur, der auch rasiert, ist 理容師 (umgangssprachlich 床屋さん). Beide brauchen eine staatliche Prüfung.",
+        "examples": [
+          {
+            "japanese": "美容師さんに、前髪を少し切ってもらった。",
+            "romaji": "Biyōshi-san ni, maegami o sukoshi kitte moratta.",
+            "german": "Ich habe mir beim Friseur den Pony etwas kürzen lassen."
+          },
+          {
+            "japanese": "姉は美容師として十年働いている。",
+            "romaji": "Ane wa biyōshi to shite jūnen hataraite iru.",
+            "german": "Meine ältere Schwester arbeitet seit zehn Jahren als Friseurin."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 95954293 of 美容師, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E7%BE%8E%E5%AE%B9%E5%B8%AB&oldid=95954293#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16)",
+            "patterns": [
+              2
+            ],
+            "finding": "Japanese section: {{ja-pron}} for びようし gives 2 cited from DJR, NHK16.",
+            "match": {
+              "word": "美容師",
+              "reading": "びようし",
+              "grammaticalForm": "Noun",
+              "sense": "美容師 as \"Friseur (im Friseursalon), Hairstylist\"."
+            }
+          }
+        ]
+      },
+      "4721": {
+        "word": "優先席",
+        "reading": "ゆうせんせき",
+        "romaji": "yūsenseki",
+        "meaning": "Sitzplatz für Alte, Schwangere, Verletzte und Menschen mit Behinderung",
+        "type": "Nomen",
+        "category": "Verkehr",
+        "level": "N3",
+        "notes": "In Bahnen und Bussen meist am Wagenende. Man darf sich setzen, soll aber Platz machen.",
+        "examples": [
+          {
+            "japanese": "優先席では、お年寄りに席を譲りましょう。",
+            "romaji": "Yūsenseki de wa, otoshiyori ni seki o yuzurimashō.",
+            "german": "Bieten Sie älteren Menschen auf diesen Plätzen bitte Ihren Sitz an."
+          },
+          {
+            "japanese": "妊娠中なので、優先席に座らせてもらった。",
+            "romaji": "Ninshinchū na node, yūsenseki ni suwarasete moratta.",
+            "german": "Weil ich schwanger bin, durfte ich auf einem reservierten Platz sitzen."
+          }
+        ],
+        "pitch": null
+      },
+      "4722": {
+        "word": "助手席",
+        "reading": "じょしゅせき",
+        "romaji": "joshuseki",
+        "meaning": "Beifahrersitz",
+        "type": "Nomen",
+        "category": "Verkehr",
+        "level": "N3",
+        "notes": "助手 heißt „Assistent“. In Japan ist er links, weil links gefahren wird.",
+        "examples": [
+          {
+            "japanese": "助手席に座って、地図を見てくれる？",
+            "romaji": "Joshuseki ni suwatte, chizu o mite kureru?",
+            "german": "Setzt du dich nach vorn und schaust auf die Karte?"
+          },
+          {
+            "japanese": "助手席の人もシートベルトをしてください。",
+            "romaji": "Joshuseki no hito mo shītoberuto o shite kudasai.",
+            "german": "Auch auf dem Beifahrersitz bitte anschnallen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 95958847 of 助手席, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E5%8A%A9%E6%89%8B%E5%B8%AD&oldid=95958847#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for じょしゅせき gives 0 cited from DJR.",
+            "match": {
+              "word": "助手席",
+              "reading": "じょしゅせき",
+              "grammaticalForm": "Noun",
+              "sense": "助手席 as \"Beifahrersitz\"."
+            }
+          }
+        ]
+      },
+      "4723": {
+        "word": "運転席",
+        "reading": "うんてんせき",
+        "romaji": "untenseki",
+        "meaning": "Fahrersitz, Fahrerplatz",
+        "type": "Nomen",
+        "category": "Verkehr",
+        "level": "N3",
+        "notes": "In japanischen Autos rechts. In der Bahn heißt der Führerstand 運転台 oder 運転室.",
+        "examples": [
+          {
+            "japanese": "運転席の窓が開かなくなった。",
+            "romaji": "Untenseki no mado ga akanaku natta.",
+            "german": "Das Fenster auf der Fahrerseite geht nicht mehr auf."
+          },
+          {
+            "japanese": "祖父の車は、運転席が左にある。",
+            "romaji": "Sofu no kuruma wa, untenseki ga hidari ni aru.",
+            "german": "Im Auto meines Großvaters ist der Fahrersitz links."
+          }
+        ],
+        "pitch": null
+      },
+      "4724": {
+        "word": "通路側",
+        "reading": "つうろがわ",
+        "romaji": "tsūrogawa",
+        "meaning": "Gangplatz, zum Gang hin",
+        "type": "Nomen",
+        "category": "Reisen",
+        "level": "N3",
+        "notes": "Beim Reservieren von Zug- und Flugplätzen. Gegenteil: 窓側 (am Fenster).",
+        "examples": [
+          {
+            "japanese": "窓側と通路側、どちらがよろしいですか。",
+            "romaji": "Madogawa to tsūrogawa, dochira ga yoroshii desu ka?",
+            "german": "Möchten Sie am Fenster oder am Gang sitzen?"
+          },
+          {
+            "japanese": "トイレに行きやすいから、いつも通路側に座る。",
+            "romaji": "Toire ni ikiyasui kara, itsumo tsūrogawa ni suwaru.",
+            "german": "Ich sitze immer am Gang, weil man da leichter zur Toilette kommt."
+          }
+        ],
+        "pitch": null
+      },
+      "4725": {
+        "word": "待ち時間",
+        "reading": "まちじかん",
+        "romaji": "machijikan",
+        "meaning": "Wartezeit",
+        "type": "Nomen",
+        "category": "Zeit",
+        "level": "N3",
+        "notes": "In Freizeitparks und Praxen angezeigt: 待ち時間60分.",
+        "examples": [
+          {
+            "japanese": "待ち時間はどのくらいですか。",
+            "romaji": "Machijikan wa dono kurai desu ka?",
+            "german": "Wie lange ist die Wartezeit?"
+          },
+          {
+            "japanese": "病院の待ち時間に、本を一冊読み終わった。",
+            "romaji": "Byōin no machijikan ni, hon o issatsu yomiowatta.",
+            "german": "Während der Wartezeit im Krankenhaus habe ich ein ganzes Buch ausgelesen."
+          }
+        ],
+        "pitch": null
+      },
+      "4726": {
+        "word": "行き先",
+        "reading": "いきさき",
+        "romaji": "ikisaki",
+        "meaning": "Ziel, Reiseziel; Aufenthaltsort",
+        "type": "Nomen",
+        "category": "Reisen",
+        "level": "N3",
+        "notes": "Auch ゆきさき gelesen. An Bussen und Bahnen steht vorn die 行き先.",
+        "examples": [
+          {
+            "japanese": "バスに乗る前に、行き先を確認してください。",
+            "romaji": "Basu ni noru mae ni, ikisaki o kakunin shite kudasai.",
+            "german": "Prüfen Sie bitte das Fahrtziel, bevor Sie in den Bus steigen."
+          },
+          {
+            "japanese": "息子は行き先も言わずに出かけた。",
+            "romaji": "Musuko wa ikisaki mo iwazu ni dekaketa.",
+            "german": "Mein Sohn ist weggegangen, ohne zu sagen, wohin."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@53307217",
+            "patterns": [
+              0
+            ],
+            "finding": "行き先 / イキサキ; 名詞/普通名詞/一般/*; *; *; lemma 行き先; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "行き先",
+              "reading": "いきさき",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "行き先 as \"Ziel, Reiseziel; Aufenthaltsort\"."
+            }
+          }
+        ]
+      },
+      "4727": {
+        "word": "喫煙所",
+        "reading": "きつえんじょ",
+        "romaji": "kitsuenjo",
+        "meaning": "Raucherbereich",
+        "type": "Nomen",
+        "category": "Ort",
+        "level": "N3",
+        "notes": "In vielen Innenstädten darf man draußen nur hier rauchen. Raum in Gebäuden: 喫煙室.",
+        "examples": [
+          {
+            "japanese": "喫煙所は建物の裏にあります。",
+            "romaji": "Kitsuenjo wa tatemono no ura ni arimasu.",
+            "german": "Der Raucherbereich ist hinter dem Gebäude."
+          },
+          {
+            "japanese": "駅前の喫煙所がなくなって、父は困っている。",
+            "romaji": "Ekimae no kitsuenjo ga nakunatte, chichi wa komatte iru.",
+            "german": "Mein Vater hat ein Problem, seit es den Raucherbereich am Bahnhof nicht mehr gibt."
+          }
+        ],
+        "pitch": null
+      },
+      "4728": {
+        "word": "給料日",
+        "reading": "きゅうりょうび",
+        "romaji": "kyūryōbi",
+        "meaning": "Zahltag",
+        "type": "Nomen",
+        "category": "Arbeit",
+        "level": "N3",
+        "notes": "In vielen Firmen der 25. des Monats.",
+        "examples": [
+          {
+            "japanese": "給料日まであと三日だ。",
+            "romaji": "Kyūryōbi made ato mikka da.",
+            "german": "Noch drei Tage bis zum Zahltag."
+          },
+          {
+            "japanese": "給料日には、いつもより少しいいものを食べる。",
+            "romaji": "Kyūryōbi ni wa, itsumo yori sukoshi ii mono o taberu.",
+            "german": "Am Zahltag esse ich etwas Besseres als sonst."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92272538 of 給料日, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E7%B5%A6%E6%96%99%E6%97%A5&oldid=92272538#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten 2016 ed. (NHK16)",
+            "patterns": [
+              3
+            ],
+            "finding": "Japanese section: {{ja-pron}} for きゅうりょうび gives 3 cited from NHK16.",
+            "match": {
+              "word": "給料日",
+              "reading": "きゅうりょうび",
+              "grammaticalForm": "Noun",
+              "sense": "給料日 as \"Zahltag\"."
+            }
+          }
+        ]
+      },
+      "4729": {
+        "word": "ゴールデンウィーク",
+        "reading": "ゴールデンウィーク",
+        "romaji": "gōruden wīku",
+        "meaning": "Golden Week (Feiertage Ende April bis Anfang Mai)",
+        "type": "Nomen",
+        "category": "Zeit",
+        "level": "N3",
+        "notes": "Kurz GW; in den Nachrichten oft 大型連休. Züge und Hotels sind dann voll und teuer.",
+        "examples": [
+          {
+            "japanese": "ゴールデンウィークはどこかへ行きますか。",
+            "romaji": "Gōruden wīku wa dokoka e ikimasu ka?",
+            "german": "Fahren Sie in der Golden Week irgendwohin?"
+          },
+          {
+            "japanese": "道が混むから、ゴールデンウィークは家で過ごす。",
+            "romaji": "Michi ga komu kara, gōruden wīku wa ie de sugosu.",
+            "german": "Weil die Straßen so voll sind, bleibe ich in der Golden Week zu Hause."
+          }
+        ],
+        "pitch": null
+      },
+      "4730": {
+        "word": "インスタ",
+        "reading": "インスタ",
+        "romaji": "insuta",
+        "meaning": "Instagram",
+        "type": "Nomen",
+        "category": "Medien",
+        "level": "N3",
+        "notes": "Kurz für インスタグラム. インスタ映え: sieht auf Instagram gut aus.",
+        "examples": [
+          {
+            "japanese": "旅行の写真をインスタに上げた。",
+            "romaji": "Ryokō no shashin o insuta ni ageta.",
+            "german": "Ich habe die Reisefotos auf Instagram gestellt."
+          },
+          {
+            "japanese": "インスタをやっているなら、フォローするよ。",
+            "romaji": "Insuta o yatte iru nara, forō suru yo.",
+            "german": "Wenn du auf Instagram bist, folge ich dir."
+          }
+        ],
+        "pitch": null
+      },
+      "4731": {
+        "word": "Wi-Fi",
+        "reading": "ワイファイ",
+        "romaji": "waifai",
+        "meaning": "WLAN, WiFi",
+        "type": "Nomen",
+        "category": "Technik",
+        "level": "N3",
+        "notes": "Im Alltag sagt man ワイファイ, in Anleitungen steht auch 無線LAN. Aushang: 無料Wi-Fi.",
+        "examples": [
+          {
+            "japanese": "Wi-Fiのパスワードを教えてください。",
+            "romaji": "Waifai no pasuwādo o oshiete kudasai.",
+            "german": "Wie lautet bitte das WLAN-Passwort?"
+          },
+          {
+            "japanese": "このカフェは無料のWi-Fiが使える。",
+            "romaji": "Kono kafe wa muryō no waifai ga tsukaeru.",
+            "german": "In diesem Café kann man kostenloses WLAN nutzen."
+          }
+        ],
+        "pitch": null
+      },
+      "4732": {
+        "word": "留守電",
+        "reading": "るすでん",
+        "romaji": "rusuden",
+        "meaning": "Anrufbeantworter, Mailbox",
+        "type": "Nomen",
+        "category": "Kommunikation",
+        "level": "N3",
+        "notes": "Kurz für 留守番電話. 留守電を入れる: eine Nachricht hinterlassen.",
+        "examples": [
+          {
+            "japanese": "電話に出なかったので、留守電を入れておきました。",
+            "romaji": "Denwa ni denakatta node, rusuden o irete okimashita.",
+            "german": "Sie sind nicht rangegangen, deshalb habe ich auf die Mailbox gesprochen."
+          },
+          {
+            "japanese": "留守電に母の声が残っていた。",
+            "romaji": "Rusuden ni haha no koe ga nokotte ita.",
+            "german": "Auf dem Anrufbeantworter war eine Nachricht von meiner Mutter."
+          }
+        ],
+        "pitch": null
+      },
+      "4733": {
+        "word": "いいね",
+        "reading": "いいね",
+        "romaji": "iine",
+        "meaning": "Like, „Gefällt mir“ (in sozialen Medien)",
+        "type": "Nomen",
+        "category": "Medien",
+        "level": "N3",
+        "notes": "いいねを押す oder いいねする: liken. Gesprochen ist いいね！ einfach „Gute Idee!“ oder „Schön!“.",
+        "examples": [
+          {
+            "japanese": "私の写真に、いいねを押してくれてありがとう。",
+            "romaji": "Watashi no shashin ni, iine o oshite kurete arigatō.",
+            "german": "Danke, dass du mein Foto gelikt hast."
+          },
+          {
+            "japanese": "この投稿には、いいねが千件も付いた。",
+            "romaji": "Kono tōkō ni wa, iine ga senken mo tsuita.",
+            "german": "Dieser Beitrag hat ganze tausend Likes bekommen."
+          }
+        ],
+        "pitch": null
+      },
+      "4734": {
+        "word": "あいつ",
+        "reading": "あいつ",
+        "romaji": "aitsu",
+        "meaning": "der (Kerl) da, er, sie",
+        "type": "Nomen",
+        "category": "Menschen",
+        "level": "N3",
+        "notes": "Abwertend oder vertraut unter Freunden, nie über Kunden oder Vorgesetzte. Nah beim Sprecher こいつ, beim Angesprochenen そいつ.",
+        "examples": [
+          {
+            "japanese": "あいつ、また遅刻だよ。",
+            "romaji": "Aitsu, mata chikoku da yo.",
+            "german": "Der kommt schon wieder zu spät."
+          },
+          {
+            "japanese": "困ったときは、あいつが必ず助けてくれる。",
+            "romaji": "Komatta toki wa, aitsu ga kanarazu tasukete kureru.",
+            "german": "Wenn ich in Schwierigkeiten bin, hilft der mir immer."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@39765940",
+            "patterns": [
+              0
+            ],
+            "finding": "あいつ / アイツ; 代名詞/*/*/*; *; *; lemma 彼奴; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "あいつ",
+              "reading": "あいつ",
+              "grammaticalForm": "代名詞/*/*/*; *; *",
+              "sense": "あいつ as \"der (Kerl) da, er, sie\"."
+            }
+          }
+        ]
+      },
+      "4735": {
+        "word": "こいつ",
+        "reading": "こいつ",
+        "romaji": "koitsu",
+        "meaning": "der hier, dieser Typ; das Ding hier",
+        "type": "Nomen",
+        "category": "Menschen",
+        "level": "N3",
+        "notes": "Grob oder vertraut. Auch für Dinge, an denen man hängt. Höflich: この人 oder こちら.",
+        "examples": [
+          {
+            "japanese": "こいつ、俺の弟なんだ。",
+            "romaji": "Koitsu, ore no otōto na n da.",
+            "german": "Der hier ist mein kleiner Bruder."
+          },
+          {
+            "japanese": "古い車だけど、こいつはまだよく走るよ。",
+            "romaji": "Furui kuruma da kedo, koitsu wa mada yoku hashiru yo.",
+            "german": "Der Wagen ist alt, aber er läuft noch gut."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@119683348",
+            "patterns": [
+              0
+            ],
+            "finding": "こいつ / コイツ; 代名詞/*/*/*; *; *; lemma 此奴; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "こいつ",
+              "reading": "こいつ",
+              "grammaticalForm": "代名詞/*/*/*; *; *",
+              "sense": "こいつ as \"der hier, dieser Typ; das Ding hier\"."
+            }
+          }
+        ]
+      },
+      "4736": {
+        "word": "そいつ",
+        "reading": "そいつ",
+        "romaji": "soitsu",
+        "meaning": "der da, dieser Typ; das (Ding) da",
+        "type": "Nomen",
+        "category": "Menschen",
+        "level": "N3",
+        "notes": "Grob oder vertraut, oft für jemanden, von dem gerade die Rede war. そいつはいい！ heißt „Das ist ja prima!“.",
+        "examples": [
+          {
+            "japanese": "そいつの名前は何だ？",
+            "romaji": "Soitsu no namae wa nan da?",
+            "german": "Wie heißt der Kerl?"
+          },
+          {
+            "japanese": "財布を取ったやつがいたら、そいつを捕まえろ。",
+            "romaji": "Saifu o totta yatsu ga itara, soitsu o tsukamaero.",
+            "german": "Wenn einer eine Brieftasche klaut, dann haltet ihn fest."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@155025559",
+            "patterns": [
+              0
+            ],
+            "finding": "そいつ / ソイツ; 代名詞/*/*/*; *; *; lemma 其奴; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "そいつ",
+              "reading": "そいつ",
+              "grammaticalForm": "代名詞/*/*/*; *; *",
+              "sense": "そいつ as \"der da, dieser Typ; das (Ding) da\"."
+            }
+          }
+        ]
+      },
+      "4737": {
+        "word": "ついでに",
+        "reading": "ついでに",
+        "romaji": "tsuide ni",
+        "meaning": "bei der Gelegenheit, gleich mit",
+        "type": "Adverb",
+        "category": "Alltag",
+        "level": "N3",
+        "notes": "Nach Verben direkt, nach Nomen mit の: 買い物のついでに.",
+        "examples": [
+          {
+            "japanese": "スーパーに行くなら、ついでに牛乳も買ってきて。",
+            "romaji": "Sūpā ni iku nara, tsuide ni gyūnyū mo katte kite.",
+            "german": "Wenn du zum Supermarkt gehst, bring gleich noch Milch mit."
+          },
+          {
+            "japanese": "東京へ行ったついでに、友達に会ってきた。",
+            "romaji": "Tōkyō e itta tsuide ni, tomodachi ni atte kita.",
+            "german": "Als ich in Tokio war, habe ich bei der Gelegenheit einen Freund besucht."
+          }
+        ],
+        "pitch": null
+      },
+      "4738": {
+        "word": "花火大会",
+        "reading": "はなびたいかい",
+        "romaji": "hanabi taikai",
+        "meaning": "Feuerwerk (als Veranstaltung)",
+        "type": "Nomen",
+        "category": "Freizeit",
+        "level": "N3",
+        "notes": "Meist im Juli und August. Viele Besucher tragen 浴衣.",
+        "examples": [
+          {
+            "japanese": "今年の花火大会は、雨で中止になった。",
+            "romaji": "Kotoshi no hanabi taikai wa, ame de chūshi ni natta.",
+            "german": "Das Feuerwerk ist dieses Jahr wegen Regen ausgefallen."
+          },
+          {
+            "japanese": "浴衣を着て、花火大会に行こうよ。",
+            "romaji": "Yukata o kite, hanabi taikai ni ikō yo.",
+            "german": "Lass uns im Yukata zum Feuerwerk gehen."
+          }
+        ],
+        "pitch": null
+      },
+      "4739": {
+        "word": "ゲームセンター",
+        "reading": "ゲームセンター",
+        "romaji": "gēmu sentā",
+        "meaning": "Spielhalle",
+        "type": "Nomen",
+        "category": "Freizeit",
+        "level": "N3",
+        "notes": "Kurz ゲーセン. Mit Videospielen und Greifautomaten, nicht mit Geldspielen.",
+        "examples": [
+          {
+            "japanese": "学校の帰りに、ゲームセンターに寄った。",
+            "romaji": "Gakkō no kaeri ni, gēmu sentā ni yotta.",
+            "german": "Auf dem Heimweg von der Schule war ich noch in der Spielhalle."
+          },
+          {
+            "japanese": "ゲームセンターで千円も使ったのに、何も取れなかった。",
+            "romaji": "Gēmu sentā de sen'en mo tsukatta noni, nani mo torenakatta.",
+            "german": "In der Spielhalle habe ich ganze tausend Yen ausgegeben und nichts gewonnen."
+          }
+        ],
+        "pitch": null
+      },
+      "4740": {
+        "word": "一晩",
+        "reading": "ひとばん",
+        "romaji": "hitoban",
+        "meaning": "eine Nacht; über Nacht",
+        "type": "Nomen",
+        "category": "Zeit",
+        "level": "N3",
+        "notes": "一晩中: die ganze Nacht hindurch. Hotelnächte zählt man mit 泊: 一泊, 二泊.",
+        "examples": [
+          {
+            "japanese": "カレーは、一晩置くともっとおいしくなる。",
+            "romaji": "Karē wa, hitoban oku to motto oishiku naru.",
+            "german": "Curry schmeckt noch besser, wenn es über Nacht steht."
+          },
+          {
+            "japanese": "一晩考えてから、返事をします。",
+            "romaji": "Hitoban kangaete kara, henji o shimasu.",
+            "german": "Ich schlafe eine Nacht darüber und antworte dann."
+          }
+        ],
+        "pitch": null
       }
     },
     "vocab-n2": {
@@ -668837,6 +673965,3764 @@ window.VOCAB_CORRECTION_RULES = {
           }
         ],
         "pitch": null
+      },
+      "3920": {
+        "word": "激辛",
+        "reading": "げきから",
+        "romaji": "gekikara",
+        "meaning": "extrem scharf",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N2",
+        "notes": "Umgangssprachlich und auf Speisekarten: 激辛ラーメン. Die Stufen heißen oft 甘口, 中辛, 辛口, 激辛.",
+        "examples": [
+          {
+            "japanese": "激辛カレーを食べて、汗が止まらない。",
+            "romaji": "Gekikara karē o tabete, ase ga tomaranai.",
+            "german": "Ich habe ein extrem scharfes Curry gegessen und schwitze ununterbrochen."
+          },
+          {
+            "japanese": "この店の激辛は、本当に辛いから気をつけて。",
+            "romaji": "Kono mise no gekikara wa, hontō ni karai kara ki o tsukete.",
+            "german": "„Extrem scharf“ ist in diesem Laden wirklich scharf, also Vorsicht."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@119065746",
+            "patterns": [
+              0
+            ],
+            "finding": "激辛 / ゲキカラ; 形状詞/一般/*/*; *; *; lemma 激辛; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "激辛",
+              "reading": "げきから",
+              "grammaticalForm": "形状詞/一般/*/*; *; *",
+              "sense": "激辛 as \"extrem scharf\"."
+            }
+          }
+        ]
+      },
+      "3921": {
+        "word": "お冷",
+        "reading": "おひや",
+        "romaji": "ohiya",
+        "meaning": "(ein Glas) kaltes Wasser",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N2",
+        "notes": "Restaurantwort für Trinkwasser, das gratis auf den Tisch kommt. Außerhalb von Lokalen sagt man einfach 水 oder お水.",
+        "examples": [
+          {
+            "japanese": "すみません、お冷をください。",
+            "romaji": "Sumimasen, ohiya o kudasai.",
+            "german": "Entschuldigung, ein Glas Wasser bitte."
+          },
+          {
+            "japanese": "お冷はセルフサービスとなっております。",
+            "romaji": "Ohiya wa serufu sābisu to natte orimasu.",
+            "german": "Wasser gibt es zur Selbstbedienung."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@81113281",
+            "patterns": [
+              2
+            ],
+            "finding": "お冷 / オヒヤ; 名詞/普通名詞/一般/*; *; *; lemma お冷や; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "お冷",
+              "reading": "おひや",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "お冷 as \"(ein Glas) kaltes Wasser\"."
+            }
+          }
+        ]
+      },
+      "3922": {
+        "word": "お通し",
+        "reading": "おとおし",
+        "romaji": "otōshi",
+        "meaning": "kleine Vorspeise in der Kneipe (ungefragt serviert und berechnet)",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N2",
+        "notes": "In einem 居酒屋 kommt sie ohne Bestellung mit dem ersten Getränk und ist zugleich eine Art Gedeckpreis, meist 300 bis 500 Yen. In Kansai sagt man 突き出し.",
+        "examples": [
+          {
+            "japanese": "頼んでいないのに料理が来たと思ったら、お通しだった。",
+            "romaji": "Tanonde inai noni ryōri ga kita to omottara, otōshi datta.",
+            "german": "Es kam etwas, das ich nicht bestellt hatte: Es war die übliche kleine Vorspeise."
+          },
+          {
+            "japanese": "この居酒屋のお通しは、一人四百円です。",
+            "romaji": "Kono izakaya no otōshi wa, hitori yonhyakuen desu.",
+            "german": "Die Vorspeise in dieser Kneipe kostet vierhundert Yen pro Person."
+          }
+        ],
+        "pitch": null
+      },
+      "3923": {
+        "word": "相席",
+        "reading": "あいせき",
+        "romaji": "aiseki",
+        "meaning": "Teilen des Tisches mit Fremden",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N2",
+        "notes": "Mit する und になる. Wenn es voll ist, fragt das Personal: 相席でもよろしいですか.",
+        "examples": [
+          {
+            "japanese": "ただいま混んでおりますので、相席でもよろしいですか。",
+            "romaji": "Tadaima konde orimasu node, aiseki demo yoroshii desu ka?",
+            "german": "Es ist gerade voll. Wäre es in Ordnung, wenn Sie den Tisch teilen?"
+          },
+          {
+            "japanese": "相席になった人と、旅行の話で盛り上がった。",
+            "romaji": "Aiseki ni natta hito to, ryokō no hanashi de moriagatta.",
+            "german": "Mit der Person, die an meinem Tisch saß, habe ich mich angeregt übers Reisen unterhalten."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@39722514",
+            "patterns": [
+              0
+            ],
+            "finding": "相席 / アイセキ; 名詞/普通名詞/一般/*; *; *; lemma 相席; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "相席",
+              "reading": "あいせき",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "相席 as \"Teilen des Tisches mit Fremden\"."
+            }
+          }
+        ]
+      },
+      "3924": {
+        "word": "ひったくり",
+        "reading": "ひったくり",
+        "romaji": "hittakuri",
+        "meaning": "Handtaschenraub, Entreißdiebstahl; Taschenräuber",
+        "type": "Nomen",
+        "category": "Recht",
+        "level": "N2",
+        "notes": "Von ひったくる (entreißen). Wer unbemerkt stiehlt, ist dagegen ein すり (Taschendieb).",
+        "examples": [
+          {
+            "japanese": "夜道でひったくりにあって、かばんを取られた。",
+            "romaji": "Yomichi de hittakuri ni atte, kaban o torareta.",
+            "german": "Nachts auf der Straße wurde mir die Tasche entrissen."
+          },
+          {
+            "japanese": "この辺はひったくりが多いので、注意してください。",
+            "romaji": "Kono hen wa hittakuri ga ōi node, chūi shite kudasai.",
+            "german": "In dieser Gegend werden oft Taschen entrissen, seien Sie bitte vorsichtig."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@226283125",
+            "patterns": [
+              0
+            ],
+            "finding": "ひったくり / ヒッタクリ; 名詞/普通名詞/一般/*; *; *; lemma 引っ手繰り; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ひったくり",
+              "reading": "ひったくり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ひったくり as \"Handtaschenraub, Entreißdiebstahl; Taschenräuber\"."
+            }
+          }
+        ]
+      },
+      "3925": {
+        "word": "延長コード",
+        "reading": "えんちょうコード",
+        "romaji": "enchō kōdo",
+        "meaning": "Verlängerungskabel",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N2",
+        "notes": "Mit mehreren Steckplätzen sagt man auch 電源タップ.",
+        "examples": [
+          {
+            "japanese": "コンセントが遠いので、延長コードが必要だ。",
+            "romaji": "Konsento ga tōi node, enchō kōdo ga hitsuyō da.",
+            "german": "Die Steckdose ist weit weg, ich brauche ein Verlängerungskabel."
+          },
+          {
+            "japanese": "延長コードに多くの機械をつなぐと危ない。",
+            "romaji": "Enchō kōdo ni ōku no kikai o tsunagu to abunai.",
+            "german": "Es ist gefährlich, viele Geräte an ein Verlängerungskabel anzuschließen."
+          }
+        ],
+        "pitch": null
+      },
+      "3926": {
+        "word": "食洗機",
+        "reading": "しょくせんき",
+        "romaji": "shokusenki",
+        "meaning": "Geschirrspüler, Spülmaschine",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N2",
+        "notes": "Kurz für 食器洗い機. In japanischen Küchen seltener als in Deutschland und oft klein.",
+        "examples": [
+          {
+            "japanese": "食洗機を買ってから、家事がずっと楽になった。",
+            "romaji": "Shokusenki o katte kara, kaji ga zutto raku ni natta.",
+            "german": "Seit wir einen Geschirrspüler haben, ist die Hausarbeit viel leichter."
+          },
+          {
+            "japanese": "このコップは食洗機で洗えますか。",
+            "romaji": "Kono koppu wa shokusenki de araemasu ka?",
+            "german": "Kann man dieses Glas in der Spülmaschine waschen?"
+          }
+        ],
+        "pitch": null
+      },
+      "3927": {
+        "word": "合鍵",
+        "reading": "あいかぎ",
+        "romaji": "aikagi",
+        "meaning": "Zweitschlüssel, nachgemachter Schlüssel",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N2",
+        "notes": "合鍵を作る: einen Schlüssel nachmachen lassen. Dem Partner einen zu geben gilt als Zeichen des Vertrauens.",
+        "examples": [
+          {
+            "japanese": "駅前の店で合鍵を作ってもらった。",
+            "romaji": "Ekimae no mise de aikagi o tsukutte moratta.",
+            "german": "Im Laden vor dem Bahnhof habe ich einen Schlüssel nachmachen lassen."
+          },
+          {
+            "japanese": "彼女に部屋の合鍵を渡した。",
+            "romaji": "Kanojo ni heya no aikagi o watashita.",
+            "german": "Ich habe meiner Freundin einen Zweitschlüssel für die Wohnung gegeben."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@39569671",
+            "patterns": [
+              0
+            ],
+            "finding": "合鍵 / アイカギ; 名詞/普通名詞/一般/*; *; *; lemma 合鍵; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "合鍵",
+              "reading": "あいかぎ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "合鍵 as \"Zweitschlüssel, nachgemachter Schlüssel\"."
+            }
+          }
+        ]
+      },
+      "3928": {
+        "word": "付箋",
+        "reading": "ふせん",
+        "romaji": "fusen",
+        "meaning": "Haftnotiz, Klebezettel",
+        "type": "Nomen",
+        "category": "Arbeit",
+        "level": "N2",
+        "notes": "Der Markenname ポスト・イット wird ebenfalls benutzt. 付箋を貼る: einen Zettel aufkleben.",
+        "examples": [
+          {
+            "japanese": "大事なページに付箋を貼っておいた。",
+            "romaji": "Daiji na pēji ni fusen o hatte oita.",
+            "german": "Ich habe die wichtigen Seiten mit Klebezetteln markiert."
+          },
+          {
+            "japanese": "机の上に「電話ください」という付箋があった。",
+            "romaji": "Tsukue no ue ni \"denwa kudasai\" to iu fusen ga atta.",
+            "german": "Auf dem Schreibtisch klebte ein Zettel: „Bitte anrufen“."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@233865524",
+            "patterns": [
+              0
+            ],
+            "finding": "付箋 / フセン; 名詞/普通名詞/一般/*; *; *; lemma 付箋; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "付箋",
+              "reading": "ふせん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "付箋 as \"Haftnotiz, Klebezettel\"."
+            }
+          }
+        ]
+      },
+      "3929": {
+        "word": "耳栓",
+        "reading": "みみせん",
+        "romaji": "mimisen",
+        "meaning": "Ohrstöpsel",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N2",
+        "notes": "Gegen Lärm oder Wasser. 耳栓をする: Ohrstöpsel tragen.",
+        "examples": [
+          {
+            "japanese": "隣の部屋がうるさくて、耳栓をして寝た。",
+            "romaji": "Tonari no heya ga urusakute, mimisen o shite neta.",
+            "german": "Im Nebenzimmer war es laut, also habe ich mit Ohrstöpseln geschlafen."
+          },
+          {
+            "japanese": "プールで耳栓を使う人もいる。",
+            "romaji": "Pūru de mimisen o tsukau hito mo iru.",
+            "german": "Manche benutzen im Schwimmbad Ohrstöpsel."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@257144664",
+            "patterns": [
+              0
+            ],
+            "finding": "耳栓 / ミミセン; 名詞/普通名詞/一般/*; *; *; lemma 耳栓; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "耳栓",
+              "reading": "みみせん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "耳栓 as \"Ohrstöpsel\"."
+            }
+          }
+        ]
+      },
+      "3930": {
+        "word": "化粧水",
+        "reading": "けしょうすい",
+        "romaji": "keshōsui",
+        "meaning": "Gesichtswasser, Lotion",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N2",
+        "notes": "Wässrige Pflege, die man nach dem Waschen vor der Creme (乳液, クリーム) aufträgt.",
+        "examples": [
+          {
+            "japanese": "顔を洗ったら、すぐに化粧水をつけます。",
+            "romaji": "Kao o arattara, sugu ni keshōsui o tsukemasu.",
+            "german": "Nach dem Gesichtwaschen trage ich gleich Gesichtswasser auf."
+          },
+          {
+            "japanese": "この化粧水は肌に合わなかった。",
+            "romaji": "Kono keshōsui wa hada ni awanakatta.",
+            "german": "Dieses Gesichtswasser habe ich nicht vertragen."
+          }
+        ],
+        "pitch": null
+      },
+      "3931": {
+        "word": "すっぴん",
+        "reading": "すっぴん",
+        "romaji": "suppin",
+        "meaning": "ungeschminktes Gesicht",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N2",
+        "notes": "Umgangssprachlich. すっぴんで出かける: ungeschminkt aus dem Haus gehen.",
+        "examples": [
+          {
+            "japanese": "すっぴんだから、写真は撮らないで。",
+            "romaji": "Suppin da kara, shashin wa toranaide.",
+            "german": "Ich bin nicht geschminkt, mach bitte kein Foto."
+          },
+          {
+            "japanese": "彼女はすっぴんでもきれいだ。",
+            "romaji": "Kanojo wa suppin demo kirei da.",
+            "german": "Sie ist auch ungeschminkt schön."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@148410665",
+            "patterns": [
+              0
+            ],
+            "finding": "すっぴん / スッピン; 名詞/普通名詞/一般/*; *; *; lemma 素っぴん; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "すっぴん",
+              "reading": "すっぴん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "すっぴん as \"ungeschminktes Gesicht\"."
+            }
+          }
+        ]
+      },
+      "3932": {
+        "word": "歯痛",
+        "reading": "しつう",
+        "romaji": "shitsū",
+        "meaning": "Zahnschmerzen",
+        "type": "Nomen",
+        "category": "Medizin",
+        "level": "N2",
+        "notes": "Eher schriftlich, etwa auf Medikamenten; auch はいた gelesen. Im Gespräch sagt man 歯が痛い.",
+        "examples": [
+          {
+            "japanese": "この薬は頭痛や歯痛によく効く。",
+            "romaji": "Kono kusuri wa zutsū ya shitsū ni yoku kiku.",
+            "german": "Dieses Medikament hilft gut gegen Kopf- und Zahnschmerzen."
+          },
+          {
+            "japanese": "昨夜は歯痛がひどくて、眠れなかった。",
+            "romaji": "Sakuya wa shitsū ga hidokute, nemurenakatta.",
+            "german": "Gestern Nacht konnte ich vor Zahnschmerzen nicht schlafen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@136311272",
+            "patterns": [
+              0
+            ],
+            "finding": "歯痛 / シツウ; 名詞/普通名詞/一般/*; *; *; lemma 歯痛; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "歯痛",
+              "reading": "しつう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "歯痛 as \"Zahnschmerzen\"."
+            }
+          }
+        ]
+      },
+      "3933": {
+        "word": "発熱",
+        "reading": "はつねつ",
+        "romaji": "hatsunetsu",
+        "meaning": "Fieber (Auftreten von Fieber)",
+        "type": "Nomen",
+        "category": "Medizin",
+        "level": "N2",
+        "notes": "Formell und medizinisch: 発熱がある方 (Personen mit Fieber). Im Gespräch sagt man 熱が出た oder 熱がある.",
+        "examples": [
+          {
+            "japanese": "発熱がある場合は、病院に電話してください。",
+            "romaji": "Hatsunetsu ga aru baai wa, byōin ni denwa shite kudasai.",
+            "german": "Bei Fieber rufen Sie bitte im Krankenhaus an."
+          },
+          {
+            "japanese": "主な症状は発熱とせきです。",
+            "romaji": "Omo na shōjō wa hatsunetsu to seki desu.",
+            "german": "Die Hauptsymptome sind Fieber und Husten."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@215941833",
+            "patterns": [
+              0
+            ],
+            "finding": "発熱 / ハツネツ; 名詞/普通名詞/サ変可能/*; *; *; lemma 発熱; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "発熱",
+              "reading": "はつねつ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "発熱 as \"Fieber (Auftreten von Fieber)\"."
+            }
+          }
+        ]
+      },
+      "3934": {
+        "word": "かゆみ",
+        "reading": "かゆみ",
+        "romaji": "kayumi",
+        "meaning": "Juckreiz, Jucken",
+        "type": "Nomen",
+        "category": "Medizin",
+        "level": "N2",
+        "notes": "Nomen zu かゆい (juckend). かゆみ止め: Mittel gegen Juckreiz.",
+        "examples": [
+          {
+            "japanese": "この薬を塗ると、かゆみが治まります。",
+            "romaji": "Kono kusuri o nuru to, kayumi ga osamarimasu.",
+            "german": "Wenn man diese Salbe aufträgt, lässt der Juckreiz nach."
+          },
+          {
+            "japanese": "目のかゆみがひどくて、仕事に集中できない。",
+            "romaji": "Me no kayumi ga hidokute, shigoto ni shūchū dekinai.",
+            "german": "Meine Augen jucken so stark, dass ich mich nicht auf die Arbeit konzentrieren kann."
+          }
+        ],
+        "pitch": 3,
+        "pitchVariants": [
+          0
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@97837801",
+            "patterns": [
+              3,
+              0
+            ],
+            "finding": "かゆみ / カユミ; 名詞/普通名詞/一般/*; *; *; lemma 痒み; aType 3,0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "かゆみ",
+              "reading": "かゆみ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "かゆみ as \"Juckreiz, Jucken\"."
+            }
+          }
+        ]
+      },
+      "3935": {
+        "word": "虫刺され",
+        "reading": "むしさされ",
+        "romaji": "mushisasare",
+        "meaning": "Insektenstich, Mückenstich",
+        "type": "Nomen",
+        "category": "Medizin",
+        "level": "N2",
+        "notes": "Von 虫に刺される (gestochen werden). Auf Salben steht 虫刺され・かゆみに.",
+        "examples": [
+          {
+            "japanese": "虫刺されの薬を塗ったら、すぐ治った。",
+            "romaji": "Mushisasare no kusuri o nuttara, sugu naotta.",
+            "german": "Mit einer Salbe gegen Insektenstiche war es schnell weg."
+          },
+          {
+            "japanese": "キャンプから帰ると、足が虫刺されだらけだった。",
+            "romaji": "Kyanpu kara kaeru to, ashi ga mushisasare darake datta.",
+            "german": "Als ich vom Zelten zurückkam, waren meine Beine voller Stiche."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@258773038",
+            "patterns": [
+              3
+            ],
+            "finding": "虫刺され / ムシササレ; 名詞/普通名詞/一般/*; *; *; lemma 虫刺され; aType 3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "虫刺され",
+              "reading": "むしさされ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "虫刺され as \"Insektenstich, Mückenstich\"."
+            }
+          }
+        ]
+      },
+      "3936": {
+        "word": "気絶",
+        "reading": "きぜつ",
+        "romaji": "kizetsu",
+        "meaning": "Ohnmacht, Bewusstlosigkeit",
+        "type": "Nomen",
+        "category": "Medizin",
+        "level": "N2",
+        "notes": "Mit する: 気絶する (ohnmächtig werden). Ärzte sagen 失神.",
+        "examples": [
+          {
+            "japanese": "血を見て、気絶してしまった。",
+            "romaji": "Chi o mite, kizetsu shite shimatta.",
+            "german": "Beim Anblick des Blutes bin ich ohnmächtig geworden."
+          },
+          {
+            "japanese": "請求書を見て、気絶しそうになった。",
+            "romaji": "Seikyūsho o mite, kizetsu shisō ni natta.",
+            "german": "Als ich die Rechnung sah, wäre ich fast in Ohnmacht gefallen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@104217287",
+            "patterns": [
+              0
+            ],
+            "finding": "気絶 / キゼツ; 名詞/普通名詞/サ変可能/*; *; *; lemma 気絶; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "気絶",
+              "reading": "きぜつ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "気絶 as \"Ohnmacht, Bewusstlosigkeit\"."
+            }
+          }
+        ]
+      },
+      "3937": {
+        "word": "診察券",
+        "reading": "しんさつけん",
+        "romaji": "shinsatsuken",
+        "meaning": "Patientenkarte",
+        "type": "Nomen",
+        "category": "Medizin",
+        "level": "N2",
+        "notes": "Bekommt man beim ersten Besuch einer Praxis oder Klinik; jede Praxis hat ihre eigene. Nicht die Versicherungskarte (保険証).",
+        "examples": [
+          {
+            "japanese": "受付に診察券を出してお待ちください。",
+            "romaji": "Uketsuke ni shinsatsuken o dashite omachi kudasai.",
+            "german": "Geben Sie bitte Ihre Patientenkarte an der Anmeldung ab und warten Sie."
+          },
+          {
+            "japanese": "診察券をなくしたので、もう一度作ってもらった。",
+            "romaji": "Shinsatsuken o nakushita node, mō ichido tsukutte moratta.",
+            "german": "Ich habe meine Patientenkarte verloren und mir eine neue ausstellen lassen."
+          }
+        ],
+        "pitch": null
+      },
+      "3938": {
+        "word": "初診",
+        "reading": "しょしん",
+        "romaji": "shoshin",
+        "meaning": "Erstuntersuchung, erster Arztbesuch",
+        "type": "Nomen",
+        "category": "Medizin",
+        "level": "N2",
+        "notes": "An der Anmeldung wird gefragt: 初診ですか. Folgebesuche heißen 再診.",
+        "examples": [
+          {
+            "japanese": "初診の方は、この紙に記入してください。",
+            "romaji": "Shoshin no kata wa, kono kami ni kinyū shite kudasai.",
+            "german": "Wer zum ersten Mal hier ist, füllt bitte dieses Formular aus."
+          },
+          {
+            "japanese": "初診は予約が取りにくい。",
+            "romaji": "Shoshin wa yoyaku ga torinikui.",
+            "german": "Für einen ersten Arztbesuch bekommt man schwer einen Termin."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@141460472",
+            "patterns": [
+              0
+            ],
+            "finding": "初診 / ショシン; 名詞/普通名詞/一般/*; *; *; lemma 初診; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "初診",
+              "reading": "しょしん",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "初診 as \"Erstuntersuchung, erster Arztbesuch\"."
+            }
+          }
+        ]
+      },
+      "3939": {
+        "word": "婦人科",
+        "reading": "ふじんか",
+        "romaji": "fujinka",
+        "meaning": "Gynäkologie, Frauenarztpraxis",
+        "type": "Nomen",
+        "category": "Medizin",
+        "level": "N2",
+        "notes": "Mit Geburtshilfe heißt die Praxis 産婦人科.",
+        "examples": [
+          {
+            "japanese": "婦人科で検査を受けた。",
+            "romaji": "Fujinka de kensa o uketa.",
+            "german": "Ich habe mich beim Frauenarzt untersuchen lassen."
+          },
+          {
+            "japanese": "この病院の婦人科には、女性の先生がいます。",
+            "romaji": "Kono byōin no fujinka ni wa, josei no sensei ga imasu.",
+            "german": "In der Gynäkologie dieses Krankenhauses gibt es eine Ärztin."
+          }
+        ],
+        "pitch": null
+      },
+      "3940": {
+        "word": "時差ぼけ",
+        "reading": "じさぼけ",
+        "romaji": "jisaboke",
+        "meaning": "Jetlag",
+        "type": "Nomen",
+        "category": "Reisen",
+        "level": "N2",
+        "notes": "時差 (Zeitverschiebung) + ぼけ (Benommenheit).",
+        "examples": [
+          {
+            "japanese": "時差ぼけで、夜中に目が覚めてしまう。",
+            "romaji": "Jisaboke de, yonaka ni me ga samete shimau.",
+            "german": "Wegen des Jetlags wache ich mitten in der Nacht auf."
+          },
+          {
+            "japanese": "ヨーロッパから帰ると、いつも時差ぼけがつらい。",
+            "romaji": "Yōroppa kara kaeru to, itsumo jisaboke ga tsurai.",
+            "german": "Nach der Rückkehr aus Europa macht mir der Jetlag immer zu schaffen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92248794 of 時差ぼけ, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E6%99%82%E5%B7%AE%E3%81%BC%E3%81%91&oldid=92248794#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Shin Meikai Kokugo Jiten 5th ed. (SMK5), Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for じさぼけ gives 0 cited from SMK5, DJR, NHK.",
+            "match": {
+              "word": "時差ぼけ",
+              "reading": "じさぼけ",
+              "grammaticalForm": "Noun",
+              "sense": "時差ぼけ as \"Jetlag\"."
+            }
+          }
+        ]
+      },
+      "3941": {
+        "word": "税抜き",
+        "reading": "ぜいぬき",
+        "romaji": "zeinuki",
+        "meaning": "ohne (Mehrwert-)Steuer, netto",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N2",
+        "notes": "Auf Preisschildern auch 税抜 oder 本体価格. Dazu kommt noch die 消費税.",
+        "examples": [
+          {
+            "japanese": "税抜きの値段を見て、安いと思ってしまった。",
+            "romaji": "Zeinuki no nedan o mite, yasui to omotte shimatta.",
+            "german": "Ich habe den Preis ohne Steuer gesehen und ihn für günstig gehalten."
+          },
+          {
+            "japanese": "税抜き五千円以上のお買い物で、送料が無料になります。",
+            "romaji": "Zeinuki gosen'en ijō no okaimono de, sōryō ga muryō ni narimasu.",
+            "german": "Ab einem Einkaufswert von 5.000 Yen ohne Steuer entfallen die Versandkosten."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@154711231",
+            "patterns": [
+              0
+            ],
+            "finding": "税抜き / ゼイヌキ; 名詞/普通名詞/一般/*; *; *; lemma 税抜き; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "税抜き",
+              "reading": "ぜいぬき",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "税抜き as \"ohne (Mehrwert-)Steuer, netto\"."
+            }
+          }
+        ]
+      },
+      "3942": {
+        "word": "消費期限",
+        "reading": "しょうひきげん",
+        "romaji": "shōhi kigen",
+        "meaning": "Verbrauchsdatum (danach nicht mehr essen)",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N2",
+        "notes": "Für leicht Verderbliches wie Bento oder Fleisch. 賞味期限 ist dagegen das Mindesthaltbarkeitsdatum.",
+        "examples": [
+          {
+            "japanese": "このサンドイッチの消費期限は今日までだ。",
+            "romaji": "Kono sandoitchi no shōhi kigen wa kyō made da.",
+            "german": "Dieses Sandwich muss heute noch gegessen werden."
+          },
+          {
+            "japanese": "消費期限が切れた肉は、食べないでください。",
+            "romaji": "Shōhi kigen ga kireta niku wa, tabenaide kudasai.",
+            "german": "Essen Sie bitte kein Fleisch, dessen Verbrauchsdatum abgelaufen ist."
+          }
+        ],
+        "pitch": null
+      },
+      "3943": {
+        "word": "再配達",
+        "reading": "さいはいたつ",
+        "romaji": "saihaitatsu",
+        "meaning": "erneute Zustellung",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N2",
+        "notes": "Wer nicht zu Hause war, findet einen Zettel (不在票) und bestellt die Zustellung per Telefon oder Internet neu.",
+        "examples": [
+          {
+            "japanese": "荷物の再配達を頼みたいんですが。",
+            "romaji": "Nimotsu no saihaitatsu o tanomitai n desu ga.",
+            "german": "Ich möchte mein Paket noch einmal zustellen lassen."
+          },
+          {
+            "japanese": "再配達を減らすために、宅配ボックスが増えている。",
+            "romaji": "Saihaitatsu o herasu tame ni, takuhai bokkusu ga fuete iru.",
+            "german": "Um erneute Zustellungen zu vermeiden, gibt es immer mehr Paketboxen."
+          }
+        ],
+        "pitch": null
+      },
+      "3944": {
+        "word": "不在票",
+        "reading": "ふざいひょう",
+        "romaji": "fuzaihyō",
+        "meaning": "Benachrichtigung über einen erfolglosen Zustellversuch",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N2",
+        "notes": "Der Zettel im Briefkasten, wenn niemand zu Hause war. Darauf stehen Telefonnummer und QR-Code für die 再配達.",
+        "examples": [
+          {
+            "japanese": "家に帰ると、ポストに不在票が入っていた。",
+            "romaji": "Ie ni kaeru to, posuto ni fuzaihyō ga haitte ita.",
+            "german": "Als ich nach Hause kam, lag eine Zustellbenachrichtigung im Briefkasten."
+          },
+          {
+            "japanese": "不在票の番号に電話してください。",
+            "romaji": "Fuzaihyō no bangō ni denwa shite kudasai.",
+            "german": "Rufen Sie bitte die Nummer auf der Benachrichtigung an."
+          }
+        ],
+        "pitch": null
+      },
+      "3945": {
+        "word": "期間限定",
+        "reading": "きかんげんてい",
+        "romaji": "kikan gentei",
+        "meaning": "zeitlich begrenzt, nur für kurze Zeit",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N2",
+        "notes": "Beliebtes Werbewort, ebenso 季節限定 (nur in der Saison), 地域限定 (nur in der Region) und 数量限定 (begrenzte Menge).",
+        "examples": [
+          {
+            "japanese": "期間限定の桜味のアイスを食べた。",
+            "romaji": "Kikan gentei no sakura aji no aisu o tabeta.",
+            "german": "Ich habe das Kirschblüteneis gegessen, das es nur für kurze Zeit gibt."
+          },
+          {
+            "japanese": "この展覧会は期間限定だから、早く見に行こう。",
+            "romaji": "Kono tenrankai wa kikan gentei da kara, hayaku mi ni ikō.",
+            "german": "Die Ausstellung läuft nur begrenzte Zeit, gehen wir bald hin."
+          }
+        ],
+        "pitch": null
+      },
+      "3946": {
+        "word": "口コミ",
+        "reading": "くちコミ",
+        "romaji": "kuchikomi",
+        "meaning": "Bewertung (im Internet); Mundpropaganda",
+        "type": "Nomen",
+        "category": "Medien",
+        "level": "N2",
+        "notes": "Aus 口 (Mund) und コミュニケーション. Meint heute meist Bewertungen auf Portalen und Karten.",
+        "examples": [
+          {
+            "japanese": "口コミを読んでから、ホテルを予約した。",
+            "romaji": "Kuchikomi o yonde kara, hoteru o yoyaku shita.",
+            "german": "Ich habe erst die Bewertungen gelesen und dann das Hotel gebucht."
+          },
+          {
+            "japanese": "この小さな店は、口コミで有名になった。",
+            "romaji": "Kono chiisana mise wa, kuchikomi de yūmei ni natta.",
+            "german": "Dieser kleine Laden ist durch Mundpropaganda bekannt geworden."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@112078764",
+            "patterns": [
+              0
+            ],
+            "finding": "口コミ / クチコミ; 名詞/普通名詞/一般/*; *; *; lemma 口コミ; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "口コミ",
+              "reading": "くちコミ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "口コミ as \"Bewertung (im Internet); Mundpropaganda\"."
+            }
+          }
+        ]
+      },
+      "3947": {
+        "word": "コスパ",
+        "reading": "コスパ",
+        "romaji": "kosupa",
+        "meaning": "Preis-Leistungs-Verhältnis",
+        "type": "Nomen",
+        "category": "Handel",
+        "level": "N2",
+        "notes": "Kurz für コストパフォーマンス. コスパがいい: sein Geld wert. Danach gebildet: タイパ (Nutzen für die aufgewendete Zeit).",
+        "examples": [
+          {
+            "japanese": "この店のランチはコスパがいい。",
+            "romaji": "Kono mise no ranchi wa kosupa ga ii.",
+            "german": "Das Mittagsmenü in diesem Lokal hat ein gutes Preis-Leistungs-Verhältnis."
+          },
+          {
+            "japanese": "コスパだけで車を選ぶと、後悔するかもしれない。",
+            "romaji": "Kosupa dake de kuruma o erabu to, kōkai suru kamo shirenai.",
+            "german": "Wer ein Auto nur nach Preis und Leistung auswählt, bereut es vielleicht."
+          }
+        ],
+        "pitch": null
+      },
+      "3948": {
+        "word": "女性専用車両",
+        "reading": "じょせいせんようしゃりょう",
+        "romaji": "josei sen'yō sharyō",
+        "meaning": "Wagen nur für Frauen",
+        "type": "Nomen",
+        "category": "Verkehr",
+        "level": "N2",
+        "notes": "Gegen Belästigung, meist nur im Berufsverkehr an Werktagen. Der Bereich ist auf dem Bahnsteig rosa markiert.",
+        "examples": [
+          {
+            "japanese": "間違えて女性専用車両に乗ってしまい、恥ずかしかった。",
+            "romaji": "Machigaete josei sen'yō sharyō ni notte shimai, hazukashikatta.",
+            "german": "Ich bin aus Versehen in den Frauenwagen gestiegen, das war mir peinlich."
+          },
+          {
+            "japanese": "朝の電車は、一番前が女性専用車両です。",
+            "romaji": "Asa no densha wa, ichiban mae ga josei sen'yō sharyō desu.",
+            "german": "Morgens ist der vorderste Wagen nur für Frauen."
+          }
+        ],
+        "pitch": null
+      },
+      "3949": {
+        "word": "搭乗券",
+        "reading": "とうじょうけん",
+        "romaji": "tōjōken",
+        "meaning": "Bordkarte",
+        "type": "Nomen",
+        "category": "Reisen",
+        "level": "N2",
+        "notes": "Bekommt man beim チェックイン; auf dem Handy oft als QR-Code.",
+        "examples": [
+          {
+            "japanese": "搭乗券とパスポートを見せてください。",
+            "romaji": "Tōjōken to pasupōto o misete kudasai.",
+            "german": "Zeigen Sie bitte Ihre Bordkarte und Ihren Pass."
+          },
+          {
+            "japanese": "搭乗券に書いてある時間を、もう一度確かめた。",
+            "romaji": "Tōjōken ni kaite aru jikan o, mō ichido tashikameta.",
+            "german": "Ich habe die Uhrzeit auf der Bordkarte noch einmal überprüft."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92260875 of 搭乗券, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E6%90%AD%E4%B9%97%E5%88%B8&oldid=92260875#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              3
+            ],
+            "finding": "Japanese section: {{ja-pron}} for とうじょうけん gives 3 cited from DJR.",
+            "match": {
+              "word": "搭乗券",
+              "reading": "とうじょうけん",
+              "grammaticalForm": "Noun",
+              "sense": "搭乗券 as \"Bordkarte\"."
+            }
+          }
+        ]
+      },
+      "3950": {
+        "word": "搭乗口",
+        "reading": "とうじょうぐち",
+        "romaji": "tōjōguchi",
+        "meaning": "Flugsteig, Gate",
+        "type": "Nomen",
+        "category": "Reisen",
+        "level": "N2",
+        "notes": "In Durchsagen auch ゲート.",
+        "examples": [
+          {
+            "japanese": "搭乗口が十二番に変わりました。",
+            "romaji": "Tōjōguchi ga jūniban ni kawarimashita.",
+            "german": "Der Flugsteig wurde auf Nummer zwölf geändert."
+          },
+          {
+            "japanese": "搭乗口の前で、三時間も待たされた。",
+            "romaji": "Tōjōguchi no mae de, sanjikan mo matasareta.",
+            "german": "Vor dem Gate mussten wir drei Stunden warten."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 93409111 of 搭乗口, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E6%90%AD%E4%B9%97%E5%8F%A3&oldid=93409111#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+            "patterns": [
+              3
+            ],
+            "finding": "Japanese section: {{ja-pron}} for とうじょうぐち gives 3 cited from NHK.",
+            "match": {
+              "word": "搭乗口",
+              "reading": "とうじょうぐち",
+              "grammaticalForm": "Noun",
+              "sense": "搭乗口 as \"Flugsteig, Gate\"."
+            }
+          }
+        ]
+      },
+      "3951": {
+        "word": "乗り継ぎ",
+        "reading": "のりつぎ",
+        "romaji": "noritsugi",
+        "meaning": "Umsteigen (vor allem beim Flug), Anschluss",
+        "type": "Nomen",
+        "category": "Reisen",
+        "level": "N2",
+        "notes": "Bei Zügen in der Stadt sagt man 乗り換え. 乗り継ぎ便: Anschlussflug.",
+        "examples": [
+          {
+            "japanese": "ドバイで乗り継ぎをして、フランクフルトへ行きます。",
+            "romaji": "Dobai de noritsugi o shite, Furankufuruto e ikimasu.",
+            "german": "Ich fliege mit Umsteigen in Dubai nach Frankfurt."
+          },
+          {
+            "japanese": "乗り継ぎの時間が四十分しかなくて、走った。",
+            "romaji": "Noritsugi no jikan ga yonjuppun shika nakute, hashitta.",
+            "german": "Ich hatte nur vierzig Minuten zum Umsteigen und bin gerannt."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@210406566",
+            "patterns": [
+              0
+            ],
+            "finding": "乗り継ぎ / ノリツギ; 名詞/普通名詞/一般/*; *; *; lemma 乗り継ぎ; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "乗り継ぎ",
+              "reading": "のりつぎ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "乗り継ぎ as \"Umsteigen (vor allem beim Flug), Anschluss\"."
+            }
+          }
+        ]
+      },
+      "3952": {
+        "word": "乗り過ごす",
+        "reading": "のりすごす",
+        "romaji": "norisugosu",
+        "meaning": "zu weit fahren, die Haltestelle verpassen",
+        "type": "Verb",
+        "category": "Verkehr",
+        "level": "N2",
+        "notes": "Weil man schläft oder aufs Handy schaut. Den Zug selbst verpassen heißt 乗り遅れる.",
+        "examples": [
+          {
+            "japanese": "居眠りをして、一駅乗り過ごしてしまった。",
+            "romaji": "Inemuri o shite, hitoeki norisugoshite shimatta.",
+            "german": "Ich bin eingenickt und eine Station zu weit gefahren."
+          },
+          {
+            "japanese": "本に夢中になっていると、駅を乗り過ごすよ。",
+            "romaji": "Hon ni muchū ni natte iru to, eki o norisugosu yo.",
+            "german": "Wenn du so ins Buch vertieft bist, verpasst du noch deine Haltestelle."
+          }
+        ],
+        "pitch": 4,
+        "verbGroup": "godan",
+        "conjugation": {
+          "verbGroup": "godan",
+          "conjugationReading": "のりすごす",
+          "conjugationKind": "verb"
+        },
+        "conjugationKind": "verb",
+        "conjugationReading": "のりすごす",
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@210306220",
+            "patterns": [
+              4
+            ],
+            "finding": "乗り過ごす / ノリスゴス; 動詞/一般/*/*; 五段-サ行; 終止形-一般; lemma 乗り過ごす; aType 4. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "乗り過ごす",
+              "reading": "のりすごす",
+              "grammaticalForm": "動詞/一般/*/*; 五段-サ行; 終止形-一般",
+              "sense": "乗り過ごす as \"zu weit fahren, die Haltestelle verpassen\"."
+            }
+          }
+        ]
+      },
+      "3953": {
+        "word": "カプセルホテル",
+        "reading": "カプセルホテル",
+        "romaji": "kapuseru hoteru",
+        "meaning": "Kapselhotel",
+        "type": "Nomen",
+        "category": "Reisen",
+        "level": "N2",
+        "notes": "Schlafkabinen statt Zimmer, mit gemeinsamem Bad. Viele haben getrennte Bereiche oder nehmen nur Männer auf.",
+        "examples": [
+          {
+            "japanese": "終電を逃したので、カプセルホテルに泊まった。",
+            "romaji": "Shūden o nogashita node, kapuseru hoteru ni tomatta.",
+            "german": "Ich habe die letzte Bahn verpasst und im Kapselhotel übernachtet."
+          },
+          {
+            "japanese": "最近のカプセルホテルは、きれいで女性にも人気がある。",
+            "romaji": "Saikin no kapuseru hoteru wa, kirei de josei ni mo ninki ga aru.",
+            "german": "Neuere Kapselhotels sind sauber und auch bei Frauen beliebt."
+          }
+        ],
+        "pitch": null
+      },
+      "3954": {
+        "word": "ユースホステル",
+        "reading": "ユースホステル",
+        "romaji": "yūsu hosuteru",
+        "meaning": "Jugendherberge",
+        "type": "Nomen",
+        "category": "Reisen",
+        "level": "N2",
+        "notes": "Günstige Unterkunft für alle Altersgruppen. Kleine private Hostels heißen ゲストハウス.",
+        "examples": [
+          {
+            "japanese": "学生のころは、よくユースホステルに泊まりました。",
+            "romaji": "Gakusei no koro wa, yoku yūsu hosuteru ni tomarimashita.",
+            "german": "Als Student habe ich oft in Jugendherbergen übernachtet."
+          },
+          {
+            "japanese": "ユースホステルなら、一泊四千円ぐらいで泊まれる。",
+            "romaji": "Yūsu hosuteru nara, ippaku yonsen'en gurai de tomareru.",
+            "german": "In der Jugendherberge kann man für etwa viertausend Yen pro Nacht schlafen."
+          }
+        ],
+        "pitch": 4,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92284207 of ユースホステル, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%A6%E3%83%BC%E3%82%B9%E3%83%9B%E3%82%B9%E3%83%86%E3%83%AB&oldid=92284207#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Shin Meikai Kokugo Jiten 7th ed. (SMK7), Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK), Nihon Kokugo Daijiten 2nd ed. (NKD2)",
+            "patterns": [
+              4
+            ],
+            "finding": "Japanese section: {{ja-pron}} for ユースホステル gives 4 cited from SMK7, DJR, NHK, NKD2.",
+            "match": {
+              "word": "ユースホステル",
+              "reading": "ユースホステル",
+              "grammaticalForm": "Noun",
+              "sense": "ユースホステル as \"Jugendherberge\"."
+            }
+          }
+        ]
+      },
+      "3955": {
+        "word": "満室",
+        "reading": "まんしつ",
+        "romaji": "manshitsu",
+        "meaning": "ausgebucht (Zimmer), alle Zimmer belegt",
+        "type": "Nomen",
+        "category": "Reisen",
+        "level": "N2",
+        "notes": "Für Hotels und Mietshäuser. Bei Sitzplätzen sagt man 満席. Gegenteil: 空室.",
+        "examples": [
+          {
+            "japanese": "申し訳ございません、本日は満室です。",
+            "romaji": "Mōshiwake gozaimasen, honjitsu wa manshitsu desu.",
+            "german": "Es tut mir leid, wir sind heute ausgebucht."
+          },
+          {
+            "japanese": "花見の時期は、どのホテルも満室になる。",
+            "romaji": "Hanami no jiki wa, dono hoteru mo manshitsu ni naru.",
+            "german": "Zur Kirschblüte sind alle Hotels ausgebucht."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@253194140",
+            "patterns": [
+              0
+            ],
+            "finding": "満室 / マンシツ; 名詞/普通名詞/一般/*; *; *; lemma 満室; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "満室",
+              "reading": "まんしつ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "満室 as \"ausgebucht (Zimmer), alle Zimmer belegt\"."
+            }
+          }
+        ]
+      },
+      "3956": {
+        "word": "キャンセル料",
+        "reading": "キャンセルりょう",
+        "romaji": "kyanseruryō",
+        "meaning": "Stornogebühr",
+        "type": "Nomen",
+        "category": "Reisen",
+        "level": "N2",
+        "notes": "キャンセル料がかかる: Es fällt eine Stornogebühr an.",
+        "examples": [
+          {
+            "japanese": "前日までなら、キャンセル料はかかりません。",
+            "romaji": "Zenjitsu made nara, kyanseruryō wa kakarimasen.",
+            "german": "Bis zum Vortag ist die Stornierung kostenlos."
+          },
+          {
+            "japanese": "急に熱が出て、旅行のキャンセル料を払うことになった。",
+            "romaji": "Kyū ni netsu ga dete, ryokō no kyanseruryō o harau koto ni natta.",
+            "german": "Ich bekam plötzlich Fieber und musste die Stornogebühr für die Reise zahlen."
+          }
+        ],
+        "pitch": null
+      },
+      "3957": {
+        "word": "機内モード",
+        "reading": "きないモード",
+        "romaji": "kinai mōdo",
+        "meaning": "Flugmodus",
+        "type": "Nomen",
+        "category": "Technik",
+        "level": "N2",
+        "notes": "機内 heißt „im Flugzeug“.",
+        "examples": [
+          {
+            "japanese": "離陸の前に、携帯電話を機内モードにしてください。",
+            "romaji": "Ririku no mae ni, keitai denwa o kinai mōdo ni shite kudasai.",
+            "german": "Schalten Sie Ihr Handy vor dem Start bitte in den Flugmodus."
+          },
+          {
+            "japanese": "寝るときは、スマホを機内モードにしている。",
+            "romaji": "Neru toki wa, sumaho o kinai mōdo ni shite iru.",
+            "german": "Zum Schlafen stelle ich mein Smartphone in den Flugmodus."
+          }
+        ],
+        "pitch": null
+      },
+      "3958": {
+        "word": "歩きスマホ",
+        "reading": "あるきスマホ",
+        "romaji": "aruki sumaho",
+        "meaning": "aufs Handy schauen beim Gehen",
+        "type": "Nomen",
+        "category": "Verkehr",
+        "level": "N2",
+        "notes": "In Bahnhöfen wird mit Plakaten und Durchsagen davor gewarnt.",
+        "examples": [
+          {
+            "japanese": "歩きスマホは危ないので、やめましょう。",
+            "romaji": "Aruki sumaho wa abunai node, yamemashō.",
+            "german": "Beim Gehen aufs Handy zu schauen ist gefährlich, bitte lassen Sie es."
+          },
+          {
+            "japanese": "歩きスマホをしていた人とぶつかった。",
+            "romaji": "Aruki sumaho o shite ita hito to butsukatta.",
+            "german": "Ich bin mit jemandem zusammengestoßen, der beim Gehen aufs Handy schaute."
+          }
+        ],
+        "pitch": null
+      },
+      "3959": {
+        "word": "口座番号",
+        "reading": "こうざばんごう",
+        "romaji": "kōza bangō",
+        "meaning": "Kontonummer",
+        "type": "Nomen",
+        "category": "Finanzen",
+        "level": "N2",
+        "notes": "Für Überweisungen braucht man Bank, Filiale (支店), Kontoart und Nummer.",
+        "examples": [
+          {
+            "japanese": "口座番号を間違えて、お金が戻ってきた。",
+            "romaji": "Kōza bangō o machigaete, okane ga modotte kita.",
+            "german": "Die Kontonummer war falsch, und das Geld kam zurück."
+          },
+          {
+            "japanese": "給料を振り込むので、口座番号を教えてください。",
+            "romaji": "Kyūryō o furikomu node, kōza bangō o oshiete kudasai.",
+            "german": "Nennen Sie uns bitte Ihre Kontonummer für die Gehaltsüberweisung."
+          }
+        ],
+        "pitch": null
+      },
+      "3960": {
+        "word": "身分証明書",
+        "reading": "みぶんしょうめいしょ",
+        "romaji": "mibun shōmeisho",
+        "meaning": "Ausweis, Identitätsnachweis",
+        "type": "Nomen",
+        "category": "Verwaltung",
+        "level": "N2",
+        "notes": "Kurz 身分証. Gemeint sind Führerschein, Pass, マイナンバーカード oder 在留カード.",
+        "examples": [
+          {
+            "japanese": "身分証明書をお持ちですか。",
+            "romaji": "Mibun shōmeisho o omochi desu ka?",
+            "german": "Haben Sie einen Ausweis dabei?"
+          },
+          {
+            "japanese": "お酒を買うとき、身分証明書を見せるように言われた。",
+            "romaji": "Osake o kau toki, mibun shōmeisho o miseru yō ni iwareta.",
+            "german": "Beim Kauf von Alkohol wurde ich nach dem Ausweis gefragt."
+          }
+        ],
+        "pitch": 8,
+        "pitchVariants": [
+          0,
+          6
+        ],
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92246434 of 身分証明書, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E8%BA%AB%E5%88%86%E8%A8%BC%E6%98%8E%E6%9B%B8&oldid=92246434#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK), Nihon Kokugo Daijiten 2nd ed. (NKD2)",
+            "patterns": [
+              8,
+              0,
+              6
+            ],
+            "finding": "Japanese section: {{ja-pron}} for みぶんしょうめいしょ gives 8 cited from DJR, NHK, NKD2; 0 cited from DJR, NHK, NKD2; 6 cited from NKD2.",
+            "match": {
+              "word": "身分証明書",
+              "reading": "みぶんしょうめいしょ",
+              "grammaticalForm": "Noun",
+              "sense": "身分証明書 as \"Ausweis, Identitätsnachweis\"."
+            }
+          }
+        ]
+      },
+      "3961": {
+        "word": "有効期限",
+        "reading": "ゆうこうきげん",
+        "romaji": "yūkō kigen",
+        "meaning": "Gültigkeitsdauer, Ablaufdatum",
+        "type": "Nomen",
+        "category": "Verwaltung",
+        "level": "N2",
+        "notes": "Für Ausweise, Karten, Gutscheine. Bei Lebensmitteln sagt man 賞味期限 oder 消費期限.",
+        "examples": [
+          {
+            "japanese": "パスポートの有効期限が来月で切れる。",
+            "romaji": "Pasupōto no yūkō kigen ga raigetsu de kireru.",
+            "german": "Mein Pass läuft nächsten Monat ab."
+          },
+          {
+            "japanese": "このポイントの有効期限は一年間です。",
+            "romaji": "Kono pointo no yūkō kigen wa ichinenkan desu.",
+            "german": "Diese Punkte sind ein Jahr lang gültig."
+          }
+        ],
+        "pitch": null
+      },
+      "3962": {
+        "word": "保証人",
+        "reading": "ほしょうにん",
+        "romaji": "hoshōnin",
+        "meaning": "Bürge",
+        "type": "Nomen",
+        "category": "Recht",
+        "level": "N2",
+        "notes": "Für Mietverträge, Kredite und manche Visa verlangt. Ohne Bürgen zahlt man oft eine Firma: 保証会社.",
+        "examples": [
+          {
+            "japanese": "部屋を借りるには、保証人が必要です。",
+            "romaji": "Heya o kariru ni wa, hoshōnin ga hitsuyō desu.",
+            "german": "Um eine Wohnung zu mieten, braucht man einen Bürgen."
+          },
+          {
+            "japanese": "友人に頼まれたが、保証人になるのは断った。",
+            "romaji": "Yūjin ni tanomareta ga, hoshōnin ni naru no wa kotowatta.",
+            "german": "Ein Freund hat mich gebeten, für ihn zu bürgen, aber ich habe abgelehnt."
+          }
+        ],
+        "pitch": null
+      },
+      "3963": {
+        "word": "不動産屋",
+        "reading": "ふどうさんや",
+        "romaji": "fudōsan'ya",
+        "meaning": "Immobilienmakler, Maklerbüro",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N2",
+        "notes": "Vermittelt in Japan auch fast alle Mietwohnungen; im Fenster hängen Grundrisse aus.",
+        "examples": [
+          {
+            "japanese": "部屋を探しに不動産屋へ行った。",
+            "romaji": "Heya o sagashi ni fudōsan'ya e itta.",
+            "german": "Ich bin zum Makler gegangen, um eine Wohnung zu suchen."
+          },
+          {
+            "japanese": "不動産屋の話では、この辺は静かだそうだ。",
+            "romaji": "Fudōsan'ya no hanashi de wa, kono hen wa shizuka da sō da.",
+            "german": "Laut Makler ist es in dieser Gegend ruhig."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92230281 of 不動産屋, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E4%B8%8D%E5%8B%95%E7%94%A3%E5%B1%8B&oldid=92230281#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Nihon Kokugo Daijiten 2nd ed. (NKD2)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for ふどうさんや gives 0 cited from NKD2.",
+            "match": {
+              "word": "不動産屋",
+              "reading": "ふどうさんや",
+              "grammaticalForm": "Noun",
+              "sense": "不動産屋 as \"Immobilienmakler, Maklerbüro\"."
+            }
+          }
+        ]
+      },
+      "3964": {
+        "word": "一軒家",
+        "reading": "いっけんや",
+        "romaji": "ikken'ya",
+        "meaning": "Einfamilienhaus; allein stehendes Haus",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N2",
+        "notes": "Im Gegensatz zu アパート und マンション. In Immobilienanzeigen steht 一戸建て.",
+        "examples": [
+          {
+            "japanese": "いつか庭のある一軒家に住みたい。",
+            "romaji": "Itsuka niwa no aru ikken'ya ni sumitai.",
+            "german": "Irgendwann möchte ich in einem Einfamilienhaus mit Garten wohnen."
+          },
+          {
+            "japanese": "山の中に一軒家がぽつんと建っている。",
+            "romaji": "Yama no naka ni ikken'ya ga potsun to tatte iru.",
+            "german": "Mitten in den Bergen steht ganz allein ein Haus."
+          }
+        ],
+        "pitch": null
+      },
+      "3965": {
+        "word": "同棲",
+        "reading": "どうせい",
+        "romaji": "dōsei",
+        "meaning": "Zusammenleben (als unverheiratetes Paar)",
+        "type": "Nomen",
+        "category": "Beziehungen",
+        "level": "N2",
+        "notes": "Mit する: 同棲する. Mit Familie oder Freunden sagt man 同居.",
+        "examples": [
+          {
+            "japanese": "二人は結婚する前に、一年間同棲した。",
+            "romaji": "Futari wa kekkon suru mae ni, ichinenkan dōsei shita.",
+            "german": "Die beiden haben vor der Hochzeit ein Jahr lang zusammengelebt."
+          },
+          {
+            "japanese": "彼女の両親は、同棲に反対している。",
+            "romaji": "Kanojo no ryōshin wa, dōsei ni hantai shite iru.",
+            "german": "Ihre Eltern sind dagegen, dass sie mit ihrem Freund zusammenzieht."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@192439628",
+            "patterns": [
+              0
+            ],
+            "finding": "同棲 / ドウセイ; 名詞/普通名詞/サ変可能/*; *; *; lemma 同棲; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "同棲",
+              "reading": "どうせい",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "同棲 as \"Zusammenleben (als unverheiratetes Paar)\"."
+            }
+          }
+        ]
+      },
+      "3966": {
+        "word": "ルームシェア",
+        "reading": "ルームシェア",
+        "romaji": "rūmu shea",
+        "meaning": "Zusammenwohnen in einer WG",
+        "type": "Nomen",
+        "category": "Wohnen",
+        "level": "N2",
+        "notes": "Man mietet mit Freunden zusammen. Ein Haus mit einzeln vermieteten Zimmern ist ein シェアハウス.",
+        "examples": [
+          {
+            "japanese": "大学の友達とルームシェアをしています。",
+            "romaji": "Daigaku no tomodachi to rūmu shea o shite imasu.",
+            "german": "Ich wohne mit Freunden von der Uni in einer WG."
+          },
+          {
+            "japanese": "この部屋はルームシェアができません。",
+            "romaji": "Kono heya wa rūmu shea ga dekimasen.",
+            "german": "In dieser Wohnung ist keine WG erlaubt."
+          }
+        ],
+        "pitch": null
+      },
+      "3967": {
+        "word": "振り込む",
+        "reading": "ふりこむ",
+        "romaji": "furikomu",
+        "meaning": "überweisen, einzahlen",
+        "type": "Verb",
+        "category": "Finanzen",
+        "level": "N2",
+        "notes": "口座に振り込む: auf ein Konto überweisen. Rechnungen zahlt man am ATM, per App oder im Konbini.",
+        "examples": [
+          {
+            "japanese": "家賃は毎月二十五日までに振り込んでください。",
+            "romaji": "Yachin wa maitsuki nijūgonichi made ni furikonde kudasai.",
+            "german": "Überweisen Sie die Miete bitte jeden Monat bis zum Fünfundzwanzigsten."
+          },
+          {
+            "japanese": "バイト代が口座に振り込まれていた。",
+            "romaji": "Baitodai ga kōza ni furikomarete ita.",
+            "german": "Der Lohn für meinen Nebenjob war auf dem Konto."
+          }
+        ],
+        "pitch": 3,
+        "verbGroup": "godan",
+        "conjugation": {
+          "verbGroup": "godan",
+          "conjugationReading": "ふりこむ",
+          "conjugationKind": "verb"
+        },
+        "conjugationKind": "verb",
+        "conjugationReading": "ふりこむ",
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@236438133",
+            "patterns": [
+              3
+            ],
+            "finding": "振り込む / フリコム; 動詞/一般/*/*; 五段-マ行; 終止形-一般; lemma 振り込む; aType 3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "振り込む",
+              "reading": "ふりこむ",
+              "grammaticalForm": "動詞/一般/*/*; 五段-マ行; 終止形-一般",
+              "sense": "振り込む as \"überweisen, einzahlen\"."
+            }
+          }
+        ]
+      },
+      "3968": {
+        "word": "残業代",
+        "reading": "ざんぎょうだい",
+        "romaji": "zangyōdai",
+        "meaning": "Überstundenvergütung",
+        "type": "Nomen",
+        "category": "Arbeit",
+        "level": "N2",
+        "notes": "残業代が出る: Überstunden werden bezahlt. Unbezahlte heißen サービス残業.",
+        "examples": [
+          {
+            "japanese": "先月は残業代だけで五万円もらった。",
+            "romaji": "Sengetsu wa zangyōdai dake de goman'en moratta.",
+            "german": "Letzten Monat habe ich allein für Überstunden fünfzigtausend Yen bekommen."
+          },
+          {
+            "japanese": "あの会社は残業代が出ないらしい。",
+            "romaji": "Ano kaisha wa zangyōdai ga denai rashii.",
+            "german": "In der Firma werden Überstunden anscheinend nicht bezahlt."
+          }
+        ],
+        "pitch": null
+      },
+      "3969": {
+        "word": "有休",
+        "reading": "ゆうきゅう",
+        "romaji": "yūkyū",
+        "meaning": "bezahlter Urlaub, Urlaubstag",
+        "type": "Nomen",
+        "category": "Arbeit",
+        "level": "N2",
+        "notes": "Kurz für 有給休暇, auch 有給 geschrieben. 有休を取る: Urlaub nehmen.",
+        "examples": [
+          {
+            "japanese": "金曜日に有休を取って、旅行に行きます。",
+            "romaji": "Kin'yōbi ni yūkyū o totte, ryokō ni ikimasu.",
+            "german": "Am Freitag nehme ich Urlaub und verreise."
+          },
+          {
+            "japanese": "有休がまだ十日も残っている。",
+            "romaji": "Yūkyū ga mada tōka mo nokotte iru.",
+            "german": "Ich habe noch ganze zehn Urlaubstage übrig."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@270574080",
+            "patterns": [
+              0
+            ],
+            "finding": "有休 / ユウキュウ; 名詞/普通名詞/一般/*; *; *; lemma 有休; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "有休",
+              "reading": "ゆうきゅう",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "有休 as \"bezahlter Urlaub, Urlaubstag\"."
+            }
+          }
+        ]
+      },
+      "3970": {
+        "word": "退勤",
+        "reading": "たいきん",
+        "romaji": "taikin",
+        "meaning": "Feierabend, Verlassen des Arbeitsplatzes",
+        "type": "Nomen",
+        "category": "Arbeit",
+        "level": "N2",
+        "notes": "Gegenteil: 出勤 (zur Arbeit kommen). Zeiterfassungen haben die Tasten 出勤 und 退勤. Im Gespräch sagt man 仕事が終わる.",
+        "examples": [
+          {
+            "japanese": "退勤するときは、カードを忘れずに通してください。",
+            "romaji": "Taikin suru toki wa, kādo o wasurezu ni tōshite kudasai.",
+            "german": "Vergessen Sie beim Verlassen der Arbeit nicht, Ihre Karte durchzuziehen."
+          },
+          {
+            "japanese": "退勤後は、会社のメールを見ないことにしている。",
+            "romaji": "Taikingo wa, kaisha no mēru o minai koto ni shite iru.",
+            "german": "Nach Feierabend sehe ich grundsätzlich keine Firmenmails an."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@157973829",
+            "patterns": [
+              0
+            ],
+            "finding": "退勤 / タイキン; 名詞/普通名詞/サ変可能/*; *; *; lemma 退勤; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "退勤",
+              "reading": "たいきん",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "退勤 as \"Feierabend, Verlassen des Arbeitsplatzes\"."
+            }
+          }
+        ]
+      },
+      "3971": {
+        "word": "契約社員",
+        "reading": "けいやくしゃいん",
+        "romaji": "keiyaku shain",
+        "meaning": "befristet Angestellter",
+        "type": "Nomen",
+        "category": "Arbeit",
+        "level": "N2",
+        "notes": "Im Gegensatz zum fest Angestellten, 正社員. Der Vertrag wird meist jährlich verlängert.",
+        "examples": [
+          {
+            "japanese": "最初の二年間は契約社員として働いた。",
+            "romaji": "Saisho no ninenkan wa keiyaku shain to shite hataraita.",
+            "german": "Die ersten zwei Jahre habe ich mit befristetem Vertrag gearbeitet."
+          },
+          {
+            "japanese": "契約社員にも有給休暇があります。",
+            "romaji": "Keiyaku shain ni mo yūkyū kyūka ga arimasu.",
+            "german": "Auch befristet Angestellte haben bezahlten Urlaub."
+          }
+        ],
+        "pitch": null
+      },
+      "3972": {
+        "word": "派遣社員",
+        "reading": "はけんしゃいん",
+        "romaji": "haken shain",
+        "meaning": "Zeitarbeiter, Leiharbeiter",
+        "type": "Nomen",
+        "category": "Arbeit",
+        "level": "N2",
+        "notes": "Angestellt bei einer 派遣会社, die ihn an andere Firmen vermittelt. Kurz 派遣.",
+        "examples": [
+          {
+            "japanese": "派遣社員として、いろいろな会社で働いてきた。",
+            "romaji": "Haken shain to shite, iroiro na kaisha de hataraite kita.",
+            "german": "Als Zeitarbeiterin habe ich schon in vielen Firmen gearbeitet."
+          },
+          {
+            "japanese": "来週から派遣社員が二人来ます。",
+            "romaji": "Raishū kara haken shain ga futari kimasu.",
+            "german": "Ab nächster Woche kommen zwei Zeitarbeitskräfte."
+          }
+        ],
+        "pitch": null
+      },
+      "3973": {
+        "word": "フリーター",
+        "reading": "フリーター",
+        "romaji": "furītā",
+        "meaning": "jemand, der von Nebenjobs lebt",
+        "type": "Nomen",
+        "category": "Arbeit",
+        "level": "N2",
+        "notes": "Aus フリー und アルバイター (von deutsch „Arbeiter“). Meint Jüngere ohne feste Stelle; wer weder arbeitet noch lernt, ist ein ニート.",
+        "examples": [
+          {
+            "japanese": "大学を出てから三年間、フリーターをしていた。",
+            "romaji": "Daigaku o dete kara sannenkan, furītā o shite ita.",
+            "german": "Nach der Uni habe ich drei Jahre lang von Nebenjobs gelebt."
+          },
+          {
+            "japanese": "フリーターから正社員になるのは簡単ではない。",
+            "romaji": "Furītā kara seishain ni naru no wa kantan de wa nai.",
+            "german": "Von Nebenjobs in eine feste Anstellung zu kommen ist nicht leicht."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@237253082",
+            "patterns": [
+              2
+            ],
+            "finding": "フリーター / フリーター; 名詞/普通名詞/一般/*; *; *; lemma フリーター; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "フリーター",
+              "reading": "フリーター",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "フリーター as \"jemand, der von Nebenjobs lebt\"."
+            }
+          }
+        ]
+      },
+      "3974": {
+        "word": "ブラック企業",
+        "reading": "ブラックきぎょう",
+        "romaji": "burakku kigyō",
+        "meaning": "Ausbeuterfirma (unbezahlte Überstunden, harter Druck)",
+        "type": "Nomen",
+        "category": "Arbeit",
+        "level": "N2",
+        "notes": "Gegenstück: ホワイト企業 (Firma mit guten Arbeitsbedingungen). Hat nichts mit der Hautfarbe zu tun.",
+        "examples": [
+          {
+            "japanese": "休みが月に二日しかないなんて、ブラック企業だよ。",
+            "romaji": "Yasumi ga tsuki ni futsuka shika nai nante, burakku kigyō da yo.",
+            "german": "Nur zwei freie Tage im Monat? Das ist ja die reinste Ausbeutung."
+          },
+          {
+            "japanese": "就職する前に、ブラック企業かどうか調べた。",
+            "romaji": "Shūshoku suru mae ni, burakku kigyō ka dō ka shirabeta.",
+            "german": "Vor dem Antritt der Stelle habe ich geprüft, ob die Firma ihre Leute ausbeutet."
+          }
+        ],
+        "pitch": null
+      },
+      "3975": {
+        "word": "セクハラ",
+        "reading": "セクハラ",
+        "romaji": "sekuhara",
+        "meaning": "sexuelle Belästigung",
+        "type": "Nomen",
+        "category": "Recht",
+        "level": "N2",
+        "notes": "Kurz für セクシャルハラスメント. Ebenso gebildet: パワハラ (Schikane durch Vorgesetzte).",
+        "examples": [
+          {
+            "japanese": "セクハラの相談窓口が会社にできた。",
+            "romaji": "Sekuhara no sōdan madoguchi ga kaisha ni dekita.",
+            "german": "In der Firma gibt es jetzt eine Beratungsstelle für sexuelle Belästigung."
+          },
+          {
+            "japanese": "その発言はセクハラになりますよ。",
+            "romaji": "Sono hatsugen wa sekuhara ni narimasu yo.",
+            "german": "Diese Bemerkung ist sexuelle Belästigung."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@152720727",
+            "patterns": [
+              0
+            ],
+            "finding": "セクハラ / セクハラ; 名詞/普通名詞/一般/*; *; *; lemma セクハラ; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "セクハラ",
+              "reading": "セクハラ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "セクハラ as \"sexuelle Belästigung\"."
+            }
+          }
+        ]
+      },
+      "3976": {
+        "word": "引きこもり",
+        "reading": "ひきこもり",
+        "romaji": "hikikomori",
+        "meaning": "jemand, der sich ganz zurückzieht; sozialer Rückzug",
+        "type": "Nomen",
+        "category": "Gesellschaft",
+        "level": "N2",
+        "notes": "Vom Verb 引きこもる. Amtlich: wer sechs Monate oder länger kaum das Haus verlässt.",
+        "examples": [
+          {
+            "japanese": "息子は高校をやめてから、引きこもりになった。",
+            "romaji": "Musuko wa kōkō o yamete kara, hikikomori ni natta.",
+            "german": "Seit er die Schule abgebrochen hat, verlässt unser Sohn das Haus nicht mehr."
+          },
+          {
+            "japanese": "引きこもりの人を支える団体がある。",
+            "romaji": "Hikikomori no hito o sasaeru dantai ga aru.",
+            "german": "Es gibt Organisationen, die sozial zurückgezogene Menschen unterstützen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@223036047",
+            "patterns": [
+              0
+            ],
+            "finding": "引きこもり / ヒキコモリ; 名詞/普通名詞/一般/*; *; *; lemma 引き籠もり; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "引きこもり",
+              "reading": "ひきこもり",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "引きこもり as \"jemand, der sich ganz zurückzieht; sozialer Rückzug\"."
+            }
+          }
+        ]
+      },
+      "3977": {
+        "word": "サブスク",
+        "reading": "サブスク",
+        "romaji": "sabusuku",
+        "meaning": "Abo, Abonnement (für digitale Dienste)",
+        "type": "Nomen",
+        "category": "Medien",
+        "level": "N2",
+        "notes": "Kurz für サブスクリプション. Für Streaming, aber auch für Kleidung oder Kaffee zum Monatspreis.",
+        "examples": [
+          {
+            "japanese": "音楽はサブスクで聞いている。",
+            "romaji": "Ongaku wa sabusuku de kiite iru.",
+            "german": "Musik höre ich über ein Streaming-Abo."
+          },
+          {
+            "japanese": "使っていないサブスクを解約した。",
+            "romaji": "Tsukatte inai sabusuku o kaiyaku shita.",
+            "german": "Ich habe Abos gekündigt, die ich nicht nutze."
+          }
+        ],
+        "pitch": null
+      },
+      "3978": {
+        "word": "バズる",
+        "reading": "バズる",
+        "romaji": "bazuru",
+        "meaning": "viral gehen, im Netz durch die Decke gehen",
+        "type": "Verb",
+        "category": "Medien",
+        "level": "N2",
+        "notes": "Aus englisch „buzz“ und る. Für positives Aufsehen; ein Shitstorm ist 炎上.",
+        "examples": [
+          {
+            "japanese": "猫の動画がバズって、一晩で百万回再生された。",
+            "romaji": "Neko no dōga ga bazutte, hitoban de hyakumankai saisei sareta.",
+            "german": "Das Katzenvideo ging viral und wurde über Nacht eine Million Mal abgespielt."
+          },
+          {
+            "japanese": "この店はSNSでバズってから、行列ができている。",
+            "romaji": "Kono mise wa esuenuesu de bazutte kara, gyōretsu ga dekite iru.",
+            "german": "Seit der Laden in den sozialen Medien viral ging, stehen die Leute Schlange."
+          }
+        ],
+        "pitch": null,
+        "verbGroup": "godan",
+        "conjugation": {
+          "verbGroup": "godan",
+          "conjugationReading": "バズる",
+          "conjugationKind": "verb"
+        },
+        "conjugationKind": "verb",
+        "conjugationReading": "バズる"
+      },
+      "3979": {
+        "word": "スクショ",
+        "reading": "スクショ",
+        "romaji": "sukusho",
+        "meaning": "Screenshot",
+        "type": "Nomen",
+        "category": "Technik",
+        "level": "N2",
+        "notes": "Kurz für スクリーンショット. Mit する oder を撮る.",
+        "examples": [
+          {
+            "japanese": "予約の画面をスクショしておいた。",
+            "romaji": "Yoyaku no gamen o sukusho shite oita.",
+            "german": "Ich habe von der Buchungsseite einen Screenshot gemacht."
+          },
+          {
+            "japanese": "エラーが出たら、スクショを送ってください。",
+            "romaji": "Erā ga detara, sukusho o okutte kudasai.",
+            "german": "Wenn eine Fehlermeldung kommt, schicken Sie mir bitte einen Screenshot."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92238302 of スクショ, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E3%82%B9%E3%82%AF%E3%82%B7%E3%83%A7&oldid=92238302#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Sanseido Kokugo Jiten 8th ed. (SKK8)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for スクショ gives 0 cited from SKK8.",
+            "match": {
+              "word": "スクショ",
+              "reading": "スクショ",
+              "grammaticalForm": "Noun",
+              "sense": "スクショ as \"Screenshot\"."
+            }
+          }
+        ]
+      },
+      "3980": {
+        "word": "スクリーンショット",
+        "reading": "スクリーンショット",
+        "romaji": "sukurīn shotto",
+        "meaning": "Screenshot, Bildschirmfoto",
+        "type": "Nomen",
+        "category": "Technik",
+        "level": "N2",
+        "notes": "In Anleitungen; im Gespräch sagt man スクショ.",
+        "examples": [
+          {
+            "japanese": "スクリーンショットの撮り方は、機種によって違います。",
+            "romaji": "Sukurīn shotto no torikata wa, kishu ni yotte chigaimasu.",
+            "german": "Wie man einen Screenshot macht, hängt vom Modell ab."
+          },
+          {
+            "japanese": "このサイトでは、スクリーンショットが禁止されている。",
+            "romaji": "Kono saito de wa, sukurīn shotto ga kinshi sarete iru.",
+            "german": "Auf dieser Website sind Screenshots verboten."
+          }
+        ],
+        "pitch": null
+      },
+      "3981": {
+        "word": "機種変更",
+        "reading": "きしゅへんこう",
+        "romaji": "kishu henkō",
+        "meaning": "Wechsel auf ein neues Handymodell",
+        "type": "Nomen",
+        "category": "Technik",
+        "level": "N2",
+        "notes": "Der Vertrag und die Nummer bleiben. Kurz 機種変. Den Anbieter wechseln heißt 乗り換え.",
+        "examples": [
+          {
+            "japanese": "二年ぶりにスマホを機種変更した。",
+            "romaji": "Ninenburi ni sumaho o kishu henkō shita.",
+            "german": "Nach zwei Jahren habe ich mir ein neues Smartphone-Modell geholt."
+          },
+          {
+            "japanese": "機種変更をすると、データはどうなりますか。",
+            "romaji": "Kishu henkō o suru to, dēta wa dō narimasu ka?",
+            "german": "Was passiert mit meinen Daten, wenn ich das Handy wechsle?"
+          }
+        ],
+        "pitch": null
+      },
+      "3982": {
+        "word": "着信拒否",
+        "reading": "ちゃくしんきょひ",
+        "romaji": "chakushin kyohi",
+        "meaning": "Blockieren von Anrufen",
+        "type": "Nomen",
+        "category": "Kommunikation",
+        "level": "N2",
+        "notes": "Mit する oder にする. Umgangssprachlich 着拒. In sozialen Medien sagt man ブロックする.",
+        "examples": [
+          {
+            "japanese": "知らない番号は着信拒否にしている。",
+            "romaji": "Shiranai bangō wa chakushin kyohi ni shite iru.",
+            "german": "Unbekannte Nummern blockiere ich."
+          },
+          {
+            "japanese": "別れた後、彼女に着信拒否された。",
+            "romaji": "Wakareta ato, kanojo ni chakushin kyohi sareta.",
+            "german": "Nach der Trennung hat sie meine Nummer blockiert."
+          }
+        ],
+        "pitch": null
+      },
+      "3983": {
+        "word": "フォロワー",
+        "reading": "フォロワー",
+        "romaji": "forowā",
+        "meaning": "Follower (in sozialen Medien)",
+        "type": "Nomen",
+        "category": "Medien",
+        "level": "N2",
+        "notes": "Gezählt wird mit 人. Jemandem folgen heißt フォローする.",
+        "examples": [
+          {
+            "japanese": "この歌手は、フォロワーが百万人いる。",
+            "romaji": "Kono kashu wa, forowā ga hyakumannin iru.",
+            "german": "Dieser Sänger hat eine Million Follower."
+          },
+          {
+            "japanese": "数を増やすより、今のフォロワーを大切にしたい。",
+            "romaji": "Kazu o fuyasu yori, ima no forowā o taisetsu ni shitai.",
+            "german": "Statt nur mehr zu gewinnen, möchte ich mich um meine jetzigen Follower kümmern."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@231074277",
+            "patterns": [
+              0
+            ],
+            "finding": "フォロワー / フォロワー; 名詞/普通名詞/一般/*; *; *; lemma フォロワー-follower; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "フォロワー",
+              "reading": "フォロワー",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "フォロワー as \"Follower (in sozialen Medien)\"."
+            }
+          }
+        ]
+      },
+      "3984": {
+        "word": "ハッシュタグ",
+        "reading": "ハッシュタグ",
+        "romaji": "hasshutagu",
+        "meaning": "Hashtag",
+        "type": "Nomen",
+        "category": "Medien",
+        "level": "N2",
+        "notes": "Das Zeichen # selbst heißt シャープ oder ハッシュ.",
+        "examples": [
+          {
+            "japanese": "投稿にハッシュタグを付けると、見つけてもらいやすい。",
+            "romaji": "Tōkō ni hasshutagu o tsukeru to, mitsukete moraiyasui.",
+            "german": "Mit einem Hashtag wird dein Beitrag leichter gefunden."
+          },
+          {
+            "japanese": "このハッシュタグで検索してみて。",
+            "romaji": "Kono hasshutagu de kensaku shite mite.",
+            "german": "Such mal nach diesem Hashtag."
+          }
+        ],
+        "pitch": null
+      },
+      "3985": {
+        "word": "添付ファイル",
+        "reading": "てんぷファイル",
+        "romaji": "tenpu fairu",
+        "meaning": "Anhang (einer E-Mail)",
+        "type": "Nomen",
+        "category": "Technik",
+        "level": "N2",
+        "notes": "Mit する: ファイルを添付する (eine Datei anhängen).",
+        "examples": [
+          {
+            "japanese": "詳しくは、添付ファイルをご覧ください。",
+            "romaji": "Kuwashiku wa, tenpu fairu o goran kudasai.",
+            "german": "Näheres entnehmen Sie bitte dem Anhang."
+          },
+          {
+            "japanese": "知らない人からの添付ファイルは、開かないほうがいい。",
+            "romaji": "Shiranai hito kara no tenpu fairu wa, hirakanai hō ga ii.",
+            "german": "Anhänge von Unbekannten sollte man besser nicht öffnen."
+          }
+        ],
+        "pitch": null
+      },
+      "3986": {
+        "word": "件名",
+        "reading": "けんめい",
+        "romaji": "kenmei",
+        "meaning": "Betreff",
+        "type": "Nomen",
+        "category": "Kommunikation",
+        "level": "N2",
+        "notes": "Bei E-Mails und Geschäftsschreiben. Antworten beginnen mit Re: und der ursprünglichen 件名.",
+        "examples": [
+          {
+            "japanese": "メールの件名に、名前を書いてください。",
+            "romaji": "Mēru no kenmei ni, namae o kaite kudasai.",
+            "german": "Schreiben Sie bitte Ihren Namen in den Betreff der E-Mail."
+          },
+          {
+            "japanese": "件名のないメールは、見落とされやすい。",
+            "romaji": "Kenmei no nai mēru wa, miotosareyasui.",
+            "german": "Mails ohne Betreff werden leicht übersehen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@118953456",
+            "patterns": [
+              0
+            ],
+            "finding": "件名 / ケンメイ; 名詞/普通名詞/一般/*; *; *; lemma 件名; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "件名",
+              "reading": "けんめい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "件名 as \"Betreff\"."
+            }
+          }
+        ]
+      },
+      "3987": {
+        "word": "ネタバレ",
+        "reading": "ネタバレ",
+        "romaji": "netabare",
+        "meaning": "Spoiler",
+        "type": "Nomen",
+        "category": "Medien",
+        "level": "N2",
+        "notes": "Aus ネタ (Stoff einer Geschichte) und ばれる (herauskommen). Mit する: spoilern.",
+        "examples": [
+          {
+            "japanese": "まだ見ていないから、ネタバレしないで。",
+            "romaji": "Mada mite inai kara, netabare shinaide.",
+            "german": "Ich habe es noch nicht gesehen, also bitte nicht spoilern."
+          },
+          {
+            "japanese": "この記事はネタバレを含みます。",
+            "romaji": "Kono kiji wa netabare o fukumimasu.",
+            "german": "Dieser Artikel enthält Spoiler."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@205998689",
+            "patterns": [
+              0
+            ],
+            "finding": "ネタバレ / ネタバレ; 名詞/普通名詞/一般/*; *; *; lemma ねたばれ; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ネタバレ",
+              "reading": "ネタバレ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "ネタバレ as \"Spoiler\"."
+            }
+          }
+        ]
+      },
+      "3988": {
+        "word": "しんどい",
+        "reading": "しんどい",
+        "romaji": "shindoi",
+        "meaning": "anstrengend; erschöpft, kaputt",
+        "type": "Adjektiv",
+        "category": "Gefühle",
+        "level": "N2",
+        "notes": "Stammt aus Westjapan, heute überall zu hören. Für Körper, Arbeit und Stimmung.",
+        "examples": [
+          {
+            "japanese": "今日は朝から体がしんどい。",
+            "romaji": "Kyō wa asa kara karada ga shindoi.",
+            "german": "Heute fühle ich mich schon seit dem Morgen ganz schlapp."
+          },
+          {
+            "japanese": "毎日残業で、本当にしんどいよ。",
+            "romaji": "Mainichi zangyō de, hontō ni shindoi yo.",
+            "german": "Jeden Tag Überstunden, das ist wirklich anstrengend."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@142980988",
+            "patterns": [
+              3
+            ],
+            "finding": "しんどい / シンドイ; 形容詞/一般/*/*; 形容詞; 終止形-一般; lemma しんどい; aType 3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "しんどい",
+              "reading": "しんどい",
+              "grammaticalForm": "形容詞/一般/*/*; 形容詞; 終止形-一般",
+              "sense": "しんどい as \"anstrengend; erschöpft, kaputt\"."
+            }
+          }
+        ]
+      },
+      "3989": {
+        "word": "むかつく",
+        "reading": "むかつく",
+        "romaji": "mukatsuku",
+        "meaning": "sich ärgern, wütend werden; Übelkeit verspüren",
+        "type": "Verb",
+        "category": "Gefühle",
+        "level": "N2",
+        "notes": "Auch ムカつく. Umgangssprachlich und ziemlich direkt. Beim Magen: 胃がむかつく (mir ist übel).",
+        "examples": [
+          {
+            "japanese": "あの店員の態度には、本当にむかついた。",
+            "romaji": "Ano ten'in no taido ni wa, hontō ni mukatsuita.",
+            "german": "Das Verhalten dieses Verkäufers hat mich richtig wütend gemacht."
+          },
+          {
+            "japanese": "昨日飲みすぎて、朝から胃がむかつく。",
+            "romaji": "Kinō nomisugite, asa kara i ga mukatsuku.",
+            "german": "Gestern habe ich zu viel getrunken, und seit dem Morgen ist mir übel."
+          }
+        ],
+        "pitch": 0,
+        "verbGroup": "godan",
+        "conjugation": {
+          "verbGroup": "godan",
+          "conjugationReading": "むかつく",
+          "conjugationKind": "verb"
+        },
+        "conjugationKind": "verb",
+        "conjugationReading": "むかつく",
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@258041183",
+            "patterns": [
+              0
+            ],
+            "finding": "むかつく / ムカツク; 動詞/一般/*/*; 五段-カ行; 終止形-一般; lemma むかつく; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "むかつく",
+              "reading": "むかつく",
+              "grammaticalForm": "動詞/一般/*/*; 五段-カ行; 終止形-一般",
+              "sense": "むかつく as \"sich ärgern, wütend werden; Übelkeit verspüren\"."
+            }
+          }
+        ]
+      },
+      "3990": {
+        "word": "うざい",
+        "reading": "うざい",
+        "romaji": "uzai",
+        "meaning": "nervig, lästig",
+        "type": "Adjektiv",
+        "category": "Eigenschaften",
+        "level": "N2",
+        "notes": "Auch ウザい. Umgangssprachlich und unhöflich, vor allem unter Jüngeren.",
+        "examples": [
+          {
+            "japanese": "同じことを何度も言われると、うざい。",
+            "romaji": "Onaji koto o nando mo iwareru to, uzai.",
+            "german": "Es nervt, wenn man mir ständig dasselbe sagt."
+          },
+          {
+            "japanese": "毎日来る広告メールが本当にうざい。",
+            "romaji": "Mainichi kuru kōkoku mēru ga hontō ni uzai.",
+            "german": "Die täglichen Werbemails nerven echt."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@61803921",
+            "patterns": [
+              2
+            ],
+            "finding": "うざい / ウザイ; 形容詞/一般/*/*; 形容詞; 終止形-一般; lemma うざい; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "うざい",
+              "reading": "うざい",
+              "grammaticalForm": "形容詞/一般/*/*; 形容詞; 終止形-一般",
+              "sense": "うざい as \"nervig, lästig\"."
+            }
+          }
+        ]
+      },
+      "3991": {
+        "word": "きもい",
+        "reading": "きもい",
+        "romaji": "kimoi",
+        "meaning": "eklig, widerlich",
+        "type": "Adjektiv",
+        "category": "Eigenschaften",
+        "level": "N2",
+        "notes": "Kurz für 気持ち悪い, auch キモい. Über Menschen gesagt ist es sehr verletzend.",
+        "examples": [
+          {
+            "japanese": "この虫、足が多くてきもい。",
+            "romaji": "Kono mushi, ashi ga ōkute kimoi.",
+            "german": "Das Insekt hat so viele Beine, das ist eklig."
+          },
+          {
+            "japanese": "兄に「きもい」と言ったら、母に怒られた。",
+            "romaji": "Ani ni \"kimoi\" to ittara, haha ni okorareta.",
+            "german": "Als ich meinen Bruder „eklig“ nannte, schimpfte meine Mutter mit mir."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@105568225",
+            "patterns": [
+              2
+            ],
+            "finding": "きもい / キモイ; 形容詞/一般/*/*; 形容詞; 終止形-一般; lemma きもい; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "きもい",
+              "reading": "きもい",
+              "grammaticalForm": "形容詞/一般/*/*; 形容詞; 終止形-一般",
+              "sense": "きもい as \"eklig, widerlich\"."
+            }
+          }
+        ]
+      },
+      "3992": {
+        "word": "びびる",
+        "reading": "びびる",
+        "romaji": "bibiru",
+        "meaning": "Schiss bekommen; sich erschrecken",
+        "type": "Verb",
+        "category": "Gefühle",
+        "level": "N2",
+        "notes": "Auch ビビる. Umgangssprachlich; neutral sagt man 怖がる oder 驚く.",
+        "examples": [
+          {
+            "japanese": "急に犬が出てきて、びびった。",
+            "romaji": "Kyū ni inu ga dete kite, bibitta.",
+            "german": "Plötzlich kam ein Hund heraus, da habe ich mich erschrocken."
+          },
+          {
+            "japanese": "面接の前にびびってしまい、声が出なかった。",
+            "romaji": "Mensetsu no mae ni bibitte shimai, koe ga denakatta.",
+            "german": "Vor dem Vorstellungsgespräch bekam ich solche Angst, dass ich kein Wort herausbrachte."
+          }
+        ],
+        "pitch": 2,
+        "verbGroup": "godan",
+        "conjugation": {
+          "verbGroup": "godan",
+          "conjugationReading": "びびる",
+          "conjugationKind": "verb"
+        },
+        "conjugationKind": "verb",
+        "conjugationReading": "びびる",
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@229538263",
+            "patterns": [
+              2
+            ],
+            "finding": "びびる / ビビル; 動詞/一般/*/*; 五段-ラ行; 終止形-一般; lemma びびる; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "びびる",
+              "reading": "びびる",
+              "grammaticalForm": "動詞/一般/*/*; 五段-ラ行; 終止形-一般",
+              "sense": "びびる as \"Schiss bekommen; sich erschrecken\"."
+            }
+          }
+        ]
+      },
+      "3993": {
+        "word": "キレる",
+        "reading": "キレる",
+        "romaji": "kireru",
+        "meaning": "ausrasten, die Beherrschung verlieren",
+        "type": "Verb",
+        "category": "Gefühle",
+        "level": "N2",
+        "notes": "Umgangssprachlich. Mit Katakana zur Unterscheidung von 切れる (reißen, zu Ende gehen).",
+        "examples": [
+          {
+            "japanese": "店長が急にキレて、みんな黙ってしまった。",
+            "romaji": "Tenchō ga kyū ni kirete, minna damatte shimatta.",
+            "german": "Der Chef ist plötzlich ausgerastet, und alle verstummten."
+          },
+          {
+            "japanese": "そんな小さなことでキレるなよ。",
+            "romaji": "Sonna chiisana koto de kireru na yo.",
+            "german": "Raste doch nicht wegen so einer Kleinigkeit aus."
+          }
+        ],
+        "pitch": 2,
+        "verbGroup": "ichidan",
+        "conjugation": {
+          "verbGroup": "ichidan",
+          "conjugationReading": "キレる",
+          "conjugationKind": "verb"
+        },
+        "conjugationKind": "verb",
+        "conjugationReading": "キレる",
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@108559255",
+            "patterns": [
+              2
+            ],
+            "finding": "キレる / キレル; 動詞/非自立可能/*/*; 下一段-ラ行; 終止形-一般; lemma 切れる; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "キレる",
+              "reading": "キレる",
+              "grammaticalForm": "動詞/非自立可能/*/*; 下一段-ラ行; 終止形-一般",
+              "sense": "キレる as \"ausrasten, die Beherrschung verlieren\"."
+            }
+          }
+        ]
+      },
+      "3994": {
+        "word": "バレる",
+        "reading": "バレる",
+        "romaji": "bareru",
+        "meaning": "auffliegen, herauskommen (Lüge, Geheimnis)",
+        "type": "Verb",
+        "category": "Kommunikation",
+        "level": "N2",
+        "notes": "Auch ばれる. Wer es herausfindet, steht mit に: 母にバレた.",
+        "examples": [
+          {
+            "japanese": "嘘をついたことが、すぐ先生にバレた。",
+            "romaji": "Uso o tsuita koto ga, sugu sensei ni bareta.",
+            "german": "Der Lehrer merkte sofort, dass ich gelogen hatte."
+          },
+          {
+            "japanese": "バレないように、プレゼントを押し入れに隠した。",
+            "romaji": "Barenai yō ni, purezento o oshiire ni kakushita.",
+            "german": "Damit es nicht auffliegt, habe ich das Geschenk im Wandschrank versteckt."
+          }
+        ],
+        "pitch": 2,
+        "verbGroup": "ichidan",
+        "conjugation": {
+          "verbGroup": "ichidan",
+          "conjugationReading": "バレる",
+          "conjugationKind": "verb"
+        },
+        "conjugationKind": "verb",
+        "conjugationReading": "バレる",
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@220930774",
+            "patterns": [
+              2
+            ],
+            "finding": "バレる / バレル; 動詞/一般/*/*; 下一段-ラ行; 終止形-一般; lemma ばれる; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "バレる",
+              "reading": "バレる",
+              "grammaticalForm": "動詞/一般/*/*; 下一段-ラ行; 終止形-一般",
+              "sense": "バレる as \"auffliegen, herauskommen (Lüge, Geheimnis)\"."
+            }
+          }
+        ]
+      },
+      "3995": {
+        "word": "ダサい",
+        "reading": "ダサい",
+        "romaji": "dasai",
+        "meaning": "uncool, geschmacklos, altmodisch",
+        "type": "Adjektiv",
+        "category": "Eigenschaften",
+        "level": "N2",
+        "notes": "Umgangssprachlich, für Kleidung, Design und Verhalten. Gegenteil: かっこいい oder おしゃれ.",
+        "examples": [
+          {
+            "japanese": "父が選ぶ服は、いつもダサい。",
+            "romaji": "Chichi ga erabu fuku wa, itsumo dasai.",
+            "german": "Die Kleidung, die mein Vater aussucht, ist immer uncool."
+          },
+          {
+            "japanese": "名前はダサいけど、味は最高だ。",
+            "romaji": "Namae wa dasai kedo, aji wa saikō da.",
+            "german": "Der Name ist peinlich, aber es schmeckt großartig."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@167359933",
+            "patterns": [
+              2
+            ],
+            "finding": "ダサい / ダサイ; 形容詞/一般/*/*; 形容詞; 終止形-一般; lemma ださい; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ダサい",
+              "reading": "ダサい",
+              "grammaticalForm": "形容詞/一般/*/*; 形容詞; 終止形-一般",
+              "sense": "ダサい as \"uncool, geschmacklos, altmodisch\"."
+            }
+          }
+        ]
+      },
+      "3996": {
+        "word": "めんどい",
+        "reading": "めんどい",
+        "romaji": "mendoi",
+        "meaning": "lästig, (zu) mühsam",
+        "type": "Adjektiv",
+        "category": "Eigenschaften",
+        "level": "N2",
+        "notes": "Umgangssprachlich für 面倒くさい.",
+        "examples": [
+          {
+            "japanese": "料理するのがめんどいから、コンビニで買おう。",
+            "romaji": "Ryōri suru no ga mendoi kara, konbini de kaō.",
+            "german": "Kochen ist mir zu lästig, kaufen wir was im Konbini."
+          },
+          {
+            "japanese": "めんどい仕事は、先に終わらせるほうがいい。",
+            "romaji": "Mendoi shigoto wa, saki ni owaraseru hō ga ii.",
+            "german": "Lästige Arbeiten erledigt man am besten zuerst."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@262028174",
+            "patterns": [
+              3
+            ],
+            "finding": "めんどい / メンドイ; 形容詞/一般/*/*; 形容詞; 終止形-一般; lemma めんどい; aType 3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "めんどい",
+              "reading": "めんどい",
+              "grammaticalForm": "形容詞/一般/*/*; 形容詞; 終止形-一般",
+              "sense": "めんどい as \"lästig, (zu) mühsam\"."
+            }
+          }
+        ]
+      },
+      "3997": {
+        "word": "いまいち",
+        "reading": "いまいち",
+        "romaji": "imaichi",
+        "meaning": "nicht so richtig, nicht ganz überzeugend",
+        "type": "Adverb",
+        "category": "Bewertung",
+        "level": "N2",
+        "notes": "Als Urteil allein: いまいちだった (war nicht so toll). Das ähnliche 今一つ liest man いまひとつ.",
+        "examples": [
+          {
+            "japanese": "新しいレストランに行ったが、味はいまいちだった。",
+            "romaji": "Atarashii resutoran ni itta ga, aji wa imaichi datta.",
+            "german": "Ich war im neuen Restaurant, aber das Essen war nicht so toll."
+          },
+          {
+            "japanese": "説明を聞いても、いまいちよく分からない。",
+            "romaji": "Setsumei o kiite mo, imaichi yoku wakaranai.",
+            "german": "Auch nach der Erklärung verstehe ich es nicht so richtig."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@57488945",
+            "patterns": [
+              2
+            ],
+            "finding": "いまいち / イマイチ; 副詞/*/*/*; *; *; lemma 今一; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "いまいち",
+              "reading": "いまいち",
+              "grammaticalForm": "副詞/*/*/*; *; *",
+              "sense": "いまいち as \"nicht so richtig, nicht ganz überzeugend\"."
+            }
+          }
+        ]
+      },
+      "3998": {
+        "word": "一目惚れ",
+        "reading": "ひとめぼれ",
+        "romaji": "hitomebore",
+        "meaning": "Liebe auf den ersten Blick",
+        "type": "Nomen",
+        "category": "Beziehungen",
+        "level": "N2",
+        "notes": "Mit に und する. Auch für Dinge, in die man sich sofort verliebt.",
+        "examples": [
+          {
+            "japanese": "電車で見かけた人に、一目惚れしてしまった。",
+            "romaji": "Densha de mikaketa hito ni, hitomebore shite shimatta.",
+            "german": "Ich habe mich auf den ersten Blick in jemanden aus der Bahn verliebt."
+          },
+          {
+            "japanese": "このかばんは、店で一目惚れして買った。",
+            "romaji": "Kono kaban wa, mise de hitomebore shite katta.",
+            "german": "In diese Tasche habe ich mich im Laden sofort verliebt und sie gekauft."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92198197 of 一目惚れ, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E4%B8%80%E7%9B%AE%E6%83%9A%E3%82%8C&oldid=92198197#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for ひとめぼれ gives 0 cited from DJR.",
+            "match": {
+              "word": "一目惚れ",
+              "reading": "ひとめぼれ",
+              "grammaticalForm": "Noun",
+              "sense": "一目惚れ as \"Liebe auf den ersten Blick\"."
+            }
+          }
+        ]
+      },
+      "3999": {
+        "word": "惚れる",
+        "reading": "ほれる",
+        "romaji": "horeru",
+        "meaning": "sich verlieben; hingerissen sein",
+        "type": "Verb",
+        "category": "Beziehungen",
+        "level": "N2",
+        "notes": "Mit に. Gefühlsbetonter und umgangssprachlicher als 好きになる.",
+        "examples": [
+          {
+            "japanese": "彼の優しさに惚れて、結婚を決めた。",
+            "romaji": "Kare no yasashisa ni horete, kekkon o kimeta.",
+            "german": "Ich habe mich in seine liebevolle Art verliebt und beschlossen, ihn zu heiraten."
+          },
+          {
+            "japanese": "店長の料理の腕に惚れて、弟子になった。",
+            "romaji": "Tenchō no ryōri no ude ni horete, deshi ni natta.",
+            "german": "Ich war so begeistert von der Kochkunst des Chefs, dass ich sein Lehrling wurde."
+          }
+        ],
+        "pitch": 0,
+        "verbGroup": "ichidan",
+        "conjugation": {
+          "verbGroup": "ichidan",
+          "conjugationReading": "ほれる",
+          "conjugationKind": "verb"
+        },
+        "conjugationKind": "verb",
+        "conjugationReading": "ほれる",
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@245563121",
+            "patterns": [
+              0
+            ],
+            "finding": "惚れる / ホレル; 動詞/一般/*/*; 下一段-ラ行; 終止形-一般; lemma 惚れる; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "惚れる",
+              "reading": "ほれる",
+              "grammaticalForm": "動詞/一般/*/*; 下一段-ラ行; 終止形-一般",
+              "sense": "惚れる as \"sich verlieben; hingerissen sein\"."
+            }
+          }
+        ]
+      },
+      "4000": {
+        "word": "元カレ",
+        "reading": "もとカレ",
+        "romaji": "motokare",
+        "meaning": "Ex-Freund",
+        "type": "Nomen",
+        "category": "Beziehungen",
+        "level": "N2",
+        "notes": "Auch 元彼 geschrieben. Umgangssprachlich; die Ex-Freundin heißt 元カノ.",
+        "examples": [
+          {
+            "japanese": "昨日、駅で元カレに会った。",
+            "romaji": "Kinō, eki de motokare ni atta.",
+            "german": "Gestern habe ich am Bahnhof meinen Ex-Freund getroffen."
+          },
+          {
+            "japanese": "元カレからもらった指輪は、もう捨てた。",
+            "romaji": "Motokare kara moratta yubiwa wa, mō suteta.",
+            "german": "Den Ring von meinem Ex-Freund habe ich längst weggeworfen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@264942674",
+            "patterns": [
+              0
+            ],
+            "finding": "元カレ / モトカレ; 名詞/普通名詞/一般/*; *; *; lemma 元彼; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "元カレ",
+              "reading": "もとカレ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "元カレ as \"Ex-Freund\"."
+            }
+          }
+        ]
+      },
+      "4001": {
+        "word": "元カノ",
+        "reading": "もとカノ",
+        "romaji": "motokano",
+        "meaning": "Ex-Freundin",
+        "type": "Nomen",
+        "category": "Beziehungen",
+        "level": "N2",
+        "notes": "カノ kommt von 彼女. Umgangssprachlich; der Ex-Freund heißt 元カレ, die geschiedene Frau 元妻.",
+        "examples": [
+          {
+            "japanese": "今でも元カノと仲がいい。",
+            "romaji": "Ima demo motokano to naka ga ii.",
+            "german": "Mit meiner Ex-Freundin verstehe ich mich bis heute gut."
+          },
+          {
+            "japanese": "彼がまだ元カノと連絡を取っているのが気になる。",
+            "romaji": "Kare ga mada motokano to renraku o totte iru no ga ki ni naru.",
+            "german": "Es beschäftigt mich, dass er noch Kontakt zu seiner Ex-Freundin hat."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@264941837",
+            "patterns": [
+              0
+            ],
+            "finding": "元カノ / モトカノ; 名詞/普通名詞/一般/*; *; *; lemma 元彼; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "元カノ",
+              "reading": "もとカノ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "元カノ as \"Ex-Freundin\"."
+            }
+          }
+        ]
+      },
+      "4002": {
+        "word": "合コン",
+        "reading": "ごうコン",
+        "romaji": "gōkon",
+        "meaning": "Gruppendate, Kennenlernabend für Singles",
+        "type": "Nomen",
+        "category": "Beziehungen",
+        "level": "N2",
+        "notes": "Kurz für 合同コンパ. Etwa gleich viele Männer und Frauen essen und trinken zusammen, um sich kennenzulernen.",
+        "examples": [
+          {
+            "japanese": "友達に誘われて、合コンに行くことになった。",
+            "romaji": "Tomodachi ni sasowarete, gōkon ni iku koto ni natta.",
+            "german": "Ein Freund hat mich eingeladen, und nun gehe ich zu einem Gruppendate."
+          },
+          {
+            "japanese": "二人は合コンで知り合って、去年結婚した。",
+            "romaji": "Futari wa gōkon de shiriatte, kyonen kekkon shita.",
+            "german": "Die beiden haben sich bei einem Gruppendate kennengelernt und letztes Jahr geheiratet."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@126265583",
+            "patterns": [
+              0
+            ],
+            "finding": "合コン / ゴウコン; 名詞/普通名詞/一般/*; *; *; lemma 合コン; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "合コン",
+              "reading": "ごうコン",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "合コン as \"Gruppendate, Kennenlernabend für Singles\"."
+            }
+          }
+        ]
+      },
+      "4003": {
+        "word": "女子会",
+        "reading": "じょしかい",
+        "romaji": "joshikai",
+        "meaning": "Mädelsabend, Treffen nur unter Frauen",
+        "type": "Nomen",
+        "category": "Freizeit",
+        "level": "N2",
+        "notes": "Meist zum Essen und Reden. Viele Lokale haben dafür ein eigenes Menü, 女子会プラン.",
+        "examples": [
+          {
+            "japanese": "金曜日の夜に、会社の女子会がある。",
+            "romaji": "Kin'yōbi no yoru ni, kaisha no joshikai ga aru.",
+            "german": "Am Freitagabend treffen sich die Frauen aus der Firma."
+          },
+          {
+            "japanese": "久しぶりの女子会で、終電まで話していた。",
+            "romaji": "Hisashiburi no joshikai de, shūden made hanashite ita.",
+            "german": "Beim ersten Mädelsabend seit Langem haben wir bis zur letzten Bahn geredet."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 87919930 of 女子会, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E5%A5%B3%E5%AD%90%E4%BC%9A&oldid=87919930#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin 4th ed. (DJR4), Shin Meikai Kokugo Jiten 8th ed. (SMK8)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for じょしかい gives 0 cited from DJR4, SMK8.",
+            "match": {
+              "word": "女子会",
+              "reading": "じょしかい",
+              "grammaticalForm": "Noun",
+              "sense": "女子会 as \"Mädelsabend, Treffen nur unter Frauen\"."
+            }
+          }
+        ]
+      },
+      "4004": {
+        "word": "両思い",
+        "reading": "りょうおもい",
+        "romaji": "ryōomoi",
+        "meaning": "gegenseitige Liebe, erwiderte Gefühle",
+        "type": "Nomen",
+        "category": "Beziehungen",
+        "level": "N2",
+        "notes": "Auch 両想い. Gegenteil: 片思い (unerwiderte Liebe).",
+        "examples": [
+          {
+            "japanese": "ずっと好きだった人と、両思いだと分かった。",
+            "romaji": "Zutto suki datta hito to, ryōomoi da to wakatta.",
+            "german": "Ich habe erfahren, dass meine langjährige Liebe erwidert wird."
+          },
+          {
+            "japanese": "あの二人は、絶対に両思いだよ。",
+            "romaji": "Ano futari wa, zettai ni ryōomoi da yo.",
+            "german": "Die beiden sind ganz bestimmt ineinander verliebt."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@278866531",
+            "patterns": [
+              3
+            ],
+            "finding": "両思い / リョウオモイ; 名詞/普通名詞/一般/*; *; *; lemma 両思い; aType 3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "両思い",
+              "reading": "りょうおもい",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "両思い as \"gegenseitige Liebe, erwiderte Gefühle\"."
+            }
+          }
+        ]
+      },
+      "4005": {
+        "word": "婚約者",
+        "reading": "こんやくしゃ",
+        "romaji": "kon'yakusha",
+        "meaning": "Verlobter, Verlobte",
+        "type": "Nomen",
+        "category": "Beziehungen",
+        "level": "N2",
+        "notes": "Für Männer und Frauen. Ebenso フィアンセ.",
+        "examples": [
+          {
+            "japanese": "来週、婚約者の両親に会います。",
+            "romaji": "Raishū, kon'yakusha no ryōshin ni aimasu.",
+            "german": "Nächste Woche treffe ich die Eltern meiner Verlobten."
+          },
+          {
+            "japanese": "彼女には婚約者がいるそうだ。",
+            "romaji": "Kanojo ni wa kon'yakusha ga iru sō da.",
+            "german": "Sie soll einen Verlobten haben."
+          }
+        ],
+        "pitch": null
+      },
+      "4006": {
+        "word": "オタク",
+        "reading": "オタク",
+        "romaji": "otaku",
+        "meaning": "Otaku, Nerd, leidenschaftlicher Fan",
+        "type": "Nomen",
+        "category": "Freizeit",
+        "level": "N2",
+        "notes": "Nicht nur für Anime: 鉄道オタク ist ein Eisenbahnfan. Früher abwertend, heute oft über sich selbst.",
+        "examples": [
+          {
+            "japanese": "弟はアニメのオタクで、毎年イベントに行っている。",
+            "romaji": "Otōto wa anime no otaku de, maitoshi ibento ni itte iru.",
+            "german": "Mein Bruder ist ein Anime-Nerd und fährt jedes Jahr zu Conventions."
+          },
+          {
+            "japanese": "僕は電車のオタクだから、駅の名前を全部言える。",
+            "romaji": "Boku wa densha no otaku da kara, eki no namae o zenbu ieru.",
+            "german": "Ich bin Bahnfan und kann alle Bahnhöfe aufsagen."
+          }
+        ],
+        "pitch": null
+      },
+      "4007": {
+        "word": "ハグ",
+        "reading": "ハグ",
+        "romaji": "hagu",
+        "meaning": "Umarmung",
+        "type": "Nomen",
+        "category": "Beziehungen",
+        "level": "N2",
+        "notes": "Mit する. Zur Begrüßung ist eine Umarmung in Japan nicht üblich.",
+        "examples": [
+          {
+            "japanese": "空港で、友達と長いハグをした。",
+            "romaji": "Kūkō de, tomodachi to nagai hagu o shita.",
+            "german": "Am Flughafen haben meine Freundin und ich uns lange umarmt."
+          },
+          {
+            "japanese": "泣いている子を、優しくハグしてあげた。",
+            "romaji": "Naite iru ko o, yasashiku hagu shite ageta.",
+            "german": "Ich habe das weinende Kind sanft umarmt."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@213183555",
+            "patterns": [
+              1
+            ],
+            "finding": "ハグ / ハグ; 名詞/普通名詞/サ変可能/*; *; *; lemma ハグ-hug; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ハグ",
+              "reading": "ハグ",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "ハグ as \"Umarmung\"."
+            }
+          }
+        ]
+      },
+      "4008": {
+        "word": "寝落ち",
+        "reading": "ねおち",
+        "romaji": "neochi",
+        "meaning": "Einschlafen mitten in einer Tätigkeit",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N2",
+        "notes": "Mit する. Beim Chatten, Spielen oder Videoschauen.",
+        "examples": [
+          {
+            "japanese": "動画を見ながら、寝落ちしてしまった。",
+            "romaji": "Dōga o minagara, neochi shite shimatta.",
+            "german": "Ich bin beim Videoschauen eingeschlafen."
+          },
+          {
+            "japanese": "昨日は電話の途中で寝落ちして、ごめんね。",
+            "romaji": "Kinō wa denwa no tochū de neochi shite, gomen ne.",
+            "german": "Tut mir leid, dass ich gestern mitten im Telefonat eingeschlafen bin."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92273156 of 寝落ち, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E5%AF%9D%E8%90%BD%E3%81%A1&oldid=92273156#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin 4th ed. (DJR4)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for ねおち gives 0 cited from DJR4.",
+            "match": {
+              "word": "寝落ち",
+              "reading": "ねおち",
+              "grammaticalForm": "Noun",
+              "sense": "寝落ち as \"Einschlafen mitten in einer Tätigkeit\"."
+            }
+          }
+        ]
+      },
+      "4009": {
+        "word": "二度寝",
+        "reading": "にどね",
+        "romaji": "nidone",
+        "meaning": "Wiedereinschlafen nach dem Aufwachen",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N2",
+        "notes": "Mit する. Wörtlich „zweites Mal schlafen“.",
+        "examples": [
+          {
+            "japanese": "二度寝をして、会社に遅れた。",
+            "romaji": "Nidone o shite, kaisha ni okureta.",
+            "german": "Ich bin noch mal eingeschlafen und kam zu spät zur Arbeit."
+          },
+          {
+            "japanese": "休みの日の二度寝は最高だ。",
+            "romaji": "Yasumi no hi no nidone wa saikō da.",
+            "german": "Es gibt nichts Schöneres, als am freien Tag noch mal einzuschlafen."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92273160 of 二度寝, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E4%BA%8C%E5%BA%A6%E5%AF%9D&oldid=92273160#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              0
+            ],
+            "finding": "Japanese section: {{ja-pron}} for にどね gives 0 cited from DJR.",
+            "match": {
+              "word": "二度寝",
+              "reading": "にどね",
+              "grammaticalForm": "Noun",
+              "sense": "二度寝 as \"Wiedereinschlafen nach dem Aufwachen\"."
+            }
+          }
+        ]
+      },
+      "4010": {
+        "word": "寝過ごす",
+        "reading": "ねすごす",
+        "romaji": "nesugosu",
+        "meaning": "verschlafen; im Schlaf die Haltestelle verpassen",
+        "type": "Verb",
+        "category": "Alltag",
+        "level": "N2",
+        "notes": "Morgens zu spät aufstehen heißt häufiger 寝坊する.",
+        "examples": [
+          {
+            "japanese": "目覚ましが鳴らなくて、一時間も寝過ごした。",
+            "romaji": "Mezamashi ga naranakute, ichijikan mo nesugoshita.",
+            "german": "Der Wecker klingelte nicht, und ich habe eine ganze Stunde verschlafen."
+          },
+          {
+            "japanese": "電車で寝過ごして、終点まで行ってしまった。",
+            "romaji": "Densha de nesugoshite, shūten made itte shimatta.",
+            "german": "Ich bin in der Bahn eingeschlafen und bis zur Endstation gefahren."
+          }
+        ],
+        "pitch": 3,
+        "verbGroup": "godan",
+        "conjugation": {
+          "verbGroup": "godan",
+          "conjugationReading": "ねすごす",
+          "conjugationKind": "verb"
+        },
+        "conjugationKind": "verb",
+        "conjugationReading": "ねすごす",
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@205932499",
+            "patterns": [
+              3
+            ],
+            "finding": "寝過ごす / ネスゴス; 動詞/一般/*/*; 五段-サ行; 終止形-一般; lemma 寝過ごす; aType 3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "寝過ごす",
+              "reading": "ねすごす",
+              "grammaticalForm": "動詞/一般/*/*; 五段-サ行; 終止形-一般",
+              "sense": "寝過ごす as \"verschlafen; im Schlaf die Haltestelle verpassen\"."
+            }
+          }
+        ]
+      },
+      "4011": {
+        "word": "食いしん坊",
+        "reading": "くいしんぼう",
+        "romaji": "kuishinbō",
+        "meaning": "Schleckermaul, Vielfraß",
+        "type": "Nomen",
+        "category": "Charakter",
+        "level": "N2",
+        "notes": "Freundlich-neckend, auch über Kinder und Haustiere.",
+        "examples": [
+          {
+            "japanese": "うちの犬は食いしん坊で、何でも食べたがる。",
+            "romaji": "Uchi no inu wa kuishinbō de, nan demo tabetagaru.",
+            "german": "Unser Hund ist ein Vielfraß und will alles fressen."
+          },
+          {
+            "japanese": "食いしん坊の私には、この町は天国だ。",
+            "romaji": "Kuishinbō no watashi ni wa, kono machi wa tengoku da.",
+            "german": "Für ein Schleckermaul wie mich ist diese Stadt der Himmel."
+          }
+        ],
+        "pitch": 3,
+        "pitchVariants": [
+          1
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@109985249",
+            "patterns": [
+              3,
+              1
+            ],
+            "finding": "食いしん坊 / クイシンボウ; 名詞/普通名詞/形状詞可能/*; *; *; lemma 食いしん坊; aType 3,1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "食いしん坊",
+              "reading": "くいしんぼう",
+              "grammaticalForm": "名詞/普通名詞/形状詞可能/*; *; *",
+              "sense": "食いしん坊 as \"Schleckermaul, Vielfraß\"."
+            }
+          }
+        ]
+      },
+      "4012": {
+        "word": "せっかち",
+        "reading": "せっかち",
+        "romaji": "sekkachi",
+        "meaning": "ungeduldig, hektisch",
+        "type": "Adjektiv",
+        "category": "Charakter",
+        "level": "N2",
+        "notes": "Beschreibt das Wesen eines Menschen. Gegenteil: のんびりした (gemütlich).",
+        "examples": [
+          {
+            "japanese": "父はせっかちで、エレベーターも待てない。",
+            "romaji": "Chichi wa sekkachi de, erebētā mo matenai.",
+            "german": "Mein Vater ist so ungeduldig, dass er nicht mal auf den Aufzug warten kann."
+          },
+          {
+            "japanese": "せっかちな人には、この仕事は向いていない。",
+            "romaji": "Sekkachi na hito ni wa, kono shigoto wa muite inai.",
+            "german": "Für ungeduldige Menschen ist diese Arbeit nichts."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@152915490",
+            "patterns": [
+              1
+            ],
+            "finding": "せっかち / セッカチ; 名詞/普通名詞/形状詞可能/*; *; *; lemma せっかち; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "せっかち",
+              "reading": "せっかち",
+              "grammaticalForm": "名詞/普通名詞/形状詞可能/*; *; *",
+              "sense": "せっかち as \"ungeduldig, hektisch\"."
+            }
+          }
+        ]
+      },
+      "4013": {
+        "word": "ドジ",
+        "reading": "ドジ",
+        "romaji": "doji",
+        "meaning": "tollpatschig, schusselig; Missgeschick",
+        "type": "Adjektiv",
+        "category": "Charakter",
+        "level": "N2",
+        "notes": "Umgangssprachlich, eher liebevoll. ドジを踏む: einen dummen Fehler machen.",
+        "examples": [
+          {
+            "japanese": "ドジな私は、今日も階段で転んだ。",
+            "romaji": "Doji na watashi wa, kyō mo kaidan de koronda.",
+            "german": "Tollpatschig, wie ich bin, bin ich heute wieder auf der Treppe gestürzt."
+          },
+          {
+            "japanese": "またドジを踏んで、鍵を家に忘れた。",
+            "romaji": "Mata doji o funde, kagi o ie ni wasureta.",
+            "german": "Schusselig wie immer habe ich den Schlüssel zu Hause vergessen."
+          }
+        ],
+        "pitch": 1,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@192721358",
+            "patterns": [
+              1
+            ],
+            "finding": "ドジ / ドジ; 名詞/普通名詞/形状詞可能/*; *; *; lemma どじ; aType 1. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "ドジ",
+              "reading": "ドジ",
+              "grammaticalForm": "名詞/普通名詞/形状詞可能/*; *; *",
+              "sense": "ドジ as \"tollpatschig, schusselig; Missgeschick\"."
+            }
+          }
+        ]
+      },
+      "4014": {
+        "word": "マイペース",
+        "reading": "マイペース",
+        "romaji": "mai pēsu",
+        "meaning": "im eigenen Tempo; jemand, der sein Ding macht",
+        "type": "Adjektiv",
+        "category": "Charakter",
+        "level": "N2",
+        "notes": "In Japan aus „my“ und „pace“ gebildet. Meist freundlich, manchmal auch „nimmt wenig Rücksicht“.",
+        "examples": [
+          {
+            "japanese": "彼女はマイペースで、周りを気にしない。",
+            "romaji": "Kanojo wa mai pēsu de, mawari o ki ni shinai.",
+            "german": "Sie macht ihr eigenes Ding und kümmert sich nicht um die anderen."
+          },
+          {
+            "japanese": "試験の勉強は、マイペースに進めています。",
+            "romaji": "Shiken no benkyō wa, mai pēsu ni susumete imasu.",
+            "german": "Ich lerne in meinem eigenen Tempo für die Prüfung."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92240466 of マイペース, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E3%83%9E%E3%82%A4%E3%83%9A%E3%83%BC%E3%82%B9&oldid=92240466#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              3
+            ],
+            "finding": "Japanese section: {{ja-pron}} for マイペース gives 3 cited from DJR.",
+            "match": {
+              "word": "マイペース",
+              "reading": "マイペース",
+              "grammaticalForm": "Noun",
+              "sense": "マイペース as \"im eigenen Tempo; jemand, der sein Ding macht\"."
+            }
+          }
+        ]
+      },
+      "4015": {
+        "word": "負けず嫌い",
+        "reading": "まけずぎらい",
+        "romaji": "makezugirai",
+        "meaning": "ehrgeizig; wer nicht verlieren kann",
+        "type": "Adjektiv",
+        "category": "Charakter",
+        "level": "N2",
+        "notes": "Oft als Lob für Ehrgeiz gemeint.",
+        "examples": [
+          {
+            "japanese": "妹は負けず嫌いで、勝つまでゲームをやめない。",
+            "romaji": "Imōto wa makezugirai de, katsu made gēmu o yamenai.",
+            "german": "Meine kleine Schwester kann nicht verlieren und spielt weiter, bis sie gewinnt."
+          },
+          {
+            "japanese": "負けず嫌いな性格のおかげで、成績が上がった。",
+            "romaji": "Makezugirai na seikaku no okage de, seiseki ga agatta.",
+            "german": "Dank meines Ehrgeizes sind meine Noten besser geworden."
+          }
+        ],
+        "pitch": 4,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92263163 of 負けず嫌い, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E8%B2%A0%E3%81%91%E3%81%9A%E5%AB%8C%E3%81%84&oldid=92263163#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR), NHK Nihongo Hatsuon Akusento Jiten (NHK), Shin Meikai Kokugo Jiten 5th ed. (SMK5)",
+            "patterns": [
+              4
+            ],
+            "finding": "Japanese section: {{ja-pron}} for まけずぎらい gives 4 cited from DJR, NHK, SMK5.",
+            "match": {
+              "word": "負けず嫌い",
+              "reading": "まけずぎらい",
+              "grammaticalForm": "Noun",
+              "sense": "負けず嫌い as \"ehrgeizig; wer nicht verlieren kann\"."
+            }
+          }
+        ]
+      },
+      "4016": {
+        "word": "猫背",
+        "reading": "ねこぜ",
+        "romaji": "nekoze",
+        "meaning": "krummer Rücken, schlechte Haltung",
+        "type": "Nomen",
+        "category": "Körper",
+        "level": "N2",
+        "notes": "Wörtlich „Katzenrücken“.",
+        "examples": [
+          {
+            "japanese": "長い間パソコンを使っていると、猫背になる。",
+            "romaji": "Nagai aida pasokon o tsukatte iru to, nekoze ni naru.",
+            "german": "Wer lange am Computer sitzt, bekommt einen krummen Rücken."
+          },
+          {
+            "japanese": "猫背を直すために、毎日体操をしている。",
+            "romaji": "Nekoze o naosu tame ni, mainichi taisō o shite iru.",
+            "german": "Um meine Haltung zu verbessern, mache ich jeden Tag Gymnastik."
+          }
+        ],
+        "pitch": 2,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@205172299",
+            "patterns": [
+              2
+            ],
+            "finding": "猫背 / ネコゼ; 名詞/普通名詞/一般/*; *; *; lemma 猫背; aType 2. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "猫背",
+              "reading": "ねこぜ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "猫背 as \"krummer Rücken, schlechte Haltung\"."
+            }
+          }
+        ]
+      },
+      "4017": {
+        "word": "筋トレ",
+        "reading": "きんトレ",
+        "romaji": "kintore",
+        "meaning": "Krafttraining",
+        "type": "Nomen",
+        "category": "Freizeit",
+        "level": "N2",
+        "notes": "Kurz für 筋力トレーニング. Mit する.",
+        "examples": [
+          {
+            "japanese": "週に三回、ジムで筋トレをしている。",
+            "romaji": "Shū ni sankai, jimu de kintore o shite iru.",
+            "german": "Dreimal pro Woche mache ich im Fitnessstudio Krafttraining."
+          },
+          {
+            "japanese": "筋トレの次の日は、いつも腕が痛い。",
+            "romaji": "Kintore no tsugi no hi wa, itsumo ude ga itai.",
+            "german": "Am Tag nach dem Krafttraining tun mir immer die Arme weh."
+          }
+        ],
+        "pitch": 0,
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@108902395",
+            "patterns": [
+              0
+            ],
+            "finding": "筋トレ / キントレ; 名詞/普通名詞/一般/*; *; *; lemma 筋トレ; aType 0. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "筋トレ",
+              "reading": "きんトレ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "筋トレ as \"Krafttraining\"."
+            }
+          }
+        ]
+      },
+      "4018": {
+        "word": "大好物",
+        "reading": "だいこうぶつ",
+        "romaji": "daikōbutsu",
+        "meaning": "Lieblingsessen, Leibspeise",
+        "type": "Nomen",
+        "category": "Essen",
+        "level": "N2",
+        "notes": "Nur für Essen und Trinken. Etwas schwächer ist 好物.",
+        "examples": [
+          {
+            "japanese": "カレーは子どもたちの大好物だ。",
+            "romaji": "Karē wa kodomotachi no daikōbutsu da.",
+            "german": "Curry ist das Lieblingsessen der Kinder."
+          },
+          {
+            "japanese": "誕生日に、父の大好物を作った。",
+            "romaji": "Tanjōbi ni, chichi no daikōbutsu o tsukutta.",
+            "german": "Zum Geburtstag habe ich meinem Vater seine Leibspeise gekocht."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 92271932 of 大好物, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E5%A4%A7%E5%A5%BD%E7%89%A9&oldid=92271932#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+            "patterns": [
+              3
+            ],
+            "finding": "Japanese section: {{ja-pron}} for だいこうぶつ gives 3 cited from NHK.",
+            "match": {
+              "word": "大好物",
+              "reading": "だいこうぶつ",
+              "grammaticalForm": "Noun",
+              "sense": "大好物 as \"Lieblingsessen, Leibspeise\"."
+            }
+          }
+        ]
+      },
+      "4019": {
+        "word": "にわか雨",
+        "reading": "にわかあめ",
+        "romaji": "niwakaame",
+        "meaning": "plötzlicher Regenschauer",
+        "type": "Nomen",
+        "category": "Wetter",
+        "level": "N2",
+        "notes": "Kurz und unerwartet. Das abendliche Sommergewitter heißt 夕立.",
+        "examples": [
+          {
+            "japanese": "帰る途中で、にわか雨に降られた。",
+            "romaji": "Kaeru tochū de, niwakaame ni furareta.",
+            "german": "Auf dem Heimweg bin ich in einen Regenschauer geraten."
+          },
+          {
+            "japanese": "午後は、にわか雨があるでしょう。",
+            "romaji": "Gogo wa, niwakaame ga aru deshō.",
+            "german": "Am Nachmittag ist mit Schauern zu rechnen."
+          }
+        ],
+        "pitch": 4,
+        "pitchVariants": [
+          3
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@202840716",
+            "patterns": [
+              4,
+              3
+            ],
+            "finding": "にわか雨 / ニワカアメ; 名詞/普通名詞/一般/*; *; *; lemma 俄雨; aType 4,3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "にわか雨",
+              "reading": "にわかあめ",
+              "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+              "sense": "にわか雨 as \"plötzlicher Regenschauer\"."
+            }
+          }
+        ]
+      },
+      "4020": {
+        "word": "万引き",
+        "reading": "まんびき",
+        "romaji": "manbiki",
+        "meaning": "Ladendiebstahl",
+        "type": "Nomen",
+        "category": "Recht",
+        "level": "N2",
+        "notes": "Mit する. Der Ladendieb ist ein 万引き犯.",
+        "examples": [
+          {
+            "japanese": "この店では、本の万引きが増えている。",
+            "romaji": "Kono mise de wa, hon no manbiki ga fuete iru.",
+            "german": "In diesem Laden werden immer mehr Bücher gestohlen."
+          },
+          {
+            "japanese": "万引きは犯罪です。",
+            "romaji": "Manbiki wa hanzai desu.",
+            "german": "Ladendiebstahl ist eine Straftat."
+          }
+        ],
+        "pitch": 0,
+        "pitchVariants": [
+          4,
+          3
+        ],
+        "pitchProvenance": [
+          {
+            "source": "現代書き言葉UniDic",
+            "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+            "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+            "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@253279719",
+            "patterns": [
+              0,
+              4,
+              3
+            ],
+            "finding": "万引き / マンビキ; 名詞/普通名詞/サ変可能/*; *; *; lemma 万引き; aType 0,4,3. Exact written-form/kana row for the taught lexeme.",
+            "match": {
+              "word": "万引き",
+              "reading": "まんびき",
+              "grammaticalForm": "名詞/普通名詞/サ変可能/*; *; *",
+              "sense": "万引き as \"Ladendiebstahl\"."
+            }
+          }
+        ]
+      },
+      "4021": {
+        "word": "防犯カメラ",
+        "reading": "ぼうはんカメラ",
+        "romaji": "bōhan kamera",
+        "meaning": "Überwachungskamera",
+        "type": "Nomen",
+        "category": "Technik",
+        "level": "N2",
+        "notes": "防犯 heißt „Verbrechensvorbeugung“. 監視カメラ betont das Überwachen.",
+        "examples": [
+          {
+            "japanese": "防犯カメラに、犯人の顔が映っていた。",
+            "romaji": "Bōhan kamera ni, hannin no kao ga utsutte ita.",
+            "german": "Auf der Überwachungskamera war das Gesicht des Täters zu sehen."
+          },
+          {
+            "japanese": "このマンションには、防犯カメラが六台あります。",
+            "romaji": "Kono manshon ni wa, bōhan kamera ga rokudai arimasu.",
+            "german": "In diesem Wohnhaus gibt es sechs Überwachungskameras."
+          }
+        ],
+        "pitch": null
+      },
+      "4022": {
+        "word": "避難訓練",
+        "reading": "ひなんくんれん",
+        "romaji": "hinan kunren",
+        "meaning": "Evakuierungsübung",
+        "type": "Nomen",
+        "category": "Gesellschaft",
+        "level": "N2",
+        "notes": "An Schulen mehrmals im Jahr. Viele Übungen finden um den 1. September statt, den 防災の日.",
+        "examples": [
+          {
+            "japanese": "学校で、地震の避難訓練があった。",
+            "romaji": "Gakkō de, jishin no hinan kunren ga atta.",
+            "german": "In der Schule gab es eine Erdbebenübung."
+          },
+          {
+            "japanese": "避難訓練のときは、エレベーターを使わないでください。",
+            "romaji": "Hinan kunren no toki wa, erebētā o tsukawanaide kudasai.",
+            "german": "Benutzen Sie bei der Evakuierungsübung bitte nicht den Aufzug."
+          }
+        ],
+        "pitch": null
+      },
+      "4023": {
+        "word": "消火器",
+        "reading": "しょうかき",
+        "romaji": "shōkaki",
+        "meaning": "Feuerlöscher",
+        "type": "Nomen",
+        "category": "Alltag",
+        "level": "N2",
+        "notes": "Klingt genauso wie 消化器 (Verdauungsorgane).",
+        "examples": [
+          {
+            "japanese": "会社で、消火器の使い方を習いました。",
+            "romaji": "Kaisha de, shōkaki no tsukaikata o naraimashita.",
+            "german": "In der Firma haben wir gelernt, wie man einen Feuerlöscher benutzt."
+          },
+          {
+            "japanese": "消火器の前に物を置かないでください。",
+            "romaji": "Shōkaki no mae ni mono o okanaide kudasai.",
+            "german": "Stellen Sie bitte nichts vor den Feuerlöscher."
+          }
+        ],
+        "pitch": 3,
+        "pitchProvenance": [
+          {
+            "source": "English Wiktionary",
+            "version": "revision 96056211 of 消火器, fetched 2026-12-23",
+            "locator": "https://en.wiktionary.org/w/index.php?title=%E6%B6%88%E7%81%AB%E5%99%A8&oldid=96056211#Japanese",
+            "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+            "patterns": [
+              3
+            ],
+            "finding": "Japanese section: {{ja-pron}} for しょうかき gives 3 cited from DJR.",
+            "match": {
+              "word": "消火器",
+              "reading": "しょうかき",
+              "grammaticalForm": "Noun",
+              "sense": "消火器 as \"Feuerlöscher\"."
+            }
+          }
+        ]
+      },
+      "4024": {
+        "word": "観覧車",
+        "reading": "かんらんしゃ",
+        "romaji": "kanransha",
+        "meaning": "Riesenrad",
+        "type": "Nomen",
+        "category": "Freizeit",
+        "level": "N2",
+        "notes": "Steht oft auch mitten in der Stadt, etwa in 横浜 und 大阪.",
+        "examples": [
+          {
+            "japanese": "観覧車から、富士山が見えた。",
+            "romaji": "Kanransha kara, Fujisan ga mieta.",
+            "german": "Vom Riesenrad aus konnte man den Fuji sehen."
+          },
+          {
+            "japanese": "高い所が怖いので、観覧車には乗れません。",
+            "romaji": "Takai tokoro ga kowai node, kanransha ni wa noremasen.",
+            "german": "Ich habe Höhenangst und kann nicht Riesenrad fahren."
+          }
+        ],
+        "pitch": null
+      },
+      "4025": {
+        "word": "お化け屋敷",
+        "reading": "おばけやしき",
+        "romaji": "obake yashiki",
+        "meaning": "Geisterhaus, Spukhaus",
+        "type": "Nomen",
+        "category": "Freizeit",
+        "level": "N2",
+        "notes": "Im Freizeitpark geht man zu Fuß hindurch. Auch für ein Haus, in dem es spuken soll.",
+        "examples": [
+          {
+            "japanese": "お化け屋敷に入るのは、絶対にいやだ。",
+            "romaji": "Obake yashiki ni hairu no wa, zettai ni iya da.",
+            "german": "Ins Geisterhaus gehe ich auf keinen Fall."
+          },
+          {
+            "japanese": "あの古い家は、近所でお化け屋敷と呼ばれている。",
+            "romaji": "Ano furui ie wa, kinjo de obake yashiki to yobarete iru.",
+            "german": "Das alte Haus dort nennen die Nachbarn Spukhaus."
+          }
+        ],
+        "pitch": null
       }
     },
     "idioms": {
@@ -688214,7 +697100,33 @@ window.VOCAB_CORRECTION_RULES = {
       "5771": "vocab-n1:correction:zaikin",
       "5772": "vocab-n1:correction:nikkeiheikin",
       "5773": "vocab-n1:correction:kakumaku-nucleus",
-      "5774": "vocab-n1:correction:kokyuukishikkan"
+      "5774": "vocab-n1:correction:kokyuukishikkan",
+      "5775": "vocab-n1:correction:fukin",
+      "5776": "vocab-n1:correction:jinmashin",
+      "5777": "vocab-n1:correction:aza",
+      "5778": "vocab-n1:correction:juuminzei",
+      "5779": "vocab-n1:correction:nenmatsuchousei",
+      "5780": "vocab-n1:correction:furusatonouzei",
+      "5781": "vocab-n1:correction:koushinryou",
+      "5782": "vocab-n1:correction:koukyouryoukin",
+      "5783": "vocab-n1:correction:tedori",
+      "5784": "vocab-n1:correction:kidokusuruu",
+      "5785": "vocab-n1:correction:emoi",
+      "5786": "vocab-n1:correction:wanchan",
+      "5787": "vocab-n1:correction:donbiki",
+      "5788": "vocab-n1:correction:butchake",
+      "5789": "vocab-n1:correction:dotakyan",
+      "5790": "vocab-n1:correction:konkatsu",
+      "5791": "vocab-n1:correction:batsuichi",
+      "5792": "vocab-n1:correction:oshikatsu",
+      "5793": "vocab-n1:correction:botchi",
+      "5794": "vocab-n1:correction:pakuru",
+      "5795": "vocab-n1:correction:gachi",
+      "5796": "vocab-n1:correction:bakusui",
+      "5797": "vocab-n1:correction:bottakuri",
+      "5798": "vocab-n1:correction:mizore",
+      "5799": "vocab-n1:correction:geriragouu",
+      "5800": "vocab-n1:correction:nettaiya"
     },
     "vocab-n5": {
       "0": "vocab-n5:0",
@@ -689799,7 +698711,12 @@ window.VOCAB_CORRECTION_RULES = {
       "1579": "vocab-n5:correction:o-honorific-prefix",
       "1580": "vocab-n5:correction:mo-also-particle",
       "1581": "vocab-n5:correction:gurai-approximately",
-      "1582": "vocab-n5:correction:watashitachi"
+      "1582": "vocab-n5:correction:watashitachi",
+      "1583": "vocab-n5:correction:sukiyaki",
+      "1584": "vocab-n5:correction:tiishatsu",
+      "1585": "vocab-n5:correction:eetiiemu",
+      "1586": "vocab-n5:correction:shiyakusho",
+      "1587": "vocab-n5:correction:hoomushikku"
     },
     "vocab-n4": {
       "0": "vocab-n4:0",
@@ -691479,7 +700396,25 @@ window.VOCAB_CORRECTION_RULES = {
       "1678": "vocab-n4:correction:basukettobooru",
       "1679": "vocab-n4:correction:omuretsu",
       "1680": "vocab-n4:correction:oobun",
-      "1681": "vocab-n4:correction:chuurippu"
+      "1681": "vocab-n4:correction:chuurippu",
+      "1682": "vocab-n4:correction:ninniku",
+      "1683": "vocab-n4:correction:meron",
+      "1684": "vocab-n4:correction:sooseeji",
+      "1685": "vocab-n4:correction:shokupan",
+      "1686": "vocab-n4:correction:koora",
+      "1687": "vocab-n4:correction:panya",
+      "1688": "vocab-n4:correction:ryukku",
+      "1689": "vocab-n4:correction:sentakumono",
+      "1690": "vocab-n4:correction:nuigurumi",
+      "1691": "vocab-n4:correction:suniikaa",
+      "1692": "vocab-n4:correction:keshouhin",
+      "1693": "vocab-n4:correction:noriokureru",
+      "1694": "vocab-n4:correction:denwabangou",
+      "1695": "vocab-n4:correction:jaane",
+      "1696": "vocab-n4:correction:matane",
+      "1697": "vocab-n4:correction:daredemo",
+      "1698": "vocab-n4:correction:daremo",
+      "1699": "vocab-n4:correction:kagakusha"
     },
     "vocab-n3": {
       "0": "vocab-n3:0",
@@ -696097,7 +705032,102 @@ window.VOCAB_CORRECTION_RULES = {
       "4642": "vocab-n3:correction:yowabi",
       "4643": "vocab-n3:correction:maikaa",
       "4644": "vocab-n3:correction:minitomato",
-      "4645": "vocab-n3:correction:sankahi"
+      "4645": "vocab-n3:correction:sankahi",
+      "4646": "vocab-n3:correction:moyashi",
+      "4647": "vocab-n3:correction:piiman",
+      "4648": "vocab-n3:correction:hourensou",
+      "4649": "vocab-n3:correction:burokkorii",
+      "4650": "vocab-n3:correction:abokado",
+      "4651": "vocab-n3:correction:satsumaimo",
+      "4652": "vocab-n3:correction:kiui",
+      "4653": "vocab-n3:correction:painappuru",
+      "4654": "vocab-n3:correction:kaki",
+      "4655": "vocab-n3:correction:kuri",
+      "4656": "vocab-n3:correction:shiifuudo",
+      "4657": "vocab-n3:correction:saba",
+      "4658": "vocab-n3:correction:hikiniku",
+      "4659": "vocab-n3:correction:medamayaki",
+      "4660": "vocab-n3:correction:tamagoyaki",
+      "4661": "vocab-n3:correction:okonomiyaki",
+      "4662": "vocab-n3:correction:korokke",
+      "4663": "vocab-n3:correction:furaidopoteto",
+      "4664": "vocab-n3:correction:mayoneezu",
+      "4665": "vocab-n3:correction:mugicha",
+      "4666": "vocab-n3:correction:tounyuu",
+      "4667": "vocab-n3:correction:tansansui",
+      "4668": "vocab-n3:correction:otsumami",
+      "4669": "vocab-n3:correction:reitoushokuhin",
+      "4670": "vocab-n3:correction:kappumen",
+      "4671": "vocab-n3:correction:nokorimono",
+      "4672": "vocab-n3:correction:oomori",
+      "4673": "vocab-n3:correction:higawari",
+      "4674": "vocab-n3:correction:ajimi",
+      "4675": "vocab-n3:correction:oshibori",
+      "4676": "vocab-n3:correction:shokken",
+      "4677": "vocab-n3:correction:mochikaeri",
+      "4678": "vocab-n3:correction:teikuauto",
+      "4679": "vocab-n3:correction:demae",
+      "4680": "vocab-n3:correction:okaikei",
+      "4681": "vocab-n3:correction:yashoku",
+      "4682": "vocab-n3:correction:kaisen",
+      "4683": "vocab-n3:correction:iyahon",
+      "4684": "vocab-n3:correction:heddohon",
+      "4685": "vocab-n3:correction:mobairubatterii",
+      "4686": "vocab-n3:correction:konro",
+      "4687": "vocab-n3:correction:magukappu",
+      "4688": "vocab-n3:correction:suponji",
+      "4689": "vocab-n3:correction:hamigakiko",
+      "4690": "vocab-n3:correction:toirettopeepaa",
+      "4691": "vocab-n3:correction:kuroozetto",
+      "4692": "vocab-n3:correction:senmenjo",
+      "4693": "vocab-n3:correction:namagomi",
+      "4694": "vocab-n3:correction:araimono",
+      "4695": "vocab-n3:correction:kansouki",
+      "4696": "vocab-n3:correction:gamuteepu",
+      "4697": "vocab-n3:correction:hae",
+      "4698": "vocab-n3:correction:bebiikaa",
+      "4699": "vocab-n3:correction:oritatamigasa",
+      "4700": "vocab-n3:correction:hiyakedome",
+      "4701": "vocab-n3:correction:shichakushitsu",
+      "4702": "vocab-n3:correction:fudangi",
+      "4703": "vocab-n3:correction:iyaringu",
+      "4704": "vocab-n3:correction:chakku",
+      "4705": "vocab-n3:correction:megusuri",
+      "4706": "vocab-n3:correction:hanamizu",
+      "4707": "vocab-n3:correction:kazegusuri",
+      "4708": "vocab-n3:correction:hokenshou",
+      "4709": "vocab-n3:correction:mushiyoke",
+      "4710": "vocab-n3:correction:zeikomi",
+      "4711": "vocab-n3:correction:eigyoujikan",
+      "4712": "vocab-n3:correction:junbichuu",
+      "4713": "vocab-n3:correction:shinagire",
+      "4714": "vocab-n3:correction:okaidoku",
+      "4715": "vocab-n3:correction:koinrokkaa",
+      "4716": "vocab-n3:correction:neage",
+      "4717": "vocab-n3:correction:nesage",
+      "4718": "vocab-n3:correction:hyakkin",
+      "4719": "vocab-n3:correction:hoomusentaa",
+      "4720": "vocab-n3:correction:biyoushi",
+      "4721": "vocab-n3:correction:yuusenseki",
+      "4722": "vocab-n3:correction:joshuseki",
+      "4723": "vocab-n3:correction:untenseki",
+      "4724": "vocab-n3:correction:tsuurogawa",
+      "4725": "vocab-n3:correction:machijikan",
+      "4726": "vocab-n3:correction:ikisaki",
+      "4727": "vocab-n3:correction:kitsuenjo",
+      "4728": "vocab-n3:correction:kyuuryoubi",
+      "4729": "vocab-n3:correction:goorudenwiiku",
+      "4730": "vocab-n3:correction:insuta",
+      "4731": "vocab-n3:correction:waifai",
+      "4732": "vocab-n3:correction:rusuden",
+      "4733": "vocab-n3:correction:iine",
+      "4734": "vocab-n3:correction:aitsu",
+      "4735": "vocab-n3:correction:koitsu",
+      "4736": "vocab-n3:correction:soitsu",
+      "4737": "vocab-n3:correction:tsuideni",
+      "4738": "vocab-n3:correction:hanabitaikai",
+      "4739": "vocab-n3:correction:geemusentaa",
+      "4740": "vocab-n3:correction:hitoban"
     },
     "vocab-n2": {
       "0": "vocab-n2:0",
@@ -700019,7 +709049,113 @@ window.VOCAB_CORRECTION_RULES = {
       "3916": "vocab-n2:correction:zousui-water",
       "3917": "vocab-n2:correction:binteeji",
       "3918": "vocab-n2:correction:hazaadomappu",
-      "3919": "vocab-n2:correction:hissatsuwaza"
+      "3919": "vocab-n2:correction:hissatsuwaza",
+      "3920": "vocab-n2:correction:gekikara",
+      "3921": "vocab-n2:correction:ohiya",
+      "3922": "vocab-n2:correction:otooshi",
+      "3923": "vocab-n2:correction:aiseki",
+      "3924": "vocab-n2:correction:hittakuri",
+      "3925": "vocab-n2:correction:enchoukoodo",
+      "3926": "vocab-n2:correction:shokusenki",
+      "3927": "vocab-n2:correction:aikagi",
+      "3928": "vocab-n2:correction:fusen",
+      "3929": "vocab-n2:correction:mimisen",
+      "3930": "vocab-n2:correction:keshousui",
+      "3931": "vocab-n2:correction:suppin",
+      "3932": "vocab-n2:correction:shitsuu",
+      "3933": "vocab-n2:correction:hatsunetsu",
+      "3934": "vocab-n2:correction:kayumi",
+      "3935": "vocab-n2:correction:mushisasare",
+      "3936": "vocab-n2:correction:kizetsu",
+      "3937": "vocab-n2:correction:shinsatsuken",
+      "3938": "vocab-n2:correction:shoshin",
+      "3939": "vocab-n2:correction:fujinka",
+      "3940": "vocab-n2:correction:jisaboke",
+      "3941": "vocab-n2:correction:zeinuki",
+      "3942": "vocab-n2:correction:shouhikigen",
+      "3943": "vocab-n2:correction:saihaitatsu",
+      "3944": "vocab-n2:correction:fuzaihyou",
+      "3945": "vocab-n2:correction:kikangentei",
+      "3946": "vocab-n2:correction:kuchikomi",
+      "3947": "vocab-n2:correction:kosupa",
+      "3948": "vocab-n2:correction:joseisenyousharyou",
+      "3949": "vocab-n2:correction:toujouken",
+      "3950": "vocab-n2:correction:toujouguchi",
+      "3951": "vocab-n2:correction:noritsugi",
+      "3952": "vocab-n2:correction:norisugosu",
+      "3953": "vocab-n2:correction:kapuseruhoteru",
+      "3954": "vocab-n2:correction:yuusuhosuteru",
+      "3955": "vocab-n2:correction:manshitsu",
+      "3956": "vocab-n2:correction:kyanseruryou",
+      "3957": "vocab-n2:correction:kinaimoodo",
+      "3958": "vocab-n2:correction:arukisumaho",
+      "3959": "vocab-n2:correction:kouzabangou",
+      "3960": "vocab-n2:correction:mibunshoumeisho",
+      "3961": "vocab-n2:correction:yuukoukigen",
+      "3962": "vocab-n2:correction:hoshounin",
+      "3963": "vocab-n2:correction:fudousanya",
+      "3964": "vocab-n2:correction:ikkenya",
+      "3965": "vocab-n2:correction:dousei",
+      "3966": "vocab-n2:correction:ruumushea",
+      "3967": "vocab-n2:correction:furikomu",
+      "3968": "vocab-n2:correction:zangyoudai",
+      "3969": "vocab-n2:correction:yuukyuu",
+      "3970": "vocab-n2:correction:taikin-leaving",
+      "3971": "vocab-n2:correction:keiyakushain",
+      "3972": "vocab-n2:correction:hakenshain",
+      "3973": "vocab-n2:correction:furiitaa",
+      "3974": "vocab-n2:correction:burakkukigyou",
+      "3975": "vocab-n2:correction:sekuhara",
+      "3976": "vocab-n2:correction:hikikomori",
+      "3977": "vocab-n2:correction:sabusuku",
+      "3978": "vocab-n2:correction:bazuru",
+      "3979": "vocab-n2:correction:sukusho",
+      "3980": "vocab-n2:correction:sukuriinshotto",
+      "3981": "vocab-n2:correction:kishuhenkou",
+      "3982": "vocab-n2:correction:chakushinkyohi",
+      "3983": "vocab-n2:correction:forowaa",
+      "3984": "vocab-n2:correction:hasshutagu",
+      "3985": "vocab-n2:correction:tenpufairu",
+      "3986": "vocab-n2:correction:kenmei",
+      "3987": "vocab-n2:correction:netabare",
+      "3988": "vocab-n2:correction:shindoi",
+      "3989": "vocab-n2:correction:mukatsuku",
+      "3990": "vocab-n2:correction:uzai",
+      "3991": "vocab-n2:correction:kimoi",
+      "3992": "vocab-n2:correction:bibiru",
+      "3993": "vocab-n2:correction:kireru",
+      "3994": "vocab-n2:correction:bareru",
+      "3995": "vocab-n2:correction:dasai",
+      "3996": "vocab-n2:correction:mendoi",
+      "3997": "vocab-n2:correction:imaichi",
+      "3998": "vocab-n2:correction:hitomebore",
+      "3999": "vocab-n2:correction:horeru",
+      "4000": "vocab-n2:correction:motokare",
+      "4001": "vocab-n2:correction:motokano",
+      "4002": "vocab-n2:correction:goukon",
+      "4003": "vocab-n2:correction:joshikai",
+      "4004": "vocab-n2:correction:ryouomoi",
+      "4005": "vocab-n2:correction:konyakusha",
+      "4006": "vocab-n2:correction:otaku",
+      "4007": "vocab-n2:correction:hagu-hug",
+      "4008": "vocab-n2:correction:neochi",
+      "4009": "vocab-n2:correction:nidone",
+      "4010": "vocab-n2:correction:nesugosu",
+      "4011": "vocab-n2:correction:kuishinbou",
+      "4012": "vocab-n2:correction:sekkachi",
+      "4013": "vocab-n2:correction:doji",
+      "4014": "vocab-n2:correction:maipeesu",
+      "4015": "vocab-n2:correction:makezugirai",
+      "4016": "vocab-n2:correction:nekoze",
+      "4017": "vocab-n2:correction:kintore",
+      "4018": "vocab-n2:correction:daikoubutsu",
+      "4019": "vocab-n2:correction:niwakaame",
+      "4020": "vocab-n2:correction:manbiki",
+      "4021": "vocab-n2:correction:bouhankamera",
+      "4022": "vocab-n2:correction:hinankunren",
+      "4023": "vocab-n2:correction:shoukaki",
+      "4024": "vocab-n2:correction:kanransha",
+      "4025": "vocab-n2:correction:obakeyashiki"
     },
     "idioms": {
       "0": "idioms:0",

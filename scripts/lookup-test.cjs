@@ -122,10 +122,15 @@ assert.deepEqual(show('ズィギリスに行く'), ['?ズィギリス', '[に]',
 assert.deepEqual(show('尊みの写真'), ['?尊み', '[の]', '写真=写真']);
 assert.deepEqual(show('ぴえん'), ['?ぴえん']);
 assert.deepEqual(show('ぱねえ楽しかった'), ['?ぱねえ', '楽しかった=楽しい']);
-assert.deepEqual(show('ガチで？'), ['?ガチ', '[で]', '"？"']);
+assert.deepEqual(show('マブで？'), ['?マブ', '[で]', '"？"']);
 // Colloquial words added after the learner test (batch 236) are words, not unknown runs.
 assert.deepEqual(show('推しの写真'), ['推し=推し', '[の]', '写真=写真']);
 assert.deepEqual(show('めっちゃ楽しかった'), ['めっちゃ=めっちゃ', '楽しかった=楽しい']);
+// Everyday words of batch 243, which used to be guessed at (しんどい as 震度 + いる): also in other spellings.
+assert.deepEqual(show('今日はしんどい'), ['今日=今日', '[は]', 'しんどい=しんどい']);
+assert.deepEqual(show('ガチでウザい'), ['ガチ=ガチ', '[で]', 'ウザい=うざい']);
+assert.deepEqual(show('嘘がばれた'), ['嘘=嘘', '[が]', 'ばれた=バレる']);
+assert.deepEqual(show('誰もいない'), ['誰も=誰も', 'いない=いる']);
 assert.deepEqual(show('マジでググった'), ['マジ=マジ', '[で]', 'ググった=ググる']);
 // The plain copula and other function words without a grammar point of their own link to the
 // nearest one: 予定 + だ (not one unknown 予定だ), しか + ない (not 敷く).

@@ -40353,5 +40353,215 @@ window.VOCAB_N5 = [
     ],
     "pitch": null,
     "correctionId": "vocab-n5:correction:watashitachi"
+  },
+  {
+    "word": "すき焼き",
+    "reading": "すきやき",
+    "romaji": "sukiyaki",
+    "meaning": "Sukiyaki (Rindfleisch und Gemüse in süßer Sojasoße)",
+    "type": "Nomen",
+    "category": "Essen",
+    "level": "N5",
+    "notes": "Wird am Tisch in einem flachen Eisentopf gekocht und in rohes Ei getunkt. Gilt als Festessen.",
+    "examples": [
+      {
+        "japanese": "今日はお祝いだから、すき焼きにしよう。",
+        "romaji": "Kyō wa oiwai da kara, sukiyaki ni shiyō.",
+        "german": "Heute feiern wir, machen wir Sukiyaki."
+      },
+      {
+        "japanese": "すき焼きの肉は、生卵につけて食べます。",
+        "romaji": "Sukiyaki no niku wa, namatamago ni tsukete tabemasu.",
+        "german": "Das Fleisch beim Sukiyaki tunkt man in rohes Ei."
+      }
+    ],
+    "pitch": 0,
+    "pitchProvenance": [
+      {
+        "source": "現代書き言葉UniDic",
+        "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+        "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+        "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@146666482",
+        "patterns": [
+          0
+        ],
+        "finding": "すき焼き / スキヤキ; 名詞/普通名詞/一般/*; *; *; lemma すき焼き; aType 0. Exact written-form/kana row for the taught lexeme.",
+        "match": {
+          "word": "すき焼き",
+          "reading": "すきやき",
+          "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+          "sense": "すき焼き as \"Sukiyaki (Rindfleisch und Gemüse in süßer Sojasoße)\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n5:correction:sukiyaki"
+  },
+  {
+    "word": "Tシャツ",
+    "reading": "ティーシャツ",
+    "romaji": "tīshatsu",
+    "meaning": "T-Shirt",
+    "type": "Nomen",
+    "category": "Alltag",
+    "level": "N5",
+    "notes": "Langärmelig heißt es 長袖Tシャツ oder kurz ロンT.",
+    "examples": [
+      {
+        "japanese": "暑いから、Tシャツ一枚で十分だ。",
+        "romaji": "Atsui kara, tīshatsu ichimai de jūbun da.",
+        "german": "Es ist so warm, dass ein T-Shirt reicht."
+      },
+      {
+        "japanese": "このTシャツのMサイズはありますか。",
+        "romaji": "Kono tīshatsu no emu saizu wa arimasu ka?",
+        "german": "Haben Sie dieses T-Shirt in Größe M?"
+      }
+    ],
+    "pitch": 0,
+    "pitchProvenance": [
+      {
+        "source": "English Wiktionary",
+        "version": "revision 92244033 of Tシャツ, fetched 2026-12-23",
+        "locator": "https://en.wiktionary.org/w/index.php?title=T%E3%82%B7%E3%83%A3%E3%83%84&oldid=92244033#Japanese",
+        "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+        "patterns": [
+          0
+        ],
+        "finding": "Japanese section: {{ja-pron}} for ティーシャツ gives 0 cited from DJR.",
+        "match": {
+          "word": "Tシャツ",
+          "reading": "ティーシャツ",
+          "grammaticalForm": "Noun",
+          "sense": "Tシャツ as \"T-Shirt\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n5:correction:tiishatsu"
+  },
+  {
+    "word": "ATM",
+    "reading": "エーティーエム",
+    "romaji": "ētīemu",
+    "meaning": "Geldautomat",
+    "type": "Nomen",
+    "category": "Finanzen",
+    "level": "N5",
+    "notes": "Steht in Banken und Konbinis; außerhalb der Bankzeiten kostet das Abheben oft eine Gebühr. Ausländische Karten nehmen vor allem die Automaten von セブン銀行 und der Post.",
+    "examples": [
+      {
+        "japanese": "この近くにATMはありますか。",
+        "romaji": "Kono chikaku ni ētīemu wa arimasu ka?",
+        "german": "Gibt es hier in der Nähe einen Geldautomaten?"
+      },
+      {
+        "japanese": "コンビニのATMでお金を下ろした。",
+        "romaji": "Konbini no ētīemu de okane o oroshita.",
+        "german": "Ich habe am Automaten im Konbini Geld abgehoben."
+      }
+    ],
+    "pitch": 5,
+    "pitchProvenance": [
+      {
+        "source": "English Wiktionary",
+        "version": "revision 93740088 of ATM, fetched 2026-12-23",
+        "locator": "https://en.wiktionary.org/w/index.php?title=ATM&oldid=93740088#Japanese",
+        "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from Daijirin (DJR)",
+        "patterns": [
+          5
+        ],
+        "finding": "Japanese section: {{ja-pron}} for エーティーエム gives 5 cited from DJR.",
+        "match": {
+          "word": "ATM",
+          "reading": "エーティーエム",
+          "grammaticalForm": "Noun",
+          "sense": "ATM as \"Geldautomat\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n5:correction:eetiiemu"
+  },
+  {
+    "word": "市役所",
+    "reading": "しやくしょ",
+    "romaji": "shiyakusho",
+    "meaning": "Rathaus, Stadtverwaltung",
+    "type": "Nomen",
+    "category": "Verwaltung",
+    "level": "N5",
+    "notes": "In den Tokioter Bezirken 区役所. Hier meldet man seine Adresse und den Umzug.",
+    "examples": [
+      {
+        "japanese": "引っ越したら、市役所で手続きをしなければなりません。",
+        "romaji": "Hikkoshitara, shiyakusho de tetsuzuki o shinakereba narimasen.",
+        "german": "Nach einem Umzug muss man sich bei der Stadtverwaltung ummelden."
+      },
+      {
+        "japanese": "市役所は土日が休みだ。",
+        "romaji": "Shiyakusho wa donichi ga yasumi da.",
+        "german": "Das Rathaus ist am Wochenende geschlossen."
+      }
+    ],
+    "pitch": 2,
+    "pitchProvenance": [
+      {
+        "source": "English Wiktionary",
+        "version": "revision 92161034 of 市役所, fetched 2026-12-23",
+        "locator": "https://en.wiktionary.org/w/index.php?title=%E5%B8%82%E5%BD%B9%E6%89%80&oldid=92161034#Japanese",
+        "attribution": "Wiktionary contributors, CC BY-SA 4.0; the accent is cited there from NHK Nihongo Hatsuon Akusento Jiten (NHK)",
+        "patterns": [
+          2
+        ],
+        "finding": "Japanese section: {{ja-pron}} for しやくしょ gives 2 cited from NHK.",
+        "match": {
+          "word": "市役所",
+          "reading": "しやくしょ",
+          "grammaticalForm": "Noun",
+          "sense": "市役所 as \"Rathaus, Stadtverwaltung\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n5:correction:shiyakusho"
+  },
+  {
+    "word": "ホームシック",
+    "reading": "ホームシック",
+    "romaji": "hōmu shikku",
+    "meaning": "Heimweh",
+    "type": "Nomen",
+    "category": "Gefühle",
+    "level": "N5",
+    "notes": "ホームシックになる: Heimweh bekommen.",
+    "examples": [
+      {
+        "japanese": "留学して一か月で、ホームシックになった。",
+        "romaji": "Ryūgaku shite ikkagetsu de, hōmu shikku ni natta.",
+        "german": "Nach einem Monat im Auslandsstudium bekam ich Heimweh."
+      },
+      {
+        "japanese": "母の声を聞くと、ホームシックになりそうだ。",
+        "romaji": "Haha no koe o kiku to, hōmu shikku ni narisō da.",
+        "german": "Wenn ich die Stimme meiner Mutter höre, bekomme ich fast Heimweh."
+      }
+    ],
+    "pitch": 4,
+    "pitchProvenance": [
+      {
+        "source": "現代書き言葉UniDic",
+        "version": "2025.12; sys.dic SHA256 9a512d20024f2fdcffe9922948f020c710e78083c163e7c6be48c2a2a401153a",
+        "attribution": "National Institute for Japanese Language and Linguistics; modified BSD license",
+        "locator": "https://clrd.ninjal.ac.jp/unidic_archive/2512/unidic-cwj-202512.zip#sys.dic@245886754",
+        "patterns": [
+          4
+        ],
+        "finding": "ホームシック / ホームシック; 名詞/普通名詞/一般/*; *; *; lemma ホームシック-homesick; aType 4. Exact written-form/kana row for the taught lexeme.",
+        "match": {
+          "word": "ホームシック",
+          "reading": "ホームシック",
+          "grammaticalForm": "名詞/普通名詞/一般/*; *; *",
+          "sense": "ホームシック as \"Heimweh\"."
+        }
+      }
+    ],
+    "correctionId": "vocab-n5:correction:hoomushikku"
   }
 ];

@@ -980,6 +980,12 @@ files and were removed on 23 September 2026. Keep such files in `.content-cache/
   (gitignored): `.content-cache/m241-examples` (`FIX-BRIEF.md`, `card.cjs`, `fixcheck.cjs`,
   `fix-K.jsonl`, `fix-review.jsonl`, `fix-supplement.jsonl`, `fix-assemble.cjs`).
 
+- **243 (23 December 2026, research in [maintenance-243](maintenance-243/research-supplement.json)):** 250
+  additions of everyday words found by theme lists and a lookup test, 10 packets `243-additions-everyday-*`
+  under author-only-v1, one author, no independent second review; see
+  [the coverage note](../../VOCABULARY-COVERAGE.md). Kit (gitignored): `.content-cache/additions-243`
+  (`spec/NN.txt`, `parse.cjs`, `lint.cjs`, `author.cjs`, `after.cjs`, `levels.cjs`).
+
 - **Re-sealing of 30 November 2026.** On the user's instruction the example sentences of the WaniKani
   import and their later forms were removed from the base files and from every batch of this record,
   not only from the app (see [CONTENT-SOURCES.md](../../CONTENT-SOURCES.md), "Removed from the base

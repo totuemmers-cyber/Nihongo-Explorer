@@ -119,7 +119,9 @@ function pure() {
   });
   assert(sentences > 4000, 'Sentences checked: ' + sentences);
   assert(divided > 800, 'Furigana groups divided between words: ' + divided);
-  assert(leftWhole < sentences * 0.012, 'Furigana groups left whole: ' + leftWhole + ' in ' + sentences);
+  // All 47,874 sentences: 1.18% (December 2026). New cards shift this sample of every ninth card; the nine
+  // possible samples run from 0.96% to 1.32%, so the limit leaves room for that.
+  assert(leftWhole < sentences * 0.015, 'Furigana groups left whole: ' + leftWhole + ' in ' + sentences);
 
   // Passages: the linked words stay the words of record and take their endings; everything else
   // between them becomes a part, so nearly all of the text can be tapped.

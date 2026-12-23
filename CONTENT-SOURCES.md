@@ -244,6 +244,12 @@ limited a card to its old sense ("bedeutet hier …") now name the others. The e
 batches `238-meanings-*`); each cites the JMdict entry and sense numbers. The English meaning
 follows in `i18n/en/vocab.json`.
 
+**Two snapshots.** The spellings and labels of the 250 cards of batch 243 come from the JMdict of
+22 December 2026, all others still from that of 5 September (`source` and `source.additions` in both files).
+A full rebuild with the newer file would have changed 63 rows of existing cards and dropped 5, some for the
+worse (働く, 生きる and 付き合う lose "intransitive", because JMdict now tags them both ways). Until those are
+reviewed, `--check` of the two build scripts reports the files as stale.
+
 **Labels.** `scripts/build-vocabulary-labels.cjs` writes `scripts/vocabulary-labels/labels.json`
 from the same JMdict snapshot and the entry each card's review cites (for 心配する, 丈夫な, 別の the
 stem's senses with that use):
@@ -304,11 +310,11 @@ that only find a card and are not shown on it. The files' dates and hashes are i
   CC BY-SA 4.0 or LGPL). A thesaurus group counts when it holds two of the card's meanings, or one
   that is in no other group. JMdict's German glosses are **not** used: they are WaDoku's, whose
   licence is more restrictive than CC BY-SA.
-- **By hand**: `scripts/vocabulary-synonyms/curated.json`, 132 cards, mostly the adjective or verb
+- **By hand**: `scripts/vocabulary-synonyms/curated.json`, 136 cards, mostly the adjective or verb
   to a noun card ("schwanger" 妊娠, "to iron" アイロン).
 
 `synonyms.json` and the `searchMeanings` built from it are under CC BY-SA 4.0 like their sources.
-14,476 cards carry 38,252 German and 43,884 English words. The sources are broad, so some German
+14,679 cards carry 38,585 German and 44,281 English words. The sources are broad, so some German
 words fit their card only loosely (冷蔵庫 "Kühler"); the ranking keeps them low.
 
 **Ranking.** A similar meaning typed in full scores 850, less 10 for each list before it: below
