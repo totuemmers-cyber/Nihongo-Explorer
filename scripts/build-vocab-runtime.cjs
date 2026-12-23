@@ -232,6 +232,29 @@ function spellingProblems(items, spellings) {
   return problems;
 }
 
+// Search-only meanings (scripts/vocabulary-synonyms/synonyms.json, built by
+// scripts/build-vocabulary-synonyms.cjs): searchMeanings, the German ones here; scripts/build-english.cjs
+// puts the English ones in their place. An entry whose card changed word or reading is not attached;
+// --check names it.
+const SYNONYMS_FILE = 'scripts/vocabulary-synonyms/synonyms.json';
+function loadSynonyms(readFile) {
+  return JSON.parse(readFile(SYNONYMS_FILE)).cards || {};
+}
+function synonymsFor(item, synonyms, lang) {
+  const entry = synonyms[item.id];
+  if (!entry || entry.word !== item.word || entry.reading !== item.reading || !entry[lang]) return {};
+  return { searchMeanings: entry[lang] };
+}
+function synonymProblems(items, synonyms) {
+  const byId = new Map(items.map(item => [item.id, item])), problems = [];
+  for (const [id, entry] of Object.entries(synonyms)) {
+    const item = byId.get(id);
+    if (!item) problems.push(id + ' (' + entry.word + ') has no card');
+    else if (entry.word !== item.word || entry.reading !== item.reading) problems.push(id + ' names ' + entry.word + '（' + entry.reading + '）, the card is ' + item.word + '（' + item.reading + '）');
+  }
+  return problems;
+}
+
 // Grammar labels and antonyms (scripts/vocabulary-labels/labels.json, built by
 // scripts/build-vocabulary-labels.cjs): transitivity t/i/ti, adjective i/na/no/pn/taru, suru, antonyms (card IDs),
 // frequencyBand (JMdict priority: 1 common, 2 less common; the search order among equal matches).
@@ -274,7 +297,7 @@ function pitchCoverageProblems(items, notes) {
   return problems;
 }
 
-function splitItem(item, evidence, furiganaFor, pitchNotes, spellings, labels) {
+function splitItem(item, evidence, furiganaFor, pitchNotes, spellings, labels, synonyms) {
   const core = {}, details = {};
   for (const key of Object.keys(item)) {
     if (DROPPED_FIELDS.has(key) || item[key] === undefined) continue;
@@ -284,6 +307,7 @@ function splitItem(item, evidence, furiganaFor, pitchNotes, spellings, labels) {
   }
   Object.assign(core, spellingsFor(item, spellings));
   Object.assign(core, labelsFor(item, labels));
+  Object.assign(core, synonymsFor(item, synonyms, 'de'));
   const card = evidence.get(item.id);
   core.levelBasis = card ? card.basis : 'estimate';
   details.levelNote = levelNote(card);
@@ -296,7 +320,7 @@ function lines(values) {
   return values.map(value => JSON.stringify(value)).join(',\n');
 }
 
-// options.pitchProblems and options.spellingProblems (arrays) collect problems for --check.
+// options.pitchProblems, spellingProblems, labelProblems and synonymProblems (arrays) collect problems for --check.
 function buildVocabRuntime(readFile = file => fs.readFileSync(path.join(root, file), 'utf8'), options = {}) {
   const { items, completionRedirects } = loadMergedVocabulary(readFile);
   const evidence = loadLevelEvidence(readFile);
@@ -305,10 +329,12 @@ function buildVocabRuntime(readFile = file => fs.readFileSync(path.join(root, fi
   pitchNotes.byId = new Map(items.map(item => [item.id, item]));
   const spellings = loadSpellings(readFile);
   const labels = loadLabels(readFile);
-  const parts = items.map(item => splitItem(item, evidence, furiganaFor, pitchNotes, spellings, labels));
+  const synonyms = loadSynonyms(readFile);
+  const parts = items.map(item => splitItem(item, evidence, furiganaFor, pitchNotes, spellings, labels, synonyms));
   if (options.pitchProblems) options.pitchProblems.push(...pitchCoverageProblems(items, pitchNotes));
   if (options.spellingProblems) options.spellingProblems.push(...spellingProblems(items, spellings));
   if (options.labelProblems) options.labelProblems.push(...labelProblems(items, labels));
+  if (options.synonymProblems) options.synonymProblems.push(...synonymProblems(items, synonyms));
   const layer = exampleFuriganaLayer(readFile, furiganaFor);
   return {
     [RUNTIME_FILE]: HEADER + 'window.VOCAB_RUNTIME = {\n"completionRedirects": ' + JSON.stringify(completionRedirects) +
@@ -340,8 +366,13 @@ function writeVocabRuntime() {
 
 function main(args) {
   if (args.includes('--check')) {
-    const pitchProblems = [], spellingProblems = [], labelProblems = [];
-    const files = buildVocabRuntime(undefined, { pitchProblems, spellingProblems, labelProblems });
+    const pitchProblems = [], spellingProblems = [], labelProblems = [], synonymProblems = [];
+    const files = buildVocabRuntime(undefined, { pitchProblems, spellingProblems, labelProblems, synonymProblems });
+    if (synonymProblems.length) {
+      console.error('Synonyms (' + SYNONYMS_FILE + ', rebuild with node scripts/build-vocabulary-synonyms.cjs): ' +
+        synonymProblems.length + ' problems\n' + synonymProblems.slice(0, 20).join('\n'));
+      process.exit(1);
+    }
     if (labelProblems.length) {
       console.error('Labels (' + LABELS_FILE + ', rebuild with node scripts/build-vocabulary-labels.cjs): ' +
         labelProblems.length + ' problems\n' + labelProblems.slice(0, 20).join('\n'));
@@ -370,4 +401,4 @@ function main(args) {
 }
 
 if (require.main === module) main(process.argv.slice(2));
-module.exports = { SOURCE_FILES, RUNTIME_FILE, DETAILS_FILE, FURIGANA_FILE, buildVocabRuntime, writeVocabRuntime, loadMergedVocabulary };
+module.exports = { SOURCE_FILES, RUNTIME_FILE, DETAILS_FILE, FURIGANA_FILE, buildVocabRuntime, writeVocabRuntime, loadMergedVocabulary, loadSynonyms, synonymsFor };

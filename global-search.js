@@ -122,6 +122,9 @@
       var alias = (v.aliases || []).find(function (a) { return getTextMatchRank(a, q) !== null; });
       if (alias) return { label: tr('Schreibvariante'), text: alias, ja: true };
       if (vocabSpellingMatch(v, q)) return { label: tr('Schreibvariante'), text: q, ja: true };
+      if (suruMeaningScore(v, q)) return null; // "to download": ダウンロード shows "download"
+      var synonym = synonymMatch(v, q);
+      if (synonym) return { label: tr('Sinnverwandt'), text: synonym.text };
       return getTextMatchRank(tr(v.category || ''), q) !== null ? { label: tr('Kategorie'), text: tr(v.category) } : null;
     },
     kanji: function (k, q) {

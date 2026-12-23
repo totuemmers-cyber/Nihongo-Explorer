@@ -467,6 +467,29 @@ async function reasonsAndRecent() {
     assert.equal(reason(row('vocab', '飲む')).textContent, 'Spelling variant: 呑む');
     await s.search('判る');
     assert.equal(s.mains('vocab')[0], '分かる');
+    // A word that is not the card's translation finds it and is named (scripts/vocabulary-synonyms).
+    await s.search('coworker');
+    assert.equal(s.mains('vocab')[0], '同僚');
+    assert.equal(reason(row('vocab', '同僚')).textContent, 'Similar meaning: coworker');
+    await s.search('colleague');
+    assert.equal(s.mains('vocab')[0], '同僚', "A card's own meaning goes before a similar one");
+    assert(!reason(row('vocab', '同僚')));
+    await s.search('fridge');
+    assert.equal(s.mains('vocab')[0], '冷蔵庫');
+    await s.search('pregnant');
+    assert(row('vocab', '妊娠する'), 'A word added by hand (curated.json)');
+    // "to" before a noun that is used with する; its row shows the noun, so no reason.
+    await s.search('to download');
+    assert.equal(s.mains('vocab')[0], 'ダウンロード');
+    assert(!reason(row('vocab', 'ダウンロード')));
+    // The vocabulary tab finds the same words.
+    for (const query of ['coworker', 'to download', 'job interview', 'to run out of']) {
+      await s.search(query);
+      const vocab = w.app.sections.vocab;
+      vocab.dom.search.value = query;
+      vocab.applyFilters();
+      assert.equal(vocab.filteredItems.length, s.count('vocab'), query);
+    }
     // In a sentence the part's row names the spelling; katakana for a kanji word finds it too.
     await s.search('ネコが玉子を食べた');
     const spelledRows = [...s.group('breakdown').querySelector('.gs-list').querySelectorAll('.gs-result')];
@@ -493,7 +516,8 @@ async function reasonsAndRecent() {
     s.key(d.body, 'k', { ctrlKey: true });
     // A category finds its words.
     await s.search('everyday life');
-    const byCategory = [...s.group('vocab').querySelectorAll('.gs-result')].filter(r => !r.querySelector('.gs-title').textContent.toLowerCase().includes('everyday life'));
+    const byCategory = [...s.group('vocab').querySelectorAll('.gs-result')].filter(r => !r.querySelector('.gs-title').textContent.toLowerCase().includes('everyday life') &&
+      !/^Similar meaning: /.test((reason(r) || {}).textContent));
     assert(byCategory.length > 0, 'Words found by their category only');
     for (const r of byCategory) assert.equal(reason(r).textContent, 'Category: Everyday life');
     // A kanji found through one of its example words names the word.

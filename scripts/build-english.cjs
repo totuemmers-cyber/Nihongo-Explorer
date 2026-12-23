@@ -25,6 +25,7 @@ const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const { loadSynonyms, synonymsFor } = require('./build-vocab-runtime.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const LANG = 'en';
@@ -229,6 +230,12 @@ const DATASETS = {
     level: d => d.__item.level,
     context: d => ({ word: d.__item.word, reading: d.__item.reading, type: d.__item.type, examples: (d.examples || []).map(e => e.japanese) }),
     write: c => {
+      // The search-only meanings are not translations: each language has its own.
+      const synonyms = loadSynonyms(readSource);
+      c.VOCAB_RUNTIME.items.forEach(item => {
+        delete item.searchMeanings;
+        Object.assign(item, synonymsFor(item, synonyms, LANG));
+      });
       const details = c.VOCAB_RUNTIME_DETAILS.map(d => {
         const copy = Object.assign({}, d);
         copy.levelNote = englishLevelNote(copy.levelNote);

@@ -83,7 +83,16 @@ same(['grammar-data.js', 'grammar-n2.js', 'grammar-n1.js', 'keigo-data.js'], ['e
 same(['onomatopoeia-data.js'], ['en/onomatopoeia-data.js'], ['ONOMATOPOEIA_DATA'], 'onomatopoeia');
 same(['comprehension-data.js'], ['en/comprehension-data.js'], ['COMPREHENSION_UNITS'], 'comprehension');
 same(['comprehension-links.js'], ['en/comprehension-links.js'], ['COMPREHENSION_LINKS'], 'links');
-same(['vocab-runtime.js'], ['en/vocab-runtime.js'], ['VOCAB_RUNTIME'], 'vocab');
+{
+  // The search-only meanings are not translated: each language has its own (scripts/vocabulary-synonyms).
+  const synonyms = JSON.parse(fs.readFileSync(path.join(root, 'scripts/vocabulary-synonyms/synonyms.json'), 'utf8')).cards;
+  const de = plain(globalsOf(['vocab-runtime.js'], {}).VOCAB_RUNTIME), copy = plain(globalsOf(['en/vocab-runtime.js'], out).VOCAB_RUNTIME);
+  for (const [lang, bundle] of [['de', de], ['en', copy]]) for (const item of bundle.items) {
+    assert.deepEqual(item.searchMeanings, (synonyms[item.id] || {})[lang], lang + ' search meanings of ' + item.id);
+    delete item.searchMeanings;
+  }
+  assert.deepEqual(copy, de, 'vocab: VOCAB_RUNTIME differs from the German');
+}
 {
   const de = globalsOf(['vocab-runtime-details.js'], {}).VOCAB_RUNTIME_DETAILS;
   const copy = globalsOf(['en/vocab-runtime-details.js'], out).VOCAB_RUNTIME_DETAILS;

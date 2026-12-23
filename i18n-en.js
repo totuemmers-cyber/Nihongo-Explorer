@@ -194,6 +194,7 @@
     'Beispiel': 'Example',
     'Beispielwort': 'Example word',
     'Schreibvariante': 'Spelling variant',
+    'Sinnverwandt': 'Similar meaning',
     'Zählform': 'Counting form',
     'Suchen': 'Search',
     'Strg K': 'Ctrl K',

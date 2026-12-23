@@ -197,6 +197,27 @@ assert.deepEqual(show('キレイな部屋'), ['キレイな=きれい', '部屋=
 assert.deepEqual(show('スパイダーマン'), ['?スパイダーマン'], 'マン inside a loanword is not 万');
 assert.deepEqual(show('スーパーマン'), ['スーパーマン=スーパーマン']);
 
+// --- Search-only meanings (scripts/vocabulary-synonyms), German ------------------------------------
+{
+  const c = { console, tr: text => text, NIHONGO_I18N: { lang: 'de', locale: 'de' }, document: { addEventListener() {} } };
+  c.window = c;
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'section-configs.js'), 'utf8'), c, { filename: 'section-configs.js' });
+  const card = word => vocab.find(v => v.word === word);
+  const score = (word, query) => { const m = c.synonymMatch(card(word), c.normalizeQuery(query)); return m ? m.score : 0; };
+  for (const [query, word] of [['Ellenbogen', '肘'], ['kriegen', 'もらう'], ['gucken', '見る'], ['verleihen', '貸す'], ['sich verlaufen', '道に迷う'], ['Fahrstuhl', 'エレベーター']]) {
+    assert(score(word, query) >= 810 && score(word, query) <= 850, query + ' finds ' + word + ': ' + score(word, query));
+  }
+  // Below every exact meaning (at least 868), above the beginnings of meanings (720).
+  assert(c.SYNONYM_EXACT < c.ROMAJI_EXACT && c.SYNONYM_EXACT - c.MEANING_COST_LIMIT > 720);
+  // Japanese queries and the middle of a word never match; the card's own meaning is not repeated.
+  assert.equal(score('肘', '肘'), 0);
+  assert.equal(score('肘', 'bogen'), 0);
+  for (const v of vocab) for (const text of (v.searchMeanings || []).join('|').split('|')) {
+    assert(!/^\s|\s$|\.\.\./.test(text), v.id + ': ' + text);
+    if (text && !/\(/.test(text)) assert(c.meaningMatchScore(v.meaning, c.normalizeQuery(text), [900, 720, 600]) < 860, v.id + ' already finds ' + text);
+  }
+}
+
 // --- Numbers and counters ---------------------------------------------------------------------------
 const C = id => context.COUNTERS_DATA.counters.find(c => c.id === id);
 assert.equal(lookup.parseNumber('三百'), 300);

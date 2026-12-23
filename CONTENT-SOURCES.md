@@ -290,6 +290,37 @@ where it does not apply (気に入る, 関する) and 3 without a JMdict entry h
 gone or changed. With the JMdict cache, `node scripts/build-vocabulary-labels.cjs --check` rebuilds
 and compares.
 
+# Search by similar meanings — 23 December 2026
+
+The search found a word only by the translation on its card: "coworker" missed 同僚 (colleague),
+"fridge" 冷蔵庫 (refrigerator), "Ellenbogen" 肘 (Ellbogen), "kriegen" もらう (bekommen).
+`scripts/build-vocabulary-synonyms.cjs` writes `scripts/vocabulary-synonyms/synonyms.json`, words
+that only find a card and are not shown on it. The files' dates and hashes are in the output.
+
+- **English**: the glosses of the JMdict entry the card's review cites (EDRDG, CC BY-SA 4.0), the
+  first five current senses, without explanations and phrases of more than five words.
+- **German**: German Wiktionary's Japanese translations (© Wiktionary contributors, CC BY-SA 4.0;
+  `scripts/extract-wiktionary-japanese.py` reads the dump) and OpenThesaurus (openthesaurus.de,
+  CC BY-SA 4.0 or LGPL). A thesaurus group counts when it holds two of the card's meanings, or one
+  that is in no other group. JMdict's German glosses are **not** used: they are WaDoku's, whose
+  licence is more restrictive than CC BY-SA.
+- **By hand**: `scripts/vocabulary-synonyms/curated.json`, 132 cards, mostly the adjective or verb
+  to a noun card ("schwanger" 妊娠, "to iron" アイロン).
+
+`synonyms.json` and the `searchMeanings` built from it are under CC BY-SA 4.0 like their sources.
+14,476 cards carry 38,252 German and 43,884 English words. The sources are broad, so some German
+words fit their card only loosely (冷蔵庫 "Kühler"); the ranking keeps them low.
+
+**Ranking.** A similar meaning typed in full scores 850, less 10 for each list before it: below
+every exact meaning (868 and more) and exact romaji reading (860), above the beginnings of meanings
+(720). Its own beginning scores 560. The row names the word ("Sinnverwandt: kriegen"). In English
+"to" before a noun used with する finds the noun card ("to download" ダウンロード).
+
+`npm run build:vocab-runtime` attaches the German words, `npm run build:english` the English ones.
+`npm run audit:vocab-runtime` fails on an entry whose card is gone or changed its word or reading.
+With the three source files in `.content-cache/`, `node scripts/build-vocabulary-synonyms.cjs
+--check` rebuilds and compares.
+
 # German corrections from the English translation — 14 November 2026
 
 Translating the explanatory content into English (see `TRANSLATION.md`) surfaced errors in the

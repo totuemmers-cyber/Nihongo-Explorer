@@ -316,6 +316,41 @@ function meaningMatchScore(values, q, weights) {
   return best;
 }
 
+// Words that find a vocabulary card without being its translation: "coworker" 同僚 (colleague),
+// "kriegen" もらう (bekommen). From JMdict, OpenThesaurus and Wiktionary, never shown on the card
+// (searchMeanings, scripts/build-vocabulary-synonyms.cjs). A synonym typed in full ranks below every
+// exact meaning and exact romaji reading and above the beginnings of meanings; its own beginning
+// ranks below those. Inside a synonym only single words of a longer query match ("job interview":
+// 面接, "interview (e.g. for a job)"). The lists are ordered by rank: 10 points for each.
+var SYNONYM_EXACT = 850, SYNONYM_PREFIX = 560, SYNONYM_WORD = 500;
+function synonymMatch(v, query) {
+  if (!v.searchMeanings || query.length < 2 || !isLatinQuery(query)) return null;
+  if (v._synonyms === undefined) v._synonyms = v.searchMeanings.join('\n').toLowerCase().replace(/-/g, ' ');
+  if (v._synonyms.indexOf(query) === -1) return null;
+  var best = null;
+  v.searchMeanings.forEach(function (list, n) {
+    list.split('|').forEach(function (text) {
+      var part = text.toLowerCase().replace(/-/g, ' ');
+      if (part.indexOf(query) === -1) return;
+      var stripped = part.replace(/\s*\([^)]*\)\s*/g, ' ').trim(), core = stripped.replace(MEANING_LEADING, '');
+      var score = core === query || stripped === query ? SYNONYM_EXACT
+        : query.length > 2 && (core.indexOf(query) === 0 || (MEANING_LEADING.test(query) && stripped.indexOf(query) === 0)) ? SYNONYM_PREFIX
+        : _wholeWord && findText(part, query) !== -1 ? SYNONYM_WORD : 0;
+      if (score) score -= Math.min(MEANING_COST_LIMIT, 10 * n);
+      if (score && (!best || score > best.score)) best = { score: score, text: text };
+    });
+  });
+  return best;
+}
+
+// "to download" is what ダウンロード (download, also with する) means as a verb.
+var SURU_VERB_EXACT = 840;
+function suruMeaningScore(v, query) {
+  if (!v.suru || germanContent() || query.indexOf('to ') !== 0) return 0;
+  var noun = query.slice(3), synonym = synonymMatch(v, noun);
+  return meaningMatchScore(v.meaning, noun, [SURU_VERB_EXACT, 0, 0]) || (synonym && synonym.score > SYNONYM_PREFIX ? synonym.score - 10 : 0);
+}
+
 // A query in Latin letters that is a romaji reading (take: 竹) ranks below the same text as an
 // exact meaning (to take: 取る), and above every prefix; a romaji query that is no meaning
 // (taberu, kirei) finds its word first all the same.
@@ -1710,12 +1745,14 @@ SECTION_CONFIGS.vocab = {
     var categoryRank = getTextMatchRank(tr(v.category || ''), query);
     // An inflected form (食べられなかった) finds its dictionary form (japanese-lookup.js).
     var inflection = window.NIHONGO_LOOKUP && section ? window.NIHONGO_LOOKUP.inflection(v, query, section.allItems) : null;
+    var synonym = synonymMatch(v, query), suruScore = suruMeaningScore(v, query);
 
-    if (wordRank === null && readingRank === null && romajiRank === null && meaningRank === null && categoryRank === null && !inflection) {
+    if (wordRank === null && readingRank === null && romajiRank === null && meaningRank === null && categoryRank === null && !inflection &&
+      !synonym && !suruScore) {
       return null;
     }
 
-    var best = inflection ? inflection.score : 0;
+    var best = Math.max(inflection ? inflection.score : 0, synonym ? synonym.score : 0, suruScore);
     if (wordRank === 3) best = Math.max(best, 1000);
     else if (wordRank === 2) best = Math.max(best, 800);
     else if (wordRank === 1) best = Math.max(best, 620);
