@@ -31,6 +31,8 @@ const REGISTRY = Object.freeze([
   ['test:kanji-readings', 'regular', 2],
   ['test:stroke-player', 'regular', 3],
   ['audit:start-data', 'regular', 2],
+  ['audit:phrases', 'regular', 2],
+  ['test:phrases', 'regular', 6],
   ['audit:versions', 'regular', 0.3],
   ['test:furigana', 'regular', 0.3],
   ['test:i18n', 'regular', 7],

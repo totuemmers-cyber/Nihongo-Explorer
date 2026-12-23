@@ -371,8 +371,8 @@ function build(readFile = readSource) {
 function existingOutputs() {
   const dir = path.join(ROOT, OUT_DIR);
   if (!fs.existsSync(dir)) return [];
-  // en/start-data.js comes from scripts/build-start-data.cjs.
-  return fs.readdirSync(dir).filter(f => f.endsWith('.js') && f !== 'start-data.js').map(f => OUT_DIR + '/' + f);
+  // en/start-data.js and en/phrases-data.js come from scripts of their own (build-start-data.cjs, build-phrases.cjs).
+  return fs.readdirSync(dir).filter(f => f.endsWith('.js') && !['start-data.js', 'phrases-data.js'].includes(f)).map(f => OUT_DIR + '/' + f);
 }
 
 function differences(files) {

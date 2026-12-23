@@ -16,11 +16,13 @@
    spellings, several words). A sentence also lists the grammar it uses and marks what the
    dictionary lacks, with outside dictionaries offered; so does an empty result. Back from an
    entry opened here reopens the search at its row; on wide screens the sentence stays above
-   the list (sentence strip). */
+   the list (sentence strip).
+   A phrase in the reader's language ("turn left") also finds example sentences by their translation
+   (phrase-search.js); their words can be tapped. */
 (function () {
   'use strict';
   var app = window.app;
-  var LIMIT = 5;
+  var LIMIT = 5, PHRASE_RANK = 560;
   var SOURCES = [
     { name: 'vocab', label: 'Vokabeln' },
     { name: 'kanji', label: 'Kanji' },
@@ -532,6 +534,84 @@
     return row;
   }
 
+  // --- Example sentences for a phrase ---
+  // Several words, or one that the vocabulary lacks or has only as a further meaning: "hungry" finds
+  // 貪欲 (greedy; avid, hungry), but people say お腹がすきました. The sentences (phrases-data.js, 1.3 MB
+  // compressed) load with the first phrase.
+  var PHRASE_FILES = ['phrase-search.js', window.NIHONGO_I18N.lang === 'de' ? 'phrases-data.js' : 'en/phrases-data.js'];
+  var PHRASES_SHOWN = 5, PHRASES_MORE = 20;
+  var phraseState = null, phrases = null, phrasesOpen = null;
+  // "to eat", "the station", "sich freuen" are one word.
+  var LEADING = /^(?:to|the|an?|be|der|die|das|den|dem|eine?[nmrs]?|sich|etwas|etw|jemande[nm]|jd[nm]) /;
+  // 'phrase', 'word' or null: what kind of query for sentences this is.
+  function sentenceQuery(q, groups) {
+    if (!/[a-zäöüß]/.test(q) || /[\u3040-\u30ff\u3400-\u9fff]/.test(q)) return null;
+    while (LEADING.test(q)) q = q.replace(LEADING, '');
+    if (/ [a-zäöüß0-9]/.test(q)) return 'phrase';
+    if (q.length < 4 || !isReady('vocab')) return null;
+    var words = groups.filter(function (g) { return g.source.name === 'vocab'; })[0], best = words && words.top[0];
+    // MEANING: the first meaning scores 900, the beginning of a word (still being typed) 720.
+    return !best || (best.score > MEANING[1] && best.score < MEANING[0] && getRomajiMatchRank(best.item.romaji, q) === null) ? 'word' : null;
+  }
+  function loadPhrases() {
+    if (phraseState === 'loading' || phraseState === 'ready') return;
+    phraseState = 'loading';
+    Promise.all(PHRASE_FILES.map(app.loadScript)).then(function () {
+      phrases = window.PhraseSearch.create(window.PHRASES.split('\n').map(function (line) {
+        var cells = line.split('\t');
+        return { level: cells[0], japanese: cells[1], furigana: cells[2], romaji: cells[3], translation: cells[4] };
+      }), window.NIHONGO_I18N.lang);
+      window.PHRASES = null;
+      phraseState = 'ready';
+    }).catch(function () { phraseState = 'failed'; }).then(function () { if (isOpen()) schedule(0); });
+  }
+  function phraseRow(sentence, raw, n) {
+    var row = el('li', 'gs-phrase'), text = row.appendChild(el('div', 'gs-phrase-text'));
+    var line = appendJapaneseExample(text, 'grammar-example-jp', sentence.japanese, sentence.furigana || undefined);
+    line.dataset.key = 'phrase:' + n;
+    text.appendChild(el('div', 'grammar-example-romaji', sentence.romaji));
+    var translation = text.appendChild(el('div', 'gs-phrase-translation'));
+    phrases.marked(sentence.translation, raw).forEach(function (piece) {
+      translation.appendChild(piece[1] ? el('mark', '', piece[0]) : document.createTextNode(piece[0]));
+    });
+    // The card of a tapped word opens below the whole row; its entry returns to this sentence.
+    window.SentenceLookup.prepare(line, { after: function () { return translation; }, open: function (name, predicate) {
+      var item = app.sections[name].allItems.filter(predicate)[0];
+      if (item) openEntry(name, item, 'phrase:' + n);
+    } });
+    var speak = row.appendChild(el('button', 'btn btn-icon btn-speak'));
+    speak.type = 'button';
+    speak.dataset.key = 'phrase-speak:' + n;
+    speak.title = tr('Aussprache');
+    speak.setAttribute('aria-label', tr('„{text}“ anhören', { text: sentence.japanese }));
+    speak.innerHTML = getSpeakSvgHtml(18);
+    speak.addEventListener('click', function () { app.speakJP(sentence.japanese); });
+    return row;
+  }
+  // The group of sentences, or null. Similar ones (a word is missing) say so.
+  function phraseGroup(found, raw) {
+    if (!found.length) return null;
+    var similar = !found[0].complete, open = phrasesOpen === raw;
+    var section = el('section', 'gs-group gs-phrases');
+    section.dataset.source = 'phrases';
+    var heading = section.appendChild(el('h3', 'gs-group-title', similar ? tr('Ähnliche Beispielsätze') : tr('Beispielsätze')));
+    heading.id = 'gs-group-phrases';
+    section.setAttribute('aria-labelledby', heading.id);
+    if (similar) section.appendChild(el('p', 'gs-note', tr('Kein Satz enthält alle Wörter.')));
+    var list = section.appendChild(el('ul', 'gs-list'));
+    found.slice(0, open ? PHRASES_MORE : PHRASES_SHOWN).forEach(function (result, n) { list.appendChild(phraseRow(result.sentence, raw, n)); });
+    if (!open && found.length > PHRASES_SHOWN) {
+      var more = section.appendChild(el('button', 'gs-more', tr('Weitere Beispielsätze anzeigen')));
+      more.type = 'button';
+      more.addEventListener('click', function () {
+        phrasesOpen = raw;
+        render();
+        focusRow('phrase:' + PHRASES_SHOWN);
+      });
+    }
+    return section;
+  }
+
   // --- Recently opened entries ---
   // Shown while the field is empty: what was looked up once is often looked up again.
   function renderRecent() {
@@ -553,7 +633,7 @@
   }
 
   // A row of buttons, one per word of the query, put first in the results. Filler words get none.
-  var FILLER = ['the', 'and', 'for', 'with', 'der', 'die', 'das', 'und', 'ein', 'eine', 'mit', 'von', 'sich', 'etw'];
+  var FILLER = ['the', 'and', 'for', 'with', 'der', 'die', 'das', 'und', 'ein', 'eine', 'mit', 'von', 'sich', 'etw', 'ich', 'mich', 'mir', 'haben', 'habe', 'have', 'you'];
   function renderTerms(terms) {
     var row = el('p', 'gs-terms', tr('Einzeln suchen:') + ' ');
     terms.forEach(function (term) {
@@ -611,6 +691,7 @@
 
     if (!q) {
       status.push(tr('Durchsucht Vokabeln, Kanji, Grammatik, Lektionen, Lautmalerei, Zählwörter und Radikale.'));
+      status.push(tr('Auch Wendungen wie „links abbiegen“.'));
       renderRecent();
     } else if (/^[a-zäöüß]$/.test(q)) {
       // One Latin letter matches nearly everything; one kana or kanji is a real query.
@@ -639,8 +720,19 @@
       }
       // The section with the best match comes first; ties keep the order of SOURCES.
       groups.sort(function (a, b) { return (b.top[0].score - a.top[0].score) || (SOURCES.indexOf(a.source) - SOURCES.indexOf(b.source)); });
-      var total = 0;
-      groups.forEach(function (group) {
+      var total = 0, asked = sentenceQuery(q, groups), found = [], sentences = null;
+      if (asked) {
+        if (phraseState === null) loadPhrases();
+        if (phrases) found = phrases.search(raw, PHRASES_MORE);
+        if (found.length && !found[0].complete) found = found.slice(0, 3);
+        sentences = phraseGroup(found, raw);
+      }
+      // Sentences come after entries that carry the phrase itself (credit card) and before those
+      // that only contain its words somewhere; similar sentences come last. For a single word they
+      // follow the best group.
+      var rank = found.length && found[0].complete ? PHRASE_RANK : 0;
+      groups.forEach(function (group, n) {
+        if (sentences && !sentences.parentNode && (group.top[0].score < rank || (asked === 'word' && rank && n === 1))) resultsEl.appendChild(sentences);
         total += group.total;
         var name = group.source.name, label = tr(group.source.label);
         var section = resultsEl.appendChild(el('section', 'gs-group'));
@@ -658,8 +750,18 @@
           more.addEventListener('click', function () { showAll(name, raw); });
         }
       });
+      if (sentences && !sentences.parentNode) resultsEl.appendChild(sentences);
+      if (asked && phraseState === 'failed') {
+        var again = resultsEl.appendChild(el('p', 'gs-note', tr('Die Beispielsätze konnten nicht geladen werden.') + ' '));
+        var button = again.appendChild(el('button', 'gs-more', tr('Erneut versuchen')));
+        button.type = 'button';
+        button.dataset.key = 'retry-phrases';
+        button.addEventListener('click', function () { loadPhrases(); render(); input.focus(); });
+      }
+      if (found.length) status.push(found[0].complete ? tr('Beispielsätze gefunden.') : tr('Ähnliche Beispielsätze gefunden.'));
       if (total) status.push(total === 1 ? tr('1 Treffer') : tr('{count} Treffer', { count: total }));
-      else if (!parts) {
+      if (asked && phraseState === 'loading') status.push(tr('Beispielsätze werden geladen …'));
+      else if (!total && !found.length && !parts) {
         status.push(tr('Keine Treffer für „{query}“.', { query: raw }));
         // Not a dead end: the word may be in a larger dictionary.
         resultsEl.appendChild(el('p', 'gs-none')).appendChild(dictionaryLinks(raw, 'none'));
@@ -905,7 +1007,7 @@
   }
 
   function focusables() {
-    return [input].concat(Array.from(resultsEl.querySelectorAll('button, a[href]')));
+    return [input].concat(Array.from(resultsEl.querySelectorAll('button, a[href], .gs-phrase .grammar-example-jp[tabindex]')));
   }
 
   overlay.addEventListener('keydown', function (e) {
@@ -927,8 +1029,10 @@
       e.preventDefault();
       if (timer) render();
       // Enter opens the best match of a query, not the first of the recent entries.
-      var first = input.value.trim() ? resultsEl.querySelector('.gs-result') : null;
-      if (first) first.click();
+      // A sentence is no entry: there Enter moves to it, and its words open from the keyboard.
+      var first = input.value.trim() ? resultsEl.querySelector('.gs-result, .gs-phrase .grammar-example-jp') : null;
+      if (first && first.matches('.gs-result')) first.click();
+      else if (first) first.focus();
     }
   });
   overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });

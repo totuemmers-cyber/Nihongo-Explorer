@@ -550,6 +550,13 @@ kbd { font: 500 13px var(--font); background: var(--bg-subtle); border-radius: 6
 .gs-note { margin-top: 6px; padding: 0 10px; font-size: 14px; color: var(--text-secondary); }
 .gs-terms { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 12px; padding: 0 10px; font-size: 14px; color: var(--text-secondary); }
 .gs-term { min-height: 36px; padding: 4px 14px; border-radius: 99px; color: var(--accent); }
+/* Example sentences for a phrase: sentence, romaji and translation, with the speech button beside them */
+.gs-phrase { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 8px; padding: 8px 4px 10px 10px; }
+.gs-phrase > .btn-speak { margin-top: 12px; }
+.gs-phrase .grammar-example-jp { width: fit-content; max-width: 100%; font-size: 20px; }
+.gs-phrase-translation { font-size: 16px; }
+.gs-phrase-translation mark { background: none; color: var(--accent); font-weight: 700; }
+.gs-phrases > .gs-note { margin: 0 0 4px; }
 .gs-reader-text { font-size: 18px; line-height: 2; }
 .gs-reader-text > p + p { margin-top: 6px; }
 .gs-reader-text > .vocab-lookup { margin: 6px 0 10px; }

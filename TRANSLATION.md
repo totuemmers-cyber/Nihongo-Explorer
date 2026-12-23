@@ -65,8 +65,9 @@ node scripts/build-english.cjs extract vocab --level=N5 --limit=50 --out=batch.j
 node scripts/build-english.cjs apply vocab translated.json
 npm run build:english
 npm run build:start-data   # the kanji of the day and its word, taken from both languages
+npm run build:phrases      # the example sentences the search finds for a phrase
 npm run build:versions     # last
-npm run check -- --only=audit:english,audit:start-data,audit:versions,test:i18n
+npm run check -- --only=audit:english,audit:start-data,audit:phrases,audit:versions,test:i18n
 ```
 
 `--stale` also extracts records whose German changed. `apply` rejects a batch in which any
