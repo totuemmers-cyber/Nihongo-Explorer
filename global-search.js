@@ -841,20 +841,19 @@
   // --- Dialog ---
   function isOpen() { return !overlay.classList.contains('hidden'); }
 
-  // The panel opens exactly on top of the rail's search button or the start page's field, which
-  // seems to widen (styles.css). Below 1024px it comes from the top edge.
+  // The panel opens exactly on top of the rail's search button, which seems to
+  // widen (styles.css). Below 1024px it comes from the top edge.
   var sidebar = document.getElementById('sidebar');
   var sidebarBox = document.getElementById('global-search-open');
-  var homeBox = document.querySelector('.home-search');
   function place() {
     var style = overlay.style;
     if (window.innerWidth < 1024) {
       ['--gs-left', '--gs-top', '--gs-from', '--gs-row'].forEach(function (name) { style.removeProperty(name); });
       return;
     }
-    var box = (trigger === homeBox ? homeBox : sidebarBox).getBoundingClientRect(), side = sidebar.getBoundingClientRect();
+    var box = sidebarBox.getBoundingClientRect(), side = sidebar.getBoundingClientRect();
     // A rail scrolled down on a short screen brings the button back into view first.
-    if (trigger !== homeBox && (box.top < side.top || box.bottom > side.bottom)) {
+    if (box.top < side.top || box.bottom > side.bottom) {
       sidebar.scrollTop = 0;
       box = sidebarBox.getBoundingClientRect();
     }

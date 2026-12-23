@@ -1,11 +1,9 @@
-// The start page (start.js) shows a kanji and a word of the day and the wall of all kanji. This
-// bakes what they need into start-data.js and en/start-data.js, so that the page does not load the
-// kanji and vocabulary lists (several MB) before anything was opened.
-//   wall    per level the kanji in the order of the kanji list, and the first meaning of each
-//   kanji   the kanji of N5 to N3, one a day; without illness, death and the like, as the words
-//   words   366 common words of N5 to N3 whose level a source confirms, one a day
-// Both lists are shuffled by a hash of the entry, so the order is stable, and the same in both
-// languages. Run after build:vocab-runtime and build:english, before build:versions.
+// The start page (start.js) shows a kanji of the day and a word that uses it. This bakes them into
+// start-data.js and en/start-data.js, one entry per day, so that the page does not load the kanji
+// and vocabulary lists (several MB) before anything was opened. The kanji are of N5 to N3, the
+// words common ones of N5 to N3 whose level a source confirms; illness, death and the like are left
+// out of both. The list is shuffled by a hash of the kanji, so its order is stable and the same in
+// both languages. Run after build:vocab-runtime and build:english, before build:versions.
 // Usage: node scripts/build-start-data.cjs [--check]
 const crypto = require('crypto');
 const fs = require('fs');
@@ -14,7 +12,6 @@ const vm = require('vm');
 
 const ROOT = path.resolve(__dirname, '..');
 const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'], DAILY = new Set(['N5', 'N4', 'N3']);
-const WORDS = 366;
 const TYPES = new Set(['Nomen', 'Verb', 'Adjektiv', 'Adverb', 'Ausdruck']);
 const UNCONFIRMED = new Set([undefined, 'estimate', 'editorial']);
 // Words and kanji nobody wants to be greeted with, by their English meaning.
@@ -29,7 +26,14 @@ function load(dir) {
   return { kanji: [...c.KANJI_DATA, ...c.KANJI_N1_DATA], words: c.VOCAB_RUNTIME.items, details: c.VOCAB_RUNTIME_DETAILS };
 }
 
-// The entries of the day are chosen from the German data and hold for both languages.
+const hiragana = text => text.replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
+// The first kun and the first on reading, as the page shows them.
+const mainReadings = k => [k.kun, k.on].filter(list => list && list[0]).map(list => [list[0].kana, list[0].romaji]);
+
+// The pairs are chosen from the German data and hold for both languages. A word fits when it is
+// more than the kanji itself; one with a reading the page shows beside the kanji comes first, then
+// the easier level and the more common word. Kanji with few words choose first, so that no word
+// comes twice.
 function choose(data, english) {
   const best = new Map(), rank = v => LEVELS.indexOf(v.level) * 10 + (v.frequencyBand || 9);
   data.words.forEach(v => { const other = best.get(v.word); if (!other || rank(v) < rank(other)) best.set(v.word, v); });
@@ -37,28 +41,29 @@ function choose(data, english) {
     const example = (data.details[i].examples || [])[0];
     return DAILY.has(v.level) && TYPES.has(v.type) && !UNCONFIRMED.has(v.levelBasis) && v.frequencyBand <= 2 && Number.isInteger(v.pitch) && v.pitch >= 0
       && !/[〜～~]/.test(v.word) && best.get(v.word) === v && v.meaning.length <= 70 && !UNPLEASANT.test(english.words[i].meaning) && example && typeof example.furigana === 'string';
-  }).sort((a, b) => order(a.v.id) < order(b.v.id) ? -1 : 1).slice(0, WORDS).map(({ i }) => i);
-  return { words, kanji: data.kanji.filter((k, i) => DAILY.has(k.jlpt) && !UNPLEASANT.test(english.kanji[i].meanings.join(', '))).map(k => k.kanji).sort((a, b) => order(a) < order(b) ? -1 : 1) };
+  });
+  const pairs = data.kanji.map((k, at) => ({ k, at })).filter(({ k, at }) => DAILY.has(k.jlpt) && !UNPLEASANT.test(english.kanji[at].meanings.join(', '))).map(({ k, at }) => {
+    const stems = mainReadings(k).map(([kana]) => hiragana(kana.split('.')[0].replace(/-/g, '')));
+    const score = v => (stems.some(stem => hiragana(v.reading).includes(stem)) ? 0 : 100) + rank(v);
+    const fits = words.filter(({ v }) => v.word.includes(k.kanji) && v.word !== k.kanji)
+      .sort((a, b) => score(a.v) - score(b.v) || (order(a.v.id) < order(b.v.id) ? -1 : 1)).map(({ i }) => i);
+    return { kanji: k.kanji, at, fits };
+  });
+  const taken = new Set();
+  [...pairs].sort((a, b) => a.fits.length - b.fits.length).forEach(pair => {
+    pair.word = pair.fits.find(i => !taken.has(i));
+    if (pair.word !== undefined) taken.add(pair.word);
+  });
+  return pairs.filter(pair => pair.word !== undefined).sort((a, b) => order(a.kanji) < order(b.kanji) ? -1 : 1);
 }
 
-function file(data, chosen) {
-  const byKanji = new Map(data.kanji.map(k => [k.kanji, k]));
-  const sorted = [...data.kanji].sort((a, b) => a.strokes - b.strokes || a.kanji.localeCompare(b.kanji, 'ja'));
-  const wall = LEVELS.map(level => {
-    const cards = sorted.filter(k => k.jlpt === level);
-    return { level, kanji: cards.map(k => k.kanji).join(''), meanings: cards.map(k => k.meanings[0]) };
+function file(data, pairs) {
+  const days = pairs.map(pair => {
+    const k = data.kanji[pair.at], v = data.words[pair.word], example = data.details[pair.word].examples[0];
+    return { kanji: k.kanji, meanings: k.meanings.join(', '), readings: mainReadings(k),
+      id: v.id, word: v.word, reading: v.reading, pitch: v.pitch, meaning: v.meaning, japanese: example.japanese, furigana: example.furigana, romaji: example.romaji, translation: example.german };
   });
-  const reading = list => list && list[0] ? [list[0].kana, list[0].romaji] : null;
-  const kanji = chosen.kanji.map(char => {
-    const k = byKanji.get(char);
-    return { kanji: char, level: k.jlpt, meanings: k.meanings.join(', '), readings: [reading(k.kun), reading(k.on)].filter(Boolean) };
-  });
-  const words = chosen.words.map(i => {
-    const v = data.words[i], example = data.details[i].examples[0];
-    return { id: v.id, word: v.word, reading: v.reading, pitch: v.pitch, level: v.level, meaning: v.meaning, japanese: example.japanese, furigana: example.furigana, romaji: example.romaji, translation: example.german };
-  });
-  const lines = list => '[\n' + list.map(item => JSON.stringify(item)).join(',\n') + '\n]';
-  return HEADER + 'window.START_DATA = {\nwall: ' + lines(wall) + ',\nkanji: ' + lines(kanji) + ',\nwords: ' + lines(words) + '\n};\n';
+  return HEADER + 'window.START_DATA = [\n' + days.map(day => JSON.stringify(day)).join(',\n') + '\n];\n';
 }
 
 function build() {

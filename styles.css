@@ -106,7 +106,7 @@ input[type='radio'], input[type='checkbox'] { min-height: 0; flex: 0 0 auto; acc
   #more-toggle { margin-top: auto; }
   /* The group names are for screen readers; the eye gets a thin line. */
   .nav-group-label { height: 1px; margin: 3px 16px; background: #ffffff4d; font-size: 0; }
-  .more-panel { display: none; position: fixed; left: calc(var(--rail) + 8px); bottom: 10px; z-index: 30; width: 300px; padding: 10px; background: var(--bg-card); color: var(--text); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
+  .more-panel { display: none; position: fixed; left: calc(var(--rail) + 8px); bottom: 10px; z-index: 30; width: 320px; max-height: calc(100dvh - 20px); overflow-y: auto; scrollbar-width: thin; padding: 10px; background: var(--bg-card); color: var(--text); border: 1px solid var(--border); border-radius: 16px; box-shadow: var(--shadow); }
   .more-panel.open { display: block; }
   .workspace { margin-left: var(--rail); }
 }
@@ -553,78 +553,79 @@ kbd { font: 500 13px var(--font); background: var(--bg-subtle); border-radius: 6
 .gs-reader-text { font-size: 18px; line-height: 2; }
 .gs-reader-text > p + p { margin-top: 6px; }
 .gs-reader-text > .vocab-lookup { margin: 6px 0 10px; }
-/* Start page (start.js): the search field on the cloth, below it the rows of the search */
-.workspace[data-tab='home'] .topbar { position: static; display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 34%); grid-template-rows: auto auto; gap: 0 48px; align-items: start; padding: 20px var(--pad) 20px; border: 0; }
-.workspace[data-tab='home'] .page-header { align-self: end; }
-.workspace[data-tab='home'] h1 { font-size: 40px; }
+/* Start page (start.js): on the cloth the kanji of the day and a word that uses it, below them the rows of the search */
+.workspace[data-tab='home'] .topbar { position: static; display: block; padding: 14px var(--pad) 22px; border: 0; }
+.workspace[data-tab='home'] h1 { font-size: 28px; }
 .workspace[data-tab='home'] :is(#page-description, #item-count) { color: var(--band-dim); }
-.workspace:not([data-tab='home']) .home-search { display: none; }
-.home-search { display: flex; align-items: center; gap: 14px; grid-column: 1; width: 100%; max-width: 760px; min-width: 0; min-height: 60px; margin-top: 16px; padding: 10px 18px; border-radius: 14px; background: var(--bg-card); color: var(--text-secondary); font-size: 17px; text-align: left; cursor: text; }
-.home-search:hover { background: var(--bg-subtle); }
-.home-search svg { width: 20px; height: 20px; color: var(--accent); }
-.home-search span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-/* The kanji of the day, on the cloth beside the search; its strokes draw themselves (stroke-player.js). */
-.workspace:not([data-tab='home']) .home-kanji { display: none; }
-.home-kanji { grid-column: 2; grid-row: 1 / span 2; min-height: 228px; }
-.home-kanji-title { margin: 0 0 4px; font-size: 15px; font-weight: 500; color: var(--band-dim); }
-.home-kanji-open { display: grid; grid-template-columns: 170px minmax(0, 1fr); align-items: center; gap: 24px; width: 100%; padding: 0; background: transparent; color: inherit; text-align: left; }
-.home-kanji-open:hover { background: #ffffff1f; }
+.workspace:not([data-tab='home']) .home-day { display: none; }
+.home-day { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 40px; min-height: 252px; margin-top: 10px; }
+.home-day-title { margin: 0 0 4px; font-size: 15px; font-weight: 500; color: var(--band-dim); }
+.home-day button { background: transparent; color: inherit; }
+.home-day button:hover { background: #ffffff1f; }
+/* The strokes draw themselves (stroke-player.js). */
+.home-kanji-open { display: grid; grid-template-columns: 200px minmax(0, 1fr); align-items: center; gap: 24px; width: 100%; padding: 0; text-align: left; }
 .home-kanji-sheet { display: grid; place-items: center; aspect-ratio: 1; min-width: 0; }
-.home-kanji-sheet .stroke-glyph { font-size: 150px; }
+.home-kanji-sheet .stroke-glyph { font-size: 176px; }
 .home-kanji-text { display: grid; gap: 2px; min-width: 0; padding-right: 12px; }
 .home-kanji-meaning { margin-bottom: 6px; font-size: 24px; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
 .home-kanji-reading { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; font-size: 20px; }
 .home-kanji-romaji { font-size: 15px; color: var(--band-dim); }
 .home-kanji-credit { min-height: 18px; margin: 2px 0 0; font-size: 13px; color: var(--band-dim); }
 .home-kanji-credit a { color: inherit; }
-#home-content [aria-busy='true'], .home-kanji [aria-busy='true'] { cursor: progress; opacity: .6; }
-/* The word of the day: the word on the left, its example on the right. */
-.home-word { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 48px; align-items: center; }
-.home-word > .home-heading { grid-column: 1 / -1; }
-.home-word-head { display: flex; align-items: center; gap: 8px; min-width: 0; }
-.home-word-open { display: grid; justify-items: start; flex: 0 1 auto; min-width: 0; padding: 8px 10px 10px; background: transparent; text-align: left; }
-.home-word-open:hover { background: var(--bg-subtle); }
+.home-word { min-width: 0; padding-left: 40px; border-left: 1px solid var(--band-line); }
+.home-word-head { display: flex; align-items: center; gap: 8px; min-width: 0; margin-left: -10px; }
+.home-word-open { display: grid; justify-items: start; flex: 0 1 auto; min-width: 0; padding: 4px 10px 8px; text-align: left; }
 .home-word-reading { font: 500 20px/1.5 var(--font-jp); }
-.home-word-main { font: 700 48px/1.25 var(--font-jp); overflow-wrap: anywhere; }
+.home-word-main { font: 700 46px/1.25 var(--font-jp); overflow-wrap: anywhere; }
 .home-word-open.long .home-word-main { font-size: 36px; }
-.home-word-meaning { margin-top: 6px; font-size: 19px; }
-.home-word-example { min-width: 0; padding: 0 10px; }
-.home-word-example .grammar-example-jp { font-size: 22px; }
+.home-word-meaning { margin-top: 4px; font-size: 19px; }
+.home-word-example { margin-top: 6px; }
+/* The colors of the cloth; the card of a word looked up keeps its own. */
+.home-day .pitch-line > .high, .home-day .pitch-line > .drop { border-color: var(--band-text); }
+.home-day .btn-speak { color: var(--band-dim); }
+.home-word-example :is(rt, .grammar-example-romaji) { color: var(--band-dim); }
+.home-word-example .vocab-token:hover { background: #ffffff1f; }
+.home-word-example .vocab-token.active { background: #ffffff26; color: var(--band-text); box-shadow: inset 0 -2px 0 var(--band-text); }
+.home-day .vocab-lookup button:hover { background: var(--bg-subtle); }
+.workspace[data-tab='home'] .topbar .vocab-lookup :focus-visible { outline-color: var(--accent); }
+.workspace [aria-busy='true']:is(.home-kanji-open, .home-word-open) { cursor: progress; opacity: .6; }
+/* Recently viewed: tiles with the characters and their meaning; on the phone the row scrolls sideways. */
+.home-recent { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+.home-recent > .home-heading { margin: 0; }
+.home-recent > :is(.gs-list, .home-note) { grid-column: 1 / -1; }
+.home-recent > .gs-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; padding-inline: 10px; }
+.home-recent .gs-list > li { flex: none; max-width: 190px; border: 0; }
+.home-recent .gs-result { grid-template-columns: minmax(0, 1fr); min-height: 76px; padding: 8px 16px 9px; gap: 0; background: var(--bg-subtle); }
+.home-recent .gs-result:hover { background: var(--accent-bg); }
+.home-recent .gs-main { max-width: none; overflow: hidden; font-size: 27px; text-overflow: ellipsis; white-space: nowrap; }
+.home-recent .gs-title { font-size: 14px; color: var(--text-secondary); }
+.home-recent :is(.gs-detail, .card-level) { display: none; }
 .home-grid { display: grid; gap: 28px 48px; align-items: start; }
-.home-column { display: grid; gap: 28px; min-width: 0; }
 .home-block { min-width: 0; padding-top: 26px; }
-.home-column .home-block + .home-block { padding-top: 0; }
 .home-heading { margin: 0 0 6px; padding: 0 10px; font-size: 20px; }
 .home-note { margin: 0; padding: 0 10px; font-size: 15px; color: var(--text-secondary); }
 .home-empty { max-width: 60ch; margin: 28px 0 0; padding: 0 10px; color: var(--text-secondary); }
-.home-data { margin-top: 36px; border-top: 1px solid var(--border); }
-.home-data .home-note { max-width: 72ch; }
-.home-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 10px 10px; }
-.home-status { min-height: 1.5em; }
-/* The wall. Its kanji use the fonts of the device: in the web font, 2,836 characters would load all of its files. */
-.home-wall { margin-top: 10px; border-top: 1px solid var(--border); }
-.home-wall-choice { display: none; }
-.home-wall-title { margin: 22px 0 6px; padding: 0 10px; font-size: 17px; }
-.home-wall-count { font-weight: 500; font-size: 15px; color: var(--text-secondary); }
-.home-wall-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(30px, 1fr)); gap: 2px; padding: 0 10px; -webkit-locale: 'ja'; }
-.home-wall-grid button { min-width: 0; min-height: 0; aspect-ratio: 1; padding: 0; border-radius: 4px; background: var(--bg-subtle); color: var(--text-secondary); font: 500 18px/1 'Hiragino Sans', 'Yu Gothic UI', 'Yu Gothic', 'Meiryo', sans-serif; }
-.home-wall-grid button:hover { background: var(--accent-bg); color: var(--text); }
-.home-wall-grid button.lit { background: var(--accent); color: var(--bg-card); }
-.home-wall-grid button.lit:hover { background: var(--accent-hover); }
-.home-wall-grid button.new { animation: light-up 900ms ease-out 250ms backwards; }
-@keyframes light-up { from { background: var(--bg-subtle); color: var(--text-secondary); } 40% { transform: scale(1.35); } }
-/* Fingers need larger tiles than a mouse. */
-@media (max-width: 767px), (pointer: coarse) {
-  .home-wall-grid { grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 3px; }
-  .home-wall-grid button { font-size: 24px; }
-}
+/* Export and import, in the menu "Mehr" */
+.more-data { margin-top: 8px; padding: 12px 10px 4px; border-top: 1px solid var(--border); }
+.more-data h2 { margin: 0 0 4px; font-size: 16px; }
+.more-data p { margin: 0; font-size: 14px; line-height: 1.45; color: var(--text-secondary); }
+.data-actions { display: flex; gap: 8px; margin: 10px 0 8px; }
+.data-actions button { flex: 1; }
 @media (max-width: 1179px) {
-  .home-kanji { min-height: 178px; }
+  .home-day { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 24px; min-height: 234px; }
   .home-kanji-open { grid-template-columns: 120px minmax(0, 1fr); gap: 16px; }
+  .home-kanji-sheet .stroke-glyph { font-size: 104px; }
   .home-kanji-meaning { font-size: 20px; }
+  .home-word { padding-left: 24px; }
+  .home-word-main { font-size: 40px; }
   .home-word-open.long .home-word-main { font-size: 30px; }
 }
-@media (min-width: 1024px) { .home-grid:not(.home-single) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+/* With nothing to practise, the bookmarks use both columns, a section in each. */
+@media (min-width: 1024px) {
+  .home-grid:not(.home-single), .home-single > .home-bookmarks { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .home-single > .home-bookmarks { display: grid; gap: 0 48px; align-items: start; }
+  .home-bookmarks > .home-heading { grid-column: 1 / -1; }
+}
 /* Kana and numbers */
 #kana-tab { max-width: 900px; }
 .kana-jumps { order: 2; display: flex; flex-wrap: wrap; }
@@ -901,17 +902,12 @@ kbd { font: 500 13px var(--font); background: var(--bg-subtle); border-radius: 6
   .kana-jumps { flex: 1 1 100%; flex-wrap: nowrap; margin: -4px 0 4px -8px; overflow-x: auto; scrollbar-width: none; }
   .kana-jumps button { padding-inline: 8px; font-size: 14px; white-space: nowrap; }
   .workspace:is([data-tab='reading'], [data-tab='listening'], [data-tab='quiz']) .topbar { position: static; padding: 14px var(--pad); }
-  .workspace[data-tab='home'] .topbar { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; padding: 18px var(--pad) 16px; }
-  .home-kanji { grid-column: 1; grid-row: auto; width: 100%; min-height: 176px; margin-top: 18px; }
-  .home-kanji-sheet .stroke-glyph { font-size: 104px; }
-  .home-word { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .workspace[data-tab='home'] .topbar { padding: 14px var(--pad) 18px; }
+  .home-day { grid-template-columns: minmax(0, 1fr); gap: 14px; min-height: 429px; }
+  .home-word { padding: 12px 0 0; border: 0; border-top: 1px solid var(--band-line); }
   .home-word-head { justify-content: space-between; }
-  .home-word-main { font-size: 40px; }
-  .home-word-example .grammar-example-jp { font-size: 20px; }
-  .home-wall-choice { display: flex; margin: 12px 10px 0; }
-  .home-wall-choice .filter-btn { flex: 1; }
-  .home-wall-level:not(.chosen) { display: none; }
-  .workspace[data-tab='home'] h1 { font-size: 34px; }
+  .home-recent > .gs-list { flex-wrap: nowrap; margin-inline: calc(-1 * var(--pad)); padding-inline: calc(var(--pad) + 10px); overflow-x: auto; scrollbar-width: none; }
+  .home-recent .gs-list > li { max-width: 150px; }
   #item-count { font-size: 14px; }
   .workspace:is([data-tab='home'], [data-tab='reading'], [data-tab='listening']) #item-count { flex-basis: 100%; margin: 0; }
   .filter-summary-count { display: inline; font-weight: 700; color: var(--text); }

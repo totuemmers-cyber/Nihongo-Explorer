@@ -13,7 +13,7 @@ window.NIHONGO_FILE_VERSIONS = {
  "en/kanji-data.js": "191c0b70",
  "en/kanji-n1.js": "40d30657",
  "en/onomatopoeia-data.js": "4288a4fb",
- "en/start-data.js": "dd72c0c9",
+ "en/start-data.js": "1d5b7d7a",
  "en/vocab-runtime-details.js": "d24c446f",
  "en/vocab-runtime.js": "d3c6874e",
  "example-furigana.js": "ad91747f",
@@ -28,7 +28,7 @@ window.NIHONGO_FILE_VERSIONS = {
  "keigo-data.js": "1f5df3d1",
  "onomatopoeia-data.js": "9c8c632f",
  "same-sound-data.js": "f8f26963",
- "start-data.js": "9309061d",
+ "start-data.js": "80c2a9f5",
  "vocab-runtime-details.js": "19ec769e",
  "vocab-runtime.js": "d283839a"
 };

@@ -1,13 +1,13 @@
-/* The start page (#home): a kanji and a word of the day, what was looked at, bookmarked and
-   practised, a file to take that to another device, and the wall of all kanji. The app opens here
-   when the address names no section.
+/* The start page (#home): a kanji of the day with a word that uses it, what was looked at,
+   bookmarked and practised. The app opens here when the address names no section. Also the backup
+   file that takes these to another device; its buttons are in the menu "Mehr".
 
-   The entries of the day follow from the date alone, so every device shows the same ones. They and
-   the wall come from start-data.js, a small file made by scripts/build-start-data.cjs; the lists
-   of the sections stay unloaded until an entry is opened.
+   The pair of the day follows from the date alone, so every device shows the same one. It comes
+   from start-data.js, a small file made by scripts/build-start-data.cjs; the lists of the
+   sections stay unloaded until an entry is opened.
 
    Nothing on this page is stored by it. It shows what the app keeps already: the entries opened
-   last and the kanji ever opened (workspace.js), the bookmarks of the six reference sections (section-configs.js), the
+   last (workspace.js), the bookmarks of the six reference sections (section-configs.js), the
    reading and listening progress (comprehension.js) and the test results (quiz.js). Every row is
    the row of the global search (global-search.js), and "show all" is that section's own list
    with "bookmarks only" set, so the page adds no second way of showing an entry.
@@ -15,7 +15,7 @@
    The rows need the entries themselves, so the lists of the sections with bookmarks or recent
    entries load when the page is shown; without any, none loads.
 
-   The backup file holds bookmarks, recent entries, opened kanji, progress and test results, not the settings
+   The backup file holds bookmarks, recent entries, progress and test results, not the settings
    of this device (language, theme, sound, reading aids). An import adds what the file has and
    this browser lacks; it never removes or replaces anything. Each part is merged by the module
    that owns it. */
@@ -28,10 +28,7 @@
   var FORMAT = 'nihongo-explorer', VERSION = 1;
   var host = document.getElementById('home-content');
   var DATA_FILE = window.NIHONGO_I18N.lang === 'de' ? 'start-data.js' : 'en/start-data.js';
-  var pending = {}, failed = {}, unitsPending = false, notice = '';
-  // The parts of the page, each rendered on its own: the wall is built only once.
-  var parts = {};
-  ['word', 'lists', 'data', 'wall'].forEach(function (name) { parts[name] = host.appendChild(el('div')); });
+  var pending = {}, failed = {}, unitsPending = false;
 
   function el(tag, cls, text) {
     var node = document.createElement(tag);
@@ -86,8 +83,8 @@
     }
   }
 
-  // --- The kanji and the word of the day ---
-  var kanjiBox = document.getElementById('home-kanji'), dataPending = false, shownDay = null, drawing = null;
+  // --- The kanji of the day and a word that uses it ---
+  var dayBox = document.getElementById('home-day'), dataPending = false, shownDay = null, drawing = null;
   // The number of the day on this device's calendar.
   function today() {
     var now = new Date();
@@ -96,26 +93,24 @@
   function loadData() {
     if (window.START_DATA || dataPending) return;
     dataPending = true;
-    kanjiBox.hidden = false;
-    app.loadScript(DATA_FILE).then(function () { dataPending = false; renderData(); resume(); },
-      // Without the file the page is what it was before: search, lists and backup.
-      function () { dataPending = false; kanjiBox.hidden = true; });
+    dayBox.hidden = false;
+    app.loadScript(DATA_FILE).then(function () { dataPending = false; renderDay(); resume(); },
+      // Without the file the page has its lists.
+      function () { dataPending = false; dayBox.hidden = true; });
   }
-  // Redrawn only when the day has changed; the wall follows what was opened since.
-  function renderData() {
-    if (!window.START_DATA) return;
+  // Redrawn only when the day has changed.
+  function renderDay() {
     var day = today();
-    if (day !== shownDay) {
-      shownDay = day;
-      renderKanji(window.START_DATA.kanji[day % window.START_DATA.kanji.length]);
-      renderWord(window.START_DATA.words[day % window.START_DATA.words.length]);
-    }
-    renderWall();
+    if (!window.START_DATA || day === shownDay) return;
+    shownDay = day;
+    var entry = window.START_DATA[day % window.START_DATA.length];
+    dayBox.replaceChildren(kanjiPart(entry), wordPart(entry));
+    createSpeakButton('.home-word-head', { reading: entry.reading });
   }
-  function renderKanji(entry) {
-    kanjiBox.textContent = '';
-    kanjiBox.appendChild(el('h2', 'home-kanji-title', tr('Kanji des Tages'))).id = 'home-kanji-title';
-    var button = kanjiBox.appendChild(el('button', 'home-kanji-open'));
+  function kanjiPart(entry) {
+    var part = el('div', 'home-kanji');
+    part.appendChild(el('h2', 'home-day-title', tr('Kanji des Tages'))).id = 'home-day-title';
+    var button = part.appendChild(el('button', 'home-kanji-open'));
     button.type = 'button';
     var sheet = button.appendChild(el('span', 'home-kanji-sheet'));
     sheet.setAttribute('role', 'img');
@@ -129,7 +124,7 @@
       line.appendChild(el('span', 'home-kanji-romaji', reading[1]));
     });
     button.addEventListener('click', function () { openFrom(button, 'kanji', function (item) { return item.kanji === entry.kanji; }); });
-    var credit = kanjiBox.appendChild(el('p', 'home-kanji-credit'));
+    var credit = part.appendChild(el('p', 'home-kanji-credit'));
     drawing = null;
     window.StrokePlayer.mount(sheet, entry.kanji).then(function (result) {
       if (!result || !sheet.isConnected) return;
@@ -137,135 +132,28 @@
       drawing = result;
       drawing.play();
     });
+    return part;
   }
-  function renderWord(entry) {
-    var section = block(tr('Wort des Tages'), 'word');
-    section.classList.add('home-word');
-    var head = section.appendChild(el('div', 'home-word-head'));
-    var button = head.appendChild(el('button', 'home-word-open'));
+  function wordPart(entry) {
+    var part = el('div', 'home-word');
+    part.appendChild(el('h2', 'home-day-title', tr('Ein Wort damit')));
+    var head = part.appendChild(el('div', 'home-word-head'));
+    var button = head.appendChild(el('button', 'home-word-open' + (entry.word.length > 5 ? ' long' : '')));
     button.type = 'button';
-    // A word in kana carries the pitch line itself.
-    if (/[一-鿿々A-Za-z]/.test(entry.word)) {
-      appendReading(button, 'home-word-reading', entry.reading, entry.pitch);
-      button.appendChild(el('span', 'home-word-main', entry.word)).lang = 'ja';
-    } else appendReading(button, 'home-word-main', entry.word, entry.pitch);
-    if (entry.word.length > 5) button.classList.add('long');
+    appendReading(button, 'home-word-reading', entry.reading, entry.pitch);
+    button.appendChild(el('span', 'home-word-main', entry.word)).lang = 'ja';
     button.appendChild(el('span', 'home-word-meaning', entry.meaning));
     button.addEventListener('click', function () { openFrom(button, 'vocab', function (item) { return item.id === entry.id; }); });
-    var example = section.appendChild(el('div', 'home-word-example'));
+    var example = part.appendChild(el('div', 'home-word-example'));
     makeTappable(appendJapaneseExample(example, 'grammar-example-jp', entry.japanese, entry.furigana));
     example.appendChild(el('div', 'grammar-example-romaji', entry.romaji));
     example.appendChild(el('div', 'grammar-example-german', entry.translation));
-    parts.word.replaceChildren(section);
-    createSpeakButton('.home-word-head', { reading: entry.reading });
+    return part;
   }
   // A page left open overnight.
   document.addEventListener('visibilitychange', function () {
-    if (!document.hidden && onPage() && shownDay !== null && today() !== shownDay) renderData();
+    if (!document.hidden && onPage() && shownDay !== null && today() !== shownDay) renderDay();
   });
-
-  // --- The wall: every kanji as a tile that lights up once its page was opened ---
-  // To drop it: this part, renderWall() above, "wall" in the parts and in start-data.js, and the
-  // list of opened kanji in workspace.js and in the backup file.
-  var tiles = null, lit = null, wallLevel = 'N5', openedTile = null;
-  function number(value) { return value.toLocaleString(window.NIHONGO_I18N.locale); }
-  function buildWall() {
-    var section = block(tr('Kanji-Wand'), 'wall');
-    section.classList.add('home-wall');
-    section.appendChild(el('p', 'home-note', tr('Jedes Kanji leuchtet auf, sobald du seine Seite geöffnet hast.') + ' ')).appendChild(el('span', 'home-wall-total'));
-    // Narrow screens show one level at a time (styles.css).
-    var choice = section.appendChild(el('div', 'home-wall-choice'));
-    choice.setAttribute('role', 'group');
-    choice.setAttribute('aria-label', tr('JLPT-Stufe'));
-    tiles = {};
-    window.START_DATA.wall.forEach(function (group) {
-      var pick = choice.appendChild(el('button', 'filter-btn', group.level));
-      pick.type = 'button';
-      pick.dataset.level = group.level;
-      var part = section.appendChild(el('section', 'home-wall-level'));
-      part.dataset.level = group.level;
-      var heading = part.appendChild(el('h3', 'home-wall-title', group.level + ' '));
-      heading.id = 'home-wall-' + group.level;
-      heading.appendChild(el('span', 'home-wall-count'));
-      part.setAttribute('aria-labelledby', heading.id);
-      var grid = part.appendChild(el('div', 'home-wall-grid'));
-      Array.from(group.kanji).forEach(function (kanji, i) {
-        var tile = grid.appendChild(el('button', '', kanji));
-        tile.type = 'button';
-        tile.title = group.meanings[i];
-        // One Tab stop per level; the arrow keys move inside it.
-        tile.tabIndex = i ? -1 : 0;
-        tiles[kanji] = tile;
-      });
-      grid.addEventListener('keydown', moveInGrid);
-    });
-    choice.addEventListener('click', function (e) {
-      var pick = e.target.closest('button');
-      if (pick) { wallLevel = pick.dataset.level; showLevel(section); }
-    });
-    section.addEventListener('click', function (e) {
-      var tile = e.target.closest('.home-wall-grid button');
-      if (!tile) return;
-      stopAt(tile);
-      openedTile = { tile: tile, top: tile.getBoundingClientRect().top };
-      openFrom(tile, 'kanji', function (item) { return item.kanji === tile.textContent; });
-    });
-    showLevel(section);
-    parts.wall.replaceChildren(section);
-  }
-  function showLevel(section) {
-    section.querySelectorAll('.home-wall-choice button').forEach(function (pick) { pick.setAttribute('aria-pressed', String(pick.dataset.level === wallLevel)); });
-    section.querySelectorAll('.home-wall-level').forEach(function (part) { part.classList.toggle('chosen', part.dataset.level === wallLevel); });
-  }
-  function stopAt(tile) {
-    tile.parentNode.querySelectorAll('[tabindex="0"]').forEach(function (other) { other.tabIndex = -1; });
-    tile.tabIndex = 0;
-  }
-  // Back from a kanji opened here, its tile is where it was, though the lists above may have grown.
-  function returnToTile() {
-    var from = openedTile;
-    openedTile = null;
-    // After workspace.js has restored the position of the page.
-    if (from) window.requestAnimationFrame(function () {
-      if (!onPage() || !from.tile.offsetParent) return;
-      window.scrollBy(0, from.tile.getBoundingClientRect().top - from.top);
-      from.tile.focus({ preventScroll: true });
-    });
-  }
-  function moveInGrid(e) {
-    if (e.ctrlKey || e.altKey || e.metaKey || e.shiftKey) return;
-    var all = Array.from(this.children), at = all.indexOf(e.target), columns = 1;
-    if (at === -1) return;
-    while (all[columns] && all[columns].offsetTop === all[0].offsetTop) columns++;
-    var to = { ArrowLeft: at - 1, ArrowRight: at + 1, ArrowUp: at - columns, ArrowDown: at + columns, Home: 0, End: all.length - 1 }[e.key];
-    if (to === undefined) return;
-    e.preventDefault();
-    if (!all[to]) return;
-    stopAt(all[to]);
-    all[to].focus();
-  }
-  // Lights the tiles of the opened kanji; those new since the last view do it visibly.
-  function renderWall() {
-    var before = lit;
-    if (!tiles) buildWall();
-    lit = {};
-    app.workspace.seenKanji().forEach(function (kanji) { if (tiles[kanji]) lit[kanji] = true; });
-    Object.keys(before || {}).forEach(function (kanji) { tiles[kanji].classList.remove('new'); });
-    Object.keys(lit).forEach(function (kanji) {
-      if (before && before[kanji]) return;
-      tiles[kanji].classList.add('lit');
-      if (before) tiles[kanji].classList.add('new');
-      tiles[kanji].title += ' · ' + tr('geöffnet');
-    });
-    var total = 0, all = 0;
-    parts.wall.querySelectorAll('.home-wall-level').forEach(function (part) {
-      var size = part.querySelector('.home-wall-grid').children.length, count = part.querySelectorAll('.lit').length;
-      total += count;
-      all += size;
-      part.querySelector('.home-wall-count').textContent = tr('{count} von {total}', { count: number(count), total: number(size) });
-    });
-    parts.wall.querySelector('.home-wall-total').textContent = tr('{count} von {total} geöffnet.', { count: number(total), total: number(all) });
-  }
 
   // --- Blocks ---
   // Reading and listening: a unit that was begun or the next one; and the last test.
@@ -293,17 +181,20 @@
     return section;
   }
 
+  // One row of large characters with their meaning (styles.css); the rest is on the entry.
   function recentBlock() {
     var stored = app.workspace.storedRecent();
     if (!stored.length) return null;
-    var section = block(tr('Zuletzt angesehen'), 'recent'), list = section.appendChild(el('ul', 'gs-list'));
+    var section = block(tr('Zuletzt angesehen'), 'recent');
+    section.classList.add('home-recent');
+    var clear = section.appendChild(el('button', 'gs-more', tr('Verlauf löschen')));
+    clear.type = 'button';
+    clear.addEventListener('click', function () { app.workspace.forgetRecent(); refresh(); document.getElementById('page-title').focus({ preventScroll: true }); });
+    var list = section.appendChild(el('ul', 'gs-list'));
     app.workspace.recent().forEach(function (entry) {
       list.appendChild(el('li')).appendChild(app.globalSearch.row(entry.name, entry.item, open));
     });
     if (stored.some(function (entry) { return pending[entry[0]]; })) section.appendChild(el('p', 'home-note', tr('Lädt…')));
-    var clear = section.appendChild(el('button', 'gs-more', tr('Verlauf löschen')));
-    clear.type = 'button';
-    clear.addEventListener('click', function () { app.workspace.forgetRecent(); refresh(); document.getElementById('page-title').focus({ preventScroll: true }); });
     return section;
   }
 
@@ -313,6 +204,7 @@
       .filter(function (group) { return group.ids.length; });
     if (!groups.length) return null;
     var section = block(tr('Lesezeichen'), 'bookmarks');
+    section.classList.add('home-bookmarks');
     groups.forEach(function (group) {
       var part = section.appendChild(el('section', 'gs-group'));
       var heading = part.appendChild(el('h3', 'gs-group-title', group.label + ' '));
@@ -344,26 +236,21 @@
   function exportData() {
     var stars = {};
     SECTIONS.forEach(function (section) { stars[section[0]] = getBookmarks(section[0]); });
-    return { app: FORMAT, version: VERSION, exported: new Date().toISOString(), stars: stars, recent: app.workspace.storedRecent(), seenKanji: app.workspace.seenKanji(),
+    return { app: FORMAT, version: VERSION, exported: new Date().toISOString(), stars: stars, recent: app.workspace.storedRecent(),
       comprehension: window.Comprehension.exportProgress(), tests: window.QuizModule.history() };
   }
-  // Adds what the file has and this browser lacks: { stars, recent, kanji, units, tests } counts what was
+  // Adds what the file has and this browser lacks: { stars, recent, units, tests } counts what was
   // added; null when the file is no backup of this app.
   function importData(data) {
     if (!data || typeof data !== 'object' || data.app !== FORMAT || data.version !== VERSION) return null;
-    var stars = data.stars && typeof data.stars === 'object' ? data.stars : {}, added = { stars: 0, recent: 0, kanji: 0, units: 0, tests: 0 };
+    var stars = data.stars && typeof data.stars === 'object' ? data.stars : {}, added = { stars: 0, recent: 0, units: 0, tests: 0 };
     SECTIONS.forEach(function (section) { added.stars += addBookmarks(section[0], stars[section[0]]); });
-    added.kanji = app.workspace.addSeenKanji(data.seenKanji);
     added.recent = app.workspace.importRecent(data.recent);
     added.units = window.Comprehension.importProgress(data.comprehension);
     added.tests = window.QuizModule.importHistory(data.tests);
     return added;
   }
-  function say(text) {
-    notice = text;
-    var status = host.querySelector('.home-status');
-    if (status) status.textContent = text;
-  }
+  function say(text) { document.getElementById('data-status').textContent = text; }
   function download() {
     var data = exportData(), name = 'nihongo-explorer-' + data.exported.slice(0, 10) + '.json';
     var link = document.createElement('a');
@@ -386,58 +273,39 @@
       var gains = [];
       if (added.stars) gains.push(tr('Lesezeichen') + ': ' + added.stars);
       if (added.recent) gains.push(tr('Zuletzt angesehen') + ': ' + added.recent);
-      if (added.kanji) gains.push(tr('Geöffnete Kanji') + ': ' + added.kanji);
       if (added.units) gains.push(tr('Lese- und Höreinheiten') + ': ' + added.units);
       if (added.tests) gains.push(tr('Tests') + ': ' + added.tests);
-      notice = gains.length ? tr('Hinzugefügt:') + ' ' + gains.join(' · ') : tr('Die Datei enthält nichts, was hier fehlt.');
-      load();
+      say(gains.length ? tr('Hinzugefügt:') + ' ' + gains.join(' · ') : tr('Die Datei enthält nichts, was hier fehlt.'));
+      if (onPage()) load();
       refresh();
     };
     reader.readAsText(file);
   }
-  function dataBlock() {
-    var section = block(tr('Deine Daten'), 'data');
-    section.classList.add('home-data');
-    section.appendChild(el('p', 'home-note', tr('Lesezeichen, zuletzt Angesehenes, geöffnete Kanji, Lese- und Hörfortschritt und Testergebnisse liegen nur in diesem Browser. Eine Datei nimmt sie auf ein anderes Gerät mit. Ein Import fügt hinzu und löscht nichts.')));
-    var actions = section.appendChild(el('div', 'home-actions'));
-    var save = actions.appendChild(el('button', 'btn', tr('Exportieren')));
-    save.type = 'button';
-    save.addEventListener('click', download);
-    var input = actions.appendChild(el('input'));
-    input.type = 'file';
-    input.accept = 'application/json,.json';
-    input.hidden = true;
-    input.setAttribute('aria-label', tr('Sicherungsdatei wählen'));
-    input.addEventListener('change', function () { if (input.files && input.files[0]) read(input.files[0]); input.value = ''; });
-    var pick = actions.appendChild(el('button', 'btn', tr('Importieren')));
-    pick.type = 'button';
-    pick.addEventListener('click', function () { input.click(); });
-    var status = section.appendChild(el('p', 'home-note home-status', notice));
-    status.setAttribute('role', 'status');
-    return section;
-  }
+  // In the menu "Mehr" (index.html), as it concerns every section.
+  var fileInput = document.getElementById('data-file');
+  document.getElementById('data-export').addEventListener('click', download);
+  document.getElementById('data-import').addEventListener('click', function () { fileInput.click(); });
+  fileInput.addEventListener('change', function () { if (fileInput.files && fileInput.files[0]) read(fileInput.files[0]); fileInput.value = ''; });
 
   // --- Page ---
   function render() {
-    renderData();
-    parts.lists.textContent = '';
-    var left = [practiceBlock(), recentBlock()].filter(Boolean), right = bookmarkBlock();
-    if (!left.length && !right) {
-      parts.lists.appendChild(el('p', 'home-empty', tr('Was du öffnest, mit einem Lesezeichen versiehst oder übst, erscheint auf dieser Seite.')));
-    } else {
+    renderDay();
+    host.textContent = '';
+    var recent = recentBlock(), practice = practiceBlock(), bookmarks = bookmarkBlock();
+    if (recent) host.appendChild(recent);
+    if (practice || bookmarks) {
       // Two columns on wide screens, when there is something for both.
-      var grid = parts.lists.appendChild(el('div', 'home-grid' + (left.length && right ? '' : ' home-single')));
-      if (left.length) { var first = grid.appendChild(el('div', 'home-column')); left.forEach(function (part) { first.appendChild(part); }); }
-      if (right) grid.appendChild(el('div', 'home-column')).appendChild(right);
+      var grid = host.appendChild(el('div', 'home-grid' + (practice && bookmarks ? '' : ' home-single')));
+      [practice, bookmarks].filter(Boolean).forEach(function (part) { grid.appendChild(part); });
+    } else if (!recent) {
+      host.appendChild(el('p', 'home-empty', tr('Was du öffnest, mit einem Lesezeichen versiehst oder übst, erscheint auf dieser Seite.')));
     }
-    parts.data.replaceChildren(dataBlock());
   }
   function show() {
     load();
     loadData();
     render();
     if (drawing) drawing.play();
-    returnToTile();
   }
   // The line under the page title, as every section has one.
   function count() {
