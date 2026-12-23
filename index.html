@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
   <link rel="preload" href="fonts/zen-kaku-500-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=e59a8dc7">
+  <link rel="stylesheet" href="styles.css?v=a93e5117">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Zum Inhalt springen</a>
@@ -283,6 +283,8 @@
       <!-- The start page's search field (styles.css shows it there only) -->
       <button type="button" class="global-search-trigger home-search" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span>Wort, Satz, Kanji, Grammatik, Bedeutung oder Lesung</span></button>
       </div>
+      <!-- The kanji of the day, on the start page only (start.js) -->
+      <section id="home-kanji" class="home-kanji" aria-labelledby="home-kanji-title"></section>
       <button type="button" id="random-btn" class="btn-icon" title="Zufälliger Eintrag" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h3.5c5 0 6 10 11 10H21M3 17h3.5c1.9 0 3.2-1.4 4.2-3.1M21 7h-3.5c-1.9 0-3.2 1.4-4.2 3.1M18 4l3 3-3 3M18 14l3 3-3 3"/></svg></button>
       </header>
       <div id="route-message" class="route-message hidden" role="status"></div>
@@ -718,9 +720,9 @@
   </div>
 
   <script src="storage.js?v=f2b9c49d"></script>
-  <script src="file-versions.js?v=6e0c6a19"></script>
+  <script src="file-versions.js?v=bf85f665"></script>
   <script src="i18n.js?v=90762d1b"></script>
-  <script src="i18n-en.js?v=4dd6242f"></script>
+  <script src="i18n-en.js?v=03d0d863"></script>
   <script src="en/manifest.js?v=ff8bd97f"></script>
   <script src="nihongo-migrate.js?v=8a8c27e7"></script>
   <script src="kana-data.js?v=ca40dd26"></script>
@@ -732,15 +734,15 @@
   <script src="vocab-verb-pairs.js?v=4a1437d8"></script>
   <script src="section.js?v=a2663aca"></script>
   <script src="kanji-readings.js?v=d95a224a"></script>
-  <script src="stroke-player.js?v=2b224792"></script>
+  <script src="stroke-player.js?v=9d5e6d89"></script>
   <script src="section-configs.js?v=1c22d9eb"></script>
   <script src="quiz.js?v=8a49f6b8"></script>
-  <script src="app.js?v=dece9ef5"></script>
+  <script src="app.js?v=6a3dd371"></script>
   <script src="sentence-lookup.js?v=56648504"></script>
   <script src="comprehension.js?v=46ea9192"></script>
-  <script src="workspace.js?v=c5177d16"></script>
+  <script src="workspace.js?v=195b1144"></script>
   <script src="global-search.js?v=f0fb2816"></script>
-  <script src="start.js?v=b3e4766a"></script>
+  <script src="start.js?v=879228e0"></script>
   <script src="kanji-parts.js?v=f985567d"></script>
 </body>
 </html>

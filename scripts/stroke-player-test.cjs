@@ -64,6 +64,20 @@ async function player() {
     assert.equal(visible().length, 9);
     assert.match(d.getElementById('stroke-credit').textContent, /^Stroke diagram: AnimCJK · Arphic Public License$/);
 
+    // The same drawing without controls, in any element (the start page).
+    const place = d.body.appendChild(d.createElement('div'));
+    const small = w.StrokePlayer.mount(place, '目');
+    assert.equal(place.textContent, '目', 'The character until the file is read');
+    const mounted = await small;
+    assert.equal(mounted.source, 'AnimCJK');
+    assert.equal(place.querySelectorAll('.stroke').length, 5);
+    mounted.play();
+    assert.equal([...place.querySelectorAll('.stroke')].filter(g => g.getAttribute('visibility') === 'visible').length, 5);
+    assert.equal(await w.StrokePlayer.mount(place, '〇'), null);
+    assert.equal(place.textContent, '〇', 'A kanji without a file stays a character');
+    assert.equal(d.querySelectorAll('#stroke-sheet .stroke').length, 9, 'The kanji page keeps its drawing');
+    place.remove();
+
     const lines = cards.find(card => parse(fs.readFileSync(fileOf(card.kanji), 'utf8')).source === 'KanjiVG');
     await open(w, lines.kanji);
     await until(() => d.querySelector('#stroke-sheet .stroke-svg.lines'), 'strokes of ' + lines.kanji);

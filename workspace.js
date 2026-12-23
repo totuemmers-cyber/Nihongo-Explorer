@@ -81,6 +81,23 @@
     if (added) window.NIHONGO_STORAGE.local.setJSON(RECENT_KEY, stored);
     return added;
   }
+  // --- Every kanji whose page was opened, for the wall on the start page (start.js) ---
+  // The history above is short and can be cleared; this list only grows. It starts with the kanji
+  // of the history, so that those opened before the wall existed count too.
+  var SEEN_KEY = 'nihongo-seen-kanji';
+  function oneKanji(value) { return typeof value === 'string' && /^(?:[㐀-鿿豈-﫿]|[\ud840-\ud87f][\udc00-\udfff])$/.test(value); }
+  function seenKanji() {
+    var stored = window.NIHONGO_STORAGE.local.getJSON(SEEN_KEY, null, Array.isArray);
+    if (stored) return stored.filter(oneKanji);
+    return storedRecent().filter(function (entry) { return entry[0] === 'kanji' && oneKanji(entry[1]); }).map(function (entry) { return entry[1]; });
+  }
+  // Adds kanji to the list, each once; returns how many were new.
+  function addSeenKanji(list) {
+    var seen = seenKanji(), count = seen.length;
+    (Array.isArray(list) ? list : []).forEach(function (kanji) { if (oneKanji(kanji) && seen.indexOf(kanji) === -1) seen.push(kanji); });
+    window.NIHONGO_STORAGE.local.setJSON(SEEN_KEY, seen);
+    return seen.length - count;
+  }
   // [{ name, item }] of the loaded sections; entries that no longer exist are left out.
   function recent() {
     return storedRecent().map(function (entry) {
@@ -279,6 +296,8 @@
     commit();
     // An entry opened on purpose: from a list, the search or a cross-reference. Restored views,
     // a tab's last entry and paging with the arrows are not lookups.
+    // The list of opened kanji first: it may still have to take over the history as it was.
+    if (sec.name === 'kanji') addSeenKanji([item.kanji]);
     if (!restoring && !options.noFocus && !options.paging) remember(sec, item);
   }
   function close(sec) {
@@ -620,7 +639,9 @@
     showCounterList: function () { if (counterView !== 'counters') setCounterView('counters', true); },
     searchRoute: searchRoute,
     recent: recent, openUnit: openUnit,
-    forgetRecent: function () { window.NIHONGO_STORAGE.local.setJSON(RECENT_KEY, []); },
+    seenKanji: seenKanji, addSeenKanji: addSeenKanji,
+    scrollOf: function (tab) { return savedScroll[tab] || 0; },
+    forgetRecent: function () { addSeenKanji([]); window.NIHONGO_STORAGE.local.setJSON(RECENT_KEY, []); },
     // For the start page and its backup file (start.js).
     storedRecent: storedRecent, importRecent: importRecent,
     find: function (name, id) { return sections[name] && sections[name].isLoaded ? findById(sections[name], id) : null; },
@@ -756,6 +777,9 @@
     }
     adaptDetail();
   });
+  // The app restores the position itself, with the view. The browser would do it a second time, with
+  // a position it noted when the view had already changed, and leave Back in the wrong place.
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   window.addEventListener('popstate', function (event) {
     if (location.hash === lastHash) return;
     // #search/<text> keeps the view; the global search opens the dialog (global-search.js).

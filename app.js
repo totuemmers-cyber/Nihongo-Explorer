@@ -15,6 +15,7 @@
     clearRadicalFilter: clearRadicalFilter,
     openRadicalInTab: openRadicalInTab,
     ensureSectionLoaded: ensureSectionLoaded,
+    loadScript: loadScript,
     ensureGrammarLessonsLoaded: ensureGrammarLessonsLoaded,
     ensureVocabDetailsLoaded: ensureVocabDetailsLoaded,
     vocabDetailsLoaded: false,
