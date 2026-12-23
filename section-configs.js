@@ -971,6 +971,10 @@ function kanjiSpelling(item) {
   if (kanji.test(word)) return word;
   return (item.aliases || []).filter(function (a) { return kanji.test(a); }).join('') || word;
 }
+// All written forms with kanji, the headword first.
+function kanjiSpellings(item) {
+  return [item.word || ''].concat(item.aliases || []).filter(function (form) { return /[\u3400-\u9fff\uf900-\ufaff]/.test(form); });
+}
 
 function getVocabularyByKanji(items) {
   if (kanjiVocabularyIndex.items === items) return kanjiVocabularyIndex.byKanji;
@@ -1150,8 +1154,36 @@ function renderVocabRelations(v, section) {
   }).catch(function () {});
 }
 
-var KANJI_VOCAB_PREVIEW = 12;
-// Links the example words to their vocabulary cards and lists further words written with the kanji.
+// Kanji cards by character, rebuilt when the kanji list changes.
+var kanjiCardIndex = { items: null, byKanji: null };
+function getKanjiCards(items) {
+  if (kanjiCardIndex.items !== items) {
+    var byKanji = Object.create(null);
+    items.forEach(function (item) { byKanji[item.kanji] = item; });
+    kanjiCardIndex = { items: items, byKanji: byKanji };
+  }
+  return kanjiCardIndex.byKanji;
+}
+
+// The meaning of each reading that is a word of its own (あ.げる: 上げる "heben"), from that word's card.
+// A verb says whether it is transitive: 開 has あ.ける and あ.く, both "öffnen".
+function renderReadingMeanings(k, words) {
+  [['detail-kun', k.kun], ['detail-on', k.on]].forEach(function (list) {
+    document.querySelectorAll('#' + list[0] + ' .reading-item').forEach(function (row, index) {
+      var word = window.KanjiReadings.wordOf(k, list[1][index], words, kanjiSpellings);
+      var target = row.querySelector('.reading-meaning');
+      target.textContent = word ? String(word.meaning || '').split(';')[0] : '';
+      if (word && VOCAB_TRANSITIVITY_LABELS[word.transitivity]) {
+        appendElement(target, 'span', 'reading-grammar', ' · ' + tr(VOCAB_TRANSITIVITY_LABELS[word.transitivity]));
+      }
+      target.classList.toggle('hidden', !word);
+    });
+  });
+}
+
+var KANJI_VOCAB_PREVIEW = 3; // words shown per reading
+// Links the example words to their vocabulary cards and lists further words written with the kanji,
+// grouped by the reading they use (kanji-readings.js).
 function renderKanjiVocabulary(k, section) {
   var wrapper = document.getElementById('detail-vocab-section');
   var list = document.getElementById('detail-vocab');
@@ -1176,6 +1208,7 @@ function renderKanjiVocabulary(k, section) {
     return;
   }
   var words = getVocabularyByKanji(vocab.allItems)[k.kanji] || [];
+  renderReadingMeanings(k, words);
   var linked = Object.create(null);
   document.querySelectorAll('#detail-examples .example-item').forEach(function (row, index) {
     var example = (k.examples || [])[index];
@@ -1193,18 +1226,17 @@ function renderKanjiVocabulary(k, section) {
   var rest = words.filter(function (v) { return !linked[v.id]; });
   if (!rest.length) { wrapper.classList.add('hidden'); return; }
   heading.textContent = tr('Weitere Wörter mit {kanji} ({count})', { kanji: k.kanji, count: rest.length });
-  function add(v) { return appendVocabLink(list, v, v.level); }
-  rest.slice(0, KANJI_VOCAB_PREVIEW).forEach(add);
-  if (rest.length > KANJI_VOCAB_PREVIEW) {
-    var more = appendElement(list, 'button', 'btn btn-pill', tr('Alle {count} Wörter anzeigen', { count: rest.length }));
-    more.type = 'button';
-    more.addEventListener('click', function () {
-      more.remove();
-      var first = null;
-      rest.slice(KANJI_VOCAB_PREVIEW).forEach(function (v) { var tag = add(v); if (!first) first = tag; });
-      if (first) first.focus();
-    });
-  }
+  window.KanjiReadings.group(k, rest, getKanjiCards(section.allItems), kanjiSpellings).forEach(function (group) {
+    var block = appendElement(list, 'div', 'reading-group');
+    var title = appendElement(block, 'h4', 'reading-group-title');
+    if (group.reading) {
+      appendElement(title, 'span', 'kana', group.reading.kana).lang = 'ja';
+      appendElement(title, 'span', 'romaji', group.reading.romaji);
+    } else appendElement(title, 'span', '', tr('Andere Lesungen'));
+    appendElement(title, 'span', 'reading-group-count', String(group.words.length));
+    var chips = appendElement(block, 'div', 'component-list');
+    appendLimited(chips, group.words, KANJI_VOCAB_PREVIEW, function (v) { return appendVocabLink(chips, v, v.level); });
+  });
 }
 
 // ==========================================
@@ -1345,7 +1377,9 @@ SECTION_CONFIGS.kanji = {
       container.innerHTML = readings.map(function (r) {
         return '<div class="reading-item ' + cls + '">' +
           '<div class="reading-text"><span class="kana">' + r.kana +
-          '</span><span class="romaji">' + r.romaji + '</span></div>' +
+          '</span><span class="romaji">' + r.romaji + '</span>' +
+          '<span class="reading-meaning hidden"></span>' +
+          (r.rare ? '<span class="reading-note">' + tr('nur in wenigen Wörtern') + '</span>' : '') + '</div>' +
           '<button class="btn btn-icon btn-speak btn-speak-sm" title="' + tr('Aussprache') + '" data-kana="' + r.kana + '">' + speakSvg + '</button></div>';
       }).join('');
       container.querySelectorAll('.btn-speak').forEach(function (btn) {

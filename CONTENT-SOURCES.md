@@ -483,6 +483,27 @@ among KANJIDIC2's counts (15, 17), as the 辶 variant differs. The English follo
 `i18n/en/kanji.json`. The app now has 2,836 kanji cards. The review also corrected the kun reading
 of 若 to も.しくは.
 
+**Readings the vocabulary uses — 23 December 2026.** The cards named only some of a kanji's readings: 上
+lacked あ.げる, 開 lacked あ.く, 家 lacked うち. Every word of the app was laid over its kanji's readings
+(`kanji-readings.js`), and KANJIDIC2 and the official table of common-use kanji (常用漢字表, Cabinet notice
+no. 2 of 30 November 2010, [PDF of the Agency for Cultural Affairs](https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/joyokanjihyo_20101130.pdf))
+named the ones missing. `scripts/kanji-additions/2026-12-readings.json` adds 316 readings to 241 cards:
+
+- 237 are in the official table, checked against the PDF. 25 of these it marks as special or of very narrow
+  use and only N2 or N1 words here have them (出 スイ in 出納); their cards say "nur in wenigen Wörtern".
+- 79 are only in KANJIDIC2 and were chosen one by one because a headword is written with them (家 うち,
+  空 す.く, 寿 ス). Rare ones stay out, for example 生 な.る and 給 たま.う (`leftOut` in the file).
+
+The file also corrects stored readings: the dot before the okurigana was missing or misplaced in the kana or the
+romaji of 322 (焼 やく → や.く), and 7 were no kun readings (化 か.わる, 椅 いす, and on readings entered a second time: 宅, 鉄, 呆, 柵, 蝶). One
+author, no independent second review. `node scripts/add-kanji-readings.cjs --list=… [--check]` applies it. A
+new reading never becomes the first on a card that had one, because the quiz asks for the first.
+
+The card shows the meaning of a reading that is a word of its own, taken from that word's card (with
+"transitiv" or "intransitiv" for a verb), and lists
+further words by reading. 2.4% of the pairs of word and kanji have no reading, nearly all because the word
+is read as a whole (今日 きょう); they stand under "Andere Lesungen". `npm run test:kanji-readings` checks this.
+
 `npm run audit:content` asserts complete Jōyō coverage, stroke counts that match
 each diagram, and KANJIDIC2-attested counts for Jōyō entries.
 

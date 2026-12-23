@@ -122,19 +122,37 @@ async function run() {
     assert.equal(exampleLinks.length + d.querySelectorAll('#detail-examples .example-item:not(.example-link)').length, sec.selectedItem.examples.length);
     assert(d.getElementById('detail-vocab-heading').textContent.startsWith('Weitere Wörter mit 水 ('));
     const firstWords = d.querySelectorAll('#detail-vocab .kanji-vocab-link');
-    assert(firstWords.length > 0 && firstWords.length <= 12);
     assert([...firstWords].every(b => b.querySelector('.kanji-vocab-word').textContent.includes('水')));
-    const expand = [...d.querySelectorAll('#detail-vocab button')].find(b => b.textContent.startsWith('Alle '));
-    if (expand) {
-      expand.click();
-      assert.equal(d.querySelectorAll('#detail-vocab .kanji-vocab-link').length, Number(/\((\d+)\)/.exec(d.getElementById('detail-vocab-heading').textContent)[1]));
-      assert(d.activeElement.matches('.kanji-vocab-link'), 'Expanding moves focus to the first added word');
+    // They are grouped by the reading they use, a few per reading; every group can be opened.
+    const readingGroups = [...d.querySelectorAll('#detail-vocab .reading-group')];
+    const groupNames = readingGroups.map(g => (g.querySelector('.reading-group-title .kana') || g.querySelector('.reading-group-title')).textContent);
+    assert.deepEqual(groupNames.slice(0, 2), ['みず', 'スイ']);
+    for (const group of readingGroups) {
+      const count = Number(group.querySelector('.reading-group-count').textContent);
+      assert(group.querySelectorAll('.kanji-vocab-link').length <= Math.min(count, 5));
+      const expand = [...group.querySelectorAll('button')].find(b => b.textContent.startsWith('Alle '));
+      if (expand) {
+        expand.click();
+        assert(d.activeElement.matches('.kanji-vocab-link') && group.contains(d.activeElement), 'Expanding moves focus to the first added word');
+      }
+      assert.equal(group.querySelectorAll('.kanji-vocab-link').length, count);
     }
+    assert.equal(d.querySelectorAll('#detail-vocab .kanji-vocab-link').length, Number(/\((\d+)\)/.exec(d.getElementById('detail-vocab-heading').textContent)[1]));
+    // A reading that is a word of its own shows that word's meaning; みず is 水.
+    const firstReading = d.querySelector('#detail-kun .reading-item');
+    assert.equal(firstReading.querySelector('.kana').textContent, 'みず');
+    assert.equal(firstReading.querySelector('.reading-meaning').textContent, vocab.allItems.find(v => v.word === '水' && v.reading === 'みず').meaning.split(';')[0]);
     const exampleWord = exampleLinks[0].querySelector('.example-word').textContent;
     exampleLinks[0].click();
     await until(() => app.activeTab === 'vocab' && vocab.isOverlayOpen() && vocab.selectedItem.word === exampleWord, 'Kanji example opens its vocabulary card');
     vocab.dom.overlay.querySelector('.detail-back').click();
     await until(() => app.activeTab === 'kanji' && sec.isOverlayOpen() && sec.selectedItem.kanji === '水', 'vocabulary card returns to the Kanji page');
+    // Verbs that differ only in transitivity say so.
+    await app.workspace.openRelated('kanji', item => item.kanji === '開');
+    const verbs = Object.fromEntries([...d.querySelectorAll('#detail-kun .reading-item')].map(row => [row.querySelector('.kana').textContent, (row.querySelector('.reading-grammar') || {}).textContent]));
+    assert.deepEqual([verbs['あ.ける'], verbs['あ.く']], [' · transitiv', ' · intransitiv']);
+    sec.dom.overlay.querySelector('.detail-back').click();
+    await until(() => sec.isOverlayOpen() && sec.selectedItem.kanji === '水' && d.querySelector('#detail-vocab .kanji-vocab-link'), 'Back from another Kanji page');
     d.querySelector('#detail-vocab .kanji-vocab-link').click();
     await until(() => app.activeTab === 'vocab' && vocab.isOverlayOpen() && vocab.selectedItem.word.includes('水'), 'listed word opens its vocabulary card');
     w.history.back();
