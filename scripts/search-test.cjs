@@ -373,6 +373,12 @@ async function lookup() {
     // A grammar pattern across the parts is named: しなければ + ならない is "must".
     await s.search('しなければならない');
     assert.deepEqual([...s.group('breakdown').querySelectorAll('.gs-list')[1].querySelectorAll('.gs-main')].map(el => el.textContent), ['～なければならない']);
+    // Words in Latin letters are words of the sentence and stay as typed; of the words that sound
+    // the same, the one that fits comes first.
+    await s.search('PDFを3Dプリンターで印刷する');
+    assert.deepEqual([...s.group('breakdown').querySelectorAll('.gs-token')].map(b => b.textContent), ['PDF', 'を', '3D', 'プリンター', 'で', '印刷する']);
+    await s.search('汗をかいた');
+    assert.deepEqual([...s.group('breakdown').querySelectorAll('.gs-result .gs-main')].map(el => el.textContent).slice(0, 4), ['汗', 'を', '掻く', '書く']);
     await s.search('昨日は雨が降っていました。');
     const parts = s.group('breakdown');
     assert(parts, 'Sentence breakdown');

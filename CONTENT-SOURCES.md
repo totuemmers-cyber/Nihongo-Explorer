@@ -244,7 +244,7 @@ limited a card to its old sense ("bedeutet hier …") now name the others. The e
 batches `238-meanings-*`); each cites the JMdict entry and sense numbers. The English meaning
 follows in `i18n/en/vocab.json`.
 
-**Two snapshots.** The spellings and labels of the 250 cards of batch 243 come from the JMdict of
+**Two snapshots.** The spellings and labels of the 656 cards of batches 243 and 244 come from the JMdict of
 22 December 2026, all others still from that of 5 September (`source` and `source.additions` in both files).
 A full rebuild with the newer file would have changed 63 rows of existing cards and dropped 5, some for the
 worse (働く, 生きる and 付き合う lose "intransitive", because JMdict now tags them both ways). Until those are
@@ -310,11 +310,11 @@ that only find a card and are not shown on it. The files' dates and hashes are i
   CC BY-SA 4.0 or LGPL). A thesaurus group counts when it holds two of the card's meanings, or one
   that is in no other group. JMdict's German glosses are **not** used: they are WaDoku's, whose
   licence is more restrictive than CC BY-SA.
-- **By hand**: `scripts/vocabulary-synonyms/curated.json`, 136 cards, mostly the adjective or verb
+- **By hand**: `scripts/vocabulary-synonyms/curated.json`, 137 cards, mostly the adjective or verb
   to a noun card ("schwanger" 妊娠, "to iron" アイロン).
 
 `synonyms.json` and the `searchMeanings` built from it are under CC BY-SA 4.0 like their sources.
-14,679 cards carry 38,585 German and 44,281 English words. The sources are broad, so some German
+15,079 cards carry 38,993 German and 45,137 English words. The sources are broad, so some German
 words fit their card only loosely (冷蔵庫 "Kühler"); the ranking keeps them low.
 
 **Ranking.** A similar meaning typed in full scores 850, less 10 for each list before it: below
@@ -524,8 +524,32 @@ measurements over the 48,000 example sentences and the reading passages (50,034 
 MeCab with UniDic (unidic-lite 1.0.8) served only for measuring; nothing of it is in the app. It is a yardstick, not
 the truth: it counts うち (家, 内) or とる (取る, 撮る) as wrong where the card shown is another of the same reading.
 For the last row about 11,900 places were tried with the cards of N3 to N1 words taken away. 103 places that were
-right before are not any more. Words in Latin letters link to their card (ATM, SNS, Wi-Fi, also ＳＮＳ and WiFi);
-those without a card (PDF, AI) stay plain text. `npm run test:lookup` holds the cases.
+right before are not any more. Words in Latin letters link to their card (ATM, PDF, 3D, Wi-Fi, also ＳＮＳ and WiFi);
+those without a card (CMOS) stay plain text. Seven cards in katakana also carry their Latin spelling (`LATIN_FORMS` in
+`scripts/build-vocabulary-spellings.cjs`: FAX, Gパン, BBQ …). `npm run test:lookup` holds the cases.
+
+**Words that sound the same.** Written in kana, かいた may be 書く, 掻く, 描く or 欠く. The split only finds the word;
+`sameSound` in the same file then puts the card first that fits the text around it: the level, the grammar (を before a
+verb that takes no object) and `same-sound-data.js`, a table made for this app: 255 words that are more common than their level says and
+372 with what they go with (汗を → 掻く, 駅に → 着く). Cards headed in kana (よう, ある, みたい) keep the first place
+unless the text clearly speaks for another. The table was written by one author, without a second reviewer, by going
+through the wrong answers on example sentences: those of the app and one part of a sample from
+[Tatoeba](https://tatoeba.org). No Tatoeba sentence is in the app or in the table.
+
+Measured on sentences in which one word in kanji was rewritten in kana, so that the right card is known:
+
+| right card first | before | after |
+|---|---|---|
+| Tatoeba, part used while writing (43,603 words) | 67.4% | 82.6% |
+| Tatoeba, part kept aside (43,896 words) | 67.6% | 82.2% |
+| the app's own sentences (62,847 words) | 66.5% | 80.1% |
+
+In 8 to 10% of the cases the sentence is cut at another place, so the card cannot be found. First or among the "other
+words it may be", the right card is there in 88% of the part kept aside (before: 71%). The test is harder than real
+text, which writes most of these words in kanji. Of the 44,062 words the app's sentences do write in kana, the first
+card changed for 692; MeCab names the new card for 405 of them, the old one for 78 and neither for the rest. What
+remains wrong is mostly what the words next to it do not settle: 物 or 者, 言った or 行った after "to", 機会 or 機械. The
+table loads with the vocabulary, not at the start; without it the words stay in the order of their levels.
 
 ## Content review — 23 September 2026
 

@@ -314,6 +314,8 @@
       // scripts/build-vocab-runtime.cjs bakes the sources through the normalization and mergeVocabSources
       // above, so the tab loads only the list fields; examples and notes follow in the background.
       scripts: ['vocab-runtime.js'],
+      // Which of the words that sound the same is meant (japanese-lookup.js).
+      optional: ['same-sound-data.js'],
       message: 'Lade Vokabel-Daten...',
       error: 'Fehler beim Laden von Vokabel-Daten.',
       hydrate: function (options) {

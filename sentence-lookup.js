@@ -32,6 +32,7 @@
   var USED_KEY = 'nihongo-word-lookup';
   var HIRAGANA = /[ぁ-ゖー]/, KANJI = /[㐀-䶿一-鿿豈-﫿々〆]/;
   var JAPANESE_RUN = /[぀-ヿ㐀-䶿一-鿿豈-﫿々〆]+/;
+  var SENTENCE_END = /[。！？!?\n]/;
   var MAX_TAIL = 10;
   var states = new WeakMap();
 
@@ -66,16 +67,17 @@
   function sentences(text) {
     var list = [], start = 0;
     for (var i = 0; i < text.length; i++) {
-      if ('。！？!?\n'.indexOf(text.charAt(i)) !== -1 || i - start + 1 >= lookup.MAX_TEXT) { list.push(text.slice(start, i + 1)); start = i + 1; }
+      if (SENTENCE_END.test(text.charAt(i)) || i - start + 1 >= lookup.MAX_TEXT) { list.push(text.slice(start, i + 1)); start = i + 1; }
     }
     if (start < text.length) list.push(text.slice(start));
     return list;
   }
-  // before: the character in front of a text that continues a sentence.
-  function split(text, data, before) {
+  // before, after: what stands in front of a text that continues a sentence, and behind one that goes on.
+  function split(text, data, before, after) {
     var list = [], at = 0;
-    sentences(text).forEach(function (sentence, n) {
-      lookup.segment(sentence, n || !before ? data : Object.assign({ before: before }, data)).forEach(function (token) {
+    sentences(text).forEach(function (sentence, n, all) {
+      var around = { before: n ? '' : before || '', after: n < all.length - 1 ? '' : after || '' };
+      lookup.segment(sentence, Object.assign(around, data)).forEach(function (token) {
         token.start = at;
         at += token.text.length;
         list.push(token);
@@ -115,7 +117,7 @@
     var list = [], at = 0, ids = vocabById(data.vocab);
     function between(to) {
       if (to <= at) return;
-      split(text.slice(at, to), data, text.charAt(at - 1)).forEach(function (token) { token.start += at; list.push(token); });
+      split(text.slice(at, to), data, text.slice(0, at).split(SENTENCE_END).pop(), text.slice(to).split(SENTENCE_END)[0]).forEach(function (token) { token.start += at; list.push(token); });
       at = to;
     }
     anchors.spans.forEach(function (span, n) {

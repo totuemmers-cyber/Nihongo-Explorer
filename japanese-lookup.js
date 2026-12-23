@@ -10,6 +10,8 @@
      What the dictionary does not have is marked, not guessed: unknown words (推し, やばい,
      マジ) and probable names before an honorific (田中さん).
      A word in Latin letters is one when it has a card (ATM, Wi-Fi); other Latin text stays text.
+     Of words that sound the same, the one that fits the text around it comes first: 汗をかいた is
+     掻く, 手紙をかいた 書く (sameSound, with same-sound-data.js).
    - grammarIn(text, tokens, grammar): the grammar patterns a split sentence uses
      (しなければならない → ～なければならない).
    - romanize(kana) and romajiToKana(romaji): for search aliases and romaji input.
@@ -835,6 +837,128 @@
     return TIER_COST[match.tier] + affix + perLevel * Math.min(levelRank(match.item), 5) + 0.02 * match.reasons.length + (match.stem ? 0.45 : 0);
   }
 
+  // --- Words that sound the same ---
+  // Written in kana, かいた is 書く, 掻く, 描く or 欠く. The split only finds the word; which card comes
+  // first is decided afterwards from the text around it (sameSound), with same-sound-data.js.
+  // How well a card fits, lower is better: a rarer level costs more, a common word less, and so does
+  // what the grammar around it speaks against. The numbers were set on one half of the test
+  // sentences and checked on the other (CONTENT-SOURCES.md); the result hardly depends on them.
+  var FIT = {
+    LEVEL: 0.25, USUAL: -0.3,
+    KANA_HEAD: -1, KANA_VERB: -0.5, AFFIX: -0.8, // cards headed in kana are written that way: みたい is not 見たい
+    INFLECTED: 0.15, BESIDE_EXACT: 0.15, // 急に, 痛み have cards of their own beside 急, 痛む
+    STEM: 0.5, POLITE_STEM: -0.8,     // a bare verb stem; お持ちします
+    INTRANSITIVE_POTENTIAL: 0.3,
+    BEFORE_WO: 1.5, BEFORE_PARTICLE: 0.7, BEFORE_GA: 0.2, // a verb in front of を, は, が
+    AFTER_DEMONSTRATIVE: 1.5, AFTER_NO: 0.6, // ... after この, after の or な
+    NOUN_AFTER_WO: 1, NOUN_BEFORE_KANA: 0.6,
+    INTRANSITIVE_WO: 0.8, TRANSITIVE_GA: 0.15,
+    COMPANY: -1.6, FOLLOWED: -1.28, VERB_FOLLOWED: -0.8, FORM: -0.4, NEVER: 1.5
+  };
+  // Forms that make a reading less likely: いれる is 入れる before "can be there" (potential of いる),
+  // いぬ the dog before an old negative of いる.
+  var UNLIKELY = { potential: 0.5, potentialPassive: 0.3, passive: 0.3, causative: 0.5, causativePassive: 0.4, imperative: 1,
+    '～がる': 0.8, noun: 0.3, '～ず': 0.6, '～くする': 0.8, '～すぎる': 0.3 };
+  // Intransitive verbs that take を all the same: 道を通る.
+  var WITH_WO = ['通る', '歩く', '渡る', '飛ぶ', '出る', '降りる', '下りる', '曲がる', '過ぎる', '越える', '走る', '離れる', '登る', '上る',
+    '回る', '発つ', '下る', '行く', '帰る', '向く', '笑う', '喜ぶ'];
+  // Within this distance of the best card, others are offered as "other words it may be".
+  var ALSO = 0.8;
+  // Characters looked at on either side.
+  var CONTEXT = 16;
+
+  // same-sound-data.js, its lines as patterns: { usual: Set, rules: Map }; null while it is not loaded.
+  var soundCache = null;
+  function sameSoundData() {
+    if (soundCache || !window.SAME_SOUND_DATA) return soundCache;
+    var company = window.SAME_SOUND_DATA.company, rules = new Map();
+    var particles = { 'を': '[をもはが]', 'が': '[がもはの]', 'に': '(?:に|へ)[もはの]?', 'で': 'で[はも]?', 'と': 'と[はも]?', 'から': 'から' };
+    Object.keys(company).forEach(function (word) {
+      var rule = { before: [], after: [], form: [], only: null, never: null };
+      company[word].forEach(function (line) {
+        var at = line.indexOf(' '), kind = line.slice(0, at), rest = line.slice(at + 1);
+        if (kind === '<') rule.before.push(new RegExp(rest));
+        else if (kind === '>') rule.after.push(new RegExp('^(?:' + rest + ')'));
+        else if (kind === '=') rule.form.push(new RegExp(rest));
+        else if (kind === '!') rule.only = new RegExp(rest);
+        else if (kind === '-') rule.never = new RegExp(rest);
+        else {
+          // A few kana may stand between: 汗をたくさんかいた.
+          var nouns = rest.split(' ');
+          rule.before.push(new RegExp('(?:' + nouns.join('|') + ')' + particles[kind] + '[^、。「」をがに]{0,5}$'));
+          if (kind !== 'に') rule.after.push(new RegExp('^(?:' + nouns.filter(function (noun) { return noun.length > 1 || KANJI.test(noun); }).join('|') + ')'));
+        }
+      });
+      rules.set(word, rule);
+    });
+    soundCache = { usual: new Set(window.SAME_SOUND_DATA.usual), rules: rules };
+    return soundCache;
+  }
+  // The cards a word in kana may be, best first: those that fit the text around it before the
+  // others. kept: what the split found; it stays first when no other card fits better.
+  function sameSound(text, before, after, vocab, kept) {
+    var sounds = sameSoundData();
+    if (!sounds) return kept;
+    var list = vocabularyMatches(text, vocab).filter(function (m) { return !m.spelling && (!/[〜～~]/.test(m.item.word) || m.item === kept[0].item); });
+    if (list.length < 2) return kept;
+    var kinds = vocabularyIndex(vocab).kinds, last = before.slice(-1);
+    var exact = list.some(function (m) { return !m.reasons.length && m.tier !== 4 && !m.stem; });
+    // A card headed by this very text in kana (いやらしい) goes before a form of another (いや + らしい).
+    var kanaHead = list.some(function (m) { return m.tier === 1 && !m.alias && !KANJI.test(m.item.word); });
+    var particle = /^(?:は(?!じ)|も(?![のうらっ]))/.test(after), te = /[てで]$/.test(text);
+    // 泣き続ける, 会いに来る: a bare stem that something is joined to.
+    var joined = /^(?:、|続|つづ|始|はじ|終|過|すぎ|出|直|合|込|切|きれ|きら|なが|なさ|に(?:行|い[くきっ]|来|き))/.test(after);
+    var polite = /[おご]$/.test(before) && /^(?:し|に|くだ|下さ|いた|頂|でき|申)/.test(after);
+    function some(patterns, part) { return patterns.some(function (pattern) { return pattern.test(part); }); }
+    function has(m, reason) { return m.reasons.indexOf(reason) !== -1; }
+    function fit(m) {
+      var item = m.item, intransitive = item.transitivity === 'i', inKana = !KANJI.test(item.word);
+      if (/[〜～~]/.test(item.word)) return FIT.AFFIX;
+      var noun = !m.reasons.length && (item.type === 'Nomen' || m.stem || (kinds.get(item).vs && !/する$/.test(item.word)));
+      var verb = !noun && (item.type === 'Verb' || m.reasons.length > 0), stem = verb && !m.reasons.length && m.tier === 4;
+      var level = FIT.LEVEL * Math.min(levelRank(item), 5), cost;
+      if (inKana && m.tier === 1 && !m.alias) cost = FIT.KANA_HEAD + level;
+      else {
+        cost = sounds.usual.has(item.word) || sounds.usual.has(item.word + '|' + item.reading) ? FIT.USUAL : level;
+        if (inKana && m.tier <= 2 && !kanaHead && !m.reasons.some(function (reason) { return UNLIKELY[reason]; })) cost += FIT.KANA_VERB;
+      }
+      if (m.alias) cost += 0.1;
+      if (m.stem) cost += 0.3;
+      if (item.type === 'Partikel') cost += 0.5;
+      m.reasons.forEach(function (reason) { cost += UNLIKELY[reason] || 0; });
+      if (/[ぬん]$/.test(text) && has(m, 'negative')) cost += 1;
+      if (intransitive && has(m, 'potential')) cost += FIT.INTRANSITIVE_POTENTIAL;
+      if (stem) cost += polite ? FIT.POLITE_STEM : joined ? 0 : FIT.STEM;
+      else if (m.tier === 4) cost += FIT.INFLECTED;
+      if (exact && (m.tier === 4 || m.reasons.length)) cost += FIT.BESIDE_EXACT;
+      if (verb) {
+        if (after.charAt(0) === 'を') cost += FIT.BEFORE_WO;
+        else if (te ? /^(?:[がにと]|の(?!は))/.test(after) : particle && !(stem && joined)) cost += FIT.BEFORE_PARTICLE;
+        else if (/^[がの]/.test(after)) cost += stem ? FIT.BEFORE_PARTICLE : FIT.BEFORE_GA;
+        if (/(?:この|その|あの|どの|こんな|そんな)$/.test(before)) cost += FIT.AFTER_DEMONSTRATIVE;
+        else if (/[^んる]の$|[^んい]な$/.test(before)) cost += FIT.AFTER_NO;
+      }
+      if (noun) {
+        if (last === 'を' && after.charAt(0) !== 'に') cost += FIT.NOUN_AFTER_WO;
+        if (/^[ぁ-ゖ]/.test(after) && !/^(?:[がはをもにへとのやかで]|だ|から|まで|より|じゃ|さ|し|す|ね|よ|な|って|くらい|ぐらい|ほど|しか|ばかり)/.test(after)) cost += FIT.NOUN_BEFORE_KANA;
+      }
+      if (last === 'を' && intransitive && WITH_WO.indexOf(item.word) === -1) cost += FIT.INTRANSITIVE_WO;
+      if (last === 'が' && item.transitivity === 't') cost += FIT.TRANSITIVE_GA;
+      [sounds.rules.get(item.word), sounds.rules.get(item.word + '|' + item.reading)].forEach(function (rule) {
+        if (!rule || (rule.only && !rule.only.test(text))) return;
+        if (rule.never && rule.never.test(text)) { cost += FIT.NEVER; return; }
+        if (some(rule.form, text)) cost += FIT.FORM;
+        if (some(rule.before, before)) cost += FIT.COMPANY / (m.reasons.some(function (r) { return /potential|causative/i.test(r); }) ? 2 : 1);
+        if (some(rule.after, after)) cost += item.type === 'Verb' ? FIT.VERB_FOLLOWED : FIT.FOLLOWED;
+      });
+      return cost;
+    }
+    // Equals stay in the order of vocabularyMatches; the card found by the split needs a little less.
+    var ranked = list.map(function (m, n) { return { m: m, n: n, cost: fit(m) - (m.item === kept[0].item ? 0.05 : 0) }; })
+      .sort(function (a, b) { return a.cost - b.cost || a.n - b.n; });
+    return ranked.filter(function (r) { return r.cost <= ranked[0].cost + ALSO; }).slice(0, 3).map(function (r) { return r.m; });
+  }
+
   // A number with its counter (三本, 300円, 十一人, 九時半, 第三課) is one part, read as a whole and
   // linked to the counter; a word of that spelling (一人, 十分 "enough") is offered as well, first.
   // A number of two or more characters without a counter (三百, 二十五) is a part of its own with
@@ -925,9 +1049,9 @@
   // 'unknown' | 'name' | 'text', matches, item }. A vocabulary token carries its best match and up
   // to two near alternatives; a counter token its counter (item), value and reading, and the words
   // of the same spelling (matches); a number token its value and reading. sources.counters (the
-  // counters of counters-data.js) is optional. sources.before is the character in front of a text
-  // that is a piece of a longer one (sentence-lookup.js splits the text between linked words): after
-  // 本, を is the particle although the piece starts with it.
+  // counters of counters-data.js) is optional. sources.before and sources.after are what stands around
+  // a text that is a piece of a longer one (sentence-lookup.js splits the text between linked words):
+  // after 本, を is the particle although the piece starts with it.
   function segment(text, sources) {
     sources = sources || {};
     text = String(text || '').slice(0, MAX_TEXT);
@@ -1023,7 +1147,7 @@
       var base = best[i].cost, ch = text.charAt(i);
       if (sources.counters && (NUMERAL.test(ch) || ch === '第' || ch === '何')) numberParts(text, i, sources, words, relax, base);
       var before = i > 0 ? text.charAt(i - 1) : lead;
-      if (LATIN.test(ch) && !LATIN_WORD.test(before)) {
+      if (LATIN_WORD.test(ch) && !LATIN_WORD.test(before)) {
         // The longest word of the vocabulary that starts here and does not stop inside a Latin word.
         var latin = latinIndex(vocab);
         for (var size = Math.min(latin.longest + 1, n - i); size >= 1; size--) {
@@ -1121,6 +1245,15 @@
       if (piece.kind === 'text' && first && first.kind === 'text') first.text = piece.text + first.text;
       else tokens.unshift(piece);
     }
+    // Which of the words that sound the same a word in kana is, from the text on both sides.
+    var left = String(sources.before || ''), whole = left + text + String(sources.after || ''), from = left.length;
+    tokens.forEach(function (token) {
+      var to = from + token.text.length;
+      if (token.kind === 'vocab' && token.text.length > 1 && HIRAGANA_ONLY.test(token.text)) {
+        token.matches = sameSound(token.text, whole.slice(Math.max(0, from - CONTEXT), from), whole.slice(to, to + CONTEXT), vocab, token.matches);
+      }
+      from = to;
+    });
     return tokens;
   }
 

@@ -17,7 +17,7 @@ function data() {
   context.tr = text => text;
   context.app = { sections: {} };
   for (const file of ['conjugation.js', 'vocab-runtime.js', 'vocab-runtime-details.js', 'grammar-data.js', 'grammar-n2.js', 'grammar-n1.js', 'keigo-data.js',
-    'kanji-data.js', 'kanji-n1.js', 'counters-data.js', 'comprehension-data.js', 'comprehension-links.js', 'japanese-lookup.js', 'sentence-lookup.js']) {
+    'kanji-data.js', 'kanji-n1.js', 'counters-data.js', 'comprehension-data.js', 'comprehension-links.js', 'same-sound-data.js', 'japanese-lookup.js', 'sentence-lookup.js']) {
     vm.runInNewContext(fs.readFileSync(path.join(ROOT, file), 'utf8'), context, { filename: file });
   }
   const sources = { vocab: context.VOCAB_RUNTIME.items, grammar: context.GRAMMAR_DATA, kanji: [...context.KANJI_DATA, ...context.KANJI_N1_DATA],

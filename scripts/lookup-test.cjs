@@ -11,7 +11,7 @@ const ROOT = path.resolve(__dirname, '..');
 const context = { console };
 context.window = context;
 for (const file of ['conjugation.js', 'vocab-runtime.js', 'grammar-data.js', 'grammar-n2.js', 'grammar-n1.js', 'keigo-data.js',
-  'kanji-data.js', 'kanji-n1.js', 'counters-data.js', 'japanese-lookup.js']) {
+  'kanji-data.js', 'kanji-n1.js', 'counters-data.js', 'same-sound-data.js', 'japanese-lookup.js']) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, file), 'utf8'), context, { filename: file });
 }
 const lookup = context.NIHONGO_LOOKUP;
@@ -177,6 +177,43 @@ assert.deepEqual(show('傘を持って行ったほうがいい。'), ['傘=傘',
 assert.deepEqual(show('映画を見に行きました'), ['映画=映画', '[を]', '見=見る', '[に]', '行きました=行く']);
 const alternatives = text => Array.from(lookup.segment(text, sources).find(t => t.text === text).matches, m => m.item.word);
 assert.deepEqual(alternatives('降りそう'), ['降りる', '降る']);
+// Of the words that sound the same, the text around decides which comes first.
+const first = (text, part, around) => {
+  const token = lookup.segment(text, Object.assign({}, sources, around)).find(t => t.text === part);
+  return token && token.matches ? token.matches[0].item.word : token ? '[' + token.text + ']' : null;
+};
+for (const [text, part, word] of [
+  ['汗をかいた', 'かいた', '掻く'], ['手紙をかいた', 'かいた', '書く'], ['汗をたくさんかいた', 'かいた', '掻く'],
+  ['写真をとる', '写真をとる', '写真を撮る'], ['仕事をやめた', 'やめた', '辞める'], ['ピアノをひく', 'ひく', '弾く'], ['うそをついた', 'ついた', '吐く'], ['駅についた', 'ついた', '着く'],
+  ['卒業して十年たった', 'たった', '経つ'], ['机をふいた', 'ふいた', '拭く'], ['熱いお茶がのみたい', 'のみたい', '飲む'],
+  ['歯がいたい', 'いたい', '痛い'], ['とてもつかれた', 'つかれた', '疲れる'], ['わたしのいえに', 'いえ', '家'], ['いえ、ちがいます', 'いえ', 'いえ'],
+  ['京都にいった', 'いった', '行く'], ['「はい」といった', 'いった', '言う'], ['いぬがいる', 'いぬ', '犬'], ['かばんにいれた', 'いれた', '入れる'],
+  ['はしでたべる', 'はし', '箸'], ['はしをわたる', 'はし', '橋'], ['あついおちゃ', 'あつい', '熱い'], ['なつはあつい', 'あつい', '暑い'],
+  ['インフルエンザにかかった', 'かかった', '罹る'], ['切手をはる', 'はる', '貼る'],
+  // Words that are written in kana keep their card.
+  ['滝のような汗', 'よう', 'よう'], ['夢みたいです', 'みたいです', 'みたい'],
+  ['合格するために', 'ために', 'ために'], ['お金がない', 'ない', 'ない'], ['本がある', 'ある', 'ある'], ['医者になれた', 'なれた', 'なる'],
+  ['子供たちが', 'たち', '〜たち']
+]) assert.equal(first(text, part), word, text);
+// The text before and after a piece counts as well.
+assert.equal(first('かいた', 'かいた', { before: '汗を' }), '掻く');
+assert.equal(first('かいた', 'かいた', { before: '手紙を' }), '書く');
+// The table names cards that exist, and its patterns are used.
+{
+  const heads = new Set(vocab.flatMap(v => [v.word, v.word + '|' + v.reading]));
+  const table = context.SAME_SOUND_DATA, unknown = [...table.usual, ...Object.keys(table.company)].filter(key => !heads.has(key));
+  assert.deepEqual(unknown, [], 'same-sound-data.js names words without a card');
+  assert.equal(new Set(table.usual).size, table.usual.length, 'usual lists a word twice');
+  // A key written twice would silently replace the first one's lines.
+  const written = [...fs.readFileSync(path.join(ROOT, 'same-sound-data.js'), 'utf8').matchAll(/'([^']+)': \[/g)].map(m => m[1]);
+  assert.deepEqual(written.filter((key, n) => written.indexOf(key) !== n), [], 'company lists a word twice');
+  assert.equal(written.length, Object.keys(table.company).length);
+  for (const [key, lines] of Object.entries(table.company)) for (const line of lines) assert(/^(?:[をがにでと]|から|[<>=!-]) \S/.test(line), key + ': ' + line);
+  // Only one pattern each says which forms count (!) and which do not (-).
+  for (const [key, lines] of Object.entries(table.company)) for (const kind of '!-') {
+    assert(lines.filter(line => line.startsWith(kind + ' ')).length < 2, key + ' has two lines ' + kind);
+  }
+}
 // A spelling that is a word plus a particle is that word and the particle in running text.
 assert.deepEqual(show('今日はいい天気ですね。'), ['今日=今日', '[は]', 'いい=いい', '天気です=天気', '[ね]', '"。"']);
 // Latin text without a card and punctuation pass through untouched; a word in Latin letters that has
@@ -185,6 +222,11 @@ assert.deepEqual(show('JLPT N3の本'), ['"JLPT N3"', '[の]', '本=本']);
 assert.deepEqual(show('ATMでお金を下ろす'), ['ATM=ATM', '[で]', 'お金=お金', '[を]', '下ろす=降ろす']);
 assert.deepEqual(show('ＳＮＳとWiFi'), ['ＳＮＳ=SNS', '[と]', 'WiFi=Wi-Fi']);
 assert.deepEqual(show('YシャツとW杯'), ['Yシャツ=ワイシャツ', '[と]', 'W杯=ワールドカップ']);
+assert.deepEqual(show('PDFを送る')[0], 'PDF=PDF');
+assert.deepEqual(show('AIと3D'), ['AI=AI', '[と]', '3D=3D']);
+assert.deepEqual(show('A4の紙')[0], 'A4=A4');
+assert.deepEqual(show('ICカードとUターン'), ['ICカード=ICカード', '[と]', 'Uターン=Uターン']);
+assert.deepEqual(show('Gパンをはく'), ['Gパン=ジーパン', '[を]', 'はく=履く']);
 assert.deepEqual(show('CMOSの本'), ['"CMOS"', '[の]', '本=本'], 'CM is no part of CMOS');
 // After a kanji, kana that look like a particle may be a word: かかる is not か + 借りる.
 assert.deepEqual(show('三十分かかります。').slice(-2), ['かかります=かかる', '"。"']);

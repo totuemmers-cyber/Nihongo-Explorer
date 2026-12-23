@@ -619,7 +619,8 @@
       resultsEl.appendChild(renderReader(raw));
       status.push(tr('Langer Text: tippe auf ein Wort, um es nachzuschlagen.'));
     } else {
-      var parts = breakdown(q);
+      // The breakdown shows the text as it was typed: PDF, not pdf.
+      var parts = breakdown(raw.toLowerCase() === q ? raw : q);
       var groups = collectAll(q);
       // Digits before a counter: 3人 is searched as 三人 when the sections find nothing as typed
       // (the split reads digits itself: 3人 is さんにん either way).
