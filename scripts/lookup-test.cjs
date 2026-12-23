@@ -100,6 +100,7 @@ assert(forms > 90000, 'Conjugated forms checked: ' + forms);
 assert(found / forms >= 0.998, 'Conjugated forms found: ' + found + '/' + forms + '; e.g. ' + misses.slice(0, 10).join(', '));
 
 // --- Sentences ------------------------------------------------------------------------------------
+const hiddenExist = words => words.every(word => vocab.some(v => v.word === word));
 const show = text => Array.from(lookup.segment(text, sources), t =>
   t.kind === 'vocab' ? t.text + '=' + t.matches[0].item.word : t.kind === 'grammar' ? '[' + t.text + ']' :
     t.kind === 'kanji' ? '{' + t.text + '}' : t.kind === 'unknown' ? '?' + t.text : t.kind === 'name' ? '<' + t.text + '>' : '"' + t.text + '"');
@@ -178,8 +179,51 @@ const alternatives = text => Array.from(lookup.segment(text, sources).find(t => 
 assert.deepEqual(alternatives('降りそう'), ['降りる', '降る']);
 // A spelling that is a word plus a particle is that word and the particle in running text.
 assert.deepEqual(show('今日はいい天気ですね。'), ['今日=今日', '[は]', 'いい=いい', '天気です=天気', '[ね]', '"。"']);
-// Latin text and punctuation pass through untouched.
+// Latin text without a card and punctuation pass through untouched; a word in Latin letters that has
+// a card is that word, full-width, without its hyphen or in another case too, but not inside another word.
 assert.deepEqual(show('JLPT N3の本'), ['"JLPT N3"', '[の]', '本=本']);
+assert.deepEqual(show('ATMでお金を下ろす'), ['ATM=ATM', '[で]', 'お金=お金', '[を]', '下ろす=降ろす']);
+assert.deepEqual(show('ＳＮＳとWiFi'), ['ＳＮＳ=SNS', '[と]', 'WiFi=Wi-Fi']);
+assert.deepEqual(show('YシャツとW杯'), ['Yシャツ=ワイシャツ', '[と]', 'W杯=ワールドカップ']);
+assert.deepEqual(show('CMOSの本'), ['"CMOS"', '[の]', '本=本'], 'CM is no part of CMOS');
+// After a kanji, kana that look like a particle may be a word: かかる is not か + 借りる.
+assert.deepEqual(show('三十分かかります。').slice(-2), ['かかります=かかる', '"。"']);
+assert.deepEqual(show('市街が一望できる'), ['市街=市街', '[が]', '?一望', 'できる=できる']);
+assert.deepEqual(show('帽子をかぶった人'), ['帽子=帽子', '[を]', 'かぶった=被る', '人=人']);
+assert.deepEqual(show('安いものに'), ['安い=安い', 'もの=物', '[に]']);
+// Function words are no other word written in kana: ような is not 酔う, なのか not 七日, なんだ not 涙.
+assert.deepEqual(show('滝のような汗'), ['滝=滝', '[の]', 'よう=よう', '[な]', '汗=汗']);
+assert.deepEqual(show('どんな状況なのか'), ['どんな=どんな', '状況=状況', '[なの]', '[か]']);
+assert.deepEqual(show('彼女にとって大切だ'), ['彼女=彼女', '[にとって]', '大切だ=大切']);
+assert.deepEqual(show('今年こそ頑張る'), ['今年=今年', '[こそ]', '頑張る=頑張る']);
+assert.deepEqual(show('そうでない場面'), ['そう=そう', '[で]', 'ない=ない', '場面=場面']);
+assert.deepEqual(show('ご面倒をおかけして'), ['ご=御', '面倒=面倒', '[を]', 'お=お〜', 'かけ=かける', 'して=する']);
+assert.deepEqual(show('出るときマスクをする'), ['出る=出る', 'とき=時', 'マスク=マスク', '[を]', 'する=する']);
+assert.deepEqual(show('今日はなんだか')[0], '今日=今日');
+// 彼の is 彼 + の, although あの lists it as a spelling; 何の likewise.
+assert.deepEqual(show('彼の話'), ['彼=彼', '[の]', '話=話']);
+assert.deepEqual(show('何の話'), ['何=何', '[の]', '話=話']);
+// The part before decides: うち after an adjective is 内, before に帰る it is 家.
+assert.deepEqual(show('温かいうちに飲む'), ['温かい=温かい', 'うち=内', '[に]', '飲む=飲む']);
+assert.deepEqual(show('うちに帰る'), ['うち=家', '[に]', '帰る=帰る']);
+// An unknown word leaves its known neighbours alone; ・ is punctuation, or part of one foreign name.
+assert.deepEqual(show('年々増えている'), ['?年々', '増えている=増える']);
+assert.deepEqual(show('大・中'), ['大=大', '"・"', '中=中']);
+assert.deepEqual(show('レオナルド・ダ・ヴィンチの絵'), ['?レオナルド・ダ・ヴィンチ', '[の]', '絵=絵']);
+assert.deepEqual(show('昨日、たなかさんに会った'), ['昨日=昨日', '"、"', '<たなか>', 'さん=さん', '[に]', '会った=会う']);
+// What the dictionary lacks is said, not guessed: the same sentences with the cards taken away.
+{
+  const without = (text, ...hidden) => {
+    const less = Object.assign({}, sources, { vocab: vocab.filter(v => !hidden.includes(v.word)) });
+    return Array.from(lookup.segment(text, less), t => (t.kind === 'unknown' ? '?' : t.kind === 'vocab' ? t.matches[0].item.word + ':' : '') + t.text);
+  };
+  assert(hiddenExist(['しんどい', 'うざい', '敬う', '発注する', '発注', '焼く', '震度']), 'The cards hidden here exist');
+  assert.deepEqual(without('今日はしんどい。', 'しんどい'), ['今日:今日', 'は', '?しんどい', '。']);
+  assert.deepEqual(without('話し方がうざい。', 'うざい').slice(-2), ['?うざい', '。']);
+  assert.deepEqual(without('先輩を敬っています。', '敬う'), ['先輩:先輩', 'を', '?敬っています', '。']);
+  assert.deepEqual(without('商品を発注した。', '発注する', '発注'), ['商品:商品', 'を', '?発注', 'する:した', '。']);
+  assert.deepEqual(without('魚を焼きましょう。', '焼く'), ['魚:魚', 'を', '?焼きましょう', '。']);
+}
 
 // --- Other spellings (JMdict, scripts/vocabulary-spellings) ----------------------------------------
 // A spelling that found nothing finds its card, inflected too, and says which spelling it was.

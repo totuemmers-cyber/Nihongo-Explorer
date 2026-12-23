@@ -507,6 +507,26 @@ is read as a whole (今日 きょう); they stand under "Andere Lesungen". `npm 
 `npm run audit:content` asserts complete Jōyō coverage, stroke counts that match
 each diagram, and KANJIDIC2-attested counts for Jōyō entries.
 
+## How sentences are split — 23 December 2026
+
+`japanese-lookup.js` splits a sentence as the cheapest path through its possible words. It used to prefer any two
+known words to an unknown one, so a wrong word was shown with confidence: しんどい as 震度 + いる, 三十分かかります as
+か + 借りる, ～のような as 酔う, 敬って as 敬 + って. The costs and rules (`GUESS` in the file) were set against three
+measurements over the 48,000 example sentences and the reading passages (50,034 sentences, about 410,000 parts):
+
+| | before | after |
+|---|---|---|
+| parts that cut through a MeCab word, compounds in kanji not counted | 1,598 | 839 |
+| words in kana linked to another word than MeCab names | 1,179 | 668 |
+| words whose furigana contradict the linked card (彼の as あの) | 807 | 350 |
+| a word whose card was hidden is replaced by wrong words | 9.8% | 5.5% |
+
+MeCab with UniDic (unidic-lite 1.0.8) served only for measuring; nothing of it is in the app. It is a yardstick, not
+the truth: it counts うち (家, 内) or とる (取る, 撮る) as wrong where the card shown is another of the same reading.
+For the last row about 11,900 places were tried with the cards of N3 to N1 words taken away. 103 places that were
+right before are not any more. Words in Latin letters link to their card (ATM, SNS, Wi-Fi, also ＳＮＳ and WiFi);
+those without a card (PDF, AI) stay plain text. `npm run test:lookup` holds the cases.
+
 ## Content review — 23 September 2026
 
 A full review of every dataset fixed factual defects first and then filled the most

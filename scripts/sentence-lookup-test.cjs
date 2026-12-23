@@ -249,6 +249,14 @@ async function card(items) {
     w.app.sections.vocab.dom.overlay.querySelector('.detail-back').click();
     await until(() => word() === '忘れる', 'Back returns to the card');
 
+    // A word in Latin letters is a part like any other.
+    await w.app.workspace.openRelated('vocab', v => v.word === 'ATM');
+    S().flush();
+    sentence = sentences()[1];
+    assert.deepEqual(tokens(sentence).map(bare), ['コンビニ', 'の', 'ATM', 'で', 'お金', 'を', '下ろした']);
+    tokens(sentence)[2].click();
+    assert.equal(panel().querySelector('.vocab-lookup-word').textContent, 'ATM');
+
     // A grammar card: the furigana group 毎日運動 is divided, and よう names its pattern.
     await w.app.workspace.openRelated('grammar', g => g.id === 'n4-you-ni-suru');
     S().flush();

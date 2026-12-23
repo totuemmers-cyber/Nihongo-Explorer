@@ -9,6 +9,7 @@
      auxiliaries (linked to their grammar points) and single kanji, as the cheapest reading.
      What the dictionary does not have is marked, not guessed: unknown words (推し, やばい,
      マジ) and probable names before an honorific (田中さん).
+     A word in Latin letters is one when it has a card (ATM, Wi-Fi); other Latin text stays text.
    - grammarIn(text, tokens, grammar): the grammar patterns a split sentence uses
      (しなければならない → ～なければならない).
    - romanize(kana) and romajiToKana(romaji): for search aliases and romaji input.
@@ -49,7 +50,7 @@
 
   // --- Rules ---
   // A form's type says how it can be reduced further. Dictionary kinds: v1 (ichidan), v5
-  // (godan), vk (来る), vs (する), adj-i, na (な-adjective), plain (any other non-verb).
+  // (godan), vk (来る), vs (する), adj-i, na (な-adjective), noun, plain (any non-verb).
   // Intermediate types: te (て/で form), ta (past before ら/り), stem (連用形), neg (未然形).
   // 'raw' is the text as typed. Reasons are listed from the dictionary form outwards.
   var RULES = [];
@@ -180,7 +181,7 @@
   rule('な', '', 'raw', VERB_KINDS, 'prohibitive');
 
   // Auxiliaries after the て-form. Contractions: てる, とく, ちゃう.
-  [['いる', 'v1', '～ている'], ['ある', 'v5', '～てある'], ['おく', 'v5', '～ておく'], ['しまう', 'v5', '～てしまう'],
+  [['いる', 'v1', '～ている'], ['ある', 'v5', '～てある'], ['おく', 'v5', '～ておく'], ['おる', 'v5', '～ておる'], ['しまう', 'v5', '～てしまう'],
     ['みる', 'v1', '～てみる'], ['いく', 'v5', '～ていく'], ['行く', 'v5', '～ていく'], ['くる', 'vk', '～てくる'],
     ['来る', 'v1', '～てくる'], ['あげる', 'v1', '～てあげる'], ['くれる', 'v1', '～てくれる'], ['もらう', 'v5', '～てもらう'],
     ['いただく', 'v5', '～ていただく'], ['ほしい', 'adj-i', '～てほしい'], ['ください', '', '～てください'],
@@ -221,8 +222,10 @@
   rule('ではありません', '', 'raw', 'plain na', '＋ではありません');
   rule('でしょう', '', 'raw', 'plain na adj-i ' + VERB_KINDS, '＋でしょう');
   rule('だろう', '', 'raw', 'plain na adj-i ' + VERB_KINDS, '＋だろう');
-  rule('んです', '', 'raw', 'plain na adj-i ' + VERB_KINDS, '＋んです');
-  rule('のです', '', 'raw', 'plain na adj-i ' + VERB_KINDS, '＋のです');
+  rule('んです', '', 'raw', 'adj-i ' + VERB_KINDS, '＋んです');
+  rule('のです', '', 'raw', 'adj-i ' + VERB_KINDS, '＋のです');
+  // After a noun or な-adjective with な: 友達なんです.
+  ['なんです', 'なのです', 'なんだ', 'なのだ'].forEach(function (end) { rule(end, '', 'raw', 'noun na', '＋' + end); });
   rule('かったです', 'い', 'raw', 'adj-i', 'past ＋です');
   rule('なら', '', 'raw', 'plain na adj-i ' + VERB_KINDS, '～なら');
   rule('べき', '', 'raw na plain', VERB_KINDS, '～べき');
@@ -238,7 +241,7 @@
     var last = r.from.charAt(r.from.length - 1);
     (BY_LAST[last] = BY_LAST[last] || []).push(r);
   });
-  var FINAL = { v1: 1, v5: 1, vk: 1, vs: 1, vz: 1, 'adj-i': 1, na: 1, plain: 1 };
+  var FINAL = { v1: 1, v5: 1, vk: 1, vs: 1, vz: 1, 'adj-i': 1, na: 1, noun: 1, plain: 1 };
   var MAX_STEPS = 7, MAX_FORMS = 400;
 
   // All reductions of text: [{ term, type, reasons }], the text itself excluded.
@@ -272,10 +275,10 @@
 
   // --- Vocabulary index ---
   var GROUP_KIND = { godan: 'v5', ichidan: 'v1', suru: 'vs', kuru: 'vk', aru: 'v5', zuru: 'vz' };
-  var JAPANESE = /[぀-ヿ㐀-䶿一-鿿豈-﫿々〆ヵヶー]/;
+  var JAPANESE = /[぀-ヺー-ヿ㐀-䶿一-鿿豈-﫿々〆ヵヶー]/;
   var KANJI = /[㐀-䶿一-鿿豈-﫿々〆]/;
   var KANA_ONLY = /^[぀-ヿー]+$/;
-  var KATAKANA = /[゠-ヿー]/;
+  var KATAKANA = /[ァ-ヺー-ヿ]/;
   var U_ROW = 'うくぐすつぬぶむる';
   function hasJapanese(text) { return JAPANESE.test(String(text || '')); }
 
@@ -295,6 +298,7 @@
       else if (U_ROW.indexOf(reading.slice(-1)) !== -1) kinds.v5 = 1;
     }
     if (item.type !== 'Verb') kinds.plain = 1;
+    if (item.type === 'Nomen') kinds.noun = 1;
     // A noun or adverb used with する (scripts/build-vocabulary-labels.cjs, or the group suru: 不足)
     // inflects only as the word ＋する (電話した, のんびりして), never on its own: 失礼な is not
     // the prohibitive of 失礼する.
@@ -369,6 +373,29 @@
     indexCache = { items: items, byWord: byWord, byReading: byReading, bySpelling: bySpelling, byKanaSpelling: byKanaSpelling,
       bySuru: bySuru, bySuruReading: bySuruReading, stems: stems, kinds: kinds, order: order };
     return indexCache;
+  }
+
+  // Words written with Latin letters (ATM, Wi-Fi, Tシャツ, W杯), by their spelling in half-width capitals:
+  // Ｙシャツ, wi-fi and WiFi find their card too.
+  var LATIN = /[A-Za-zＡ-Ｚａ-ｚ]/, LATIN_WORD = /[A-Za-zＡ-Ｚａ-ｚ0-9０-９]/;
+  function latinKey(text) {
+    return String(text).replace(/[！-～]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xfee0); }).replace(/[-‐‑–.]/g, '').toUpperCase();
+  }
+  var latinCache = { items: null, map: null, longest: 0 };
+  function latinIndex(items) {
+    if (latinCache.items === items) return latinCache;
+    var map = new Map(), longest = 0;
+    (items || []).forEach(function (item) {
+      [item.word].concat(item.aliases || [], spellingsOf(item)).forEach(function (form, n) {
+        if (!LATIN.test(form)) return;
+        var key = latinKey(form), list = map.get(key) || [];
+        if (!list.some(function (m) { return m.item === item; })) list.push(n ? { item: item, reasons: [], tier: 1, spelling: form } : { item: item, reasons: [], tier: 1 });
+        map.set(key, list);
+        longest = Math.max(longest, form.length);
+      });
+    });
+    latinCache = { items: items, map: map, longest: longest };
+    return latinCache;
   }
 
   function levelRank(item) {
@@ -700,13 +727,26 @@
   // has exactly this pattern.
   var FUNCTION_WORDS = ['は', 'が', 'を', 'に', 'で', 'へ', 'と', 'も', 'の', 'や', 'か', 'ね', 'よ', 'わ', 'から', 'まで',
     'より', 'ので', 'のに', 'けど', 'けれど', 'けれども', 'です', 'でした', 'でしょう', 'だ', 'だった', 'だろう', 'ます',
-    'って', 'だけ', 'しか', 'ばかり', 'など', 'くらい', 'ぐらい', 'ほど', 'ながら', 'さん'];
+    'って', 'だけ', 'しか', 'ばかり', 'など', 'くらい', 'ぐらい', 'ほど', 'ながら', 'さん',
+    'な', 'なの', 'んだ', 'んです', 'こそ', 'さえ', 'すら', 'つつ', 'べき', 'なら', 'とか', 'たる', 'にとって', 'において', 'における', 'だけでなく'];
   // After a word written in kanji or katakana, one of these starts a particle, never a word
   // read in kana: 私はしごと is 私 + は + しごと, not 私 + はしご + と.
   var PARTICLE_START = 'はがをにでへとものやか';
   // Function words without a grammar point of exactly their pattern link to the nearest one:
   // the plain copula だ to です, しか to ～しか～ない, けれど to ～けど / ～けれども.
-  var FUNCTION_LINKS = { 'だ': 'desu', 'だった': 'deshita', 'しか': 'shika-nai', 'けれど': 'kedo' };
+  var FUNCTION_LINKS = { 'だ': 'desu', 'だった': 'deshita', 'しか': 'shika-nai', 'けれど': 'kedo', 'な': 'na-adj-present', 'なの': 'n-desu',
+    'んだ': 'n-desu', 'べき': 'n4-beki-da', 'における': 'n3-ni-oite' };
+
+  // Particles that never follow another one: 汗をかいた is not を + か, 安いものに not も + のに.
+  var NEVER_AFTER = { 'を': 'はがをにでへとものやか', 'が': 'はがをにでへとものやか', 'は': 'はがをにでへとものやか', 'も': 'はがをにでへとものやか', 'に': 'がをにでへのやか' };
+  // な before these kana is the start of a word (なし, ない, なら), not the copula.
+  var NOT_NA = 'どしいくけかさっがらりるれきぜおぁあ';
+  // Endings that are words only by accident (ました: 増す, たい: 鯛).
+  var ENDINGS = ['ます', 'ました', 'ません', 'まして', 'たり', 'たら', 'たい'];
+  // After a verb or adjective, 温かいうちに is 内 and 見るたびに is 度.
+  var AFTER_VERB = { 'うち': '内', 'たび': '度' };
+  // Nouns of grammar, written in kana as a rule.
+  var FORMAL = ['もの', 'とき', 'ほう', 'ころ', 'ところ', 'あと', 'わけ'];
 
   var grammarCache = { items: null, map: null };
   function grammarByPattern(items) {
@@ -753,7 +793,34 @@
   var TIER_COST = { 1: 1, 2: 1.1, 3: 1.5, 4: 1.7 };
   // An unknown kanji run costs 2 + 0.4 per kanji: more than known words that cover it (電子辞書),
   // less than single kanji read as words (田中 is not 田 + 中).
-  var UNKNOWN_KANJI = 2, PER_KANJI = 0.4, OKURIGANA = 0.4, UNKNOWN_KANA = 1.5, NAME = 1.2;
+  var UNKNOWN_KANJI = 2, PER_KANJI = 0.4, NAME = 1.2;
+  // What makes a reading of the text a guess, as extra cost. Measured on the app's 50,034 sentences
+  // against MeCab/UniDic and the furigana, and with cards hidden to see what an unknown word turns
+  // into (CONTENT-SOURCES.md, "How sentences are split").
+  var GUESS = {
+    // A word in kana that its card writes in kanji (しんど for 震度), in a text that uses kanji:
+    KANA: 0.1, KANA_NOUN: 0.2,
+    AFTER_NOUN: 0.3,          // ... right after a noun, without a particle
+    SHORT_VERB: 0.75,         // ... of two kana, inflected: でない is で + ない before 出る
+    CHAIN: 0.8,               // ... next to another such word: 震度 + いる
+    FORMAL_NOUN: 0.7,         // less for もの, とき ..., which are written in kana as a rule
+    // A word in kana that starts like a particle, after a kanji: 三十分かかる, but 私はしごと.
+    AFTER_KANJI: 0.5, AFTER_KANJI_HEAD: 0.3,
+    PARTICLE_PAIR: 1,         // a particle after one it never follows (NEVER_AFTER)
+    NA: 0.9,                  // な after a noun or な-adjective
+    PROHIBITIVE: 0.6,         // ような is not "do not get drunk"
+    ENDING: 1.5,              // ました is not 増す
+    ONE_KANA: 0.6,            // い is not 居る
+    OKURIGANA: 0.6,           // 苦い is not 苦 + 居る
+    CUT_COMPOUND: 0.8,        // 発注して is not 発 + 注して
+    LONE_STEM: 0.8,           // 敬って is not 敬 + って
+    POLITE_PREFIX: 0.5,       // less for お and ご right before a kanji
+    // An unknown word in kana: a base, per character, inside a run of kana, starting like a
+    // particle, per particle inside it.
+    UNKNOWN: 2.6, PER_CHAR: 0.35, MID_RUN: 0.4, PARTICLE_FIRST: 1.2, PARTICLE_INSIDE: 0.6,
+    INFLECTED: 0.5, PART_OF_RUN: 0.4, // an unknown word in kanji with okurigana, or a part of a kanji run
+    KANA_NAME: 1.8            // a name in kana before さん
+  };
   var HONORIFICS = ['さん', 'さま', '様', '君', 'くん', 'ちゃん', '氏', '先生'];
   // Kana suffixes after a noun, never okurigana of an unknown word.
   var NOUN_SUFFIXES = ['たち', 'ぶり', 'がち', 'ごと', 'だらけ', 'まみれ', 'らしい', 'っぽい', 'さん', 'さま', 'ちゃん', 'くん'];
@@ -828,6 +895,32 @@
     }
   }
 
+  // Kana that can end an unknown word written in kanji: what a verb or adjective leaves when it is
+  // inflected (焼|きましょう from 焼く, 敬|って from 敬う), or the stem of one (尊|み, 推|し).
+  var okuriganaCache = Object.create(null);
+  function isOkurigana(tail) {
+    if (okuriganaCache[tail] !== undefined) return okuriganaCache[tail];
+    var ok = /^(?:[いきぎしじちにびみりえけげせてねべめれ]|[らやわ]か[にな]?|し[いく]|[さき])$/.test(tail) && tail !== 'に' && tail !== 'て';
+    if (!ok && (PARTICLE_START.indexOf(tail.charAt(0)) === -1 || /^[がかも]/.test(tail))) {
+      ok = deinflect('漢' + tail).concat([{ term: '漢' + tail, type: 'raw', reasons: [] }]).some(function (form) {
+        var okuri = form.term.slice(1);
+        if (form.term.charAt(0) !== '漢' || !okuri || form.reasons.some(function (r) { return /^＋|なら|らしい|prohibitive/.test(r); })) return false;
+        if (form.type === 'v5' || (form.type === 'raw' && okuri.length < 3)) return /^(?:[うくぐすつぬぶむる]|(?:[まらやかわがばさた][うくすむる]|な[うする]))$/.test(okuri);
+        if (form.type === 'v1') return /^[いきぎしじちにびみりえけげせてねべめれ]る$/.test(okuri);
+        if (form.type === 'adj-i') return /^(?:い|しい|[なたさか]い|[たか]しい)$/.test(okuri);
+        return false;
+      });
+    }
+    return okuriganaCache[tail] = !!ok;
+  }
+
+  // Text in the usual spelling, with kanji: there a word in kana that is normally written in kanji is
+  // suspicious. In a text for beginners (わたしのへやは小さいです) it is not.
+  function isMixed(text) {
+    var han = (text.match(/[㐀-䶿一-鿿々〆]/g) || []).length, kana = (text.match(/[ぁ-ゖ]/g) || []).length;
+    return han > 0 && han * 6 >= kana;
+  }
+
   // Splits text into tokens: { text, kind: 'vocab' | 'grammar' | 'kanji' | 'counter' | 'number' |
   // 'unknown' | 'name' | 'text', matches, item }. A vocabulary token carries its best match and up
   // to two near alternatives; a counter token its counter (item), value and reading, and the words
@@ -841,7 +934,7 @@
     var lead = String(sources.before || '').slice(-1);
     var vocab = sources.vocab || [], grammar = grammarByPattern(sources.grammar), kanji = kanjiByChar(sources.kanji);
     var words = vocabularyIndex(vocab).byWord;
-    var n = text.length, best = new Array(n + 1);
+    var n = text.length, best = new Array(n + 1), mixed = isMixed(text);
     best[0] = { cost: 0 };
     function relax(end, cost, token, start) {
       if (!best[end] || cost < best[end].cost - 1e-9) best[end] = { cost: cost, token: token, start: start };
@@ -850,53 +943,116 @@
     // inCompound: a single kanji between kanji is rarely a word of its own (田中 is not 田 + 中).
     // wholeRun: s is a whole katakana run, the only katakana read as hiragana (ネコ, not マン in
     // スーパーマン).
-    function candidate(s, particleNext, afterNumber, atStart, inCompound, wholeRun) {
-      var single = s.length === 1;
-      var fn = FUNCTION_WORDS.indexOf(s) !== -1 && grammar[s] && !(atStart && single) ? grammar[s].item : null;
+    // Of the part before (prev): afterNoun, afterVerb, loneBefore (a lone kanji) and chain (1: a word in
+    // kana, 2: a noun found only by its reading). next is the character after s.
+    function candidate(s, place, next, wholeRun) {
+      var particleNext = place.particleNext, afterNumber = place.afterNumber, atStart = place.atStart, prev = place.prev;
+      var single = s.length === 1, kanaWord = KANA_ONLY.test(s);
+      var fn = FUNCTION_WORDS.indexOf(s) !== -1 && grammar[s] && !(atStart && single) && !(s === 'な' && next && NOT_NA.indexOf(next) !== -1) ? grammar[s].item : null;
       // A single kanji may be the stem of an ichidan verb: 見 in 見に行く is 見る.
       var matches = vocabularyMatches(s, vocab, { noReadings: s.length < 2, stemKanji: single && KANJI.test(s), noKatakana: !wholeRun });
       // A one-character spelling (午 for 昼, 邦 for 国) is no word of its own inside a sentence.
       if (single) matches = matches.filter(function (m) { return !m.spelling; });
       // After a word in kanji or katakana, は, が, に … start a particle, not a word in kana.
-      if (particleNext && s.length > 1 && KANA_ONLY.test(s)) matches = [];
       if (atStart && single) matches = matches.filter(function (m) { return m.item.type !== 'Partikel'; });
       // Numbers and counters after them are words of their own: 三 + 人.
-      var penalty = inCompound && single && KANJI.test(s) && !afterNumber && !NUMBER.test(s) ? 0.5 : 0;
+      var penalty = place.inCompound && single && KANJI.test(s) && !afterNumber && !NUMBER.test(s) ? 0.5 : 0;
       // A spelling that is a word plus a particle (今日は for こんにちは) is, in running text,
       // that word and the particle: 今日はいい天気.
-      var particleSpelling = s.length > 2 && PARTICLE_START.indexOf(s.slice(-1)) !== -1 && words.get(s.slice(0, -1));
+      var particleSpelling = s.length > 1 && PARTICLE_START.indexOf(s.slice(-1)) !== -1 && words.get(s.slice(0, -1));
       var wholeWord = function (m) { return s.length >= 3 && m.tier === 1 && !m.alias && !m.spelling && m.item.word === s ? 1 : 0; };
       matches = matches.map(function (m) {
-        var alias = particleSpelling && m.item.word !== s && bareWord(m.item.word) !== s ? 1.2 : 0;
-        return { match: m, cost: matchCost(m, afterNumber) + penalty + alias };
+        var alias = particleSpelling && m.item.word !== s && bareWord(m.item.word) !== s && (s.length > 2 || (KANJI.test(s) && !m.reasons.length && /[のでが]$/.test(s))) ? 1.2 : 0;
+        // お and ご right before a kanji are the polite prefix.
+        var guess = (s === 'お' || s === 'ご') && KANJI.test(next || '') && /[〜～~]$|^御$/.test(m.item.word) ? -GUESS.POLITE_PREFIX : 0;
+        // The rest of a kanji run after a lone kanji: 発注して is not 発 + 注して.
+        if (prev && prev.kind === 'kanji' && KANJI.test(s.charAt(0)) && !KANJI.test(s.charAt(1))) guess += GUESS.CUT_COMPOUND;
+        if (kanaWord) {
+          if (single && m.item.type !== 'Partikel' && s !== 'し') guess += GUESS.ONE_KANA;
+          if (place.afterVerb) {
+            // 温かいうちに is 内, not 家; 見るたびに is 度; あったからだ is から + だ, not 体.
+            if (AFTER_VERB[s.slice(0, 2)] === m.item.word) guess -= 0.5;
+            if (m.tier >= 3 && /^からだ/.test(s)) guess += 1;
+          }
+          // Endings of verbs are no words: ました is not 増す, した after a noun is する, not 下.
+          if (ENDINGS.indexOf(s) !== -1 || (/^し(?:た|て|ます|ました)$/.test(s) && m.item.reading !== 'する')) guess += GUESS.ENDING;
+          // Kana right after a lone kanji are its okurigana before they are a verb: 苦い is not 苦 + い(る).
+          if (place.loneBefore && m.tier > 1 && isOkurigana(s)) guess += GUESS.OKURIGANA;
+          var written = KANJI.test(m.item.word);
+          if (particleNext) guess += m.tier >= 3 ? GUESS.AFTER_KANJI : GUESS.AFTER_KANJI_HEAD;
+          if (m.tier === 3 && FORMAL.indexOf(s) !== -1) guess -= GUESS.FORMAL_NOUN;
+          else if (m.tier >= 3 && written && mixed) {
+            guess += GUESS.KANA + (m.item.type === 'Nomen' ? GUESS.KANA_NOUN : 0);
+            if (place.afterNoun) guess += GUESS.AFTER_NOUN;
+            // Two kana leave one for the stem: でない is で + ない before it is 出る, にすぎない not 似る.
+            if (m.tier === 4 && m.item.reading.length === 2) guess += GUESS.SHORT_VERB;
+          }
+          // Two words known only by their kana side by side are a guess: しんど (震度) + い (いる).
+          if (mixed && !KATAKANA.test(s) && (place.chain === 2 || (place.chain && m.tier >= 3 && written)) && m.item.type !== 'Partikel') guess += GUESS.CHAIN;
+          if (m.reasons[0] === 'prohibitive' || m.reasons[m.reasons.length - 1] === 'prohibitive') guess += GUESS.PROHIBITIVE;
+        }
+        return { match: m, cost: matchCost(m, afterNumber) + penalty + alias + guess };
       })
         // A text of three or more characters that is a headword (いやらしい) goes before an inflected
         // reading of it (いや ＋らしい); short ones keep the cheapest (着 is the stem of 着る).
         .sort(function (a, b) { return (wholeWord(b.match) - wholeWord(a.match)) || (a.cost - b.cost); });
       if (fn && (!matches.length || matches[0].cost >= 1 || matches[0].match.item.type === 'Partikel')) {
-        return { cost: 1, token: { text: s, kind: 'grammar', item: fn } };
+        var never = prev && prev.kind === 'grammar' && NEVER_AFTER[prev.text];
+        return { cost: (s === 'な' ? GUESS.NA + (place.afterNoun ? 0 : 1) : 1) + (never && never.indexOf(s.charAt(0)) !== -1 && (single || /^の[にで]/.test(s)) ? GUESS.PARTICLE_PAIR : 0), token: { text: s, kind: 'grammar', item: fn } };
       }
       if (!matches.length) return null;
       var top = matches[0].cost;
       return { cost: top, token: { text: s, kind: 'vocab', matches: matches.filter(function (m) { return m.cost <= top + 0.15; })
         .slice(0, 3).map(function (m) { return m.match; }) } };
     }
+    function isWord(s) { return vocabularyMatches(s, vocab, { noReadings: true }).some(function (m) { return !m.spelling && !/[〜～~]/.test(m.item.word); }); }
+    // たくさん is no name with さん, nor is にはたくさん.
+    function endsInWord(name, title) {
+      for (var j = 0; j < name.length; j++) if (vocabularyMatches(name.slice(j) + title, vocab, { rawOnly: true }).length) return true;
+      return false;
+    }
+    // An unknown run does not swallow a word at its end: 年々増えている is 年々 + 増えている.
+    function knownTail(from, end, k) {
+      for (var j = from + 1; j < end; j++) {
+        if (isWord(text.slice(j, end + k))) return true;
+      }
+      return false;
+    }
     for (var i = 0; i < n; i++) {
       if (!best[i]) continue;
       var base = best[i].cost, ch = text.charAt(i);
       if (sources.counters && (NUMERAL.test(ch) || ch === '第' || ch === '何')) numberParts(text, i, sources, words, relax, base);
-      if (!JAPANESE.test(ch)) { relax(i + 1, base, null, i); continue; }
       var before = i > 0 ? text.charAt(i - 1) : lead;
-      var particleNext = (KANJI.test(before) || KATAKANA.test(before)) && PARTICLE_START.indexOf(ch) !== -1;
+      if (LATIN.test(ch) && !LATIN_WORD.test(before)) {
+        // The longest word of the vocabulary that starts here and does not stop inside a Latin word.
+        var latin = latinIndex(vocab);
+        for (var size = Math.min(latin.longest + 1, n - i); size >= 1; size--) {
+          var piece = text.substr(i, size), known = /[-‐‑–.]$/.test(piece) ? null : latin.map.get(latinKey(piece));
+          if (!known || (LATIN_WORD.test(piece.slice(-1)) && LATIN_WORD.test(text.charAt(i + size)))) continue;
+          relax(i + size, base - 1, { text: piece, kind: 'vocab', matches: known }, i);
+          break;
+        }
+      }
+      if (!JAPANESE.test(ch)) { relax(i + 1, base, null, i); continue; }
+      var particleNext = (KANJI.test(before) || KATAKANA.test(before) || LATIN.test(before)) && PARTICLE_START.indexOf(ch) !== -1;
       var afterNumber = NUMBER.test(before);
       // A closing bracket does not start anything: 「本の交換棚」が is … + が.
       var atStart = !before || /[\s。、．，！？!?,.「『（(…・：:]/.test(before);
       var inCompound = KANJI.test(before) || KANJI.test(text.charAt(i + 1));
       var runStart = KATAKANA.test(ch) && !KATAKANA.test(before);
+      var prev = best[i].token, prevItem = prev && prev.matches && prev.matches[0] ? prev.matches[0] : null;
+      var chain = prevItem && KANA_ONLY.test(prev.text) && !KATAKANA.test(prev.text) && prevItem.item.type === 'Nomen' && !prevItem.reasons.length && FORMAL.indexOf(prev.text) === -1 ?
+        (prevItem.tier >= 3 && KANJI.test(prevItem.item.word) ? 2 : 1) : 0;
+      var afterVerb = !!prevItem && (prevItem.item.type === 'Verb' || (prevItem.item.type === 'Adjektiv' && prevItem.item.adjective !== 'na') || /い$|た$/.test(prev.text) && prevItem.reasons.length > 0);
+      var loneBefore = !!prev && prev.text.length === 1 && KANJI.test(prev.text) && prev.kind !== 'counter';
+      var afterNoun = !!prev && (prev.kind === 'unknown' || prev.kind === 'counter' || prev.kind === 'number' ||
+        (prevItem && (prevItem.item.type === 'Nomen' || prevItem.item.adjective === 'na') && !prevItem.reasons.length));
+      var place = { particleNext: particleNext, afterNumber: afterNumber, atStart: atStart, inCompound: inCompound, prev: prev,
+        afterNoun: afterNoun, afterVerb: afterVerb, loneBefore: loneBefore, chain: chain };
       for (var length = 1; length <= MAX_TOKEN && i + length <= n; length++) {
         if (!JAPANESE.test(text.charAt(i + length - 1))) break;
         var wholeRun = runStart && !KATAKANA.test(text.charAt(i + length)) && /^[゠-ヿー]+$/.test(text.substr(i, length));
-        var found = candidate(text.substr(i, length), particleNext, afterNumber, atStart, inCompound, wholeRun);
+        var found = candidate(text.substr(i, length), place, text.charAt(i + length), wholeRun);
         if (found) relax(i + length, base + found.cost, found.token, i);
       }
       var end = i;
@@ -904,6 +1060,13 @@
         // An unknown loanword stays one piece.
         while (end < n && KATAKANA.test(text.charAt(end))) end++;
         relax(end, base + 2, { text: text.slice(i, end), kind: 'unknown' }, i);
+        // So does a foreign name in several parts (レオナルド・ダ・ヴィンチ); two known words stay two.
+        for (var parts = 1; !KATAKANA.test(before) && text.charAt(end) === '・' && KATAKANA.test(text.charAt(end + 1)); ) {
+          end++;
+          while (end < n && KATAKANA.test(text.charAt(end))) end++;
+          parts++;
+          relax(end, base + 1.5 * parts + 0.5, { text: text.slice(i, end), kind: 'unknown' }, i);
+        }
       }
       if (KANJI.test(ch) && !KANJI.test(before)) {
         while (end < n && KANJI.test(text.charAt(end))) end++;
@@ -912,22 +1075,43 @@
           var name = text.substr(i, len), rest = text.slice(i + len);
           if (!words.get(name) && HONORIFICS.some(function (h) { return rest.indexOf(h) === 0; })) relax(i + len, base + NAME, { text: name, kind: 'name' }, i);
         }
-        // The whole run with up to three kana of okurigana; particles are never okurigana.
+        // The whole run with its okurigana; particles are never okurigana.
         // Nor are suffixes: 研究者たち is 研究者 + たち.
         var suffixNext = NOUN_SUFFIXES.some(function (s) { return text.substr(end, s.length) === s; });
-        for (var k = 0; k <= 3 && end + k <= n; k++) {
-          var last = text.charAt(end + k - 1);
-          if (k && (suffixNext || !/[ぁ-ゖ]/.test(last) || PARTICLE_START.indexOf(last) !== -1)) break;
-          relax(end + k, base + UNKNOWN_KANJI + PER_KANJI * (end - i) + OKURIGANA * k, { text: text.slice(i, end + k), kind: 'unknown' }, i);
+        var run = base + UNKNOWN_KANJI + PER_KANJI * (end - i);
+        for (var part = i + 1; part < end; part++) relax(part, base + UNKNOWN_KANJI + PER_KANJI * (part - i) + GUESS.PART_OF_RUN, { text: text.slice(i, part), kind: 'unknown' }, i);
+        relax(end, run, { text: text.slice(i, end), kind: 'unknown' }, i);
+        var knownRun = isWord(text.slice(i, end));
+        for (var k = 1; k <= MAX_TOKEN && end + k <= n && /[ぁ-ゖ]/.test(text.charAt(end + k - 1)); k++) {
+          if (suffixNext) break;
+          var tail = text.substr(end, k);
+          if (PARTICLE_START.indexOf(tail.charAt(0)) !== -1 && (knownRun || end - i > 1)) break;
+          if (end - i > 1 && /^[しさすせ]/.test(tail)) break;
+          if (k > 1 && isWord(text.slice(i, end + k - 1))) break;
+          if (!isOkurigana(tail) || knownTail(i, end, k)) continue;
+          relax(end + k, run + GUESS.INFLECTED, { text: text.slice(i, end + k), kind: 'unknown' }, i);
         }
       }
-      if (/[ぁ-ゖ]/.test(ch) && !/[ぁ-ゖー]/.test(before)) {
+      var inRun = /[ぁ-ゖー]/.test(before);
+      if (/[ぁ-ゖ]/.test(ch) && ch !== 'を' && ch !== 'ん' && !/[ぁぃぅぇぉっゃゅょゎ]/.test(ch) && (!inRun || (prev && prev.kind === 'grammar'))) {
+        // A name in kana before an honorific: たなかさん.
+        for (var c = 2; !particleNext && c <= 5 && /[ぁ-ゖー]/.test(text.charAt(i + c - 1)); c++) {
+          var title = /^(?:さん|くん|ちゃん|さま)/.exec(text.slice(i + c));
+          if (title && !vocabularyMatches(text.substr(i, c), vocab).length && !endsInWord(text.substr(i, c), title[0])) relax(i + c, base + GUESS.KANA_NAME, { text: text.substr(i, c), kind: 'name' }, i);
+        }
         // A run of hiragana the dictionary has no word for.
-        for (var h = i + 2; h <= Math.min(n, i + 8) && /[ぁ-ゖー]/.test(text.charAt(h - 1)); h++) {
-          relax(h, base + UNKNOWN_KANA + (h - i), { text: text.slice(i, h), kind: 'unknown' }, i);
+        var open = base + GUESS.UNKNOWN + (mixed ? 0 : 2) + (inRun ? GUESS.MID_RUN : 0) + (particleNext ? GUESS.PARTICLE_FIRST : 0);
+        for (var h = i + 2; h <= Math.min(n, i + 10) && /[ぁ-ゖー]/.test(text.charAt(h - 1)); h++) {
+          if (/[ぁぃぅぇぉっゃゅょゎんー]/.test(text.charAt(h) || '')) continue;
+          if (text.charAt(h - 1) === 'を') break;
+          relax(h, open + GUESS.PER_CHAR * (h - i) + GUESS.PARTICLE_INSIDE * (text.slice(i + 1, h).match(/[はがにでともの]/g) || []).length, { text: text.slice(i, h), kind: 'unknown' }, i);
         }
       }
-      if (KANJI.test(ch) && kanji[ch]) relax(i + 1, base + 2, { text: ch, kind: 'kanji', item: kanji[ch] }, i);
+      if (KANJI.test(ch) && kanji[ch]) {
+        // A lone kanji before kana that are no particle is the stem of a word: 敬って is not 敬 + って.
+        var bound = /[ぁ-ゖ]/.test(text.charAt(i + 1)) && PARTICLE_START.indexOf(text.charAt(i + 1)) === -1 && 'なださ'.indexOf(text.charAt(i + 1)) === -1;
+        relax(i + 1, base + 2 + (bound ? GUESS.LONE_STEM : 0), { text: ch, kind: 'kanji', item: kanji[ch] }, i);
+      }
       relax(i + 1, base + 3, null, i);
     }
     var tokens = [];
